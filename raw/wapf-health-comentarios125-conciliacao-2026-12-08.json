@@ -1,0 +1,2146 @@
+{
+  "date": "2026-12-08",
+  "original_queue_sha256": "20743128145498ceca3843e846e3087f2532a26b2ddec8fd3ab3c21ed6289142",
+  "selected_targets": 125,
+  "matched_targets": 125,
+  "exact_article_url_comment_id_matches": 125,
+  "unique_source_text_hashes": 124,
+  "comment_lines": 546,
+  "comment_characters": 152030,
+  "missing_targets": [],
+  "extra_targets": [],
+  "source_proof_sha256": {
+    "raw/wapf-health-comentarios-a42-2026-12-08.json": "e588aa753a070d68bd2ca344cb313b4fbccdc801169e6dc30197e894d7393f18",
+    "raw/wapf-health-comentarios-b42-2026-12-08.json": "e27086b0197766a1bd3c5a15626800a52d3a38e33d8a7f5816eb233daa5d2765",
+    "raw/wapf-health-comentarios-c41-2026-12-08.json": "2451adf8bfeb6ed1feee72342eea149470b093be3596c98f9f85b5512c6b6fb2"
+  },
+  "mechanical_reconciliation_is_new_semantic_reading": false,
+  "scope_limit": "Onlythefixed125flagswithoutpriorproof;4previousflagsseparate;not6933commentsorallsitepages/threads.",
+  "rows": [
+    {
+      "partition": "A",
+      "position": 0,
+      "article_url": "https://www.westonaprice.org/health-topics/chapter-22-of-nutrition-and-physical-degeneration-on-the-fat-soluble-vitamins/",
+      "comment_id": "comment-1352007",
+      "text_sha256": "2359455f349d59adc0e9ae56ba50e0aea78cedd83ec31fdf2824fbe8afbfc887",
+      "lines": 22,
+      "chars": 5019,
+      "full_ranges": [
+        [
+          1,
+          22
+        ]
+      ],
+      "public_proof": "raw/wapf-health-comentarios-a42-2026-12-08.json",
+      "classification": "menção_caldo_relato_histórico"
+    },
+    {
+      "partition": "A",
+      "position": 1,
+      "article_url": "https://www.westonaprice.org/health-topics/childrens-health/a-dietitians-experience/",
+      "comment_id": "comment-764",
+      "text_sha256": "d6fc8eacd725ccb8a8540185010db14d7509004801e15366fd918e939c8c74fb",
+      "lines": 14,
+      "chars": 303,
+      "full_ranges": [
+        [
+          1,
+          14
+        ]
+      ],
+      "public_proof": "raw/wapf-health-comentarios-a42-2026-12-08.json",
+      "classification": "sopa_genérica"
+    },
+    {
+      "partition": "A",
+      "position": 2,
+      "article_url": "https://www.westonaprice.org/health-topics/childrens-health/making-the-most-of-autumn-abundance/",
+      "comment_id": "comment-743",
+      "text_sha256": "2a684937acf8573f63668704f7e4f14b73b22527b52678c2098181cfc830718e",
+      "lines": 2,
+      "chars": 226,
+      "full_ranges": [
+        [
+          1,
+          2
+        ]
+      ],
+      "public_proof": "raw/wapf-health-comentarios-a42-2026-12-08.json",
+      "classification": "pergunta_conservação"
+    },
+    {
+      "partition": "A",
+      "position": 3,
+      "article_url": "https://www.westonaprice.org/health-topics/childrens-health/traditional-diets-for-healthy-children/",
+      "comment_id": "comment-779",
+      "text_sha256": "53ddb68d07bb23380f7e950ebdf02fa5c93dc50f15e2d7f6329860d0fbdfd6b9",
+      "lines": 4,
+      "chars": 502,
+      "full_ranges": [
+        [
+          1,
+          4
+        ]
+      ],
+      "public_proof": "raw/wapf-health-comentarios-a42-2026-12-08.json",
+      "classification": "pergunta_infantil"
+    },
+    {
+      "partition": "A",
+      "position": 4,
+      "article_url": "https://www.westonaprice.org/health-topics/childrens-health/traditional-diets-for-healthy-children/",
+      "comment_id": "comment-782",
+      "text_sha256": "d6606f28eb11f88a1122f528d85cca3cfd16e74e398e47f60a79d907d702e3bd",
+      "lines": 1,
+      "chars": 1384,
+      "full_ranges": [
+        [
+          1,
+          1
+        ]
+      ],
+      "public_proof": "raw/wapf-health-comentarios-a42-2026-12-08.json",
+      "classification": "relato_caldo_pés"
+    },
+    {
+      "partition": "A",
+      "position": 5,
+      "article_url": "https://www.westonaprice.org/health-topics/cod-liver-oil-the-number-one-superfood/",
+      "comment_id": "comment-753173",
+      "text_sha256": "3980eb2630b78af4f6c3e115d4ad20d5fe07bdb39be94f75ce7947c39086a927",
+      "lines": 1,
+      "chars": 372,
+      "full_ranges": [
+        [
+          1,
+          1
+        ]
+      ],
+      "public_proof": "raw/wapf-health-comentarios-a42-2026-12-08.json",
+      "classification": "alegação_cálcio"
+    },
+    {
+      "partition": "A",
+      "position": 6,
+      "article_url": "https://www.westonaprice.org/health-topics/cod-liver-oil/a-response-to-dr-joe-mercola-on-cod-liver-oil/",
+      "comment_id": "comment-2797",
+      "text_sha256": "54853eb89f0f3798ee4c6ef7bcc23b55e3bad548e4621db13088f1a60358e2d5",
+      "lines": 2,
+      "chars": 606,
+      "full_ranges": [
+        [
+          1,
+          2
+        ]
+      ],
+      "public_proof": "raw/wapf-health-comentarios-a42-2026-12-08.json",
+      "classification": "gelatina_cápsula"
+    },
+    {
+      "partition": "A",
+      "position": 7,
+      "article_url": "https://www.westonaprice.org/health-topics/cod-liver-oil/cod-liver-oil-basics-and-recommendations/",
+      "comment_id": "comment-3031",
+      "text_sha256": "64b6fe57b1d8e4a53f061691ee9330e8502202b8cfe7bb16eb9181fc6d43d11b",
+      "lines": 4,
+      "chars": 478,
+      "full_ranges": [
+        [
+          1,
+          4
+        ]
+      ],
+      "public_proof": "raw/wapf-health-comentarios-a42-2026-12-08.json",
+      "classification": "orientação_infantil_não_validada"
+    },
+    {
+      "partition": "A",
+      "position": 8,
+      "article_url": "https://www.westonaprice.org/health-topics/cod-liver-oil/cod-liver-oil-basics-and-recommendations/",
+      "comment_id": "comment-2965",
+      "text_sha256": "84797323535de2c29dc10a80966c2933d6c4af4d0f5612e4f3ca1a891bbbd3d2",
+      "lines": 2,
+      "chars": 528,
+      "full_ranges": [
+        [
+          1,
+          2
+        ]
+      ],
+      "public_proof": "raw/wapf-health-comentarios-a42-2026-12-08.json",
+      "classification": "fora_tema"
+    },
+    {
+      "partition": "A",
+      "position": 9,
+      "article_url": "https://www.westonaprice.org/health-topics/cod-liver-oil/cod-liver-oil-basics-and-recommendations/",
+      "comment_id": "comment-2841",
+      "text_sha256": "7c18549d7231bd7f1bd32651741f9219a3a158a9f882358111ed22b5d531253c",
+      "lines": 3,
+      "chars": 1074,
+      "full_ranges": [
+        [
+          1,
+          3
+        ]
+      ],
+      "public_proof": "raw/wapf-health-comentarios-a42-2026-12-08.json",
+      "classification": "veículo_sopa_relato"
+    },
+    {
+      "partition": "A",
+      "position": 10,
+      "article_url": "https://www.westonaprice.org/health-topics/cod-liver-oil/cod-liver-oil-setting-the-record-straight/",
+      "comment_id": "comment-2729",
+      "text_sha256": "7728ff807c5dc5774414e7f3e23ea25aab97726779d4dae1d816b8bdb8986dbe",
+      "lines": 1,
+      "chars": 225,
+      "full_ranges": [
+        [
+          1,
+          1
+        ]
+      ],
+      "public_proof": "raw/wapf-health-comentarios-a42-2026-12-08.json",
+      "classification": "gelatina_cápsula"
+    },
+    {
+      "partition": "A",
+      "position": 11,
+      "article_url": "https://www.westonaprice.org/health-topics/cod-liver-oil/cod-liver-oil-setting-the-record-straight/",
+      "comment_id": "comment-2727",
+      "text_sha256": "314c8fd5a62b3f61c8fbd2d41ae5e9fac03bd0c647eeca5ab0f0943f299ee0f3",
+      "lines": 3,
+      "chars": 436,
+      "full_ranges": [
+        [
+          1,
+          3
+        ]
+      ],
+      "public_proof": "raw/wapf-health-comentarios-a42-2026-12-08.json",
+      "classification": "relato_caldo_gestação"
+    },
+    {
+      "partition": "A",
+      "position": 12,
+      "article_url": "https://www.westonaprice.org/health-topics/cod-liver-oil/cod-liver-oil-setting-the-record-straight/",
+      "comment_id": "comment-2716",
+      "text_sha256": "03867feb945557834734701cb90f9c6e972fa00c71f2e32c4c3ffac777293bf3",
+      "lines": 1,
+      "chars": 151,
+      "full_ranges": [
+        [
+          1,
+          1
+        ]
+      ],
+      "public_proof": "raw/wapf-health-comentarios-a42-2026-12-08.json",
+      "classification": "stock_populacional"
+    },
+    {
+      "partition": "A",
+      "position": 13,
+      "article_url": "https://www.westonaprice.org/health-topics/cod-liver-oil/the-yin-and-yang-of-cod-liver-oil/",
+      "comment_id": "comment-164874",
+      "text_sha256": "77919460b528fcc04f33e1f99225ad2be0dbbed0aefdc53b32d745fa669dd435",
+      "lines": 1,
+      "chars": 266,
+      "full_ranges": [
+        [
+          1,
+          1
+        ]
+      ],
+      "public_proof": "raw/wapf-health-comentarios-a42-2026-12-08.json",
+      "classification": "recomendação_meat_stock"
+    },
+    {
+      "partition": "A",
+      "position": 14,
+      "article_url": "https://www.westonaprice.org/health-topics/cod-liver-oil/update-on-fermented-cod-liver-oil/",
+      "comment_id": "comment-419934",
+      "text_sha256": "af810d035805230aaf7bc8b47a8c964ff9badfde5b92ce052825449710bee3e2",
+      "lines": 5,
+      "chars": 654,
+      "full_ranges": [
+        [
+          1,
+          5
+        ]
+      ],
+      "public_proof": "raw/wapf-health-comentarios-a42-2026-12-08.json",
+      "classification": "relato_serviço"
+    },
+    {
+      "partition": "A",
+      "position": 15,
+      "article_url": "https://www.westonaprice.org/health-topics/covid-virus-debate/",
+      "comment_id": "comment-1164802",
+      "text_sha256": "00428b459f9b5b0bddad398345b1e0d15d4d336ea84db1b8c1c84c482db64154",
+      "lines": 4,
+      "chars": 1075,
+      "full_ranges": [
+        [
+          1,
+          4
+        ]
+      ],
+      "public_proof": "raw/wapf-health-comentarios-a42-2026-12-08.json",
+      "classification": "menção_lista_dieta"
+    },
+    {
+      "partition": "A",
+      "position": 16,
+      "article_url": "https://www.westonaprice.org/health-topics/cure-for-cancer-activator-x-may-be-the-missing-link/",
+      "comment_id": "comment-7232",
+      "text_sha256": "6232f328543a08ab0b66ad1892a34fcdea7f22773e89e149199b6c6ec64d05c8",
+      "lines": 1,
+      "chars": 239,
+      "full_ranges": [
+        [
+          1,
+          1
+        ]
+      ],
+      "public_proof": "raw/wapf-health-comentarios-a42-2026-12-08.json",
+      "classification": "tutano_assado_opinião"
+    },
+    {
+      "partition": "A",
+      "position": 17,
+      "article_url": "https://www.westonaprice.org/health-topics/debunking-the-myth-that-microwave-ovens-are-harmless/",
+      "comment_id": "comment-658182",
+      "text_sha256": "fb15ac7d50cd6f27ad3d6f906a733d2f98c518f3cb3664f15c3307b1e0831c1f",
+      "lines": 1,
+      "chars": 100,
+      "full_ranges": [
+        [
+          1,
+          1
+        ]
+      ],
+      "public_proof": "raw/wapf-health-comentarios-a42-2026-12-08.json",
+      "classification": "método_reaquecer"
+    },
+    {
+      "partition": "A",
+      "position": 18,
+      "article_url": "https://www.westonaprice.org/health-topics/dentistry/dental-implants-an-integrative-perspective/",
+      "comment_id": "comment-699213",
+      "text_sha256": "301df08c53983755d8a72fc7e93992ac138887c4226ee6335e63953ff68b7af8",
+      "lines": 1,
+      "chars": 896,
+      "full_ranges": [
+        [
+          1,
+          1
+        ]
+      ],
+      "public_proof": "raw/wapf-health-comentarios-a42-2026-12-08.json",
+      "classification": "fora_tema_dentário"
+    },
+    {
+      "partition": "A",
+      "position": 19,
+      "article_url": "https://www.westonaprice.org/health-topics/dentistry/diet-in-relation-to-dental-caries/",
+      "comment_id": "comment-865633",
+      "text_sha256": "cd626b6d826de255c0a5b5d9d9b0722344cba512d8a494d0ad36e1c987e22a12",
+      "lines": 1,
+      "chars": 589,
+      "full_ranges": [
+        [
+          1,
+          1
+        ]
+      ],
+      "public_proof": "raw/wapf-health-comentarios-a42-2026-12-08.json",
+      "classification": "relato_caldo_dentes"
+    },
+    {
+      "partition": "A",
+      "position": 20,
+      "article_url": "https://www.westonaprice.org/health-topics/dentistry/from-attention-deficit-to-sleep-apnea/",
+      "comment_id": "comment-1586",
+      "text_sha256": "ca26e9f1ff02db7983557b1f770fa580c5d831368cea52e4e221a2af5ff59b91",
+      "lines": 10,
+      "chars": 1808,
+      "full_ranges": [
+        [
+          1,
+          10
+        ]
+      ],
+      "public_proof": "raw/wapf-health-comentarios-a42-2026-12-08.json",
+      "classification": "relato_multifatorial"
+    },
+    {
+      "partition": "A",
+      "position": 21,
+      "article_url": "https://www.westonaprice.org/health-topics/dentistry/from-attention-deficit-to-sleep-apnea/",
+      "comment_id": "comment-1585",
+      "text_sha256": "16b7a4913a34c87379fe9801f9241aba6a020f4ffc361e5989b169f35f6c7c4d",
+      "lines": 8,
+      "chars": 1726,
+      "full_ranges": [
+        [
+          1,
+          8
+        ]
+      ],
+      "public_proof": "raw/wapf-health-comentarios-a42-2026-12-08.json",
+      "classification": "relato_multifatorial"
+    },
+    {
+      "partition": "A",
+      "position": 22,
+      "article_url": "https://www.westonaprice.org/health-topics/dentistry/guide-to-holistic-dentistry/",
+      "comment_id": "comment-493720",
+      "text_sha256": "e4c5596b871dd6e381795888643978117263fb203941550689aa92998db43035",
+      "lines": 1,
+      "chars": 732,
+      "full_ranges": [
+        [
+          1,
+          1
+        ]
+      ],
+      "public_proof": "raw/wapf-health-comentarios-a42-2026-12-08.json",
+      "classification": "relato_caldo_sardinha"
+    },
+    {
+      "partition": "A",
+      "position": 23,
+      "article_url": "https://www.westonaprice.org/health-topics/dentistry/is-it-mental-or-is-it-dental/",
+      "comment_id": "comment-1728",
+      "text_sha256": "1236729b201e14656afa4fda85f057eab3017b8787cb02ac9a988b9ee36db892",
+      "lines": 8,
+      "chars": 1410,
+      "full_ranges": [
+        [
+          1,
+          8
+        ]
+      ],
+      "public_proof": "raw/wapf-health-comentarios-a42-2026-12-08.json",
+      "classification": "fora_tema_dentário"
+    },
+    {
+      "partition": "A",
+      "position": 24,
+      "article_url": "https://www.westonaprice.org/health-topics/dentistry/is-it-mental-or-is-it-dental/",
+      "comment_id": "comment-72335",
+      "text_sha256": "939003cf7aa9e89648750fa5d1f6da6005697edfe7290558c3fd9330a3b56a64",
+      "lines": 1,
+      "chars": 3564,
+      "full_ranges": [
+        [
+          1,
+          1
+        ]
+      ],
+      "public_proof": "raw/wapf-health-comentarios-a42-2026-12-08.json",
+      "classification": "sopa_alimentação_macia"
+    },
+    {
+      "partition": "A",
+      "position": 25,
+      "article_url": "https://www.westonaprice.org/health-topics/dentistry/nutrition-fluoridation-and-dental-health/",
+      "comment_id": "comment-1247573",
+      "text_sha256": "d1c04b83a12da95b827c54a4db585df9f3d3d282ec598c6f622ba84af6c9ad33",
+      "lines": 2,
+      "chars": 1244,
+      "full_ranges": [
+        [
+          1,
+          2
+        ]
+      ],
+      "public_proof": "raw/wapf-health-comentarios-a42-2026-12-08.json",
+      "classification": "tutano_suplemento"
+    },
+    {
+      "partition": "A",
+      "position": 26,
+      "article_url": "https://www.westonaprice.org/health-topics/dentistry/root-canal-dangers/",
+      "comment_id": "comment-1544",
+      "text_sha256": "8d78669b7fa1ba1997ab222ab3989fda32bad6c8be098efe12f8ab4a5f24a1c1",
+      "lines": 1,
+      "chars": 145,
+      "full_ranges": [
+        [
+          1,
+          1
+        ]
+      ],
+      "public_proof": "raw/wapf-health-comentarios-a42-2026-12-08.json",
+      "classification": "fora_tema_cirurgia"
+    },
+    {
+      "partition": "A",
+      "position": 27,
+      "article_url": "https://www.westonaprice.org/health-topics/dentistry/root-canal-dangers/",
+      "comment_id": "comment-1527",
+      "text_sha256": "a0e98f9e12120d17b5e178ad3b53983884675ea8796ba6f08d6ee39b7148b047",
+      "lines": 3,
+      "chars": 580,
+      "full_ranges": [
+        [
+          1,
+          3
+        ]
+      ],
+      "public_proof": "raw/wapf-health-comentarios-a42-2026-12-08.json",
+      "classification": "fora_tema_cirurgia"
+    },
+    {
+      "partition": "A",
+      "position": 28,
+      "article_url": "https://www.westonaprice.org/health-topics/dentistry/root-canal-dangers/",
+      "comment_id": "comment-1668605",
+      "text_sha256": "5aa9caf75b3de338aa58092792230aa4f0c038631741d3f205bccc6bc95e0b1f",
+      "lines": 1,
+      "chars": 418,
+      "full_ranges": [
+        [
+          1,
+          1
+        ]
+      ],
+      "public_proof": "raw/wapf-health-comentarios-a42-2026-12-08.json",
+      "classification": "relato_caldo_pós_extração"
+    },
+    {
+      "partition": "A",
+      "position": 29,
+      "article_url": "https://www.westonaprice.org/health-topics/dentistry/root-canal-dangers/",
+      "comment_id": "comment-1535",
+      "text_sha256": "f2e2600a7aff6ff310bd195680bd11ba1515a8305e8ec4e4cad5164190cde98f",
+      "lines": 1,
+      "chars": 961,
+      "full_ranges": [
+        [
+          1,
+          1
+        ]
+      ],
+      "public_proof": "raw/wapf-health-comentarios-a42-2026-12-08.json",
+      "classification": "fora_tema_relato"
+    },
+    {
+      "partition": "A",
+      "position": 30,
+      "article_url": "https://www.westonaprice.org/health-topics/dentistry/root-canal-dangers/",
+      "comment_id": "comment-612754",
+      "text_sha256": "2d201af7b86fe257743b59e8347183c910f01b1df9c51ae7553e270cf39c68c5",
+      "lines": 4,
+      "chars": 378,
+      "full_ranges": [
+        [
+          1,
+          4
+        ]
+      ],
+      "public_proof": "raw/wapf-health-comentarios-a42-2026-12-08.json",
+      "classification": "fora_tema_protocolos"
+    },
+    {
+      "partition": "A",
+      "position": 31,
+      "article_url": "https://www.westonaprice.org/health-topics/dentistry/root-canal-dangers/",
+      "comment_id": "comment-14880",
+      "text_sha256": "e304951e8e8f5779b14ae7ae495f340f9446807c128effaddda30ec454027527",
+      "lines": 3,
+      "chars": 369,
+      "full_ranges": [
+        [
+          1,
+          3
+        ]
+      ],
+      "public_proof": "raw/wapf-health-comentarios-a42-2026-12-08.json",
+      "classification": "fora_tema_implante"
+    },
+    {
+      "partition": "A",
+      "position": 32,
+      "article_url": "https://www.westonaprice.org/health-topics/dentistry/root-canal-dangers/",
+      "comment_id": "comment-35457",
+      "text_sha256": "69b41cd7a61cbe440eb8c6467a36d0470e2f735f659b038265c3d947dec52c26",
+      "lines": 1,
+      "chars": 1489,
+      "full_ranges": [
+        [
+          1,
+          1
+        ]
+      ],
+      "public_proof": "raw/wapf-health-comentarios-a42-2026-12-08.json",
+      "classification": "fora_tema_medula"
+    },
+    {
+      "partition": "A",
+      "position": 33,
+      "article_url": "https://www.westonaprice.org/health-topics/dentistry/root-canal-dangers/",
+      "comment_id": "comment-82136",
+      "text_sha256": "3a16535eb9a16c3424a20b5d553e5ea083f5811d12982c54193411cd9d48a217",
+      "lines": 1,
+      "chars": 221,
+      "full_ranges": [
+        [
+          1,
+          1
+        ]
+      ],
+      "public_proof": "raw/wapf-health-comentarios-a42-2026-12-08.json",
+      "classification": "fora_tema_ligamento"
+    },
+    {
+      "partition": "A",
+      "position": 34,
+      "article_url": "https://www.westonaprice.org/health-topics/dentistry/the-arrest-of-dental-caries-in-childhood/",
+      "comment_id": "comment-1484485",
+      "text_sha256": "84ecba60b39fe90b80f286203352628ea849099b28d892d420bd89628fcbc3fa",
+      "lines": 2,
+      "chars": 330,
+      "full_ranges": [
+        [
+          1,
+          2
+        ]
+      ],
+      "public_proof": "raw/wapf-health-comentarios-a42-2026-12-08.json",
+      "classification": "contrarrelato_caldo_dentes"
+    },
+    {
+      "partition": "A",
+      "position": 35,
+      "article_url": "https://www.westonaprice.org/health-topics/dietary-guidelines-from-the-usda/the-baneful-consequences-of-the-u-s-dietary-guidelines/",
+      "comment_id": "comment-716",
+      "text_sha256": "0944aeb4b039718e301aa89eaad11a227f21fb05583728919a57369b7cdd161f",
+      "lines": 1,
+      "chars": 683,
+      "full_ranges": [
+        [
+          1,
+          1
+        ]
+      ],
+      "public_proof": "raw/wapf-health-comentarios-a42-2026-12-08.json",
+      "classification": "stock_financeiro"
+    },
+    {
+      "partition": "A",
+      "position": 36,
+      "article_url": "https://www.westonaprice.org/health-topics/dietary-guidelines-from-the-usda/the-usdas-pyramid-scheme/",
+      "comment_id": "comment-466833",
+      "text_sha256": "ea5898aa9ce2e95e77071051200eb6c78ef50455ed6d41591c07b1003a0f08b8",
+      "lines": 4,
+      "chars": 1727,
+      "full_ranges": [
+        [
+          1,
+          4
+        ]
+      ],
+      "public_proof": "raw/wapf-health-comentarios-a42-2026-12-08.json",
+      "classification": "memória_sopa_longa"
+    },
+    {
+      "partition": "A",
+      "position": 37,
+      "article_url": "https://www.westonaprice.org/health-topics/does-short-term-exposure-to-cell-phone-radiation-affect-the-blood/",
+      "comment_id": "comment-146912",
+      "text_sha256": "679da899869467bef0c1bca29965a05d34ac3435b1481c0112cb3a627f542d53",
+      "lines": 1,
+      "chars": 1635,
+      "full_ranges": [
+        [
+          1,
+          1
+        ]
+      ],
+      "public_proof": "raw/wapf-health-comentarios-a42-2026-12-08.json",
+      "classification": "stock_financeiro"
+    },
+    {
+      "partition": "A",
+      "position": 38,
+      "article_url": "https://www.westonaprice.org/health-topics/environmental-toxins/using-the-andy-cutler-protocol-to-address-mercury-poisoning/",
+      "comment_id": "comment-798070",
+      "text_sha256": "ffd169d7aaa32ed034ed1060e82ae52243141bf613863ea1266005395c379a5c",
+      "lines": 1,
+      "chars": 437,
+      "full_ranges": [
+        [
+          1,
+          1
+        ]
+      ],
+      "public_proof": "raw/wapf-health-comentarios-a42-2026-12-08.json",
+      "classification": "sopa_metafórica"
+    },
+    {
+      "partition": "A",
+      "position": 39,
+      "article_url": "https://www.westonaprice.org/health-topics/environmental-toxins/using-the-andy-cutler-protocol-to-address-mercury-poisoning/",
+      "comment_id": "comment-1761584",
+      "text_sha256": "198adcd4fcf86d0516a57dffa2b7bbdc0d1bad549213aea7dd5761e676fca360",
+      "lines": 11,
+      "chars": 2378,
+      "full_ranges": [
+        [
+          1,
+          11
+        ]
+      ],
+      "public_proof": "raw/wapf-health-comentarios-a42-2026-12-08.json",
+      "classification": "stock_sobrenome"
+    },
+    {
+      "partition": "A",
+      "position": 40,
+      "article_url": "https://www.westonaprice.org/health-topics/environmental-toxins/violent-behavior-a-solution-in-plain-sight/",
+      "comment_id": "comment-684714",
+      "text_sha256": "9388cf3a83235f851cea9021573808ebfdf5bb8fe81b6e934808ed5b9e6751ff",
+      "lines": 1,
+      "chars": 382,
+      "full_ranges": [
+        [
+          1,
+          1
+        ]
+      ],
+      "public_proof": "raw/wapf-health-comentarios-a42-2026-12-08.json",
+      "classification": "menção_lista_animal"
+    },
+    {
+      "partition": "A",
+      "position": 41,
+      "article_url": "https://www.westonaprice.org/health-topics/faq-miscellaneous/",
+      "comment_id": "comment-640692",
+      "text_sha256": "71334a46714881d55151d553b5bc6823d7ab6f323a3edd3cb88cfd152c1e7d3c",
+      "lines": 5,
+      "chars": 1615,
+      "full_ranges": [
+        [
+          1,
+          5
+        ]
+      ],
+      "public_proof": "raw/wapf-health-comentarios-a42-2026-12-08.json",
+      "classification": "stock_sobrenome"
+    },
+    {
+      "partition": "B",
+      "position": 42,
+      "article_url": "https://www.westonaprice.org/health-topics/faq-miscellaneous/",
+      "comment_id": "comment-1473510",
+      "text_sha256": "591b4da8d9cacda3cadf250bb768119d45682e603f88e919a72c91801a894e4e",
+      "lines": 1,
+      "chars": 1091,
+      "full_ranges": [
+        [
+          1,
+          1
+        ]
+      ],
+      "public_proof": "raw/wapf-health-comentarios-b42-2026-12-08.json",
+      "classification": "Suplemento sem receita"
+    },
+    {
+      "partition": "B",
+      "position": 43,
+      "article_url": "https://www.westonaprice.org/health-topics/farm-ranch/animal-pharm/",
+      "comment_id": "comment-4794",
+      "text_sha256": "fc8578aba4a572c01963527c0f4b37c8baec3af89a8540585ea90e292dfac199",
+      "lines": 1,
+      "chars": 89,
+      "full_ranges": [
+        [
+          1,
+          1
+        ]
+      ],
+      "public_proof": "raw/wapf-health-comentarios-b42-2026-12-08.json",
+      "classification": "Gelatina alimentar sem receita"
+    },
+    {
+      "partition": "B",
+      "position": 44,
+      "article_url": "https://www.westonaprice.org/health-topics/farm-ranch/livestock-can-save-us/",
+      "comment_id": "comment-8679",
+      "text_sha256": "b7af76085f66a714e7a5f1cd0a55e7b11d026396986f831040eca19f4a97a5ac",
+      "lines": 14,
+      "chars": 2050,
+      "full_ranges": [
+        [
+          1,
+          14
+        ]
+      ],
+      "public_proof": "raw/wapf-health-comentarios-b42-2026-12-08.json",
+      "classification": "Ruído: pecuária"
+    },
+    {
+      "partition": "B",
+      "position": 45,
+      "article_url": "https://www.westonaprice.org/health-topics/farm-ranch/meat-grass-fed-animals-expensive/",
+      "comment_id": "comment-519474",
+      "text_sha256": "35d32faf26855c4832ebad7efae7d9f486869aaaa3c9ab55e7f4c174b5db4e96",
+      "lines": 2,
+      "chars": 512,
+      "full_ranges": [
+        [
+          1,
+          2
+        ]
+      ],
+      "public_proof": "raw/wapf-health-comentarios-b42-2026-12-08.json",
+      "classification": "Ruído: finanças"
+    },
+    {
+      "partition": "B",
+      "position": 46,
+      "article_url": "https://www.westonaprice.org/health-topics/fixing-your-fertility-the-answer-could-be-vitamin-a/",
+      "comment_id": "comment-1757045",
+      "text_sha256": "d2cc4e98c7942441a895262916193d49224f1c4563509e522c4044de03e15079",
+      "lines": 1,
+      "chars": 274,
+      "full_ranges": [
+        [
+          1,
+          1
+        ]
+      ],
+      "public_proof": "raw/wapf-health-comentarios-b42-2026-12-08.json",
+      "classification": "Ruído: fisiologia"
+    },
+    {
+      "partition": "B",
+      "position": 47,
+      "article_url": "https://www.westonaprice.org/health-topics/food-features/crab-a-high-vitamin-food-of-the-sea/",
+      "comment_id": "comment-4960",
+      "text_sha256": "4e9ff9333e30667c0380a5b204e158f8eeee01f7c766a40f7915031e04fb9038",
+      "lines": 3,
+      "chars": 603,
+      "full_ranges": [
+        [
+          1,
+          3
+        ]
+      ],
+      "public_proof": "raw/wapf-health-comentarios-b42-2026-12-08.json",
+      "classification": "Caldo: fórmula incompleta"
+    },
+    {
+      "partition": "B",
+      "position": 48,
+      "article_url": "https://www.westonaprice.org/health-topics/food-features/how-does-pork-prepared-in-various-ways-affect-the-blood/",
+      "comment_id": "comment-107696",
+      "text_sha256": "5c0379d6ac3fda557dd7d95ef5ba9f9e6bfe51cf953c682dcfa47375d65c615d",
+      "lines": 1,
+      "chars": 245,
+      "full_ranges": [
+        [
+          1,
+          1
+        ]
+      ],
+      "public_proof": "raw/wapf-health-comentarios-b42-2026-12-08.json",
+      "classification": "Caldo: pergunta"
+    },
+    {
+      "partition": "B",
+      "position": 49,
+      "article_url": "https://www.westonaprice.org/health-topics/food-features/how-does-pork-prepared-in-various-ways-affect-the-blood/",
+      "comment_id": "comment-108037",
+      "text_sha256": "3c89593496355a813fa9743a206e403117837c77ad9518ebd618a4fba70cad10",
+      "lines": 1,
+      "chars": 329,
+      "full_ranges": [
+        [
+          1,
+          1
+        ]
+      ],
+      "public_proof": "raw/wapf-health-comentarios-b42-2026-12-08.json",
+      "classification": "Caldo: opinião com incerteza"
+    },
+    {
+      "partition": "B",
+      "position": 50,
+      "article_url": "https://www.westonaprice.org/health-topics/food-features/how-does-pork-prepared-in-various-ways-affect-the-blood/",
+      "comment_id": "comment-949774",
+      "text_sha256": "8ee914eb6c49f20bb38e6441fca7cb45df8e64d061fa49f7c6ac6851dc21c784",
+      "lines": 1,
+      "chars": 178,
+      "full_ranges": [
+        [
+          1,
+          1
+        ]
+      ],
+      "public_proof": "raw/wapf-health-comentarios-b42-2026-12-08.json",
+      "classification": "Caldo: relato indireto"
+    },
+    {
+      "partition": "B",
+      "position": 51,
+      "article_url": "https://www.westonaprice.org/health-topics/food-features/my-pots-and-pans/",
+      "comment_id": "comment-5024",
+      "text_sha256": "e82ac47947a3d2d9272c226d08f25f59acfc273b8e9ff4539d4de05e9fcc8cee",
+      "lines": 1,
+      "chars": 190,
+      "full_ranges": [
+        [
+          1,
+          1
+        ]
+      ],
+      "public_proof": "raw/wapf-health-comentarios-b42-2026-12-08.json",
+      "classification": "Caldo: relato de método"
+    },
+    {
+      "partition": "B",
+      "position": 52,
+      "article_url": "https://www.westonaprice.org/health-topics/food-features/nightshades/",
+      "comment_id": "comment-1302012",
+      "text_sha256": "14c652176380bc9ea3396b2e78c128898292f6ad27c300350af31d62523093dc",
+      "lines": 1,
+      "chars": 964,
+      "full_ranges": [
+        [
+          1,
+          1
+        ]
+      ],
+      "public_proof": "raw/wapf-health-comentarios-b42-2026-12-08.json",
+      "classification": "Sopa genérica"
+    },
+    {
+      "partition": "B",
+      "position": 53,
+      "article_url": "https://www.westonaprice.org/health-topics/food-features/nightshades/",
+      "comment_id": "comment-4897",
+      "text_sha256": "a8dbc26e2e304b2ba25a3345ad33fb9f3befb3d8394d71ee84f1859f7087c9d3",
+      "lines": 2,
+      "chars": 1360,
+      "full_ranges": [
+        [
+          1,
+          2
+        ]
+      ],
+      "public_proof": "raw/wapf-health-comentarios-b42-2026-12-08.json",
+      "classification": "Caldo: plano de dieta"
+    },
+    {
+      "partition": "B",
+      "position": 54,
+      "article_url": "https://www.westonaprice.org/health-topics/food-features/put-lard-back-in-your-larder/",
+      "comment_id": "comment-321681",
+      "text_sha256": "921838154a5bcfe32c650f9dd5f773902e8a99e4dfba0fb73f621571295e02ed",
+      "lines": 3,
+      "chars": 217,
+      "full_ranges": [
+        [
+          1,
+          3
+        ]
+      ],
+      "public_proof": "raw/wapf-health-comentarios-b42-2026-12-08.json",
+      "classification": "Tecido de aspecto gelatinoso"
+    },
+    {
+      "partition": "B",
+      "position": 55,
+      "article_url": "https://www.westonaprice.org/health-topics/food-features/the-holiday-berry/",
+      "comment_id": "comment-98911",
+      "text_sha256": "0800b5a43aa8083ba0a763565cd70cc17ca6f7945538238305d49768739bd7dc",
+      "lines": 3,
+      "chars": 373,
+      "full_ranges": [
+        [
+          1,
+          3
+        ]
+      ],
+      "public_proof": "raw/wapf-health-comentarios-b42-2026-12-08.json",
+      "classification": "Gelatina: opção no sorvete"
+    },
+    {
+      "partition": "B",
+      "position": 56,
+      "article_url": "https://www.westonaprice.org/health-topics/gut-and-psychology-syndrome-gaps/",
+      "comment_id": "comment-898",
+      "text_sha256": "512e4c789ed893f4ed0b568440b540954c7b4bb7b35410fea4d93cbe7b283017",
+      "lines": 2,
+      "chars": 945,
+      "full_ranges": [
+        [
+          1,
+          2
+        ]
+      ],
+      "public_proof": "raw/wapf-health-comentarios-b42-2026-12-08.json",
+      "classification": "Caldo: alegação terapêutica"
+    },
+    {
+      "partition": "B",
+      "position": 57,
+      "article_url": "https://www.westonaprice.org/health-topics/gut-and-psychology-syndrome-gaps/",
+      "comment_id": "comment-153977",
+      "text_sha256": "55843402009c730ee8913f53fca57a9cc88c60f88838809adbb0428bcf6a73f0",
+      "lines": 2,
+      "chars": 1383,
+      "full_ranges": [
+        [
+          1,
+          2
+        ]
+      ],
+      "public_proof": "raw/wapf-health-comentarios-b42-2026-12-08.json",
+      "classification": "Caldo: perguntas de uso"
+    },
+    {
+      "partition": "B",
+      "position": 58,
+      "article_url": "https://www.westonaprice.org/health-topics/health-issues/the-true-story-of-cipro/",
+      "comment_id": "comment-58745",
+      "text_sha256": "9a6e223a7e1baba665470239bae177b9d75db3a8e16153ef8c9f193438ff9b8d",
+      "lines": 1,
+      "chars": 1048,
+      "full_ranges": [
+        [
+          1,
+          1
+        ]
+      ],
+      "public_proof": "raw/wapf-health-comentarios-b42-2026-12-08.json",
+      "classification": "Ruído: lesão fisiológica"
+    },
+    {
+      "partition": "B",
+      "position": 59,
+      "article_url": "https://www.westonaprice.org/health-topics/health-issues/the-true-story-of-cipro/",
+      "comment_id": "comment-500875",
+      "text_sha256": "7713c51c1cf7c06340a0b7c076fc65d3a49a9507c7160982a0778e627ed3ca6a",
+      "lines": 12,
+      "chars": 7175,
+      "full_ranges": [
+        [
+          1,
+          12
+        ]
+      ],
+      "public_proof": "raw/wapf-health-comentarios-b42-2026-12-08.json",
+      "classification": "Pigmentação cutânea sem caldo"
+    },
+    {
+      "partition": "B",
+      "position": 60,
+      "article_url": "https://www.westonaprice.org/health-topics/health-issues/the-true-story-of-cipro/",
+      "comment_id": "comment-1629573",
+      "text_sha256": "5a898cbab69f68fa8b3467d662a776930e6e8e3bac8fbce18eac11931b634aa4",
+      "lines": 1,
+      "chars": 1024,
+      "full_ranges": [
+        [
+          1,
+          1
+        ]
+      ],
+      "public_proof": "raw/wapf-health-comentarios-b42-2026-12-08.json",
+      "classification": "Ruído: lesão fisiológica"
+    },
+    {
+      "partition": "B",
+      "position": 61,
+      "article_url": "https://www.westonaprice.org/health-topics/health-issues/trends-in-home-prepared-diets-for-pets/",
+      "comment_id": "comment-96300",
+      "text_sha256": "be43c1c3763ea53936987d0dbb66258300d9674139d59dc8ac9226043b2723c7",
+      "lines": 1,
+      "chars": 240,
+      "full_ranges": [
+        [
+          1,
+          1
+        ]
+      ],
+      "public_proof": "raw/wapf-health-comentarios-b42-2026-12-08.json",
+      "classification": "Fora da ficha adulta: pets"
+    },
+    {
+      "partition": "B",
+      "position": 62,
+      "article_url": "https://www.westonaprice.org/health-topics/health-issues/trends-in-home-prepared-diets-for-pets/",
+      "comment_id": "comment-96301",
+      "text_sha256": "be43c1c3763ea53936987d0dbb66258300d9674139d59dc8ac9226043b2723c7",
+      "lines": 1,
+      "chars": 240,
+      "full_ranges": [
+        [
+          1,
+          1
+        ]
+      ],
+      "public_proof": "raw/wapf-health-comentarios-b42-2026-12-08.json",
+      "classification": "Fora da ficha adulta: pets; duplicado"
+    },
+    {
+      "partition": "B",
+      "position": 63,
+      "article_url": "https://www.westonaprice.org/health-topics/homeopathic-treatment-for-influenza/",
+      "comment_id": "comment-1570",
+      "text_sha256": "68afe224f47d2d8e95df45775136434e11d0af6f6b018313fec06661b15f48ab",
+      "lines": 1,
+      "chars": 572,
+      "full_ranges": [
+        [
+          1,
+          1
+        ]
+      ],
+      "public_proof": "raw/wapf-health-comentarios-b42-2026-12-08.json",
+      "classification": "Ruído: estoque de remédios"
+    },
+    {
+      "partition": "B",
+      "position": 64,
+      "article_url": "https://www.westonaprice.org/health-topics/homeoprophylaxis-in-india/",
+      "comment_id": "comment-465394",
+      "text_sha256": "ab927f64a2b060ff0bc7af12cb958515f699ff9c77449961521abf85068a7cd0",
+      "lines": 1,
+      "chars": 797,
+      "full_ranges": [
+        [
+          1,
+          1
+        ]
+      ],
+      "public_proof": "raw/wapf-health-comentarios-b42-2026-12-08.json",
+      "classification": "Fora da ficha adulta: infantil"
+    },
+    {
+      "partition": "B",
+      "position": 65,
+      "article_url": "https://www.westonaprice.org/health-topics/how-to-cook-liver-for-liver-haters-and-win-them-over/",
+      "comment_id": "comment-624580",
+      "text_sha256": "b966ad9d051ed39ca96b196a607de7b75734f337124ea08b71e9525eea7498fd",
+      "lines": 1,
+      "chars": 130,
+      "full_ranges": [
+        [
+          1,
+          1
+        ]
+      ],
+      "public_proof": "raw/wapf-health-comentarios-b42-2026-12-08.json",
+      "classification": "Pergunta sobre aspic"
+    },
+    {
+      "partition": "B",
+      "position": 66,
+      "article_url": "https://www.westonaprice.org/health-topics/infants-and-children-faqs/",
+      "comment_id": "comment-1785667",
+      "text_sha256": "d8aa4571fddcf36aa30521ecf1d3cc7bb0c6e0491632c10f30d34770543781a4",
+      "lines": 1,
+      "chars": 83,
+      "full_ranges": [
+        [
+          1,
+          1
+        ]
+      ],
+      "public_proof": "raw/wapf-health-comentarios-b42-2026-12-08.json",
+      "classification": "Fora da ficha adulta: fórmula infantil"
+    },
+    {
+      "partition": "B",
+      "position": 67,
+      "article_url": "https://www.westonaprice.org/health-topics/infants-and-children-faqs/",
+      "comment_id": "comment-1803634",
+      "text_sha256": "b4826a01bfaccfbb021ef645078a11369565d2b0e942b54f9297022c91a271cf",
+      "lines": 1,
+      "chars": 1132,
+      "full_ranges": [
+        [
+          1,
+          1
+        ]
+      ],
+      "public_proof": "raw/wapf-health-comentarios-b42-2026-12-08.json",
+      "classification": "Fora da ficha adulta: relato infantil adverso"
+    },
+    {
+      "partition": "B",
+      "position": 68,
+      "article_url": "https://www.westonaprice.org/health-topics/interview-with-david-martin-its-gene-therapy-not-a-vaccine/",
+      "comment_id": "comment-842334",
+      "text_sha256": "8f016d50aad5babbb75fa2be8ffba4636170ebded90dda7be8cea846f0e140a4",
+      "lines": 15,
+      "chars": 3899,
+      "full_ranges": [
+        [
+          1,
+          15
+        ]
+      ],
+      "public_proof": "raw/wapf-health-comentarios-b42-2026-12-08.json",
+      "classification": "Ruído: sobrenome"
+    },
+    {
+      "partition": "B",
+      "position": 69,
+      "article_url": "https://www.westonaprice.org/health-topics/know-your-fats/fatty-acid-analysis-of-grass-fed-and-grain-fed-beef-tallow/",
+      "comment_id": "comment-1408605",
+      "text_sha256": "f027c3183fc03814f04312248c9ee7a7f63cd7f17b324b6804f1709f0114f5dc",
+      "lines": 1,
+      "chars": 203,
+      "full_ranges": [
+        [
+          1,
+          1
+        ]
+      ],
+      "public_proof": "raw/wapf-health-comentarios-b42-2026-12-08.json",
+      "classification": "Sem ingrediente alvo"
+    },
+    {
+      "partition": "B",
+      "position": 70,
+      "article_url": "https://www.westonaprice.org/health-topics/know-your-fats/fatty-acid-requirements-for-women/",
+      "comment_id": "comment-96193",
+      "text_sha256": "b68a48b903b587dd44eeede0a90dedd40fd2bf2bd1f972a9468edd6ae6e32451",
+      "lines": 3,
+      "chars": 594,
+      "full_ranges": [
+        [
+          1,
+          3
+        ]
+      ],
+      "public_proof": "raw/wapf-health-comentarios-b42-2026-12-08.json",
+      "classification": "Gelatina: alegação sem fórmula"
+    },
+    {
+      "partition": "B",
+      "position": 71,
+      "article_url": "https://www.westonaprice.org/health-topics/know-your-fats/in-the-land-of-oz-the-latest-attack-on-coconut-oil/",
+      "comment_id": "comment-5397",
+      "text_sha256": "fb1a0d6f6fcd090bab6dfc392f9ae7b600e0e59b3852194472b6a4c74d3841d3",
+      "lines": 2,
+      "chars": 660,
+      "full_ranges": [
+        [
+          1,
+          2
+        ]
+      ],
+      "public_proof": "raw/wapf-health-comentarios-b42-2026-12-08.json",
+      "classification": "Caldo: bem-estar relatado"
+    },
+    {
+      "partition": "B",
+      "position": 72,
+      "article_url": "https://www.westonaprice.org/health-topics/know-your-fats/saturated-fats-and-the-kidneys/",
+      "comment_id": "comment-5492",
+      "text_sha256": "00b2a89741ba27be651ca4ac1a6ff48d7db8199b57bec230ed008cd4d6efae7c",
+      "lines": 1,
+      "chars": 699,
+      "full_ranges": [
+        [
+          1,
+          1
+        ]
+      ],
+      "public_proof": "raw/wapf-health-comentarios-b42-2026-12-08.json",
+      "classification": "Caldo: relato gestacional"
+    },
+    {
+      "partition": "B",
+      "position": 73,
+      "article_url": "https://www.westonaprice.org/health-topics/know-your-fats/the-great-con-ola/",
+      "comment_id": "comment-509526",
+      "text_sha256": "f448f426492f038d76586d89643274a28936e1de8485484faf8d8a60a2a9f92b",
+      "lines": 2,
+      "chars": 1998,
+      "full_ranges": [
+        [
+          1,
+          2
+        ]
+      ],
+      "public_proof": "raw/wapf-health-comentarios-b42-2026-12-08.json",
+      "classification": "Pigmentação capilar sem caldo"
+    },
+    {
+      "partition": "B",
+      "position": 74,
+      "article_url": "https://www.westonaprice.org/health-topics/making-it-practical/milk-it-does-a-body-good/",
+      "comment_id": "comment-1071666",
+      "text_sha256": "3e34f515171b5779770fe09c3fb13cfbccf5b595108cb41b9474ec2af93dd2b1",
+      "lines": 1,
+      "chars": 419,
+      "full_ranges": [
+        [
+          1,
+          1
+        ]
+      ],
+      "public_proof": "raw/wapf-health-comentarios-b42-2026-12-08.json",
+      "classification": "Caldo: pergunta sobre reação"
+    },
+    {
+      "partition": "B",
+      "position": 75,
+      "article_url": "https://www.westonaprice.org/health-topics/making-it-practical/milk-it-does-a-body-good/",
+      "comment_id": "comment-1205882",
+      "text_sha256": "27ce546eb5391b87ad5cd1091891c87405c75b350b52ad8559281b4421fb3613",
+      "lines": 1,
+      "chars": 303,
+      "full_ranges": [
+        [
+          1,
+          1
+        ]
+      ],
+      "public_proof": "raw/wapf-health-comentarios-b42-2026-12-08.json",
+      "classification": "Caldo/colágeno: relato adverso"
+    },
+    {
+      "partition": "B",
+      "position": 76,
+      "article_url": "https://www.westonaprice.org/health-topics/making-it-practical/taking-the-fear-out-of-eating-fat/",
+      "comment_id": "comment-801472",
+      "text_sha256": "799b2373a6786a309c4a73e8bcd624350983cbd9905d803d87633062bd5899cc",
+      "lines": 1,
+      "chars": 526,
+      "full_ranges": [
+        [
+          1,
+          1
+        ]
+      ],
+      "public_proof": "raw/wapf-health-comentarios-b42-2026-12-08.json",
+      "classification": "Caldo: bem-estar relatado"
+    },
+    {
+      "partition": "B",
+      "position": 77,
+      "article_url": "https://www.westonaprice.org/health-topics/metals-and-the-mind/",
+      "comment_id": "comment-4075",
+      "text_sha256": "0dd3d6587f810e142f4767143fb847b146fd62d5bb05e4dcd602a4df6f25454d",
+      "lines": 24,
+      "chars": 1746,
+      "full_ranges": [
+        [
+          1,
+          24
+        ]
+      ],
+      "public_proof": "raw/wapf-health-comentarios-b42-2026-12-08.json",
+      "classification": "Ruído: produção endógena"
+    },
+    {
+      "partition": "B",
+      "position": 78,
+      "article_url": "https://www.westonaprice.org/health-topics/modern-diseases/cholesterol-sulfate-deficiency-coronary-heart-disease/",
+      "comment_id": "comment-67052",
+      "text_sha256": "9da0f68157ac520a97bb22d38b4a30af9cdbdf375216b05568043b7c994662f8",
+      "lines": 13,
+      "chars": 1247,
+      "full_ranges": [
+        [
+          1,
+          13
+        ]
+      ],
+      "public_proof": "raw/wapf-health-comentarios-b42-2026-12-08.json",
+      "classification": "Caldo: hipótese e perguntas"
+    },
+    {
+      "partition": "B",
+      "position": 79,
+      "article_url": "https://www.westonaprice.org/health-topics/modern-diseases/the-great-iodine-debate/",
+      "comment_id": "comment-5692",
+      "text_sha256": "0d8fa768be2ebbc9adba820c68294da82795544ab404cdf370e189d69c82e02d",
+      "lines": 1,
+      "chars": 128,
+      "full_ranges": [
+        [
+          1,
+          1
+        ]
+      ],
+      "public_proof": "raw/wapf-health-comentarios-b42-2026-12-08.json",
+      "classification": "Fora da ficha culinária: tratamento"
+    },
+    {
+      "partition": "B",
+      "position": 80,
+      "article_url": "https://www.westonaprice.org/health-topics/modern-diseases/the-great-iodine-debate/",
+      "comment_id": "comment-1772959",
+      "text_sha256": "d6736a5fbdddd1ac493301a24eb108480b702b974ab45c1d833c893bd1c6b153",
+      "lines": 1,
+      "chars": 637,
+      "full_ranges": [
+        [
+          1,
+          1
+        ]
+      ],
+      "public_proof": "raw/wapf-health-comentarios-b42-2026-12-08.json",
+      "classification": "Caldo vegetal: menção"
+    },
+    {
+      "partition": "B",
+      "position": 81,
+      "article_url": "https://www.westonaprice.org/health-topics/modern-diseases/type-3-diabetes-metabolic-causes-of-alzheimers-disease/",
+      "comment_id": "comment-5917",
+      "text_sha256": "059bf15418738913c38c53160775c726c6e6d6715edde1948e2a1e58e963f716",
+      "lines": 4,
+      "chars": 925,
+      "full_ranges": [
+        [
+          1,
+          4
+        ]
+      ],
+      "public_proof": "raw/wapf-health-comentarios-b42-2026-12-08.json",
+      "classification": "Caldo: uso relatado"
+    },
+    {
+      "partition": "B",
+      "position": 82,
+      "article_url": "https://www.westonaprice.org/health-topics/modern-foods/msg-in-infant-formula/",
+      "comment_id": "comment-8628",
+      "text_sha256": "9e044c396e8c5715f65b7ff0b9ef43b97e6a048b9509e27b0da7bf3ce04ec034",
+      "lines": 1,
+      "chars": 189,
+      "full_ranges": [
+        [
+          1,
+          1
+        ]
+      ],
+      "public_proof": "raw/wapf-health-comentarios-b42-2026-12-08.json",
+      "classification": "Fora da ficha adulta: fórmula infantil"
+    },
+    {
+      "partition": "B",
+      "position": 83,
+      "article_url": "https://www.westonaprice.org/health-topics/modern-foods/msg-in-infant-formula/",
+      "comment_id": "comment-8629",
+      "text_sha256": "0fa1419cb51d7c3870a0a690d4b88850d17cbe483ea1608f6e28ac35b766bcba",
+      "lines": 1,
+      "chars": 148,
+      "full_ranges": [
+        [
+          1,
+          1
+        ]
+      ],
+      "public_proof": "raw/wapf-health-comentarios-b42-2026-12-08.json",
+      "classification": "Fora da ficha adulta: resposta infantil"
+    },
+    {
+      "partition": "C",
+      "position": 84,
+      "article_url": "https://www.westonaprice.org/health-topics/modern-foods/the-difficulty-in-keeping-msg-free/",
+      "comment_id": "comment-978524",
+      "text_sha256": "7ff0af51fad30be4e3e8d9d398b8b5eb97571a5dedfb4bb31bb53e13b51c615a",
+      "lines": 1,
+      "chars": 373,
+      "full_ranges": [
+        [
+          1,
+          1
+        ]
+      ],
+      "public_proof": "raw/wapf-health-comentarios-c41-2026-12-08.json",
+      "classification": "ruido_metafora"
+    },
+    {
+      "partition": "C",
+      "position": 85,
+      "article_url": "https://www.westonaprice.org/health-topics/moods-and-the-immune-system/",
+      "comment_id": "comment-4108",
+      "text_sha256": "de194ff79f9188a18cb4c0d9888b2ae6b92dc6ffa802425bbd4a6a8e3b742b0a",
+      "lines": 3,
+      "chars": 703,
+      "full_ranges": [
+        [
+          1,
+          3
+        ]
+      ],
+      "public_proof": "raw/wapf-health-comentarios-c41-2026-12-08.json",
+      "classification": "caldo_recomendacao_relato"
+    },
+    {
+      "partition": "C",
+      "position": 86,
+      "article_url": "https://www.westonaprice.org/health-topics/notes-from-yesteryear/the-mighty-highlanders/",
+      "comment_id": "comment-4119",
+      "text_sha256": "8484fae091889957bf6d6c8c63d22635eba3073556b073ffaf4e950234266e9e",
+      "lines": 4,
+      "chars": 693,
+      "full_ranges": [
+        [
+          1,
+          4
+        ]
+      ],
+      "public_proof": "raw/wapf-health-comentarios-c41-2026-12-08.json",
+      "classification": "sopa_historica_aveia"
+    },
+    {
+      "partition": "C",
+      "position": 87,
+      "article_url": "https://www.westonaprice.org/health-topics/notes-from-yesteryear/vitamin-a-deficiency/",
+      "comment_id": "comment-57767",
+      "text_sha256": "1eceee16a161ef291554c26c0b1bb78e643bfeebf8bc5376f71307ea6625610c",
+      "lines": 1,
+      "chars": 1986,
+      "full_ranges": [
+        [
+          1,
+          1
+        ]
+      ],
+      "public_proof": "raw/wapf-health-comentarios-c41-2026-12-08.json",
+      "classification": "ruido_queratinizacao"
+    },
+    {
+      "partition": "C",
+      "position": 88,
+      "article_url": "https://www.westonaprice.org/health-topics/pregnancy-faqs/",
+      "comment_id": "comment-675306",
+      "text_sha256": "847614ae9c2903775f72fdc1aad5fde50d4b5d93ec6399c38bf282d7ace5c18f",
+      "lines": 6,
+      "chars": 967,
+      "full_ranges": [
+        [
+          1,
+          6
+        ]
+      ],
+      "public_proof": "raw/wapf-health-comentarios-c41-2026-12-08.json",
+      "classification": "caldo_enjoo_gestacao"
+    },
+    {
+      "partition": "C",
+      "position": 89,
+      "article_url": "https://www.westonaprice.org/health-topics/prenatal-care-interventions/",
+      "comment_id": "comment-1621148",
+      "text_sha256": "3efbaca1e65ff88661df0d57d6cd6d14e8fca21c47b23a79340fd2e719a811f5",
+      "lines": 1,
+      "chars": 729,
+      "full_ranges": [
+        [
+          1,
+          1
+        ]
+      ],
+      "public_proof": "raw/wapf-health-comentarios-c41-2026-12-08.json",
+      "classification": "ruido_queratinizacao"
+    },
+    {
+      "partition": "C",
+      "position": 90,
+      "article_url": "https://www.westonaprice.org/health-topics/remedies-for-panic-attacks-and-high-anxiety/",
+      "comment_id": "comment-1847",
+      "text_sha256": "208eaf7fe244bdb3f8bb5d5671e66d9abed5e8e1d1d7e81be70075de4c2f6183",
+      "lines": 4,
+      "chars": 1326,
+      "full_ranges": [
+        [
+          1,
+          4
+        ]
+      ],
+      "public_proof": "raw/wapf-health-comentarios-c41-2026-12-08.json",
+      "classification": "caldo_recomendacao_doenca"
+    },
+    {
+      "partition": "C",
+      "position": 91,
+      "article_url": "https://www.westonaprice.org/health-topics/shedding-how-vaccinated-spread-disease/",
+      "comment_id": "comment-1213515",
+      "text_sha256": "6a27928076cb65cfa6f41e33b222071313dbd7d668639df1a9bc0722ee2c360e",
+      "lines": 1,
+      "chars": 1500,
+      "full_ranges": [
+        [
+          1,
+          1
+        ]
+      ],
+      "public_proof": "raw/wapf-health-comentarios-c41-2026-12-08.json",
+      "classification": "ruido_coagulos"
+    },
+    {
+      "partition": "C",
+      "position": 92,
+      "article_url": "https://www.westonaprice.org/health-topics/soy-alert/bad-news-for-the-soy-industry/",
+      "comment_id": "comment-6105",
+      "text_sha256": "76bcb6b968522d2b5dd063200687f84ccc7573c547db9a735ffa008281a80f6e",
+      "lines": 2,
+      "chars": 2198,
+      "full_ranges": [
+        [
+          1,
+          2
+        ]
+      ],
+      "public_proof": "raw/wapf-health-comentarios-c41-2026-12-08.json",
+      "classification": "ruido_estoque"
+    },
+    {
+      "partition": "C",
+      "position": 93,
+      "article_url": "https://www.westonaprice.org/health-topics/soy-alert/cruel-and-unusual-punishment-soy-diet-for-illinois-prisoners/",
+      "comment_id": "comment-6089",
+      "text_sha256": "2e81ba0295a313f7ebf5a0f44f32128d1bb29853595bb245d4f8898d5a946526",
+      "lines": 12,
+      "chars": 1907,
+      "full_ranges": [
+        [
+          1,
+          12
+        ]
+      ],
+      "public_proof": "raw/wapf-health-comentarios-c41-2026-12-08.json",
+      "classification": "miso_alegacao"
+    },
+    {
+      "partition": "C",
+      "position": 94,
+      "article_url": "https://www.westonaprice.org/health-topics/soy-alert/cruel-and-unusual-punishment-soy-diet-for-illinois-prisoners/",
+      "comment_id": "comment-6069",
+      "text_sha256": "ce7fbd2dad18b147e928b02ab5d34a23a3e243681680e0b499f04e6936da1dea",
+      "lines": 7,
+      "chars": 851,
+      "full_ranges": [
+        [
+          1,
+          7
+        ]
+      ],
+      "public_proof": "raw/wapf-health-comentarios-c41-2026-12-08.json",
+      "classification": "miso_mencao"
+    },
+    {
+      "partition": "C",
+      "position": 95,
+      "article_url": "https://www.westonaprice.org/health-topics/soy-alert/dr-mark-hymans-huffington-post-article-on-soy/",
+      "comment_id": "comment-6197",
+      "text_sha256": "2a16cff0134da50c476405ea165a6d190414772f497a45bd07fda5506266aebb",
+      "lines": 5,
+      "chars": 1517,
+      "full_ranges": [
+        [
+          1,
+          5
+        ]
+      ],
+      "public_proof": "raw/wapf-health-comentarios-c41-2026-12-08.json",
+      "classification": "miso_composicao_descritiva"
+    },
+    {
+      "partition": "C",
+      "position": 96,
+      "article_url": "https://www.westonaprice.org/health-topics/soy-alert/manganese-madness/",
+      "comment_id": "comment-385760",
+      "text_sha256": "b26518d3d17252132cf95590a0a088b7058ed890bcb22b8813bf6db44efd3cb1",
+      "lines": 2,
+      "chars": 654,
+      "full_ranges": [
+        [
+          1,
+          2
+        ]
+      ],
+      "public_proof": "raw/wapf-health-comentarios-c41-2026-12-08.json",
+      "classification": "ruido_ligamentos"
+    },
+    {
+      "partition": "C",
+      "position": 97,
+      "article_url": "https://www.westonaprice.org/health-topics/soy-alert/not-milk-and-uncheese-the-udder-alternatives/",
+      "comment_id": "comment-119831",
+      "text_sha256": "21662791be937bd77a39806b0c9d8316c815aec9df5028c791f058f0d75cbdb1",
+      "lines": 7,
+      "chars": 2137,
+      "full_ranges": [
+        [
+          1,
+          7
+        ]
+      ],
+      "public_proof": "raw/wapf-health-comentarios-c41-2026-12-08.json",
+      "classification": "sopa_pele_tofu"
+    },
+    {
+      "partition": "C",
+      "position": 98,
+      "article_url": "https://www.westonaprice.org/health-topics/soy-alert/soy-and-the-brain/",
+      "comment_id": "comment-497737",
+      "text_sha256": "8d1500e7ac68fd1826623b23d279787d8f4d14c0438e8c573aa97b2e204ea7f1",
+      "lines": 1,
+      "chars": 282,
+      "full_ranges": [
+        [
+          1,
+          1
+        ]
+      ],
+      "public_proof": "raw/wapf-health-comentarios-c41-2026-12-08.json",
+      "classification": "caldo_recomendacao_dieta"
+    },
+    {
+      "partition": "C",
+      "position": 99,
+      "article_url": "https://www.westonaprice.org/health-topics/soy-alert/soy-ling-bacon-sickening-science-experiment/",
+      "comment_id": "comment-250523",
+      "text_sha256": "665fa5594faccfef9b92f0deb08be292b3ea9e15fe4421b52d8cab64e5625e01",
+      "lines": 3,
+      "chars": 356,
+      "full_ranges": [
+        [
+          1,
+          3
+        ]
+      ],
+      "public_proof": "raw/wapf-health-comentarios-c41-2026-12-08.json",
+      "classification": "sopa_acabamento"
+    },
+    {
+      "partition": "C",
+      "position": 100,
+      "article_url": "https://www.westonaprice.org/health-topics/soy-alert/soy-ling-egg-yolks-hidden-soy-from-animal-feeds/",
+      "comment_id": "comment-6342",
+      "text_sha256": "d8a6b47d5b2d317edbbf2343e0d38b2aed6f19d8a69df592fefe3a557f918461",
+      "lines": 3,
+      "chars": 797,
+      "full_ranges": [
+        [
+          1,
+          3
+        ]
+      ],
+      "public_proof": "raw/wapf-health-comentarios-c41-2026-12-08.json",
+      "classification": "ruido_estoque"
+    },
+    {
+      "partition": "C",
+      "position": 101,
+      "article_url": "https://www.westonaprice.org/health-topics/soy-alert/soybesity-soy-and-weight-gain/",
+      "comment_id": "comment-6486",
+      "text_sha256": "c63a3f48d3dd77abe1cba929aa2ea3cb917574b359ee8d02540f5a51d1801be7",
+      "lines": 1,
+      "chars": 989,
+      "full_ranges": [
+        [
+          1,
+          1
+        ]
+      ],
+      "public_proof": "raw/wapf-health-comentarios-c41-2026-12-08.json",
+      "classification": "gelatina_alimento_relato"
+    },
+    {
+      "partition": "C",
+      "position": 102,
+      "article_url": "https://www.westonaprice.org/health-topics/soy-alert/steve-jobss-diet-sends-ashton-kutcher-to-hospital/",
+      "comment_id": "comment-6463",
+      "text_sha256": "717507f5452953d7f212e54b1cc19ee2c89b90f5417688c308e4709906639fd2",
+      "lines": 1,
+      "chars": 102,
+      "full_ranges": [
+        [
+          1,
+          1
+        ]
+      ],
+      "public_proof": "raw/wapf-health-comentarios-c41-2026-12-08.json",
+      "classification": "ruido_idioma"
+    },
+    {
+      "partition": "C",
+      "position": 103,
+      "article_url": "https://www.westonaprice.org/health-topics/the-chlorine-dioxide-controversy/",
+      "comment_id": "comment-1047804",
+      "text_sha256": "7c5e4952ab0019bb18068dc35d06847cd8144f5aa254b2fac0972fc3e62dc1bb",
+      "lines": 1,
+      "chars": 701,
+      "full_ranges": [
+        [
+          1,
+          1
+        ]
+      ],
+      "public_proof": "raw/wapf-health-comentarios-c41-2026-12-08.json",
+      "classification": "ruido_estoque_remedio"
+    },
+    {
+      "partition": "C",
+      "position": 104,
+      "article_url": "https://www.westonaprice.org/health-topics/the-contagion-fairy-tale/",
+      "comment_id": "comment-725300",
+      "text_sha256": "837731655bac5cb6990018a0f51455f2331fed25edb0d5c9d6003e85ede9676c",
+      "lines": 29,
+      "chars": 9473,
+      "full_ranges": [
+        [
+          1,
+          29
+        ]
+      ],
+      "public_proof": "raw/wapf-health-comentarios-c41-2026-12-08.json",
+      "classification": "caldo_laboratorio"
+    },
+    {
+      "partition": "C",
+      "position": 105,
+      "article_url": "https://www.westonaprice.org/health-topics/the-contagion-fairy-tale/",
+      "comment_id": "comment-725922",
+      "text_sha256": "4971683a92447668c98deb73329390976fd4dd48575ca4e3335b677604a9e2d4",
+      "lines": 47,
+      "chars": 9187,
+      "full_ranges": [
+        [
+          1,
+          47
+        ]
+      ],
+      "public_proof": "raw/wapf-health-comentarios-c41-2026-12-08.json",
+      "classification": "ruido_pes"
+    },
+    {
+      "partition": "C",
+      "position": 106,
+      "article_url": "https://www.westonaprice.org/health-topics/the-contagion-fairy-tale/",
+      "comment_id": "comment-725925",
+      "text_sha256": "64fbcc5cd673c0672e9da9b4552d7a18e0a080b984b7d814efde70429c2893d3",
+      "lines": 21,
+      "chars": 3595,
+      "full_ranges": [
+        [
+          1,
+          21
+        ]
+      ],
+      "public_proof": "raw/wapf-health-comentarios-c41-2026-12-08.json",
+      "classification": "ruido_medula"
+    },
+    {
+      "partition": "C",
+      "position": 107,
+      "article_url": "https://www.westonaprice.org/health-topics/toxic-iron-and-ferroxidase-the-master-antioxidant/",
+      "comment_id": "comment-1050347",
+      "text_sha256": "74313c7dbe710d25522968d42061632c924ac54584743fa58571ad6eed281bdc",
+      "lines": 1,
+      "chars": 1992,
+      "full_ranges": [
+        [
+          1,
+          1
+        ]
+      ],
+      "public_proof": "raw/wapf-health-comentarios-c41-2026-12-08.json",
+      "classification": "ruido_medula_pediatrico"
+    },
+    {
+      "partition": "C",
+      "position": 108,
+      "article_url": "https://www.westonaprice.org/health-topics/toxic-taters-practical-lessons-from-traditional-potato-processing/",
+      "comment_id": "comment-1629427",
+      "text_sha256": "fe68a8648ab31da4e123567b923cef4f4ceb49467e65726cf0542524e7e5b299",
+      "lines": 1,
+      "chars": 77,
+      "full_ranges": [
+        [
+          1,
+          1
+        ]
+      ],
+      "public_proof": "raw/wapf-health-comentarios-c41-2026-12-08.json",
+      "classification": "caldo_cascas_pergunta"
+    },
+    {
+      "partition": "C",
+      "position": 109,
+      "article_url": "https://www.westonaprice.org/health-topics/traditional-diets/caveman-cuisine/",
+      "comment_id": "comment-578981",
+      "text_sha256": "7cb10ebe3f2e8e1f698a7289aba34ccfc9ff9816fe178e7647a991a66f6bc7de",
+      "lines": 6,
+      "chars": 2413,
+      "full_ranges": [
+        [
+          1,
+          6
+        ]
+      ],
+      "public_proof": "raw/wapf-health-comentarios-c41-2026-12-08.json",
+      "classification": "ruido_racial_stocks"
+    },
+    {
+      "partition": "C",
+      "position": 110,
+      "article_url": "https://www.westonaprice.org/health-topics/use-of-aborted-fetal-tissue-in-vaccines/",
+      "comment_id": "comment-650389",
+      "text_sha256": "41cdbc426b1ecf9efe9560dc84fd5c00aa684939797f5b2521ed6b229acdce1d",
+      "lines": 1,
+      "chars": 203,
+      "full_ranges": [
+        [
+          1,
+          1
+        ]
+      ],
+      "public_proof": "raw/wapf-health-comentarios-c41-2026-12-08.json",
+      "classification": "sopas_aditivos_alegacao"
+    },
+    {
+      "partition": "C",
+      "position": 111,
+      "article_url": "https://www.westonaprice.org/health-topics/vaccinations/aluminum-in-vaccines-what-everyone-needs-to-know/",
+      "comment_id": "comment-211592",
+      "text_sha256": "a0056c6ff7787b9098d784ff407bdc3d38cc515b5828ecf046efd6686372165d",
+      "lines": 1,
+      "chars": 2428,
+      "full_ranges": [
+        [
+          1,
+          1
+        ]
+      ],
+      "public_proof": "raw/wapf-health-comentarios-c41-2026-12-08.json",
+      "classification": "ruido_fragmentos_osseos"
+    },
+    {
+      "partition": "C",
+      "position": 112,
+      "article_url": "https://www.westonaprice.org/health-topics/vaccinations/some-thoughts-on-the-vaccination-debate/",
+      "comment_id": "comment-97174",
+      "text_sha256": "b1d7685e6d2cb0e5fb2c1281c21fa0a66b69ddee423569aea09c8176b9102f5f",
+      "lines": 4,
+      "chars": 1381,
+      "full_ranges": [
+        [
+          1,
+          4
+        ]
+      ],
+      "public_proof": "raw/wapf-health-comentarios-c41-2026-12-08.json",
+      "classification": "ruido_transplante"
+    },
+    {
+      "partition": "C",
+      "position": 113,
+      "article_url": "https://www.westonaprice.org/health-topics/vegetarianism-and-plant-foods/heart-of-the-matter-high-homocysteine-low-sulfur-and-other-reasons-plant-based-diets-do-not-prevent-heart-disease/",
+      "comment_id": "comment-817377",
+      "text_sha256": "a74ce8b5b7cb2e06d9b839ab30b68c26910dbbf188d734f1e535ab8b06798faa",
+      "lines": 1,
+      "chars": 1028,
+      "full_ranges": [
+        [
+          1,
+          1
+        ]
+      ],
+      "public_proof": "raw/wapf-health-comentarios-c41-2026-12-08.json",
+      "classification": "sopa_levedura_alegacao"
+    },
+    {
+      "partition": "C",
+      "position": 114,
+      "article_url": "https://www.westonaprice.org/health-topics/vegetarianism-and-plant-foods/heart-of-the-matter-high-homocysteine-low-sulfur-and-other-reasons-plant-based-diets-do-not-prevent-heart-disease/",
+      "comment_id": "comment-229384",
+      "text_sha256": "3c6df351f8a430cbdcc71db50ac986ff7da1885b3645a48b71a8665a613dcd90",
+      "lines": 63,
+      "chars": 10197,
+      "full_ranges": [
+        [
+          1,
+          63
+        ]
+      ],
+      "public_proof": "raw/wapf-health-comentarios-c41-2026-12-08.json",
+      "classification": "caldo_sodio_citacao_secundaria"
+    },
+    {
+      "partition": "C",
+      "position": 115,
+      "article_url": "https://www.westonaprice.org/health-topics/vegetarianism-and-plant-foods/the-ethics-of-eating-meat-a-radical-view/",
+      "comment_id": "comment-68091",
+      "text_sha256": "602e4038394a873eef46a231ba298c92fdd69c4dd825d749831e7dfd09179f33",
+      "lines": 4,
+      "chars": 1763,
+      "full_ranges": [
+        [
+          1,
+          4
+        ]
+      ],
+      "public_proof": "raw/wapf-health-comentarios-c41-2026-12-08.json",
+      "classification": "caldo_coelho_relato"
+    },
+    {
+      "partition": "C",
+      "position": 116,
+      "article_url": "https://www.westonaprice.org/health-topics/vegetarianism-and-plant-foods/the-ethics-of-eating-meat-a-radical-view/",
+      "comment_id": "comment-158143",
+      "text_sha256": "f7fae772bdd6205e2a6919ffcd166085204b1258ae89ec777c6b910297e92538",
+      "lines": 3,
+      "chars": 1585,
+      "full_ranges": [
+        [
+          1,
+          3
+        ]
+      ],
+      "public_proof": "raw/wapf-health-comentarios-c41-2026-12-08.json",
+      "classification": "sopa_relato_veganismo"
+    },
+    {
+      "partition": "C",
+      "position": 117,
+      "article_url": "https://www.westonaprice.org/health-topics/vegetarianism-and-plant-foods/the-role-of-oxalates-in-autism-and-chronic-disorders/",
+      "comment_id": "comment-4421",
+      "text_sha256": "cdad447d86a5b2a2b654f4825fe26affce1fbdfbd4de6687ac9be8825809fd75",
+      "lines": 3,
+      "chars": 696,
+      "full_ranges": [
+        [
+          1,
+          3
+        ]
+      ],
+      "public_proof": "raw/wapf-health-comentarios-c41-2026-12-08.json",
+      "classification": "miso_medida_uso"
+    },
+    {
+      "partition": "C",
+      "position": 118,
+      "article_url": "https://www.westonaprice.org/health-topics/vegetarianism-and-plant-foods/the-role-of-oxalates-in-autism-and-chronic-disorders/",
+      "comment_id": "comment-497879",
+      "text_sha256": "c18fa2396f5c3e6812c8aea90be5a122a683ceeecb8cd7e5130f97ade164f2ec",
+      "lines": 3,
+      "chars": 1100,
+      "full_ranges": [
+        [
+          1,
+          3
+        ]
+      ],
+      "public_proof": "raw/wapf-health-comentarios-c41-2026-12-08.json",
+      "classification": "colageno_fisiologico"
+    },
+    {
+      "partition": "C",
+      "position": 119,
+      "article_url": "https://www.westonaprice.org/health-topics/vitamin-a-the-forgotten-bodybuilding-nutrient/",
+      "comment_id": "comment-307568",
+      "text_sha256": "804053eb95a37d1177812a69045efecf6e224e3d0ae349f24df03631b9516c18",
+      "lines": 3,
+      "chars": 349,
+      "full_ranges": [
+        [
+          1,
+          3
+        ]
+      ],
+      "public_proof": "raw/wapf-health-comentarios-c41-2026-12-08.json",
+      "classification": "sopa_figado_acabamento"
+    },
+    {
+      "partition": "C",
+      "position": 120,
+      "article_url": "https://www.westonaprice.org/health-topics/when-should-you-not-go-to-the-emergency-room/",
+      "comment_id": "comment-1616269",
+      "text_sha256": "d6c1cf71b789c7c0e4f46bdbb64040b3707d19afcf4eec551fb51d661fe48ea8",
+      "lines": 1,
+      "chars": 3263,
+      "full_ranges": [
+        [
+          1,
+          1
+        ]
+      ],
+      "public_proof": "raw/wapf-health-comentarios-c41-2026-12-08.json",
+      "classification": "caldo_frango_relato"
+    },
+    {
+      "partition": "C",
+      "position": 121,
+      "article_url": "https://www.westonaprice.org/health-topics/womens-health/natural-protection-against-estrogen-overload/",
+      "comment_id": "comment-4392",
+      "text_sha256": "17c1247cf63eaf38c5a89fb0b229da854d929a7f821e3c2a7036a2de1c57a254",
+      "lines": 1,
+      "chars": 115,
+      "full_ranges": [
+        [
+          1,
+          1
+        ]
+      ],
+      "public_proof": "raw/wapf-health-comentarios-c41-2026-12-08.json",
+      "classification": "sopa_chucrute_mencao"
+    },
+    {
+      "partition": "C",
+      "position": 122,
+      "article_url": "https://www.westonaprice.org/health-topics/womens-health/one-womans-story-of-treating-heavy-bleeding-and-fibroids/",
+      "comment_id": "comment-56880",
+      "text_sha256": "8fa5cd008174592fa195f202f264bad27d41ae04f799abb90ac91f0a67d4aef0",
+      "lines": 1,
+      "chars": 74,
+      "full_ranges": [
+        [
+          1,
+          1
+        ]
+      ],
+      "public_proof": "raw/wapf-health-comentarios-c41-2026-12-08.json",
+      "classification": "ruido_estoque"
+    },
+    {
+      "partition": "C",
+      "position": 123,
+      "article_url": "https://www.westonaprice.org/health-topics/womens-health/one-womans-story-of-treating-heavy-bleeding-and-fibroids/",
+      "comment_id": "comment-106014",
+      "text_sha256": "3abd16d852e4b9e122f91a33e12a20dcf930552741fc8c200889e0fa04735d40",
+      "lines": 3,
+      "chars": 2031,
+      "full_ranges": [
+        [
+          1,
+          3
+        ]
+      ],
+      "public_proof": "raw/wapf-health-comentarios-c41-2026-12-08.json",
+      "classification": "ruido_estoque"
+    },
+    {
+      "partition": "C",
+      "position": 124,
+      "article_url": "https://www.westonaprice.org/health-topics/womens-health/one-womans-story-of-treating-heavy-bleeding-and-fibroids/",
+      "comment_id": "comment-1370888",
+      "text_sha256": "7b4662a397df00cd3631f61d50eb02f7c33d74a22b215cffe83bc137fb1fd5c4",
+      "lines": 6,
+      "chars": 1392,
+      "full_ranges": [
+        [
+          1,
+          6
+        ]
+      ],
+      "public_proof": "raw/wapf-health-comentarios-c41-2026-12-08.json",
+      "classification": "colageno_suplementacao_remedio"
+    }
+  ]
+}

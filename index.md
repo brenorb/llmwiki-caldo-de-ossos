@@ -351,3 +351,8 @@
 
 - [WAPF:42 comentários B — sorvete, relatos favoráveis/adversos e cabelo sem caldo](wiki/fontes/wapf-health-comentarios-b42.md)
 - [Sorvete decranberry:formulação do leitor, gelatina opcional e adaptação proposta](wiki/temas/receitas-wapf-comentarios-b42.md)
+
+- [WAPF:41 comentários C — usos culinários, medidas e privacidade](wiki/fontes/wapf-health-comentarios-c41.md)
+- [Missô, sopa de coelho, aveia/vegetais e fígado:41 fichas documentais](wiki/temas/receitas-wapf-comentarios-c41.md)
+
+- [WAPF:conciliação dos125 comentários selecionados, porURL/ID/versão](raw/wapf-health-comentarios125-conciliacao-2026-12-08.json)

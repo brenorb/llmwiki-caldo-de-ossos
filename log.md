@@ -1282,3 +1282,11 @@ Concluída [íntegra deMonica Ford](wiki/fontes/wapf-audio-en253-leitura.md),37.
 ## [2026-12-08] ingestão |42 comentários B:sorvete com gelatina e relatos distintos
 
 Incorporados [42 registros integrais remetidos](wiki/fontes/wapf-health-comentarios-b42.md),22ancestrais distintos, hashes/faixas conferidos. [Caderno42](wiki/temas/receitas-wapf-comentarios-b42.md) conserva sorvete decranberry2quarts e todas asvariantes/ausências; gelatina é alternativa semdose, saco12ozeditorial não foiimportado. Proposta nossa de menoscarboidratos rotulada não testada. Mantidos relatos favoráveis/adversos e cor capilar semcaldo, sem inferir efeito causal; revisor leuquatrofocais.
+
+## [2026-12-08] ingestão |41 comentários C:medidas atribuídas e dados omitidos
+
+Publicados [41 comentários integrais](wiki/fontes/wapf-health-comentarios-c41.md), com [caderno de todas asentradas](wiki/temas/receitas-wapf-comentarios-c41.md). Conferidos manifesto/hashes/faixas e sete focais; dado de contato91não exportado. Missô2c.chá, aveia emcaldo vegetal, coelho e fígado mantêm faltas deproporções/rendimento; parâmetros relatados de forno não foram validados como cocção segura. Carboidratos e remédio com colágeno semdose permanecem identificados, sem adaptação clínica.
+
+## [2026-12-08] revisão |União exata dos125 comentários selecionados
+
+A [conciliação125](raw/wapf-health-comentarios125-conciliacao-2026-12-08.json) compara filaoriginal com42A+42B+41C porURL/ID/SHA/faixas, semfaltas/extras. Textos físicos e cobertura integral conferidos; verificação não cria leitura nova. Seleção nãoequivale a todos os6.933comentários ou a125casos/receitas independentes.

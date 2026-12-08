@@ -1,0 +1,1635 @@
+{
+  "date": "2026-12-08",
+  "scope": "41selectedCcomments084–124plusavailableancestors;notallsitecomments",
+  "comments_read": 41,
+  "comment_characters": 75110,
+  "comment_lines": 269,
+  "ancestor_occurrences": 13,
+  "distinct_ancestor_identity_hashes": 12,
+  "unique_physical_txt_files_rehashed": 53,
+  "proof_kind": "delegated_agent_semantic_reading",
+  "private_manifest_sha256": "05a794979bb31cd3a3655973af065fa4612a61da960a0bcc312cce90aaa8c8e2",
+  "private_public_candidate_sha256": "9c3221a9aee5ebeeae32e085e27d9711dca607ca5e69b036e55ac4bbd9a35560",
+  "root_review": {
+    "all41original_synthesis_culinary_fields_read": true,
+    "all41comment_and_ancestor_hashes_ranges_checked": true,
+    "original_focals_and_available_ancestors_read": [
+      86,
+      88,
+      99,
+      113,
+      115,
+      117,
+      119
+    ],
+    "second_full_reading_of41_by_root": false,
+    "prepublication_clarification": "C0991–2stripsbesidesandwichdescription;nosoupservingsizeinferred.Originalfrozencandidatepreserved."
+  },
+  "rows": [
+    {
+      "particao": "C",
+      "indice_comentario": 84,
+      "origem_url": "https://www.westonaprice.org/health-topics/modern-foods/the-difficulty-in-keeping-msg-free/",
+      "comentario_id": "comment-978524",
+      "comentario_sha256": "7ff0af51fad30be4e3e8d9d398b8b5eb97571a5dedfb4bb31bb53e13b51c615a",
+      "faixas_lidas": [
+        [
+          1,
+          1
+        ]
+      ],
+      "leitura": "integral por agente; não humana",
+      "ancestrais_disponiveis_lidos": [
+        {
+          "id": "comment-258399",
+          "sha256": "90e7e217084e811378dd292743b636e65da1be5bf20340fe8daf52092e84a8bc",
+          "faixas": [
+            [
+              1,
+              1
+            ]
+          ]
+        }
+      ],
+      "decisao": "ruido_metafora",
+      "fundamento_proprio": "Alphabet soups designa órgãos/siglas; ancestral relata dieta/autismo, sem caldo.",
+      "tipo_evidencia": "Ruído lexical/uso anatômico ou fisiológico; não receita temática",
+      "ingredientes": "Não especificados para caldo/gelatina",
+      "medidas": "Não especificadas para caldo/gelatina",
+      "metodo": "Não especificado para preparo alimentar temático",
+      "tempo": "Não especificado para preparo alimentar temático",
+      "rendimento": "Não especificado",
+      "carboidratos_acucares": "Não quantificados; não inferir zero",
+      "adaptacao_nossa": "Nenhuma",
+      "ausencias_limites": "Leitura não demonstra receita, composição, efeito clínico ou fonte externa consultada",
+      "registro_critico_separado": true,
+      "adulto_receita_validada": false,
+      "dado_contato_omitido": false,
+      "comment_url": "https://www.westonaprice.org/health-topics/modern-foods/the-difficulty-in-keeping-msg-free/#comment-978524",
+      "source_text_lines": 1,
+      "source_text_characters": 373,
+      "date_displayed": "December 28, 2021 at 3:02 pm",
+      "proof_kind": "delegated_agent_semantic_reading",
+      "article_body_read_by_association": false
+    },
+    {
+      "particao": "C",
+      "indice_comentario": 85,
+      "origem_url": "https://www.westonaprice.org/health-topics/moods-and-the-immune-system/",
+      "comentario_id": "comment-4108",
+      "comentario_sha256": "de194ff79f9188a18cb4c0d9888b2ae6b92dc6ffa802425bbd4a6a8e3b742b0a",
+      "faixas_lidas": [
+        [
+          1,
+          3
+        ]
+      ],
+      "leitura": "integral por agente; não humana",
+      "ancestrais_disponiveis_lidos": [
+        {
+          "id": "comment-4105",
+          "sha256": "354249a81dc3fccdf8494c13e4b59d706d7b03468026f57d89bcdd6b3663a095",
+          "faixas": [
+            [
+              1,
+              4
+            ]
+          ]
+        }
+      ],
+      "decisao": "caldo_recomendacao_relato",
+      "fundamento_proprio": "L2 recomenda caldo de ossos caseiro diário com carne/peixe após excluir grãos/açúcar/óleos; sem preparo nem dose. Alegação de cura intestinal e relato pessoal, sem controle.",
+      "tipo_evidencia": "Conselho e relato subjetivo",
+      "ingredientes": "Ossos, base animal não indicada",
+      "medidas": "Diário sem volume",
+      "metodo": "Caseiro sem preparo",
+      "tempo": "Não informado",
+      "rendimento": "Não informado",
+      "carboidratos_acucares": "Retirar grãos/açúcar/óleos é recomendação paralela",
+      "adaptacao_nossa": "Nenhuma; sem fórmula suficiente ou finalidade de adaptação",
+      "ausencias_limites": "Não demonstra cura intestinal ou tolerância posterior",
+      "registro_critico_separado": true,
+      "adulto_receita_validada": false,
+      "dado_contato_omitido": false,
+      "preparo_ou_uso": "Caldo de ossos diário",
+      "comment_url": "https://www.westonaprice.org/health-topics/moods-and-the-immune-system/#comment-4108",
+      "source_text_lines": 3,
+      "source_text_characters": 703,
+      "date_displayed": "September 20, 2015 at 2:25 pm",
+      "proof_kind": "delegated_agent_semantic_reading",
+      "article_body_read_by_association": false
+    },
+    {
+      "particao": "C",
+      "indice_comentario": 86,
+      "origem_url": "https://www.westonaprice.org/health-topics/notes-from-yesteryear/the-mighty-highlanders/",
+      "comentario_id": "comment-4119",
+      "comentario_sha256": "8484fae091889957bf6d6c8c63d22635eba3073556b073ffaf4e950234266e9e",
+      "faixas_lidas": [
+        [
+          1,
+          4
+        ]
+      ],
+      "leitura": "integral por agente; não humana",
+      "ancestrais_disponiveis_lidos": [],
+      "decisao": "sopa_historica_aveia",
+      "fundamento_proprio": "L3 descreve aveia misturada a caldo de urtiga ou couve, além de aveia em carnes/peixes e biscoitos de água; discussão histórica e divergência entre artigos, sem medidas de sopa.",
+      "tipo_evidencia": "Descrição histórica de comentarista",
+      "ingredientes": "Aveia, caldo de urtiga ou couve",
+      "medidas": "Não informadas",
+      "metodo": "Misturar aveia ao caldo",
+      "tempo": "Não informado",
+      "rendimento": "Não informado",
+      "carboidratos_acucares": "Aveia presente; sem macros",
+      "adaptacao_nossa": "Nenhuma; sem fórmula suficiente ou finalidade de adaptação",
+      "ausencias_limites": "Sem ensaio nem fonte histórica aberta",
+      "registro_critico_separado": true,
+      "adulto_receita_validada": false,
+      "dado_contato_omitido": false,
+      "preparo_ou_uso": "Sopa de aveia com urtiga/couve",
+      "comment_url": "https://www.westonaprice.org/health-topics/notes-from-yesteryear/the-mighty-highlanders/#comment-4119",
+      "source_text_lines": 4,
+      "source_text_characters": 693,
+      "date_displayed": "April 11, 2016 at 1:35 pm",
+      "proof_kind": "delegated_agent_semantic_reading",
+      "article_body_read_by_association": false
+    },
+    {
+      "particao": "C",
+      "indice_comentario": 87,
+      "origem_url": "https://www.westonaprice.org/health-topics/notes-from-yesteryear/vitamin-a-deficiency/",
+      "comentario_id": "comment-57767",
+      "comentario_sha256": "1eceee16a161ef291554c26c0b1bb78e643bfeebf8bc5376f71307ea6625610c",
+      "faixas_lidas": [
+        [
+          1,
+          1
+        ]
+      ],
+      "leitura": "integral por agente; não humana",
+      "ancestrais_disponiveis_lidos": [],
+      "decisao": "ruido_queratinizacao",
+      "fundamento_proprio": "Queixas odontológicas/abdominais e pergunta sobre vitamina A; sem preparo temático.",
+      "tipo_evidencia": "Ruído lexical/uso anatômico ou fisiológico; não receita temática",
+      "ingredientes": "Não especificados para caldo/gelatina",
+      "medidas": "Não especificadas para caldo/gelatina",
+      "metodo": "Não especificado para preparo alimentar temático",
+      "tempo": "Não especificado para preparo alimentar temático",
+      "rendimento": "Não especificado",
+      "carboidratos_acucares": "Não quantificados; não inferir zero",
+      "adaptacao_nossa": "Nenhuma",
+      "ausencias_limites": "Leitura não demonstra receita, composição, efeito clínico ou fonte externa consultada",
+      "registro_critico_separado": true,
+      "adulto_receita_validada": false,
+      "dado_contato_omitido": false,
+      "comment_url": "https://www.westonaprice.org/health-topics/notes-from-yesteryear/vitamin-a-deficiency/#comment-57767",
+      "source_text_lines": 1,
+      "source_text_characters": 1986,
+      "date_displayed": "July 27, 2017 at 10:04 pm",
+      "proof_kind": "delegated_agent_semantic_reading",
+      "article_body_read_by_association": false
+    },
+    {
+      "particao": "C",
+      "indice_comentario": 88,
+      "origem_url": "https://www.westonaprice.org/health-topics/pregnancy-faqs/",
+      "comentario_id": "comment-675306",
+      "comentario_sha256": "847614ae9c2903775f72fdc1aad5fde50d4b5d93ec6399c38bf282d7ace5c18f",
+      "faixas_lidas": [
+        [
+          1,
+          6
+        ]
+      ],
+      "leitura": "integral por agente; não humana",
+      "ancestrais_disponiveis_lidos": [
+        {
+          "id": "comment-674418",
+          "sha256": "3a8df78aa066904e3bb2e472f847fc9aeac3a79bdcfddc74306df29d3ca4a245",
+          "faixas": [
+            [
+              1,
+              1
+            ]
+          ]
+        }
+      ],
+      "decisao": "caldo_enjoo_gestacao",
+      "fundamento_proprio": "L5 recomenda caldo mantido quase continuamente no fogão, opcional manteiga/creme. L4 é chá separado de gengibre/hortelã/mel com leite/creme. Orientação em comentário de gestação sem estudo/dose/temperatura; separar crítico clínico.",
+      "tipo_evidencia": "Conselho para náusea em comentário",
+      "ingredientes": "Caldo sem base, manteiga ou creme opcionais",
+      "medidas": "Pequena porção/splash sem medida",
+      "metodo": "Caldo mantido quase continuamente no fogão",
+      "tempo": "Quase contínuo sem temperatura",
+      "rendimento": "Não informado",
+      "carboidratos_acucares": "Sem quantificação; chá separado inclui mel",
+      "adaptacao_nossa": "Nenhuma; sem fórmula suficiente ou finalidade de adaptação",
+      "ausencias_limites": "Contexto gestação; não protocolo clínico/guarda validado",
+      "registro_critico_separado": true,
+      "adulto_receita_validada": false,
+      "dado_contato_omitido": false,
+      "preparo_ou_uso": "Caldo com manteiga/creme na gestação",
+      "comment_url": "https://www.westonaprice.org/health-topics/pregnancy-faqs/#comment-675306",
+      "source_text_lines": 6,
+      "source_text_characters": 967,
+      "date_displayed": "December 23, 2020 at 3:19 pm",
+      "proof_kind": "delegated_agent_semantic_reading",
+      "article_body_read_by_association": false
+    },
+    {
+      "particao": "C",
+      "indice_comentario": 89,
+      "origem_url": "https://www.westonaprice.org/health-topics/prenatal-care-interventions/",
+      "comentario_id": "comment-1621148",
+      "comentario_sha256": "3efbaca1e65ff88661df0d57d6cd6d14e8fca21c47b23a79340fd2e719a811f5",
+      "faixas_lidas": [
+        [
+          1,
+          1
+        ]
+      ],
+      "leitura": "integral por agente; não humana",
+      "ancestrais_disponiveis_lidos": [],
+      "decisao": "ruido_queratinizacao",
+      "fundamento_proprio": "Comentário sobre circuncisão; sem preparo temático.",
+      "tipo_evidencia": "Ruído lexical/uso anatômico ou fisiológico; não receita temática",
+      "ingredientes": "Não especificados para caldo/gelatina",
+      "medidas": "Não especificadas para caldo/gelatina",
+      "metodo": "Não especificado para preparo alimentar temático",
+      "tempo": "Não especificado para preparo alimentar temático",
+      "rendimento": "Não especificado",
+      "carboidratos_acucares": "Não quantificados; não inferir zero",
+      "adaptacao_nossa": "Nenhuma",
+      "ausencias_limites": "Leitura não demonstra receita, composição, efeito clínico ou fonte externa consultada",
+      "registro_critico_separado": true,
+      "adulto_receita_validada": false,
+      "dado_contato_omitido": false,
+      "comment_url": "https://www.westonaprice.org/health-topics/prenatal-care-interventions/#comment-1621148",
+      "source_text_lines": 1,
+      "source_text_characters": 729,
+      "date_displayed": "August 20, 2024 at 7:40 pm",
+      "proof_kind": "delegated_agent_semantic_reading",
+      "article_body_read_by_association": false
+    },
+    {
+      "particao": "C",
+      "indice_comentario": 90,
+      "origem_url": "https://www.westonaprice.org/health-topics/remedies-for-panic-attacks-and-high-anxiety/",
+      "comentario_id": "comment-1847",
+      "comentario_sha256": "208eaf7fe244bdb3f8bb5d5671e66d9abed5e8e1d1d7e81be70075de4c2f6183",
+      "faixas_lidas": [
+        [
+          1,
+          4
+        ]
+      ],
+      "leitura": "integral por agente; não humana",
+      "ancestrais_disponiveis_lidos": [],
+      "decisao": "caldo_recomendacao_doenca",
+      "fundamento_proprio": "L2 sugere Pacific Bone Broth ou caseiro e sopas claras, mais bebida batida separada de maçã/folhas/beterraba/pepino/aipo; sem fórmula do caldo. Opinião/recomendação clínica não validada.",
+      "tipo_evidencia": "Recomendação para doença",
+      "ingredientes": "Produto Pacific Bone Broth ou caseiro; sopas claras",
+      "medidas": "Não informadas",
+      "metodo": "Comprar ou fazer; link sugerido",
+      "tempo": "Não informado",
+      "rendimento": "Não informado",
+      "carboidratos_acucares": "Bebida vegetal separada tem maçã/beterraba; caldo sem macros",
+      "adaptacao_nossa": "Nenhuma; sem fórmula suficiente ou finalidade de adaptação",
+      "ausencias_limites": "Não prova nutrição/digestibilidade/eficácia; destinos não lidos",
+      "registro_critico_separado": true,
+      "adulto_receita_validada": false,
+      "dado_contato_omitido": false,
+      "preparo_ou_uso": "Caldo de ossos comprado/caseiro e sopa clara",
+      "comment_url": "https://www.westonaprice.org/health-topics/remedies-for-panic-attacks-and-high-anxiety/#comment-1847",
+      "source_text_lines": 4,
+      "source_text_characters": 1326,
+      "date_displayed": "August 28, 2015 at 12:26 pm",
+      "proof_kind": "delegated_agent_semantic_reading",
+      "article_body_read_by_association": false
+    },
+    {
+      "particao": "C",
+      "indice_comentario": 91,
+      "origem_url": "https://www.westonaprice.org/health-topics/shedding-how-vaccinated-spread-disease/",
+      "comentario_id": "comment-1213515",
+      "comentario_sha256": "6a27928076cb65cfa6f41e33b222071313dbd7d668639df1a9bc0722ee2c360e",
+      "faixas_lidas": [
+        [
+          1,
+          1
+        ]
+      ],
+      "leitura": "integral por agente; não humana",
+      "ancestrais_disponiveis_lidos": [],
+      "decisao": "ruido_coagulos",
+      "fundamento_proprio": "Jelly descreve coágulos, não gelatina alimentar. Dado de contato omitido; relato pessoal não demonstra causalidade.",
+      "tipo_evidencia": "Ruído lexical/uso anatômico ou fisiológico; não receita temática",
+      "ingredientes": "Não especificados para caldo/gelatina",
+      "medidas": "Não especificadas para caldo/gelatina",
+      "metodo": "Não especificado para preparo alimentar temático",
+      "tempo": "Não especificado para preparo alimentar temático",
+      "rendimento": "Não especificado",
+      "carboidratos_acucares": "Não quantificados; não inferir zero",
+      "adaptacao_nossa": "Nenhuma",
+      "ausencias_limites": "Leitura não demonstra receita, composição, efeito clínico ou fonte externa consultada",
+      "registro_critico_separado": true,
+      "adulto_receita_validada": false,
+      "dado_contato_omitido": true,
+      "comment_url": "https://www.westonaprice.org/health-topics/shedding-how-vaccinated-spread-disease/#comment-1213515",
+      "source_text_lines": 1,
+      "source_text_characters": 1500,
+      "date_displayed": "July 22, 2022 at 11:17 pm",
+      "proof_kind": "delegated_agent_semantic_reading",
+      "article_body_read_by_association": false
+    },
+    {
+      "particao": "C",
+      "indice_comentario": 92,
+      "origem_url": "https://www.westonaprice.org/health-topics/soy-alert/bad-news-for-the-soy-industry/",
+      "comentario_id": "comment-6105",
+      "comentario_sha256": "76bcb6b968522d2b5dd063200687f84ccc7573c547db9a735ffa008281a80f6e",
+      "faixas_lidas": [
+        [
+          1,
+          2
+        ]
+      ],
+      "leitura": "integral por agente; não humana",
+      "ancestrais_disponiveis_lidos": [],
+      "decisao": "ruido_estoque",
+      "fundamento_proprio": "Stocks shelves é estoque comercial de soja; relato crítico à soja, sem caldo.",
+      "tipo_evidencia": "Ruído lexical/uso anatômico ou fisiológico; não receita temática",
+      "ingredientes": "Não especificados para caldo/gelatina",
+      "medidas": "Não especificadas para caldo/gelatina",
+      "metodo": "Não especificado para preparo alimentar temático",
+      "tempo": "Não especificado para preparo alimentar temático",
+      "rendimento": "Não especificado",
+      "carboidratos_acucares": "Não quantificados; não inferir zero",
+      "adaptacao_nossa": "Nenhuma",
+      "ausencias_limites": "Leitura não demonstra receita, composição, efeito clínico ou fonte externa consultada",
+      "registro_critico_separado": true,
+      "adulto_receita_validada": false,
+      "dado_contato_omitido": false,
+      "comment_url": "https://www.westonaprice.org/health-topics/soy-alert/bad-news-for-the-soy-industry/#comment-6105",
+      "source_text_lines": 2,
+      "source_text_characters": 2198,
+      "date_displayed": "January 10, 2013 at 8:38 am",
+      "proof_kind": "delegated_agent_semantic_reading",
+      "article_body_read_by_association": false
+    },
+    {
+      "particao": "C",
+      "indice_comentario": 93,
+      "origem_url": "https://www.westonaprice.org/health-topics/soy-alert/cruel-and-unusual-punishment-soy-diet-for-illinois-prisoners/",
+      "comentario_id": "comment-6089",
+      "comentario_sha256": "2e81ba0295a313f7ebf5a0f44f32128d1bb29853595bb245d4f8898d5a946526",
+      "faixas_lidas": [
+        [
+          1,
+          12
+        ]
+      ],
+      "leitura": "integral por agente; não humana",
+      "ancestrais_disponiveis_lidos": [],
+      "decisao": "miso_alegacao",
+      "fundamento_proprio": "L6 alega efeito anticâncer de sopa de missô e cita observações de Hiroshima/Nagasaki sem artigo primário lido. Não fornece fórmula, dose ou comparador.",
+      "tipo_evidencia": "Alegação de comentarista sobre estudos",
+      "ingredientes": "Missô",
+      "medidas": "Não informadas",
+      "metodo": "Não informado",
+      "tempo": "Não informado",
+      "rendimento": "Não informado",
+      "carboidratos_acucares": "Não quantificados",
+      "adaptacao_nossa": "Nenhuma; sem fórmula suficiente ou finalidade de adaptação",
+      "ausencias_limites": "Sem primário consultado; não sustenta prevenção",
+      "registro_critico_separado": true,
+      "adulto_receita_validada": false,
+      "dado_contato_omitido": false,
+      "preparo_ou_uso": "Sopa de missô e alegação anticâncer",
+      "comment_url": "https://www.westonaprice.org/health-topics/soy-alert/cruel-and-unusual-punishment-soy-diet-for-illinois-prisoners/#comment-6089",
+      "source_text_lines": 12,
+      "source_text_characters": 1907,
+      "date_displayed": "December 19, 2009 at 3:53 am",
+      "proof_kind": "delegated_agent_semantic_reading",
+      "article_body_read_by_association": false
+    },
+    {
+      "particao": "C",
+      "indice_comentario": 94,
+      "origem_url": "https://www.westonaprice.org/health-topics/soy-alert/cruel-and-unusual-punishment-soy-diet-for-illinois-prisoners/",
+      "comentario_id": "comment-6069",
+      "comentario_sha256": "ce7fbd2dad18b147e928b02ab5d34a23a3e243681680e0b499f04e6936da1dea",
+      "faixas_lidas": [
+        [
+          1,
+          7
+        ]
+      ],
+      "leitura": "integral por agente; não humana",
+      "ancestrais_disponiveis_lidos": [],
+      "decisao": "miso_mencao",
+      "fundamento_proprio": "L6 lista sopa de missô como soja fermentada, sem ingredientes ou preparo.",
+      "tipo_evidencia": "Menção",
+      "ingredientes": "Missô",
+      "medidas": "Não informadas",
+      "metodo": "Não informado",
+      "tempo": "Não informado",
+      "rendimento": "Não informado",
+      "carboidratos_acucares": "Não quantificados",
+      "adaptacao_nossa": "Nenhuma; sem fórmula suficiente ou finalidade de adaptação",
+      "ausencias_limites": "Sem receita/ensaio",
+      "registro_critico_separado": true,
+      "adulto_receita_validada": false,
+      "dado_contato_omitido": false,
+      "preparo_ou_uso": "Sopa de missô como fermentado",
+      "comment_url": "https://www.westonaprice.org/health-topics/soy-alert/cruel-and-unusual-punishment-soy-diet-for-illinois-prisoners/#comment-6069",
+      "source_text_lines": 7,
+      "source_text_characters": 851,
+      "date_displayed": "March 27, 2010 at 3:45 am",
+      "proof_kind": "delegated_agent_semantic_reading",
+      "article_body_read_by_association": false
+    },
+    {
+      "particao": "C",
+      "indice_comentario": 95,
+      "origem_url": "https://www.westonaprice.org/health-topics/soy-alert/dr-mark-hymans-huffington-post-article-on-soy/",
+      "comentario_id": "comment-6197",
+      "comentario_sha256": "2a16cff0134da50c476405ea165a6d190414772f497a45bd07fda5506266aebb",
+      "faixas_lidas": [
+        [
+          1,
+          5
+        ]
+      ],
+      "leitura": "integral por agente; não humana",
+      "ancestrais_disponiveis_lidos": [],
+      "decisao": "miso_composicao_descritiva",
+      "fundamento_proprio": "L2 descreve sopa salgada de missô com pequena quantidade de alga seca e peixe seco. Arroz branco e vegetais em conserva são componentes distintos da dieta. Sem medidas/método de sopa; afirmações epidemiológicas são opinião de comentarista.",
+      "tipo_evidencia": "Descrição cultural em comentário",
+      "ingredientes": "Missô, pouca alga seca, peixe seco",
+      "medidas": "Pequena quantidade sem medida",
+      "metodo": "Não informado",
+      "tempo": "Não informado",
+      "rendimento": "Não informado",
+      "carboidratos_acucares": "Arroz branco é componente distinto da dieta",
+      "adaptacao_nossa": "Nenhuma; sem fórmula suficiente ou finalidade de adaptação",
+      "ausencias_limites": "Sem valor de sódio, receita/medidas ou estudo",
+      "registro_critico_separado": true,
+      "adulto_receita_validada": false,
+      "dado_contato_omitido": false,
+      "preparo_ou_uso": "Sopa salgada de missô",
+      "comment_url": "https://www.westonaprice.org/health-topics/soy-alert/dr-mark-hymans-huffington-post-article-on-soy/#comment-6197",
+      "source_text_lines": 5,
+      "source_text_characters": 1517,
+      "date_displayed": "October 11, 2010 at 4:00 am",
+      "proof_kind": "delegated_agent_semantic_reading",
+      "article_body_read_by_association": false
+    },
+    {
+      "particao": "C",
+      "indice_comentario": 96,
+      "origem_url": "https://www.westonaprice.org/health-topics/soy-alert/manganese-madness/",
+      "comentario_id": "comment-385760",
+      "comentario_sha256": "b26518d3d17252132cf95590a0a088b7058ed890bcb22b8813bf6db44efd3cb1",
+      "faixas_lidas": [
+        [
+          1,
+          2
+        ]
+      ],
+      "leitura": "integral por agente; não humana",
+      "ancestrais_disponiveis_lidos": [],
+      "decisao": "ruido_ligamentos",
+      "fundamento_proprio": "Dor de osso/ligamento e hipótese de suplemento/soja/glifosato, sem uso culinário.",
+      "tipo_evidencia": "Ruído lexical/uso anatômico ou fisiológico; não receita temática",
+      "ingredientes": "Não especificados para caldo/gelatina",
+      "medidas": "Não especificadas para caldo/gelatina",
+      "metodo": "Não especificado para preparo alimentar temático",
+      "tempo": "Não especificado para preparo alimentar temático",
+      "rendimento": "Não especificado",
+      "carboidratos_acucares": "Não quantificados; não inferir zero",
+      "adaptacao_nossa": "Nenhuma",
+      "ausencias_limites": "Leitura não demonstra receita, composição, efeito clínico ou fonte externa consultada",
+      "registro_critico_separado": true,
+      "adulto_receita_validada": false,
+      "dado_contato_omitido": false,
+      "comment_url": "https://www.westonaprice.org/health-topics/soy-alert/manganese-madness/#comment-385760",
+      "source_text_lines": 2,
+      "source_text_characters": 654,
+      "date_displayed": "September 6, 2019 at 10:01 pm",
+      "proof_kind": "delegated_agent_semantic_reading",
+      "article_body_read_by_association": false
+    },
+    {
+      "particao": "C",
+      "indice_comentario": 97,
+      "origem_url": "https://www.westonaprice.org/health-topics/soy-alert/not-milk-and-uncheese-the-udder-alternatives/",
+      "comentario_id": "comment-119831",
+      "comentario_sha256": "21662791be937bd77a39806b0c9d8316c815aec9df5028c791f058f0d75cbdb1",
+      "faixas_lidas": [
+        [
+          1,
+          7
+        ]
+      ],
+      "leitura": "integral por agente; não humana",
+      "ancestrais_disponiveis_lidos": [],
+      "decisao": "sopa_pele_tofu",
+      "fundamento_proprio": "L2 descreve tofu e pele de tofu para sopa no contexto taiwanês, sem fórmula; observação e opinião alimentar.",
+      "tipo_evidencia": "Observação de comentarista",
+      "ingredientes": "Tofu, pele de tofu",
+      "medidas": "Não informadas",
+      "metodo": "Não informado",
+      "tempo": "Não informado",
+      "rendimento": "Não informado",
+      "carboidratos_acucares": "Não quantificados",
+      "adaptacao_nossa": "Nenhuma; sem fórmula suficiente ou finalidade de adaptação",
+      "ausencias_limites": "Sem receita/medidas/ensaio",
+      "registro_critico_separado": true,
+      "adulto_receita_validada": false,
+      "dado_contato_omitido": false,
+      "preparo_ou_uso": "Sopa com tofu e pele de tofu",
+      "comment_url": "https://www.westonaprice.org/health-topics/soy-alert/not-milk-and-uncheese-the-udder-alternatives/#comment-119831",
+      "source_text_lines": 7,
+      "source_text_characters": 2137,
+      "date_displayed": "March 31, 2018 at 5:03 am",
+      "proof_kind": "delegated_agent_semantic_reading",
+      "article_body_read_by_association": false
+    },
+    {
+      "particao": "C",
+      "indice_comentario": 98,
+      "origem_url": "https://www.westonaprice.org/health-topics/soy-alert/soy-and-the-brain/",
+      "comentario_id": "comment-497737",
+      "comentario_sha256": "8d1500e7ac68fd1826623b23d279787d8f4d14c0438e8c573aa97b2e204ea7f1",
+      "faixas_lidas": [
+        [
+          1,
+          1
+        ]
+      ],
+      "leitura": "integral por agente; não humana",
+      "ancestrais_disponiveis_lidos": [
+        {
+          "id": "comment-111294",
+          "sha256": "2b301d318edb26edbfa8295858474d1d3af1cf576ff13633e67b4b18b7bbdc84",
+          "faixas": [
+            [
+              1,
+              2
+            ]
+          ]
+        }
+      ],
+      "decisao": "caldo_recomendacao_dieta",
+      "fundamento_proprio": "Recomenda dieta de caldo de ossos e links externos para queixa atribuída à soja. Sem fórmula ou ensaio; ancestral integral lido não prova diagnóstico.",
+      "tipo_evidencia": "Conselho em resposta a relato de sintomas",
+      "ingredientes": "Não indicados",
+      "medidas": "Não informadas",
+      "metodo": "Não informado",
+      "tempo": "Não informado",
+      "rendimento": "Não informado",
+      "carboidratos_acucares": "Não quantificados",
+      "adaptacao_nossa": "Nenhuma; sem fórmula suficiente ou finalidade de adaptação",
+      "ausencias_limites": "Sem diagnóstico confirmado, receita ou estudo",
+      "registro_critico_separado": true,
+      "adulto_receita_validada": false,
+      "dado_contato_omitido": false,
+      "preparo_ou_uso": "Dieta de caldo de ossos",
+      "comment_url": "https://www.westonaprice.org/health-topics/soy-alert/soy-and-the-brain/#comment-497737",
+      "source_text_lines": 1,
+      "source_text_characters": 282,
+      "date_displayed": "February 8, 2020 at 8:30 pm",
+      "proof_kind": "delegated_agent_semantic_reading",
+      "article_body_read_by_association": false
+    },
+    {
+      "particao": "C",
+      "indice_comentario": 99,
+      "origem_url": "https://www.westonaprice.org/health-topics/soy-alert/soy-ling-bacon-sickening-science-experiment/",
+      "comentario_id": "comment-250523",
+      "comentario_sha256": "665fa5594faccfef9b92f0deb08be292b3ea9e15fe4421b52d8cab64e5625e01",
+      "faixas_lidas": [
+        [
+          1,
+          3
+        ]
+      ],
+      "leitura": "integral por agente; não humana",
+      "ancestrais_disponiveis_lidos": [],
+      "decisao": "sopa_acabamento",
+      "fundamento_proprio": "O comentário descreve1–2tiras de bacon vegetal no sanduíche e uso esfarelado na sopa. Não define quantidade por porção de sopa; não é bacon animal nem caldo especificado.",
+      "tipo_evidencia": "Uso culinário de comentarista",
+      "ingredientes": "Bacon vegetal; sopa base desconhecida",
+      "medidas": "1–2 tiras aparecem junto à descrição do sanduíche; o uso na sopa é esfarelado, sem porção de sopa quantificada.",
+      "metodo": "Esfarelar para adicionar à sopa",
+      "tempo": "Não informado",
+      "rendimento": "Não informado",
+      "carboidratos_acucares": "Produto vegetal composição desconhecida",
+      "adaptacao_nossa": "Nenhuma; sem fórmula suficiente ou finalidade de adaptação",
+      "ausencias_limites": "Não confundir bacon vegetal com caldo animal",
+      "registro_critico_separado": true,
+      "adulto_receita_validada": false,
+      "dado_contato_omitido": false,
+      "preparo_ou_uso": "Bacon vegetal para sopa",
+      "comment_url": "https://www.westonaprice.org/health-topics/soy-alert/soy-ling-bacon-sickening-science-experiment/#comment-250523",
+      "source_text_lines": 3,
+      "source_text_characters": 356,
+      "date_displayed": "March 5, 2019 at 2:16 am",
+      "proof_kind": "delegated_agent_semantic_reading",
+      "article_body_read_by_association": false
+    },
+    {
+      "particao": "C",
+      "indice_comentario": 100,
+      "origem_url": "https://www.westonaprice.org/health-topics/soy-alert/soy-ling-egg-yolks-hidden-soy-from-animal-feeds/",
+      "comentario_id": "comment-6342",
+      "comentario_sha256": "d8a6b47d5b2d317edbbf2343e0d38b2aed6f19d8a69df592fefe3a557f918461",
+      "faixas_lidas": [
+        [
+          1,
+          3
+        ]
+      ],
+      "leitura": "integral por agente; não humana",
+      "ancestrais_disponiveis_lidos": [],
+      "decisao": "ruido_estoque",
+      "fundamento_proprio": "Out of stock é indisponibilidade de ovos; sem caldo.",
+      "tipo_evidencia": "Ruído lexical/uso anatômico ou fisiológico; não receita temática",
+      "ingredientes": "Não especificados para caldo/gelatina",
+      "medidas": "Não especificadas para caldo/gelatina",
+      "metodo": "Não especificado para preparo alimentar temático",
+      "tempo": "Não especificado para preparo alimentar temático",
+      "rendimento": "Não especificado",
+      "carboidratos_acucares": "Não quantificados; não inferir zero",
+      "adaptacao_nossa": "Nenhuma",
+      "ausencias_limites": "Leitura não demonstra receita, composição, efeito clínico ou fonte externa consultada",
+      "registro_critico_separado": true,
+      "adulto_receita_validada": false,
+      "dado_contato_omitido": false,
+      "comment_url": "https://www.westonaprice.org/health-topics/soy-alert/soy-ling-egg-yolks-hidden-soy-from-animal-feeds/#comment-6342",
+      "source_text_lines": 3,
+      "source_text_characters": 797,
+      "date_displayed": "June 4, 2012 at 6:45 pm",
+      "proof_kind": "delegated_agent_semantic_reading",
+      "article_body_read_by_association": false
+    },
+    {
+      "particao": "C",
+      "indice_comentario": 101,
+      "origem_url": "https://www.westonaprice.org/health-topics/soy-alert/soybesity-soy-and-weight-gain/",
+      "comentario_id": "comment-6486",
+      "comentario_sha256": "c63a3f48d3dd77abe1cba929aa2ea3cb917574b359ee8d02540f5a51d1801be7",
+      "faixas_lidas": [
+        [
+          1,
+          1
+        ]
+      ],
+      "leitura": "integral por agente; não humana",
+      "ancestrais_disponiveis_lidos": [],
+      "decisao": "gelatina_alimento_relato",
+      "fundamento_proprio": "L1 enumera gelatina junto a fígado/ostras/mariscos/sardinhas como proteína com pouca soja. Sem receita, dose ou efeito isolado; relato inclui grãos/leguminosas/batatas como amidos separados.",
+      "tipo_evidencia": "Relato de escolha alimentar",
+      "ingredientes": "Gelatina sem tipo; outros alimentos enumerados separadamente",
+      "medidas": "Não informadas",
+      "metodo": "Não informado",
+      "tempo": "Não informado",
+      "rendimento": "Não informado",
+      "carboidratos_acucares": "Sem açúcar declarado; grãos/leguminosas/batatas no restante da dieta",
+      "adaptacao_nossa": "Nenhuma; sem fórmula suficiente ou finalidade de adaptação",
+      "ausencias_limites": "Sem dose, preparo ou efeito isolável da gelatina",
+      "registro_critico_separado": true,
+      "adulto_receita_validada": false,
+      "dado_contato_omitido": false,
+      "preparo_ou_uso": "Gelatina como alimento",
+      "comment_url": "https://www.westonaprice.org/health-topics/soy-alert/soybesity-soy-and-weight-gain/#comment-6486",
+      "source_text_lines": 1,
+      "source_text_characters": 989,
+      "date_displayed": "October 1, 2014 at 11:03 pm",
+      "proof_kind": "delegated_agent_semantic_reading",
+      "article_body_read_by_association": false
+    },
+    {
+      "particao": "C",
+      "indice_comentario": 102,
+      "origem_url": "https://www.westonaprice.org/health-topics/soy-alert/steve-jobss-diet-sends-ashton-kutcher-to-hospital/",
+      "comentario_id": "comment-6463",
+      "comentario_sha256": "717507f5452953d7f212e54b1cc19ee2c89b90f5417688c308e4709906639fd2",
+      "faixas_lidas": [
+        [
+          1,
+          1
+        ]
+      ],
+      "leitura": "integral por agente; não humana",
+      "ancestrais_disponiveis_lidos": [],
+      "decisao": "ruido_idioma",
+      "fundamento_proprio": "Gag me with a spoon é expressão sobre fala, sem preparo.",
+      "tipo_evidencia": "Ruído lexical/uso anatômico ou fisiológico; não receita temática",
+      "ingredientes": "Não especificados para caldo/gelatina",
+      "medidas": "Não especificadas para caldo/gelatina",
+      "metodo": "Não especificado para preparo alimentar temático",
+      "tempo": "Não especificado para preparo alimentar temático",
+      "rendimento": "Não especificado",
+      "carboidratos_acucares": "Não quantificados; não inferir zero",
+      "adaptacao_nossa": "Nenhuma",
+      "ausencias_limites": "Leitura não demonstra receita, composição, efeito clínico ou fonte externa consultada",
+      "registro_critico_separado": true,
+      "adulto_receita_validada": false,
+      "dado_contato_omitido": false,
+      "comment_url": "https://www.westonaprice.org/health-topics/soy-alert/steve-jobss-diet-sends-ashton-kutcher-to-hospital/#comment-6463",
+      "source_text_lines": 1,
+      "source_text_characters": 102,
+      "date_displayed": "March 7, 2013 at 4:15 am",
+      "proof_kind": "delegated_agent_semantic_reading",
+      "article_body_read_by_association": false
+    },
+    {
+      "particao": "C",
+      "indice_comentario": 103,
+      "origem_url": "https://www.westonaprice.org/health-topics/the-chlorine-dioxide-controversy/",
+      "comentario_id": "comment-1047804",
+      "comentario_sha256": "7c5e4952ab0019bb18068dc35d06847cd8144f5aa254b2fac0972fc3e62dc1bb",
+      "faixas_lidas": [
+        [
+          1,
+          1
+        ]
+      ],
+      "leitura": "integral por agente; não humana",
+      "ancestrais_disponiveis_lidos": [
+        {
+          "id": "comment-1002376",
+          "sha256": "cde20701cbcf1d92be5ad72bf4a8320ff0a5dda6d77e6885f0c6168e6b8720de",
+          "faixas": [
+            [
+              1,
+              2
+            ]
+          ]
+        },
+        {
+          "id": "comment-696728",
+          "sha256": "bdada1a7f5422278ac7fb5657e52bf144a02ddc48139a4e5b667af6f1b617161",
+          "faixas": [
+            [
+              1,
+              3
+            ]
+          ]
+        }
+      ],
+      "decisao": "ruido_estoque_remedio",
+      "fundamento_proprio": "In stock é disponibilidade de produto de dióxido de cloro; ancestrais sobre equipamento/protocolo. Sem ficha alimentar; alegações de segurança/eficácia não validadas.",
+      "tipo_evidencia": "Ruído lexical/uso anatômico ou fisiológico; não receita temática",
+      "ingredientes": "Não especificados para caldo/gelatina",
+      "medidas": "Não especificadas para caldo/gelatina",
+      "metodo": "Não especificado para preparo alimentar temático",
+      "tempo": "Não especificado para preparo alimentar temático",
+      "rendimento": "Não especificado",
+      "carboidratos_acucares": "Não quantificados; não inferir zero",
+      "adaptacao_nossa": "Nenhuma",
+      "ausencias_limites": "Leitura não demonstra receita, composição, efeito clínico ou fonte externa consultada",
+      "registro_critico_separado": true,
+      "adulto_receita_validada": false,
+      "dado_contato_omitido": false,
+      "comment_url": "https://www.westonaprice.org/health-topics/the-chlorine-dioxide-controversy/#comment-1047804",
+      "source_text_lines": 1,
+      "source_text_characters": 701,
+      "date_displayed": "March 19, 2022 at 3:41 pm",
+      "proof_kind": "delegated_agent_semantic_reading",
+      "article_body_read_by_association": false
+    },
+    {
+      "particao": "C",
+      "indice_comentario": 104,
+      "origem_url": "https://www.westonaprice.org/health-topics/the-contagion-fairy-tale/",
+      "comentario_id": "comment-725300",
+      "comentario_sha256": "837731655bac5cb6990018a0f51455f2331fed25edb0d5c9d6003e85ede9676c",
+      "faixas_lidas": [
+        [
+          1,
+          29
+        ]
+      ],
+      "leitura": "integral por agente; não humana",
+      "ancestrais_disponiveis_lidos": [],
+      "decisao": "caldo_laboratorio",
+      "fundamento_proprio": "L19 caldo de carne é meio para toxinas em narrativa atribuída a Lanka sobre Koch; não alimento para consumo. L17 descreve deterioração/venenos: manter apenas crítico e jamais transformar em receita.",
+      "tipo_evidencia": "Ruído lexical/uso anatômico ou fisiológico; não receita temática",
+      "ingredientes": "Não especificados para caldo/gelatina",
+      "medidas": "Não especificadas para caldo/gelatina",
+      "metodo": "Menção de caldo de carne como meio laboratorial em narrativa secundária; não método de preparo para consumo. Procedimentos de toxinas não reproduzidos.",
+      "tempo": "Não especificado para preparo alimentar temático",
+      "rendimento": "Não especificado",
+      "carboidratos_acucares": "Não quantificados; não inferir zero",
+      "adaptacao_nossa": "Nenhuma",
+      "ausencias_limites": "Leitura não demonstra receita, composição, efeito clínico ou fonte externa consultada",
+      "registro_critico_separado": true,
+      "adulto_receita_validada": false,
+      "dado_contato_omitido": false,
+      "comment_url": "https://www.westonaprice.org/health-topics/the-contagion-fairy-tale/#comment-725300",
+      "source_text_lines": 29,
+      "source_text_characters": 9473,
+      "date_displayed": "March 16, 2021 at 9:05 am",
+      "proof_kind": "delegated_agent_semantic_reading",
+      "article_body_read_by_association": false
+    },
+    {
+      "particao": "C",
+      "indice_comentario": 105,
+      "origem_url": "https://www.westonaprice.org/health-topics/the-contagion-fairy-tale/",
+      "comentario_id": "comment-725922",
+      "comentario_sha256": "4971683a92447668c98deb73329390976fd4dd48575ca4e3335b677604a9e2d4",
+      "faixas_lidas": [
+        [
+          1,
+          47
+        ]
+      ],
+      "leitura": "integral por agente; não humana",
+      "ancestrais_disponiveis_lidos": [],
+      "decisao": "ruido_pes",
+      "fundamento_proprio": "L45 feet são extremidades infantis; texto inteiro é protocolo respiratório Buteyko, incluindo remédios e boca tapada, sem caldo/gelatina alimentar.",
+      "tipo_evidencia": "Ruído lexical/uso anatômico ou fisiológico; não receita temática",
+      "ingredientes": "Não especificados para caldo/gelatina",
+      "medidas": "Não especificadas para caldo/gelatina",
+      "metodo": "Texto de protocolo respiratório, não preparo de alimento; pormenores de retenção de ar, remédios e vedação bucal ficam no original e no registro crítico, sem ficha adulta.",
+      "tempo": "Não especificado para preparo alimentar temático",
+      "rendimento": "Não especificado",
+      "carboidratos_acucares": "Não quantificados; não inferir zero",
+      "adaptacao_nossa": "Nenhuma",
+      "ausencias_limites": "Leitura não demonstra receita, composição, efeito clínico ou fonte externa consultada",
+      "registro_critico_separado": true,
+      "adulto_receita_validada": false,
+      "dado_contato_omitido": false,
+      "comment_url": "https://www.westonaprice.org/health-topics/the-contagion-fairy-tale/#comment-725922",
+      "source_text_lines": 47,
+      "source_text_characters": 9187,
+      "date_displayed": "March 17, 2021 at 7:13 pm",
+      "proof_kind": "delegated_agent_semantic_reading",
+      "article_body_read_by_association": false
+    },
+    {
+      "particao": "C",
+      "indice_comentario": 106,
+      "origem_url": "https://www.westonaprice.org/health-topics/the-contagion-fairy-tale/",
+      "comentario_id": "comment-725925",
+      "comentario_sha256": "64fbcc5cd673c0672e9da9b4552d7a18e0a080b984b7d814efde70429c2893d3",
+      "faixas_lidas": [
+        [
+          1,
+          21
+        ]
+      ],
+      "leitura": "integral por agente; não humana",
+      "ancestrais_disponiveis_lidos": [],
+      "decisao": "ruido_medula",
+      "fundamento_proprio": "L18 bone marrow é órgão hematopoiético em explicação de hiperventilação; sem tutano culinário.",
+      "tipo_evidencia": "Ruído lexical/uso anatômico ou fisiológico; não receita temática",
+      "ingredientes": "Não especificados para caldo/gelatina",
+      "medidas": "Não especificadas para caldo/gelatina",
+      "metodo": "Não especificado para preparo alimentar temático",
+      "tempo": "Não especificado para preparo alimentar temático",
+      "rendimento": "Não especificado",
+      "carboidratos_acucares": "Não quantificados; não inferir zero",
+      "adaptacao_nossa": "Nenhuma",
+      "ausencias_limites": "Leitura não demonstra receita, composição, efeito clínico ou fonte externa consultada",
+      "registro_critico_separado": true,
+      "adulto_receita_validada": false,
+      "dado_contato_omitido": false,
+      "comment_url": "https://www.westonaprice.org/health-topics/the-contagion-fairy-tale/#comment-725925",
+      "source_text_lines": 21,
+      "source_text_characters": 3595,
+      "date_displayed": "March 17, 2021 at 7:14 pm",
+      "proof_kind": "delegated_agent_semantic_reading",
+      "article_body_read_by_association": false
+    },
+    {
+      "particao": "C",
+      "indice_comentario": 107,
+      "origem_url": "https://www.westonaprice.org/health-topics/toxic-iron-and-ferroxidase-the-master-antioxidant/",
+      "comentario_id": "comment-1050347",
+      "comentario_sha256": "74313c7dbe710d25522968d42061632c924ac54584743fa58571ad6eed281bdc",
+      "faixas_lidas": [
+        [
+          1,
+          1
+        ]
+      ],
+      "leitura": "integral por agente; não humana",
+      "ancestrais_disponiveis_lidos": [],
+      "decisao": "ruido_medula_pediatrico",
+      "fundamento_proprio": "Medula óssea e anemia infantil em pedido sobre quelação/Strophanthus; sem preparo alimentar, manter crítico clínico.",
+      "tipo_evidencia": "Ruído lexical/uso anatômico ou fisiológico; não receita temática",
+      "ingredientes": "Não especificados para caldo/gelatina",
+      "medidas": "Não especificadas para caldo/gelatina",
+      "metodo": "Não especificado para preparo alimentar temático",
+      "tempo": "Não especificado para preparo alimentar temático",
+      "rendimento": "Não especificado",
+      "carboidratos_acucares": "Não quantificados; não inferir zero",
+      "adaptacao_nossa": "Nenhuma",
+      "ausencias_limites": "Leitura não demonstra receita, composição, efeito clínico ou fonte externa consultada",
+      "registro_critico_separado": true,
+      "adulto_receita_validada": false,
+      "dado_contato_omitido": false,
+      "comment_url": "https://www.westonaprice.org/health-topics/toxic-iron-and-ferroxidase-the-master-antioxidant/#comment-1050347",
+      "source_text_lines": 1,
+      "source_text_characters": 1992,
+      "date_displayed": "March 21, 2022 at 11:31 pm",
+      "proof_kind": "delegated_agent_semantic_reading",
+      "article_body_read_by_association": false
+    },
+    {
+      "particao": "C",
+      "indice_comentario": 108,
+      "origem_url": "https://www.westonaprice.org/health-topics/toxic-taters-practical-lessons-from-traditional-potato-processing/",
+      "comentario_id": "comment-1629427",
+      "comentario_sha256": "fe68a8648ab31da4e123567b923cef4f4ceb49467e65726cf0542524e7e5b299",
+      "faixas_lidas": [
+        [
+          1,
+          1
+        ]
+      ],
+      "leitura": "integral por agente; não humana",
+      "ancestrais_disponiveis_lidos": [],
+      "decisao": "caldo_cascas_pergunta",
+      "fundamento_proprio": "Pergunta sobre usar cascas descartadas de batata para potassium broth. Sem resposta, fórmula ou demonstração de segurança/composição; não promover descarte a ingrediente recomendado.",
+      "tipo_evidencia": "Pergunta sem resposta",
+      "ingredientes": "Cascas descartadas de batata",
+      "medidas": "Não informadas",
+      "metodo": "Apenas pergunta se podem ser usadas",
+      "tempo": "Não informado",
+      "rendimento": "Não informado",
+      "carboidratos_acucares": "Batata/cascas sem quantificação",
+      "adaptacao_nossa": "Nenhuma; sem fórmula suficiente ou finalidade de adaptação",
+      "ausencias_limites": "Não demonstra potássio, segurança ou recomendação",
+      "registro_critico_separado": true,
+      "adulto_receita_validada": false,
+      "dado_contato_omitido": false,
+      "preparo_ou_uso": "Caldo de cascas de batata",
+      "comment_url": "https://www.westonaprice.org/health-topics/toxic-taters-practical-lessons-from-traditional-potato-processing/#comment-1629427",
+      "source_text_lines": 1,
+      "source_text_characters": 77,
+      "date_displayed": "September 15, 2024 at 1:58 am",
+      "proof_kind": "delegated_agent_semantic_reading",
+      "article_body_read_by_association": false
+    },
+    {
+      "particao": "C",
+      "indice_comentario": 109,
+      "origem_url": "https://www.westonaprice.org/health-topics/traditional-diets/caveman-cuisine/",
+      "comentario_id": "comment-578981",
+      "comentario_sha256": "7cb10ebe3f2e8e1f698a7289aba34ccfc9ff9816fe178e7647a991a66f6bc7de",
+      "faixas_lidas": [
+        [
+          1,
+          6
+        ]
+      ],
+      "leitura": "integral por agente; não humana",
+      "ancestrais_disponiveis_lidos": [
+        {
+          "id": "comment-279910",
+          "sha256": "017b5ca25ac9c05d876a9dd609bca2ed1e5c903ace23e32a9e2bf134a6babb71",
+          "faixas": [
+            [
+              1,
+              3
+            ]
+          ]
+        }
+      ],
+      "decisao": "ruido_racial_stocks",
+      "fundamento_proprio": "Stocks em citação de Price refere-se a populações humanas; ancestral pergunta definição. Livro externo não lido.",
+      "tipo_evidencia": "Ruído lexical/uso anatômico ou fisiológico; não receita temática",
+      "ingredientes": "Não especificados para caldo/gelatina",
+      "medidas": "Não especificadas para caldo/gelatina",
+      "metodo": "Não especificado para preparo alimentar temático",
+      "tempo": "Não especificado para preparo alimentar temático",
+      "rendimento": "Não especificado",
+      "carboidratos_acucares": "Não quantificados; não inferir zero",
+      "adaptacao_nossa": "Nenhuma",
+      "ausencias_limites": "Leitura não demonstra receita, composição, efeito clínico ou fonte externa consultada",
+      "registro_critico_separado": true,
+      "adulto_receita_validada": false,
+      "dado_contato_omitido": false,
+      "comment_url": "https://www.westonaprice.org/health-topics/traditional-diets/caveman-cuisine/#comment-578981",
+      "source_text_lines": 6,
+      "source_text_characters": 2413,
+      "date_displayed": "June 10, 2020 at 1:47 pm",
+      "proof_kind": "delegated_agent_semantic_reading",
+      "article_body_read_by_association": false
+    },
+    {
+      "particao": "C",
+      "indice_comentario": 110,
+      "origem_url": "https://www.westonaprice.org/health-topics/use-of-aborted-fetal-tissue-in-vaccines/",
+      "comentario_id": "comment-650389",
+      "comentario_sha256": "41cdbc426b1ecf9efe9560dc84fd5c00aa684939797f5b2521ed6b229acdce1d",
+      "faixas_lidas": [
+        [
+          1,
+          1
+        ]
+      ],
+      "leitura": "integral por agente; não humana",
+      "ancestrais_disponiveis_lidos": [],
+      "decisao": "sopas_aditivos_alegacao",
+      "fundamento_proprio": "Afirmação sobre células fetais e flavorizantes de sopas/refrigerantes; sem formulação ou receita e sem validação externa.",
+      "tipo_evidencia": "Ruído lexical/uso anatômico ou fisiológico; não receita temática",
+      "ingredientes": "Não especificados para caldo/gelatina",
+      "medidas": "Não especificadas para caldo/gelatina",
+      "metodo": "Não especificado para preparo alimentar temático",
+      "tempo": "Não especificado para preparo alimentar temático",
+      "rendimento": "Não especificado",
+      "carboidratos_acucares": "Não quantificados; não inferir zero",
+      "adaptacao_nossa": "Nenhuma",
+      "ausencias_limites": "Leitura não demonstra receita, composição, efeito clínico ou fonte externa consultada",
+      "registro_critico_separado": true,
+      "adulto_receita_validada": false,
+      "dado_contato_omitido": false,
+      "comment_url": "https://www.westonaprice.org/health-topics/use-of-aborted-fetal-tissue-in-vaccines/#comment-650389",
+      "source_text_lines": 1,
+      "source_text_characters": 203,
+      "date_displayed": "November 8, 2020 at 1:51 pm",
+      "proof_kind": "delegated_agent_semantic_reading",
+      "article_body_read_by_association": false
+    },
+    {
+      "particao": "C",
+      "indice_comentario": 111,
+      "origem_url": "https://www.westonaprice.org/health-topics/vaccinations/aluminum-in-vaccines-what-everyone-needs-to-know/",
+      "comentario_id": "comment-211592",
+      "comentario_sha256": "a0056c6ff7787b9098d784ff407bdc3d38cc515b5828ecf046efd6686372165d",
+      "faixas_lidas": [
+        [
+          1,
+          1
+        ]
+      ],
+      "leitura": "integral por agente; não humana",
+      "ancestrais_disponiveis_lidos": [],
+      "decisao": "ruido_fragmentos_osseos",
+      "fundamento_proprio": "Bone fragments são lesões de acidente; longo relato de trauma e vacinação, sem preparo alimentar.",
+      "tipo_evidencia": "Ruído lexical/uso anatômico ou fisiológico; não receita temática",
+      "ingredientes": "Não especificados para caldo/gelatina",
+      "medidas": "Não especificadas para caldo/gelatina",
+      "metodo": "Não especificado para preparo alimentar temático",
+      "tempo": "Não especificado para preparo alimentar temático",
+      "rendimento": "Não especificado",
+      "carboidratos_acucares": "Não quantificados; não inferir zero",
+      "adaptacao_nossa": "Nenhuma",
+      "ausencias_limites": "Leitura não demonstra receita, composição, efeito clínico ou fonte externa consultada",
+      "registro_critico_separado": true,
+      "adulto_receita_validada": false,
+      "dado_contato_omitido": false,
+      "comment_url": "https://www.westonaprice.org/health-topics/vaccinations/aluminum-in-vaccines-what-everyone-needs-to-know/#comment-211592",
+      "source_text_lines": 1,
+      "source_text_characters": 2428,
+      "date_displayed": "November 27, 2018 at 6:59 pm",
+      "proof_kind": "delegated_agent_semantic_reading",
+      "article_body_read_by_association": false
+    },
+    {
+      "particao": "C",
+      "indice_comentario": 112,
+      "origem_url": "https://www.westonaprice.org/health-topics/vaccinations/some-thoughts-on-the-vaccination-debate/",
+      "comentario_id": "comment-97174",
+      "comentario_sha256": "b1d7685e6d2cb0e5fb2c1281c21fa0a66b69ddee423569aea09c8176b9102f5f",
+      "faixas_lidas": [
+        [
+          1,
+          4
+        ]
+      ],
+      "leitura": "integral por agente; não humana",
+      "ancestrais_disponiveis_lidos": [],
+      "decisao": "ruido_transplante",
+      "fundamento_proprio": "Bone marrow é transplante em lembrança médica; açúcar em cubo como veículo vacinal, não receita temática.",
+      "tipo_evidencia": "Ruído lexical/uso anatômico ou fisiológico; não receita temática",
+      "ingredientes": "Não especificados para caldo/gelatina",
+      "medidas": "Não especificadas para caldo/gelatina",
+      "metodo": "Não especificado para preparo alimentar temático",
+      "tempo": "Não especificado para preparo alimentar temático",
+      "rendimento": "Não especificado",
+      "carboidratos_acucares": "Não quantificados; não inferir zero",
+      "adaptacao_nossa": "Nenhuma",
+      "ausencias_limites": "Leitura não demonstra receita, composição, efeito clínico ou fonte externa consultada",
+      "registro_critico_separado": true,
+      "adulto_receita_validada": false,
+      "dado_contato_omitido": false,
+      "comment_url": "https://www.westonaprice.org/health-topics/vaccinations/some-thoughts-on-the-vaccination-debate/#comment-97174",
+      "source_text_lines": 4,
+      "source_text_characters": 1381,
+      "date_displayed": "December 28, 2017 at 9:53 am",
+      "proof_kind": "delegated_agent_semantic_reading",
+      "article_body_read_by_association": false
+    },
+    {
+      "particao": "C",
+      "indice_comentario": 113,
+      "origem_url": "https://www.westonaprice.org/health-topics/vegetarianism-and-plant-foods/heart-of-the-matter-high-homocysteine-low-sulfur-and-other-reasons-plant-based-diets-do-not-prevent-heart-disease/",
+      "comentario_id": "comment-817377",
+      "comentario_sha256": "a74ce8b5b7cb2e06d9b839ab30b68c26910dbbf188d734f1e535ab8b06798faa",
+      "faixas_lidas": [
+        [
+          1,
+          1
+        ]
+      ],
+      "leitura": "integral por agente; não humana",
+      "ancestrais_disponiveis_lidos": [
+        {
+          "id": "comment-14767",
+          "sha256": "86adf9a83706aec26d79032a067c489246380b2951d41e38ac081c982f7cf09c",
+          "faixas": [
+            [
+              1,
+              1
+            ]
+          ]
+        }
+      ],
+      "decisao": "sopa_levedura_alegacao",
+      "fundamento_proprio": "L1 menciona levedura nutricional para sabor em sopas/massas e vitaminas inclusive B9/B12; sem marca, fortificação, análise ou medidas. Não atribuir B9 ao caldo.",
+      "tipo_evidencia": "Afirmação de comentarista",
+      "ingredientes": "Levedura nutricional em sopa/massa",
+      "medidas": "Não informadas",
+      "metodo": "Adicionar para sabor",
+      "tempo": "Não informado",
+      "rendimento": "Não informado",
+      "carboidratos_acucares": "Sem macros/marca/fortificação",
+      "adaptacao_nossa": "Nenhuma; sem fórmula suficiente ou finalidade de adaptação",
+      "ausencias_limites": "B9/B12 alegados não transferidos a caldo-base",
+      "registro_critico_separado": true,
+      "adulto_receita_validada": false,
+      "dado_contato_omitido": false,
+      "preparo_ou_uso": "Levedura para sopa",
+      "comment_url": "https://www.westonaprice.org/health-topics/vegetarianism-and-plant-foods/heart-of-the-matter-high-homocysteine-low-sulfur-and-other-reasons-plant-based-diets-do-not-prevent-heart-disease/#comment-817377",
+      "source_text_lines": 1,
+      "source_text_characters": 1028,
+      "date_displayed": "August 25, 2021 at 6:28 pm",
+      "proof_kind": "delegated_agent_semantic_reading",
+      "article_body_read_by_association": false
+    },
+    {
+      "particao": "C",
+      "indice_comentario": 114,
+      "origem_url": "https://www.westonaprice.org/health-topics/vegetarianism-and-plant-foods/heart-of-the-matter-high-homocysteine-low-sulfur-and-other-reasons-plant-based-diets-do-not-prevent-heart-disease/",
+      "comentario_id": "comment-229384",
+      "comentario_sha256": "3c6df351f8a430cbdcc71db50ac986ff7da1885b3645a48b71a8665a613dcd90",
+      "faixas_lidas": [
+        [
+          1,
+          63
+        ]
+      ],
+      "leitura": "integral por agente; não humana",
+      "ancestrais_disponiveis_lidos": [],
+      "decisao": "caldo_sodio_citacao_secundaria",
+      "fundamento_proprio": "L47–49 cita cubos de caldo/bouillon como fonte de sal em texto postado e atribuído à OMS; não é checagem da página OMS, nem receita. L63 termina introduzindo ações sem lista: fim físico do comentário, não documento completo OMS.",
+      "tipo_evidencia": "Reprodução secundária atribuída à OMS",
+      "ingredientes": "Bouillon/cubos de caldo",
+      "medidas": "Sem dose de caldo; limites de sal pertencem à dieta geral citada",
+      "metodo": "Reduzir condimentos salgados conforme texto postado",
+      "tempo": "Não informado",
+      "rendimento": "Não informado",
+      "carboidratos_acucares": "Não quantificados",
+      "adaptacao_nossa": "Nenhuma; sem fórmula suficiente ou finalidade de adaptação",
+      "ausencias_limites": "Fim físico do comentário não é documento OMS completo; sem checagem do original",
+      "registro_critico_separado": true,
+      "adulto_receita_validada": false,
+      "dado_contato_omitido": false,
+      "preparo_ou_uso": "Caldo concentrado/cubos como fonte de sal",
+      "comment_url": "https://www.westonaprice.org/health-topics/vegetarianism-and-plant-foods/heart-of-the-matter-high-homocysteine-low-sulfur-and-other-reasons-plant-based-diets-do-not-prevent-heart-disease/#comment-229384",
+      "source_text_lines": 63,
+      "source_text_characters": 10197,
+      "date_displayed": "January 15, 2019 at 10:04 pm",
+      "proof_kind": "delegated_agent_semantic_reading",
+      "article_body_read_by_association": false
+    },
+    {
+      "particao": "C",
+      "indice_comentario": 115,
+      "origem_url": "https://www.westonaprice.org/health-topics/vegetarianism-and-plant-foods/the-ethics-of-eating-meat-a-radical-view/",
+      "comentario_id": "comment-68091",
+      "comentario_sha256": "602e4038394a873eef46a231ba298c92fdd69c4dd825d749831e7dfd09179f33",
+      "faixas_lidas": [
+        [
+          1,
+          4
+        ]
+      ],
+      "leitura": "integral por agente; não humana",
+      "ancestrais_disponiveis_lidos": [
+        {
+          "id": "comment-5277",
+          "sha256": "b415a51c0084b37b39b4de034ba2934df4a56f1c96ed0ad408a39159a703fed1",
+          "faixas": [
+            [
+              1,
+              5
+            ]
+          ]
+        }
+      ],
+      "decisao": "caldo_coelho_relato",
+      "fundamento_proprio": "L4 menciona carne e caldo de ossos de coelhos criados pela comentarista com melhora subjetiva após veganismo; sem fórmula nem efeito isolado. Ancestral discute ética e foi lido inteiro.",
+      "tipo_evidencia": "Relato de melhora com carne e caldo juntos",
+      "ingredientes": "Ossos de coelho por contexto do relato",
+      "medidas": "Não informadas",
+      "metodo": "Caseiro sem protocolo",
+      "tempo": "Não informado",
+      "rendimento": "Não informado",
+      "carboidratos_acucares": "Não quantificados",
+      "adaptacao_nossa": "Nenhuma; sem fórmula suficiente ou finalidade de adaptação",
+      "ausencias_limites": "Sem comparador ou causa isolada",
+      "registro_critico_separado": true,
+      "adulto_receita_validada": false,
+      "dado_contato_omitido": false,
+      "preparo_ou_uso": "Caldo de ossos de coelho",
+      "comment_url": "https://www.westonaprice.org/health-topics/vegetarianism-and-plant-foods/the-ethics-of-eating-meat-a-radical-view/#comment-68091",
+      "source_text_lines": 4,
+      "source_text_characters": 1763,
+      "date_displayed": "September 6, 2017 at 8:09 pm",
+      "proof_kind": "delegated_agent_semantic_reading",
+      "article_body_read_by_association": false
+    },
+    {
+      "particao": "C",
+      "indice_comentario": 116,
+      "origem_url": "https://www.westonaprice.org/health-topics/vegetarianism-and-plant-foods/the-ethics-of-eating-meat-a-radical-view/",
+      "comentario_id": "comment-158143",
+      "comentario_sha256": "f7fae772bdd6205e2a6919ffcd166085204b1258ae89ec777c6b910297e92538",
+      "faixas_lidas": [
+        [
+          1,
+          3
+        ]
+      ],
+      "leitura": "integral por agente; não humana",
+      "ancestrais_disponiveis_lidos": [
+        {
+          "id": "comment-5277",
+          "sha256": "b415a51c0084b37b39b4de034ba2934df4a56f1c96ed0ad408a39159a703fed1",
+          "faixas": [
+            [
+              1,
+              5
+            ]
+          ]
+        }
+      ],
+      "decisao": "sopa_relato_veganismo",
+      "fundamento_proprio": "L1 diz ter trocado hambúrguer por pão/fruta/sopa; base não indicada. Relato e posição ética, ancestral inteiro.",
+      "tipo_evidencia": "Relato pessoal",
+      "ingredientes": "Base da sopa desconhecida",
+      "medidas": "Não informadas",
+      "metodo": "Não informado",
+      "tempo": "Não informado",
+      "rendimento": "Não informado",
+      "carboidratos_acucares": "Pão e fruta também na refeição",
+      "adaptacao_nossa": "Nenhuma; sem fórmula suficiente ou finalidade de adaptação",
+      "ausencias_limites": "Sem composição ou receita",
+      "registro_critico_separado": true,
+      "adulto_receita_validada": false,
+      "dado_contato_omitido": false,
+      "preparo_ou_uso": "Sopa em refeição vegetal",
+      "comment_url": "https://www.westonaprice.org/health-topics/vegetarianism-and-plant-foods/the-ethics-of-eating-meat-a-radical-view/#comment-158143",
+      "source_text_lines": 3,
+      "source_text_characters": 1585,
+      "date_displayed": "June 20, 2018 at 2:49 pm",
+      "proof_kind": "delegated_agent_semantic_reading",
+      "article_body_read_by_association": false
+    },
+    {
+      "particao": "C",
+      "indice_comentario": 117,
+      "origem_url": "https://www.westonaprice.org/health-topics/vegetarianism-and-plant-foods/the-role-of-oxalates-in-autism-and-chronic-disorders/",
+      "comentario_id": "comment-4421",
+      "comentario_sha256": "cdad447d86a5b2a2b654f4825fe26affce1fbdfbd4de6687ac9be8825809fd75",
+      "faixas_lidas": [
+        [
+          1,
+          3
+        ]
+      ],
+      "leitura": "integral por agente; não humana",
+      "ancestrais_disponiveis_lidos": [],
+      "decisao": "miso_medida_uso",
+      "fundamento_proprio": "L2 usa cerca de 2 colheres de chá de missô por vez em sopa, molho de salada ou molho. Não indica volume de caldo, sal, tempo ou rendimento; L3 descreve folhas com laticínio sem receita.",
+      "tipo_evidencia": "Medida culinária relatada",
+      "ingredientes": "Missô de soja; outros ingredientes não informados",
+      "medidas": "Cerca de 2 colheres de chá por uso",
+      "metodo": "Adicionar a sopa/molho de salada/molho",
+      "tempo": "Não informado",
+      "rendimento": "Não informado",
+      "carboidratos_acucares": "Não quantificados",
+      "adaptacao_nossa": "Nenhuma; sem fórmula suficiente ou finalidade de adaptação",
+      "ausencias_limites": "Não define volume final/rendimento ou concentração de oxalato",
+      "registro_critico_separado": true,
+      "adulto_receita_validada": false,
+      "dado_contato_omitido": false,
+      "preparo_ou_uso": "Missô em sopa/molho",
+      "comment_url": "https://www.westonaprice.org/health-topics/vegetarianism-and-plant-foods/the-role-of-oxalates-in-autism-and-chronic-disorders/#comment-4421",
+      "source_text_lines": 3,
+      "source_text_characters": 696,
+      "date_displayed": "July 24, 2012 at 12:25 am",
+      "proof_kind": "delegated_agent_semantic_reading",
+      "article_body_read_by_association": false
+    },
+    {
+      "particao": "C",
+      "indice_comentario": 118,
+      "origem_url": "https://www.westonaprice.org/health-topics/vegetarianism-and-plant-foods/the-role-of-oxalates-in-autism-and-chronic-disorders/",
+      "comentario_id": "comment-497879",
+      "comentario_sha256": "c18fa2396f5c3e6812c8aea90be5a122a683ceeecb8cd7e5130f97ade164f2ec",
+      "faixas_lidas": [
+        [
+          1,
+          3
+        ]
+      ],
+      "leitura": "integral por agente; não humana",
+      "ancestrais_disponiveis_lidos": [],
+      "decisao": "colageno_fisiologico",
+      "fundamento_proprio": "L3 melhorar colágeno com sílica é hipótese fisiológica em comentário; não receita/suplemento de colágeno especificado.",
+      "tipo_evidencia": "Hipótese fisiológica de comentarista",
+      "ingredientes": "Sílica dita biodisponível, sem produto/dose; colágeno é estrutura corporal a melhorar, não alimento preparado",
+      "medidas": "Não especificadas para caldo/gelatina",
+      "metodo": "Não especificado para preparo alimentar temático",
+      "tempo": "Não especificado para preparo alimentar temático",
+      "rendimento": "Não especificado",
+      "carboidratos_acucares": "Não quantificados; não inferir zero",
+      "adaptacao_nossa": "Nenhuma",
+      "ausencias_limites": "Não há colágeno alimentar especificado, dose, receita ou ensaio de caldo",
+      "registro_critico_separado": true,
+      "adulto_receita_validada": false,
+      "dado_contato_omitido": false,
+      "comment_url": "https://www.westonaprice.org/health-topics/vegetarianism-and-plant-foods/the-role-of-oxalates-in-autism-and-chronic-disorders/#comment-497879",
+      "source_text_lines": 3,
+      "source_text_characters": 1100,
+      "date_displayed": "February 9, 2020 at 12:20 pm",
+      "proof_kind": "delegated_agent_semantic_reading",
+      "article_body_read_by_association": false
+    },
+    {
+      "particao": "C",
+      "indice_comentario": 119,
+      "origem_url": "https://www.westonaprice.org/health-topics/vitamin-a-the-forgotten-bodybuilding-nutrient/",
+      "comentario_id": "comment-307568",
+      "comentario_sha256": "804053eb95a37d1177812a69045efecf6e224e3d0ae349f24df03631b9516c18",
+      "faixas_lidas": [
+        [
+          1,
+          3
+        ]
+      ],
+      "leitura": "integral por agente; não humana",
+      "ancestrais_disponiveis_lidos": [
+        {
+          "id": "comment-4025",
+          "sha256": "6d004aa31135b69a044ea72267fc87f457967a8aa3027d1e3e93d2a6f09ee713",
+          "faixas": [
+            [
+              1,
+              1
+            ]
+          ]
+        }
+      ],
+      "decisao": "sopa_figado_acabamento",
+      "fundamento_proprio": "L1–3 picar 1 fígado de frango até quase pasta, forno 170 °F cerca de 10 min e adicionar a carne/arroz frito/sopa/molho. São parâmetros relatados, sem temperatura interna/validação sanitária; não usar como orientação de segurança.",
+      "tipo_evidencia": "Uso culinário relatado",
+      "ingredientes": "1 fígado de frango; sopa base não indicada",
+      "medidas": "1 fígado sem peso",
+      "metodo": "Descrição da fonte: picar 1 fígado de frango até quase pasta, colocar no forno e incorporar à sopa ou a outras comidas. Não constitui orientação atual de cocção segura.",
+      "tempo": "170 °F cerca de 10 min segundo comentarista; temperatura interna ausente",
+      "rendimento": "Não informado",
+      "carboidratos_acucares": "Arroz frito/molho espaguete são alternativas separadas",
+      "adaptacao_nossa": "Nenhuma; sem fórmula suficiente ou finalidade de adaptação",
+      "ausencias_limites": "Não é validação sanitária da cocção; sem volume de sopa/porções",
+      "registro_critico_separado": true,
+      "adulto_receita_validada": false,
+      "dado_contato_omitido": false,
+      "preparo_ou_uso": "Fígado de frango incorporado à sopa",
+      "comment_url": "https://www.westonaprice.org/health-topics/vitamin-a-the-forgotten-bodybuilding-nutrient/#comment-307568",
+      "source_text_lines": 3,
+      "source_text_characters": 349,
+      "date_displayed": "June 1, 2019 at 7:14 pm",
+      "proof_kind": "delegated_agent_semantic_reading",
+      "article_body_read_by_association": false
+    },
+    {
+      "particao": "C",
+      "indice_comentario": 120,
+      "origem_url": "https://www.westonaprice.org/health-topics/when-should-you-not-go-to-the-emergency-room/",
+      "comentario_id": "comment-1616269",
+      "comentario_sha256": "d6c1cf71b789c7c0e4f46bdbb64040b3707d19afcf4eec551fb51d661fe48ea8",
+      "faixas_lidas": [
+        [
+          1,
+          1
+        ]
+      ],
+      "leitura": "integral por agente; não humana",
+      "ancestrais_disponiveis_lidos": [],
+      "decisao": "caldo_frango_relato",
+      "fundamento_proprio": "L1 relata goles lentos e regulares de caldo de frango durante vômitos, sem fórmula/dose. Mesma linha discute bebida açucarada e práticas/remédios para emergências e criança: manter no crítico, não fichas adultas.",
+      "tipo_evidencia": "Relato pessoal",
+      "ingredientes": "Caldo de frango sem fórmula",
+      "medidas": "Goles lentos/regulares sem volume",
+      "metodo": "Beber durante desconforto gastrointestinal",
+      "tempo": "Sem duração",
+      "rendimento": "Não informado",
+      "carboidratos_acucares": "Bebida eletrolítica com mel discutida separadamente",
+      "adaptacao_nossa": "Nenhuma; sem fórmula suficiente ou finalidade de adaptação",
+      "ausencias_limites": "Não protocolo de reidratação ou substituto de atendimento; demais emergências e caso infantil no crítico",
+      "registro_critico_separado": true,
+      "adulto_receita_validada": false,
+      "dado_contato_omitido": false,
+      "preparo_ou_uso": "Goles de caldo de frango em vômitos",
+      "comment_url": "https://www.westonaprice.org/health-topics/when-should-you-not-go-to-the-emergency-room/#comment-1616269",
+      "source_text_lines": 1,
+      "source_text_characters": 3263,
+      "date_displayed": "August 10, 2024 at 1:15 am",
+      "proof_kind": "delegated_agent_semantic_reading",
+      "article_body_read_by_association": false
+    },
+    {
+      "particao": "C",
+      "indice_comentario": 121,
+      "origem_url": "https://www.westonaprice.org/health-topics/womens-health/natural-protection-against-estrogen-overload/",
+      "comentario_id": "comment-4392",
+      "comentario_sha256": "17c1247cf63eaf38c5a89fb0b229da854d929a7f821e3c2a7036a2de1c57a254",
+      "faixas_lidas": [
+        [
+          1,
+          1
+        ]
+      ],
+      "leitura": "integral por agente; não humana",
+      "ancestrais_disponiveis_lidos": [
+        {
+          "id": "comment-4391",
+          "sha256": "0a3c839badfe290ec95fd82ba7190601c6b579915950b30566de0f7c31245fd0",
+          "faixas": [
+            [
+              1,
+              1
+            ]
+          ]
+        }
+      ],
+      "decisao": "sopa_chucrute_mencao",
+      "fundamento_proprio": "Sopas/chucrute/fermentados poloneses em resposta à pergunta sobre cozimento/I3C; sem medida ou método.",
+      "tipo_evidencia": "Menção cultural",
+      "ingredientes": "Chucrute/fermentados",
+      "medidas": "Não informadas",
+      "metodo": "Não informado",
+      "tempo": "Não informado",
+      "rendimento": "Não informado",
+      "carboidratos_acucares": "Não quantificados",
+      "adaptacao_nossa": "Nenhuma; sem fórmula suficiente ou finalidade de adaptação",
+      "ausencias_limites": "Não estabelece sobrevivência de I3C ou composição",
+      "registro_critico_separado": true,
+      "adulto_receita_validada": false,
+      "dado_contato_omitido": false,
+      "preparo_ou_uso": "Sopas com chucrute",
+      "comment_url": "https://www.westonaprice.org/health-topics/womens-health/natural-protection-against-estrogen-overload/#comment-4392",
+      "source_text_lines": 1,
+      "source_text_characters": 115,
+      "date_displayed": "June 19, 2016 at 5:41 pm",
+      "proof_kind": "delegated_agent_semantic_reading",
+      "article_body_read_by_association": false
+    },
+    {
+      "particao": "C",
+      "indice_comentario": 122,
+      "origem_url": "https://www.westonaprice.org/health-topics/womens-health/one-womans-story-of-treating-heavy-bleeding-and-fibroids/",
+      "comentario_id": "comment-56880",
+      "comentario_sha256": "8fa5cd008174592fa195f202f264bad27d41ae04f799abb90ac91f0a67d4aef0",
+      "faixas_lidas": [
+        [
+          1,
+          1
+        ]
+      ],
+      "leitura": "integral por agente; não humana",
+      "ancestrais_disponiveis_lidos": [
+        {
+          "id": "comment-29535",
+          "sha256": "93755b718fd8108bf5025bb621b9299d6752949e81b6a755934b4de809620b51",
+          "faixas": [
+            [
+              1,
+              1
+            ]
+          ]
+        }
+      ],
+      "decisao": "ruido_estoque",
+      "fundamento_proprio": "Stock é disponibilidade de vitex em farmácia; ancestral pergunta onde comprar. Sem caldo.",
+      "tipo_evidencia": "Ruído lexical/uso anatômico ou fisiológico; não receita temática",
+      "ingredientes": "Não especificados para caldo/gelatina",
+      "medidas": "Não especificadas para caldo/gelatina",
+      "metodo": "Não especificado para preparo alimentar temático",
+      "tempo": "Não especificado para preparo alimentar temático",
+      "rendimento": "Não especificado",
+      "carboidratos_acucares": "Não quantificados; não inferir zero",
+      "adaptacao_nossa": "Nenhuma",
+      "ausencias_limites": "Leitura não demonstra receita, composição, efeito clínico ou fonte externa consultada",
+      "registro_critico_separado": true,
+      "adulto_receita_validada": false,
+      "dado_contato_omitido": false,
+      "comment_url": "https://www.westonaprice.org/health-topics/womens-health/one-womans-story-of-treating-heavy-bleeding-and-fibroids/#comment-56880",
+      "source_text_lines": 1,
+      "source_text_characters": 74,
+      "date_displayed": "July 25, 2017 at 10:46 am",
+      "proof_kind": "delegated_agent_semantic_reading",
+      "article_body_read_by_association": false
+    },
+    {
+      "particao": "C",
+      "indice_comentario": 123,
+      "origem_url": "https://www.westonaprice.org/health-topics/womens-health/one-womans-story-of-treating-heavy-bleeding-and-fibroids/",
+      "comentario_id": "comment-106014",
+      "comentario_sha256": "3abd16d852e4b9e122f91a33e12a20dcf930552741fc8c200889e0fa04735d40",
+      "faixas_lidas": [
+        [
+          1,
+          3
+        ]
+      ],
+      "leitura": "integral por agente; não humana",
+      "ancestrais_disponiveis_lidos": [],
+      "decisao": "ruido_estoque",
+      "fundamento_proprio": "Stock é disponibilidade de óleo de fígado de bacalhau. Relato de múltiplas intervenções em miomas, sem receita temática.",
+      "tipo_evidencia": "Ruído lexical/uso anatômico ou fisiológico; não receita temática",
+      "ingredientes": "Não especificados para caldo/gelatina",
+      "medidas": "Não especificadas para caldo/gelatina",
+      "metodo": "Não especificado para preparo alimentar temático",
+      "tempo": "Não especificado para preparo alimentar temático",
+      "rendimento": "Não especificado",
+      "carboidratos_acucares": "Não quantificados; não inferir zero",
+      "adaptacao_nossa": "Nenhuma",
+      "ausencias_limites": "Leitura não demonstra receita, composição, efeito clínico ou fonte externa consultada",
+      "registro_critico_separado": true,
+      "adulto_receita_validada": false,
+      "dado_contato_omitido": false,
+      "comment_url": "https://www.westonaprice.org/health-topics/womens-health/one-womans-story-of-treating-heavy-bleeding-and-fibroids/#comment-106014",
+      "source_text_lines": 3,
+      "source_text_characters": 2031,
+      "date_displayed": "February 6, 2018 at 10:05 pm",
+      "proof_kind": "delegated_agent_semantic_reading",
+      "article_body_read_by_association": false
+    },
+    {
+      "particao": "C",
+      "indice_comentario": 124,
+      "origem_url": "https://www.westonaprice.org/health-topics/womens-health/one-womans-story-of-treating-heavy-bleeding-and-fibroids/",
+      "comentario_id": "comment-1370888",
+      "comentario_sha256": "7b4662a397df00cd3631f61d50eb02f7c33d74a22b215cffe83bc137fb1fd5c4",
+      "faixas_lidas": [
+        [
+          1,
+          6
+        ]
+      ],
+      "leitura": "integral por agente; não humana",
+      "ancestrais_disponiveis_lidos": [],
+      "decisao": "colageno_suplementacao_remedio",
+      "fundamento_proprio": "L6 inclui colágeno em várias mudanças junto a bebida de melaço/vinagre/limonada e exercício/vitaminas/frutas. Sem dose de colágeno ou efeito isolado; fórmula açucarada de remédio não é receita de caldo/gelatina.",
+      "tipo_evidencia": "Relato pessoal com múltiplas mudanças simultâneas",
+      "ingredientes": "Melaço de cana sem enxofre, vinagre de maçã, limonada, água quente; colágeno/vitaminas/suco de cereja/frutas/vegetais são mudanças paralelas",
+      "medidas": "Bebida relatada: 1 colher de sopa melaço, 1 colher de sopa vinagre de maçã, 2 colheres de sopa limonada; água sem medida. Colágeno sem tipo/dose.",
+      "metodo": "A comentarista relata misturar a bebida; descrição documental de remédio, não instrução atual nem ficha adulta",
+      "tempo": "Relata uso diário desde 19 de fevereiro; não há duração planejada de tratamento ou tempo de preparo",
+      "rendimento": "Não informado; sem volume de água ou porção final",
+      "carboidratos_acucares": "Melaço/limonada/suco/fruta presentes; teor final não informado",
+      "adaptacao_nossa": "Nenhuma",
+      "ausencias_limites": "Sem controle, fórmula de gelatina, dose de colágeno, exames ou efeito isolado; alegações de terceiros via link não consultado",
+      "registro_critico_separado": true,
+      "adulto_receita_validada": false,
+      "dado_contato_omitido": false,
+      "preparo_ou_uso": "Bebida/remédio e suplementação de colágeno; registro crítico",
+      "comment_url": "https://www.westonaprice.org/health-topics/womens-health/one-womans-story-of-treating-heavy-bleeding-and-fibroids/#comment-1370888",
+      "source_text_lines": 6,
+      "source_text_characters": 1392,
+      "date_displayed": "March 10, 2023 at 6:36 pm",
+      "proof_kind": "delegated_agent_semantic_reading",
+      "article_body_read_by_association": false
+    }
+  ],
+  "limits": [
+    "Comment91contactomitted; no originalfulltexts,phones,emails,childnamesorprivatepaths.",
+    "Commentreadingdoesnotreadarticlebody,images,media,otherrepliesorlinkedstudies.",
+    "C119ovensetting170F/10minutesisreportedonly,notsafeinternaltemperaturecriterionorvalidatedmethod.",
+    "B9/B12claimsaboutnutritionalyeastnotquantitiesinbroth.",
+    "C124multifactorialremedywithsugarisnotcollagen/brothrecipeorclinicaltrial."
+  ]
+}

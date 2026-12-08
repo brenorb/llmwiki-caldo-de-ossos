@@ -404,3 +404,6 @@
 
 - [Wise Traditions: vinte ASRs EN completos,228–205 selecionados](wiki/fontes/wapf-audio-en20b-leituras.md)
 - [Gelatina, sopa de ossos, tutano e kefir: caderno dos vinte ASRs](wiki/temas/receitas-wapf-audio-en20b.md)
+
+- [WAPF A173:corpos completos e fechamento exato da seleção negativa1022](wiki/fontes/wapf-health-sem-hits-a173.md)
+- [Caldo, fermentados e receitas adjacentes, originais e carboidratos: cadernoA173](wiki/temas/receitas-wapf-sem-hits-a173.md)

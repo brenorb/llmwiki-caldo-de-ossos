@@ -36,3 +36,5 @@ No [episódio250](../fontes/wapf-audio-en250-leitura.md), a entrevistada descrev
 ## Chá gelado com uma pitada de estévia
 
 Outra [página WAPF, B296](receitas-wapf-sem-hits-b173.md), sugere chá de ervas resfriado com **uma pitada de estévia**. Não informa erva, volume de água, temperatura/tempo de infusão ou rendimento. É uma menção incompleta, sem caldo ou gelatina. Os outros adoçantes citados ali — maple, melaço, Rapadura e mel — contêm açúcares; a denominação “natural” não demonstra adequação keto. Não se transportou a pitada para as doses das receitas acima.
+
+A [FAQA102](receitas-wapf-sem-hits-a173.md#a102--faq-fermented-foods) distingue estévia de açúcar que alimenta fermentos em sucos; não informa açúcar residual. A [diretrizA074](receitas-wapf-sem-hits-a173.md#a074--dietary-guidelines-danish-translation) cita estévia em pó sem dose/equivalência. Essas passagens não completam as doses das receitas desta página.

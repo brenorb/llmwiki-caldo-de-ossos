@@ -23,3 +23,5 @@ A análise por cromatografia de sebo bovino de B259 compara uma amostra de cada 
 Índices/rótulos e links para PDFs, slides, fotos, estudos, livros e gravações não transferem leitura a seus destinos. Comentários pertencem a inventários separados. Título e slug identificáveis de um caso foram omitidos; o SHA256 da URL original e um localizador WPID mantêm rastreabilidade sem publicar o identificador. Contatos, detalhes de pacientes e protocolos clínicos operacionais permanecem fora desta síntese.
 
 A [união atual de 849](../../raw/wapf-health-negativos-provas849-2026-12-08.json) acrescenta estas 173 identidades às 676 anteriores, sem sobreposição: **849/1.022 URLs com prova pública no corte**, 173 fora da união, em consolidação na fila A. Nos corpos antes sem hits, são **349/522 publicados**: três anteriores, C173 e B173. Nenhuma dessas contagens conclui o site inteiro ou mede eficácia.
+
+A [publicação posterior deA173](wapf-health-sem-hits-a173.md) fecha a seleção negativa1022 e os522semhits; os números849/349 acima descrevem o estado desta ingestão.

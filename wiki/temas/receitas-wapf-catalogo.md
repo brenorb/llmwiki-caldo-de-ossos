@@ -579,3 +579,5 @@ O [caderno C173](receitas-wapf-sem-hits-c173.md) documenta galetos com molho de 
 O [caderno B173](receitas-wapf-sem-hits-b173.md) diferencia caldo de ossos nas traduções croata/holandesa de sopa de carne na dinamarquesa, sem medidas ou laudo de minerais. Acrescenta pele suína em diálogo de filme e chá com uma pitada de estévia como menções incompletas, sem criar receitas a partir de alegações clínicas ou ficção.
 
 Os [seis anexos e notas](receitas-wapf-anexos-a.md) acrescentam caldo de frango com vinagre/2–24h, patê que continua entrePartesI/II e custard de tutano para4porções, com escala de300graus ausente. Menções históricas e ingredientes de suplementos permanecem separados das receitas e da composição de caldo.
+
+O [cadernoA173](receitas-wapf-sem-hits-a173.md) preserva menções dinamarquesas de caldo/fundo e receitas adjacentes de biltong, mandioca, sangue/colostro, fermentados e maple. Açúcar/amido e unidades incertas continuam nos originais; propostas de menos carboidratos estão identificadas como não testadas. Estévia não é substituto demonstrado do açúcar-substrato da fermentação.

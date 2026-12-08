@@ -327,3 +327,7 @@ A [nota das quatro imagens](fontes/wapf-imagens-a061-quatro.md) registra4rasters
 ## Vinte ASRs EN adicionais
 
 O [lote20B](fontes/wapf-audio-en20b-leituras.md) reúne7279linhas/684.868caracteres completos por subagente. Principal conferiu80hashes/faixas/identidades, leu derivações e focais227/220/219/215, sem segunda íntegra. Percentual sem base não virou receita, quatro refeições não viraram rendimento de caldo e kefir permanece separado.20logs têm totais anunciados/concluídos iguais na checagem de linhas completas; QA anterior com duplicação por substring preservado privadamente. Delta87/90 na base426/435, sem novaASR/escuta; snapshot anterior conciliado ao atual porGUID/SHA.
+
+## A173 e fechamento da seleção negativa1022
+
+A [fonteA173](fontes/wapf-health-sem-hits-a173.md) reúne7682linhas/2.378.043caracteres completos por agente,172hashesTXT/173identidades/218blocos. Principal346originais/43provas/faixas/173bylines-datas conferidos; caderno444linhas e adendoQA38 inteiros lidos,76hashes dosfocais e originaisA166/74/169 conferidos. Correções incorporadas ao derivado, sem alterar congelados. [União1022](../raw/wapf-health-negativos-provas1022-2026-12-08.json) igual ao conjunto exato term_count0 no catálogo1415: zero faltantes/excedentes, quatro slugs sensíveis omitidos.522semhits também fechados; isso não converte mains/índices/aliases em artigos completos nem conclui site/mídias/destinos.

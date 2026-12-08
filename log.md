@@ -1366,3 +1366,7 @@ As [instruções de ingestão](AGENTS.md) passaram a exigir conferir tamanho/esq
 ## [2026-12-08] ingestão | Vinte ASRs EN, gelatina e aproveitamento de ossos
 
 Publicado [lote20B](wiki/fontes/wapf-audio-en20b-leituras.md),7279linhas/684.868caracteres completos,80originais conferidos e derivações/focais revistos. [Caderno](wiki/temas/receitas-wapf-audio-en20b.md) preserva analogia97%sem base, sopa de ossos no aproveitamento do frango, tutano e kefir adjacente com lacunas. Ads/lendas/montagem e alegações clínicas separados; nenhuma fórmula completa inventada.87GUIDs/90versões com prova exata; sem retranscrição/escuta.
+
+## [2026-12-08] ingestão | A173, revisão culinária e seleção negativa1022
+
+Publicado [A173](wiki/fontes/wapf-health-sem-hits-a173.md),7682linhas/2.378.043caracteres, com346hashes/173bylines-datas e43provas/faixas conferidos. [Caderno](wiki/temas/receitas-wapf-sem-hits-a173.md) preserva38extrações/135negativos, mais correçõesQA38 e distinções de açúcar/amido. Principal leu444linhas/adendo e focaisoriginais; não segunda íntegra de173corpos. [União1022](raw/wapf-health-negativos-provas1022-2026-12-08.json) confere exatamente ao catálogo original1415: zero faltantes/excedentes,522semhits fechados. Mais dois slugs privados omitidos; não conclui site ou objetos vinculados.

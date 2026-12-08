@@ -1362,3 +1362,7 @@ Publicada [leitura visual4/8painéis](wiki/fontes/wapf-imagens-a061-quatro.md) p
 ## [2026-12-08] revisão | Saídas de inventários e leitura completa
 
 As [instruções de ingestão](AGENTS.md) passaram a exigir conferir tamanho/esquema antes de emitir inventários, selecionar campos na inspeção estrutural e paginar conteúdo até o fim com volume previamente conferido. Saída truncada mantém pendência até a faixa completa ser recuperada. É uma correção operacional após saídas excessivas de checkpoints; nenhuma leitura ou cobertura foi acrescentada por esta regra.
+
+## [2026-12-08] ingestão | Vinte ASRs EN, gelatina e aproveitamento de ossos
+
+Publicado [lote20B](wiki/fontes/wapf-audio-en20b-leituras.md),7279linhas/684.868caracteres completos,80originais conferidos e derivações/focais revistos. [Caderno](wiki/temas/receitas-wapf-audio-en20b.md) preserva analogia97%sem base, sopa de ossos no aproveitamento do frango, tutano e kefir adjacente com lacunas. Ads/lendas/montagem e alegações clínicas separados; nenhuma fórmula completa inventada.87GUIDs/90versões com prova exata; sem retranscrição/escuta.

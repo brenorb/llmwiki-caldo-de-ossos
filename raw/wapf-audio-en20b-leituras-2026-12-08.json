@@ -1,0 +1,1438 @@
+{
+  "date": "2026-12-08",
+  "scope": "Twenty exact original_v3 saved ASRs read by delegated agent in full; no whole-audio listening or new ASR.",
+  "episodes": [
+    228,
+    227,
+    226,
+    225,
+    221,
+    220,
+    219,
+    218,
+    217,
+    216,
+    215,
+    213,
+    212,
+    211,
+    210,
+    209,
+    208,
+    207,
+    206,
+    205
+  ],
+  "bodies": 20,
+  "lines": 7279,
+  "characters": 684868,
+  "private_fixed_catalog_sha256": "405f38dcd0bfbadeefc15d02dc503ddf66ae80a78f48545faba2ad5205d45d78",
+  "private_frozen_public_manifest_sha256": "921b6dcddb5c3b3809f54fb8060b351c31b49a6bba9ad7c20f97ef710c1ba104",
+  "root_revalidation": {
+    "four_original_hashes_each": 80,
+    "catalog_and_ledger_identities_and_full_ranges_checked": true,
+    "own_note_culinary_classification_and_QA_read": true,
+    "root_full_reread_all20_originals": false,
+    "focal_original_lines": {
+      "EN227": [
+        [
+          148,
+          154
+        ]
+      ],
+      "EN220": [
+        [
+          210,
+          213
+        ]
+      ],
+      "EN219": [
+        [
+          268,
+          278
+        ]
+      ],
+      "EN215": [
+        [
+          92,
+          106
+        ],
+        [
+          249,
+          254
+        ]
+      ]
+    }
+  },
+  "processing_count_review": {
+    "normalization": "Anchored complete log lines; repeated substring matches in prior QA are not extra runs or missing chunks.",
+    "rows": [
+      {
+        "episode": 205,
+        "announced": [
+          15
+        ],
+        "completed": [
+          15
+        ]
+      },
+      {
+        "episode": 206,
+        "announced": [
+          18
+        ],
+        "completed": [
+          18
+        ]
+      },
+      {
+        "episode": 207,
+        "announced": [
+          16
+        ],
+        "completed": [
+          16
+        ]
+      },
+      {
+        "episode": 208,
+        "announced": [
+          19
+        ],
+        "completed": [
+          19
+        ]
+      },
+      {
+        "episode": 209,
+        "announced": [
+          17
+        ],
+        "completed": [
+          17
+        ]
+      },
+      {
+        "episode": 210,
+        "announced": [
+          17
+        ],
+        "completed": [
+          17
+        ]
+      },
+      {
+        "episode": 211,
+        "announced": [
+          12
+        ],
+        "completed": [
+          12
+        ]
+      },
+      {
+        "episode": 212,
+        "announced": [
+          17
+        ],
+        "completed": [
+          17
+        ]
+      },
+      {
+        "episode": 213,
+        "announced": [
+          18
+        ],
+        "completed": [
+          18
+        ]
+      },
+      {
+        "episode": 215,
+        "announced": [
+          15
+        ],
+        "completed": [
+          15
+        ]
+      },
+      {
+        "episode": 216,
+        "announced": [
+          20
+        ],
+        "completed": [
+          20
+        ]
+      },
+      {
+        "episode": 217,
+        "announced": [
+          17
+        ],
+        "completed": [
+          17
+        ]
+      },
+      {
+        "episode": 218,
+        "announced": [
+          14
+        ],
+        "completed": [
+          14
+        ]
+      },
+      {
+        "episode": 219,
+        "announced": [
+          17
+        ],
+        "completed": [
+          17
+        ]
+      },
+      {
+        "episode": 220,
+        "announced": [
+          13
+        ],
+        "completed": [
+          13
+        ]
+      },
+      {
+        "episode": 221,
+        "announced": [
+          17
+        ],
+        "completed": [
+          17
+        ]
+      },
+      {
+        "episode": 225,
+        "announced": [
+          16
+        ],
+        "completed": [
+          16
+        ]
+      },
+      {
+        "episode": 226,
+        "announced": [
+          18
+        ],
+        "completed": [
+          18
+        ]
+      },
+      {
+        "episode": 227,
+        "announced": [
+          18
+        ],
+        "completed": [
+          18
+        ]
+      },
+      {
+        "episode": 228,
+        "announced": [
+          17
+        ],
+        "completed": [
+          17
+        ]
+      }
+    ]
+  },
+  "items": [
+    {
+      "guid": "7f183b7c-ec0d-40f8-a0dd-ca63642caf7e",
+      "episode": 228,
+      "language": "en",
+      "version": "original_v3",
+      "title": "228: Just eat real food!",
+      "guest_identification": "Sally Fallon Morell",
+      "host_identification": "Hilda Labrada Gore",
+      "page_url": "https://wisetraditions.libsyn.com/228-just-eat-real-food",
+      "requested_url_sha256": "f1f02801509bfece04883fdc056524c2a118ac4562f6e601fc8951fe96921cd6",
+      "media_url": "https://traffic.libsyn.com/secure/wisetraditions/Just_eat_real_food.mp3?dest-id=323969",
+      "publication_date_rss": "Mon, 17 Feb 2020 11:00:00 +0000",
+      "rss_duration": "32:45",
+      "verified_status_historical": "verified",
+      "verified_duration_seconds": 1964.630295,
+      "verified_first_timestamp": "00:00:00",
+      "verified_last_timestamp": "00:32:39",
+      "txt_sha256": "5fdefc8806b7b9d996a563d9774a18bfa1f3491702955e8756e8426209ca7b07",
+      "mp3_sha256": "0fa612e667ea8cba2eac14448b5fb09e398e977706f42dda8cdd16fc5762f961",
+      "processing_log_sha256": "9755d2ce3f4608115573bb166928b86390b02ecc4c49609b879e30de586985a3",
+      "verified_json_sha256": "fc7f5d704c2fd891df50ac1b76b7bcd714594e61df3e9b0ab303cb00b71513c3",
+      "txt_lines": 424,
+      "txt_chars": 35331,
+      "txt_bytes": 35331,
+      "prior_table_exact_reading_proof": false,
+      "read_by": "delegated_agent_semantic_reading",
+      "whole_saved_original_v3_txt_read": true,
+      "read_coverage_inclusive": [
+        1,
+        424
+      ],
+      "actual_read_chunks_inclusive": [
+        [
+          1,
+          145
+        ],
+        [
+          146,
+          285
+        ],
+        [
+          286,
+          424
+        ]
+      ],
+      "first_saved_timestamp": "00:00:00",
+      "last_saved_timestamp": "00:32:39",
+      "reading_completed_utc": "2026-12-08T19:31:31.835625+00:00",
+      "audio_listened": false,
+      "new_asr_performed": false,
+      "proof_ledger_file": "ledger-leitura.jsonl",
+      "proof_ledger_line": 1,
+      "proof_ledger_sha256": "5730f9695eb0cbaa4c194856d4cd584202e4434a7687740e2b64df9668de8e39",
+      "fixed_catalog_file": "catalogo-fixo.jsonl",
+      "fixed_catalog_line": 1,
+      "fixed_catalog_sha256": "405f38dcd0bfbadeefc15d02dc503ddf66ae80a78f48545faba2ad5205d45d78",
+      "before_version_table_sha256": "e6cd0bb2819c80c310f2178d74c2ff2ca7c204af22b12cec0da1406b279f1720",
+      "processing_command_status": "não preservado no log histórico; não reconstruído",
+      "limitations": "ASR existente, com erros/repetições/regressões possíveis; não equivale a escuta, precisão validada ou leitura de páginas/livros/cursos remetidos"
+    },
+    {
+      "guid": "713372d6-622a-4755-8af0-e8f83d65f215",
+      "episode": 227,
+      "language": "en",
+      "version": "original_v3",
+      "title": "227: The problem of cancer (part 2)",
+      "guest_identification": "Tom Cowan",
+      "host_identification": "Hilda Labrada Gore",
+      "page_url": "https://wisetraditions.libsyn.com/227-the-problem-of-cancer-part-2",
+      "requested_url_sha256": "0de07ab995c7dc03a21675a3af20581e776f23148c9e2d4c3cab437576c0c9f4",
+      "media_url": "https://traffic.libsyn.com/secure/wisetraditions/The_problem_of_cancer_part_2.mp3?dest-id=323969",
+      "publication_date_rss": "Mon, 10 Feb 2020 11:00:00 +0000",
+      "rss_duration": "34:35",
+      "verified_status_historical": "verified",
+      "verified_duration_seconds": 2074.147732,
+      "verified_first_timestamp": "00:00:00",
+      "verified_last_timestamp": "00:34:29",
+      "txt_sha256": "0e775e529282b70310ef27beefe77f2bdb85cf56425fe093b7e349b5250ec8fa",
+      "mp3_sha256": "1452e0d215ed868234d75a4edbeee651297f66e797dab36515ad0edd7b1d2d21",
+      "processing_log_sha256": "403447c272e943246c911ac3994bd20136fbef1d4e00f98dc029bb4bd093c9a0",
+      "verified_json_sha256": "39389bb73bee4b2d32a8d23e1c43e659ce500965df5c9053bfe00bd3e4308b8c",
+      "txt_lines": 282,
+      "txt_chars": 31458,
+      "txt_bytes": 31458,
+      "prior_table_exact_reading_proof": false,
+      "read_by": "delegated_agent_semantic_reading",
+      "whole_saved_original_v3_txt_read": true,
+      "read_coverage_inclusive": [
+        1,
+        282
+      ],
+      "actual_read_chunks_inclusive": [
+        [
+          1,
+          140
+        ],
+        [
+          141,
+          282
+        ]
+      ],
+      "first_saved_timestamp": "00:00:00",
+      "last_saved_timestamp": "00:34:29",
+      "reading_completed_utc": "2026-12-08T19:31:55.524437+00:00",
+      "audio_listened": false,
+      "new_asr_performed": false,
+      "proof_ledger_file": "ledger-leitura.jsonl",
+      "proof_ledger_line": 2,
+      "proof_ledger_sha256": "5730f9695eb0cbaa4c194856d4cd584202e4434a7687740e2b64df9668de8e39",
+      "fixed_catalog_file": "catalogo-fixo.jsonl",
+      "fixed_catalog_line": 2,
+      "fixed_catalog_sha256": "405f38dcd0bfbadeefc15d02dc503ddf66ae80a78f48545faba2ad5205d45d78",
+      "before_version_table_sha256": "e6cd0bb2819c80c310f2178d74c2ff2ca7c204af22b12cec0da1406b279f1720",
+      "processing_command_status": "não preservado no log histórico; não reconstruído",
+      "limitations": "ASR existente, com erros/repetições/regressões possíveis; não equivale a escuta, precisão validada ou leitura de páginas/livros/cursos remetidos"
+    },
+    {
+      "guid": "1922bcee-0afa-4dc3-93e3-e915a918019b",
+      "episode": 226,
+      "language": "en",
+      "version": "original_v3",
+      "title": "226: The problem of cancer (part 1)",
+      "guest_identification": "Tom Cowan",
+      "host_identification": "Hilda Labrada Gore",
+      "page_url": "https://wisetraditions.libsyn.com/226-the-problem-of-cancer-part-1",
+      "requested_url_sha256": "81a8df4d0d1b23e4c996dba73fc67ab304dc0db35a33f4caece03a57daeed17e",
+      "media_url": "https://traffic.libsyn.com/secure/wisetraditions/The_problem_of_cancer_part_1.mp3?dest-id=323969",
+      "publication_date_rss": "Mon, 03 Feb 2020 11:00:00 +0000",
+      "rss_duration": "34:36",
+      "verified_status_historical": "verified",
+      "verified_duration_seconds": 2075.062517,
+      "verified_first_timestamp": "00:00:00",
+      "verified_last_timestamp": "00:34:23",
+      "txt_sha256": "dcdfb5fb0179501fd062e42affb2c49d21442d64110bb6d13111672254d5af55",
+      "mp3_sha256": "9086bba8cf2d6bd8c3edd603a07871c8f1ee4aa4467d1c9b8ed1bb5239bca448",
+      "processing_log_sha256": "a78764f585b8ddda9b42de8d84acf1f6cfe3695e1725091e393da48bc4125f5d",
+      "verified_json_sha256": "f0c24977f7fc98071b4c3ce26a54a13c2f65ccfdb00ad17970b11191358db3b2",
+      "txt_lines": 306,
+      "txt_chars": 32342,
+      "txt_bytes": 32342,
+      "prior_table_exact_reading_proof": false,
+      "read_by": "delegated_agent_semantic_reading",
+      "whole_saved_original_v3_txt_read": true,
+      "read_coverage_inclusive": [
+        1,
+        306
+      ],
+      "actual_read_chunks_inclusive": [
+        [
+          1,
+          150
+        ],
+        [
+          151,
+          306
+        ]
+      ],
+      "first_saved_timestamp": "00:00:00",
+      "last_saved_timestamp": "00:34:23",
+      "reading_completed_utc": "2026-12-08T19:32:14.279324+00:00",
+      "audio_listened": false,
+      "new_asr_performed": false,
+      "proof_ledger_file": "ledger-leitura.jsonl",
+      "proof_ledger_line": 3,
+      "proof_ledger_sha256": "5730f9695eb0cbaa4c194856d4cd584202e4434a7687740e2b64df9668de8e39",
+      "fixed_catalog_file": "catalogo-fixo.jsonl",
+      "fixed_catalog_line": 3,
+      "fixed_catalog_sha256": "405f38dcd0bfbadeefc15d02dc503ddf66ae80a78f48545faba2ad5205d45d78",
+      "before_version_table_sha256": "e6cd0bb2819c80c310f2178d74c2ff2ca7c204af22b12cec0da1406b279f1720",
+      "processing_command_status": "não preservado no log histórico; não reconstruído",
+      "limitations": "ASR existente, com erros/repetições/regressões possíveis; não equivale a escuta, precisão validada ou leitura de páginas/livros/cursos remetidos"
+    },
+    {
+      "guid": "675695de-6a29-4f42-896e-a4c8007e8bb2",
+      "episode": 225,
+      "language": "en",
+      "version": "original_v3",
+      "title": "225: Wise principles for every diet",
+      "guest_identification": "Sally Fallon Morell",
+      "host_identification": "Hilda Labrada Gore",
+      "page_url": "https://wisetraditions.libsyn.com/225-wise-principles-for-every-diet",
+      "requested_url_sha256": "a58c07f54da55e864a5be113f031121119233fdf41c66cca1bde97313f660936",
+      "media_url": "https://traffic.libsyn.com/secure/wisetraditions/Wise_principles_for_every_diet.mp3?dest-id=323969",
+      "publication_date_rss": "Mon, 27 Jan 2020 11:00:00 +0000",
+      "rss_duration": "29:56",
+      "verified_status_historical": "verified",
+      "verified_duration_seconds": 1795.951927,
+      "verified_first_timestamp": "00:00:00",
+      "verified_last_timestamp": "00:29:42",
+      "txt_sha256": "c4486ab10e9db2cebe64bf46bfe3682e3f5bca07d530b16f56bdd41b1b255922",
+      "mp3_sha256": "5c339f2dbdd84692f9635f7c048f2e67e2fa0c764b73112fe4f8df4ea22c1f39",
+      "processing_log_sha256": "4a6b0177caed3466a43e219cc8bc6fa3b7a0febc0538c323f3283381e63f8f89",
+      "verified_json_sha256": "e8a3034e1c241ee3ca4045894262113a7360bd968159375dbeffb933f54f1ec1",
+      "txt_lines": 366,
+      "txt_chars": 33027,
+      "txt_bytes": 33027,
+      "prior_table_exact_reading_proof": false,
+      "read_by": "delegated_agent_semantic_reading",
+      "whole_saved_original_v3_txt_read": true,
+      "read_coverage_inclusive": [
+        1,
+        366
+      ],
+      "actual_read_chunks_inclusive": [
+        [
+          1,
+          150
+        ],
+        [
+          151,
+          275
+        ],
+        [
+          276,
+          366
+        ]
+      ],
+      "first_saved_timestamp": "00:00:00",
+      "last_saved_timestamp": "00:29:42",
+      "reading_completed_utc": "2026-12-08T19:32:41.552273+00:00",
+      "audio_listened": false,
+      "new_asr_performed": false,
+      "proof_ledger_file": "ledger-leitura.jsonl",
+      "proof_ledger_line": 4,
+      "proof_ledger_sha256": "5730f9695eb0cbaa4c194856d4cd584202e4434a7687740e2b64df9668de8e39",
+      "fixed_catalog_file": "catalogo-fixo.jsonl",
+      "fixed_catalog_line": 4,
+      "fixed_catalog_sha256": "405f38dcd0bfbadeefc15d02dc503ddf66ae80a78f48545faba2ad5205d45d78",
+      "before_version_table_sha256": "e6cd0bb2819c80c310f2178d74c2ff2ca7c204af22b12cec0da1406b279f1720",
+      "processing_command_status": "não preservado no log histórico; não reconstruído",
+      "limitations": "ASR existente, com erros/repetições/regressões possíveis; não equivale a escuta, precisão validada ou leitura de páginas/livros/cursos remetidos"
+    },
+    {
+      "guid": "1c848e9d-873e-4944-b345-3b79fc26ed06",
+      "episode": 221,
+      "language": "en",
+      "version": "original_v3",
+      "title": "221: Best of 2019",
+      "guest_identification": "Ben Greenfield; Elizabeth Plourde; Hilda Labrada Gore (montagem; Marisa Moon como entrevistadora no terceiro excerto)",
+      "host_identification": "Hilda Labrada Gore",
+      "page_url": "https://wisetraditions.libsyn.com/221-best-of-2019",
+      "requested_url_sha256": "8ce75c152663770772a5d90c41681b687d849a88449a4bed401c6287e88e23a8",
+      "media_url": "https://traffic.libsyn.com/secure/wisetraditions/Best_of_2019.mp3?dest-id=323969",
+      "publication_date_rss": "Mon, 30 Dec 2019 11:00:00 +0000",
+      "rss_duration": "32:36",
+      "verified_status_historical": "verified",
+      "verified_duration_seconds": 1955.479932,
+      "verified_first_timestamp": "00:00:04",
+      "verified_last_timestamp": "00:32:30",
+      "txt_sha256": "9afd34fb01555e1ba3f6a3bace910817b01452009c0c44bf1d5a7e119019f77c",
+      "mp3_sha256": "e985864303554c444750ec1d5854bb4418db922075a68d1e0a6baeba85e6da52",
+      "processing_log_sha256": "59a9bb679c21b7842ecb4bcadcb35c179f839ace308dc359266164454f5c6dcd",
+      "verified_json_sha256": "8ec8ddb9f590009829abfe44a12d164a9eb6da0bebca736d91287d00d7473171",
+      "txt_lines": 346,
+      "txt_chars": 35250,
+      "txt_bytes": 35250,
+      "prior_table_exact_reading_proof": false,
+      "read_by": "delegated_agent_semantic_reading",
+      "whole_saved_original_v3_txt_read": true,
+      "read_coverage_inclusive": [
+        1,
+        346
+      ],
+      "actual_read_chunks_inclusive": [
+        [
+          1,
+          120
+        ],
+        [
+          121,
+          240
+        ],
+        [
+          241,
+          346
+        ]
+      ],
+      "first_saved_timestamp": "00:00:04",
+      "last_saved_timestamp": "00:32:30",
+      "reading_completed_utc": "2026-12-08T19:33:05.934804+00:00",
+      "audio_listened": false,
+      "new_asr_performed": false,
+      "proof_ledger_file": "ledger-leitura.jsonl",
+      "proof_ledger_line": 5,
+      "proof_ledger_sha256": "5730f9695eb0cbaa4c194856d4cd584202e4434a7687740e2b64df9668de8e39",
+      "fixed_catalog_file": "catalogo-fixo.jsonl",
+      "fixed_catalog_line": 5,
+      "fixed_catalog_sha256": "405f38dcd0bfbadeefc15d02dc503ddf66ae80a78f48545faba2ad5205d45d78",
+      "before_version_table_sha256": "e6cd0bb2819c80c310f2178d74c2ff2ca7c204af22b12cec0da1406b279f1720",
+      "processing_command_status": "não preservado no log histórico; não reconstruído",
+      "limitations": "ASR existente, com erros/repetições/regressões possíveis; não equivale a escuta, precisão validada ou leitura de páginas/livros/cursos remetidos"
+    },
+    {
+      "guid": "d2825d18-e583-481a-bf25-8ef38ff41b6b",
+      "episode": 220,
+      "language": "en",
+      "version": "original_v3",
+      "title": "220: Save your local farm",
+      "guest_identification": "Sally Fallon Morell",
+      "host_identification": "Hilda Labrada Gore",
+      "page_url": "https://wisetraditions.libsyn.com/220-save-your-local-farm",
+      "requested_url_sha256": "014ca6b3ed383edbfe3a5898de0add86560eb95ea7a3070e6284c9f9dd816e66",
+      "media_url": "https://traffic.libsyn.com/secure/wisetraditions/Save_your_local_farm.mp3?dest-id=323969",
+      "publication_date_rss": "Mon, 23 Dec 2019 11:00:00 +0000",
+      "rss_duration": "24:04",
+      "verified_status_historical": "verified",
+      "verified_duration_seconds": 1443.694785,
+      "verified_first_timestamp": "00:00:00",
+      "verified_last_timestamp": "00:23:53",
+      "txt_sha256": "d22bdb2a4bff06ac57130a0d0cc83bdc43748b10a030dca50df7a419a511f27b",
+      "mp3_sha256": "0b01f280fdfc825d7cb02b34ccb091949744864cea6dd9a946983fbf99a086e1",
+      "processing_log_sha256": "bcdcc7487dff113ded3245ebfac931924cafcbe39064556972a0d5fdd2be9fec",
+      "verified_json_sha256": "80a914a46220c5ff57f7ca552a37d63dbe544a0cd0ceade6b17a9fcd3084d2e7",
+      "txt_lines": 303,
+      "txt_chars": 26233,
+      "txt_bytes": 26233,
+      "prior_table_exact_reading_proof": false,
+      "read_by": "delegated_agent_semantic_reading",
+      "whole_saved_original_v3_txt_read": true,
+      "read_coverage_inclusive": [
+        1,
+        303
+      ],
+      "actual_read_chunks_inclusive": [
+        [
+          1,
+          150
+        ],
+        [
+          151,
+          303
+        ]
+      ],
+      "first_saved_timestamp": "00:00:00",
+      "last_saved_timestamp": "00:23:53",
+      "reading_completed_utc": "2026-12-08T19:33:28.294848+00:00",
+      "audio_listened": false,
+      "new_asr_performed": false,
+      "proof_ledger_file": "ledger-leitura.jsonl",
+      "proof_ledger_line": 6,
+      "proof_ledger_sha256": "5730f9695eb0cbaa4c194856d4cd584202e4434a7687740e2b64df9668de8e39",
+      "fixed_catalog_file": "catalogo-fixo.jsonl",
+      "fixed_catalog_line": 6,
+      "fixed_catalog_sha256": "405f38dcd0bfbadeefc15d02dc503ddf66ae80a78f48545faba2ad5205d45d78",
+      "before_version_table_sha256": "e6cd0bb2819c80c310f2178d74c2ff2ca7c204af22b12cec0da1406b279f1720",
+      "processing_command_status": "não preservado no log histórico; não reconstruído",
+      "limitations": "ASR existente, com erros/repetições/regressões possíveis; não equivale a escuta, precisão validada ou leitura de páginas/livros/cursos remetidos"
+    },
+    {
+      "guid": "fd780024-1dc7-46d5-aa9c-0aaddfa26ef6",
+      "episode": 219,
+      "language": "en",
+      "version": "original_v3",
+      "title": "219: We were meant to eat fat",
+      "guest_identification": "Stephen Hussey",
+      "host_identification": "Hilda Labrada Gore",
+      "page_url": "https://wisetraditions.libsyn.com/219-we-were-meant-to-eat-fat",
+      "requested_url_sha256": "55fc246f5f6fce0f9f4fd0a5294c400089137c196aae0fcab882612fb3740551",
+      "media_url": "https://traffic.libsyn.com/secure/wisetraditions/We_were_meant_to_eat_fat.mp3?dest-id=323969",
+      "publication_date_rss": "Mon, 16 Dec 2019 11:00:00 +0000",
+      "rss_duration": "32:26",
+      "verified_status_historical": "verified",
+      "verified_duration_seconds": 1945.856304,
+      "verified_first_timestamp": "00:00:00",
+      "verified_last_timestamp": "00:32:21",
+      "txt_sha256": "17dcdd866e8a3dea753421b5e92b5e3c9593e797d4466eb2bf24000a07335538",
+      "mp3_sha256": "26f134a5b6b6c58dd17b7504ea28990452aa85b092f08c0c7b9b6b98cf297e4e",
+      "processing_log_sha256": "51db2b532d662c404a5f0e531ef93558cd59dc89e2d17eba3e8ca98a1b30fe43",
+      "verified_json_sha256": "5d620f22b4df2148f4f90ebf38a967822f8d823ac11769d617c927f9e645dd7d",
+      "txt_lines": 336,
+      "txt_chars": 39745,
+      "txt_bytes": 39745,
+      "prior_table_exact_reading_proof": false,
+      "read_by": "delegated_agent_semantic_reading",
+      "whole_saved_original_v3_txt_read": true,
+      "read_coverage_inclusive": [
+        1,
+        336
+      ],
+      "actual_read_chunks_inclusive": [
+        [
+          1,
+          115
+        ],
+        [
+          116,
+          225
+        ],
+        [
+          226,
+          336
+        ]
+      ],
+      "first_saved_timestamp": "00:00:00",
+      "last_saved_timestamp": "00:32:21",
+      "reading_completed_utc": "2026-12-08T19:33:54.985478+00:00",
+      "audio_listened": false,
+      "new_asr_performed": false,
+      "proof_ledger_file": "ledger-leitura.jsonl",
+      "proof_ledger_line": 7,
+      "proof_ledger_sha256": "5730f9695eb0cbaa4c194856d4cd584202e4434a7687740e2b64df9668de8e39",
+      "fixed_catalog_file": "catalogo-fixo.jsonl",
+      "fixed_catalog_line": 7,
+      "fixed_catalog_sha256": "405f38dcd0bfbadeefc15d02dc503ddf66ae80a78f48545faba2ad5205d45d78",
+      "before_version_table_sha256": "e6cd0bb2819c80c310f2178d74c2ff2ca7c204af22b12cec0da1406b279f1720",
+      "processing_command_status": "não preservado no log histórico; não reconstruído",
+      "limitations": "ASR existente, com erros/repetições/regressões possíveis; não equivale a escuta, precisão validada ou leitura de páginas/livros/cursos remetidos"
+    },
+    {
+      "guid": "5fc27931-7da4-47c3-9d26-11ee8a0e1b80",
+      "episode": 218,
+      "language": "en",
+      "version": "original_v3",
+      "title": "218: Say cheese!",
+      "guest_identification": "Sally Fallon Morell",
+      "host_identification": "Hilda Labrada Gore",
+      "page_url": "https://wisetraditions.libsyn.com/218-say-cheese",
+      "requested_url_sha256": "014c30b5145fdccd9a97c3dbb22d653f143b2adf99e7e8cf97b7a809f8630e75",
+      "media_url": "https://traffic.libsyn.com/secure/wisetraditions/218_Say_cheese.mp3?dest-id=323969",
+      "publication_date_rss": "Mon, 09 Dec 2019 11:00:00 +0000",
+      "rss_duration": "26:12",
+      "verified_status_historical": "verified",
+      "verified_duration_seconds": 1571.614444,
+      "verified_first_timestamp": "00:00:00",
+      "verified_last_timestamp": "00:26:06",
+      "txt_sha256": "b1f295cc748f82d84f7e3d8097f3e649aec961caca47d10fe775ffbcfa68f6b8",
+      "mp3_sha256": "fa0fcc10db3e801f099b7ed8edeef0a60aef54bfdcf63d7dd78bd9ee615e6397",
+      "processing_log_sha256": "c3a6e8e0cd56e7dd4890711c0e5498ce784fe139ef81bbc38a2a8f5998528104",
+      "verified_json_sha256": "057e230788cfd43b14f1cdb48fb6587efe7d93828decea45b99cc8f55ad8f972",
+      "txt_lines": 352,
+      "txt_chars": 28040,
+      "txt_bytes": 28040,
+      "prior_table_exact_reading_proof": false,
+      "read_by": "delegated_agent_semantic_reading",
+      "whole_saved_original_v3_txt_read": true,
+      "read_coverage_inclusive": [
+        1,
+        352
+      ],
+      "actual_read_chunks_inclusive": [
+        [
+          1,
+          125
+        ],
+        [
+          126,
+          240
+        ],
+        [
+          241,
+          352
+        ]
+      ],
+      "first_saved_timestamp": "00:00:00",
+      "last_saved_timestamp": "00:26:06",
+      "reading_completed_utc": "2026-12-08T19:34:27.035050+00:00",
+      "audio_listened": false,
+      "new_asr_performed": false,
+      "proof_ledger_file": "ledger-leitura.jsonl",
+      "proof_ledger_line": 8,
+      "proof_ledger_sha256": "5730f9695eb0cbaa4c194856d4cd584202e4434a7687740e2b64df9668de8e39",
+      "fixed_catalog_file": "catalogo-fixo.jsonl",
+      "fixed_catalog_line": 8,
+      "fixed_catalog_sha256": "405f38dcd0bfbadeefc15d02dc503ddf66ae80a78f48545faba2ad5205d45d78",
+      "before_version_table_sha256": "e6cd0bb2819c80c310f2178d74c2ff2ca7c204af22b12cec0da1406b279f1720",
+      "processing_command_status": "não preservado no log histórico; não reconstruído",
+      "limitations": "ASR existente, com erros/repetições/regressões possíveis; não equivale a escuta, precisão validada ou leitura de páginas/livros/cursos remetidos"
+    },
+    {
+      "guid": "e52817bd-0e21-49b7-a597-6068dd1142ad",
+      "episode": 217,
+      "language": "en",
+      "version": "original_v3",
+      "title": "217: Our children can heal",
+      "guest_identification": "Beth Lambert",
+      "host_identification": "Hilda Labrada Gore",
+      "page_url": "https://wisetraditions.libsyn.com/217-our-children-can-heal",
+      "requested_url_sha256": "a15bf61686a2b1a1ee8e410550a0fb53394d736e87b3297216b396a2a1badf36",
+      "media_url": "https://traffic.libsyn.com/secure/wisetraditions/Our_children_can_heal.mp3?dest-id=323969",
+      "publication_date_rss": "Mon, 02 Dec 2019 11:00:00 +0000",
+      "rss_duration": "31:34",
+      "verified_status_historical": "verified",
+      "verified_duration_seconds": 1893.485397,
+      "verified_first_timestamp": "00:00:00",
+      "verified_last_timestamp": "00:31:19",
+      "txt_sha256": "1fe78783ffbc5c753ce8726776e85311dc228dd61702a18175caecb21f718254",
+      "mp3_sha256": "3992ff2c3b55b65a480e25b6e6a86a348cc08a7c9bbc633030873cf739b1ca73",
+      "processing_log_sha256": "7e107b161214277cfe35594792f17a439fdb6fe76d1bbf70de34a32ad845e89d",
+      "verified_json_sha256": "294475bba559b8cd188ffba643eb04163d28c4e1bf2d2623a8894dd76d0f2616",
+      "txt_lines": 386,
+      "txt_chars": 39803,
+      "txt_bytes": 39803,
+      "prior_table_exact_reading_proof": false,
+      "read_by": "delegated_agent_semantic_reading",
+      "whole_saved_original_v3_txt_read": true,
+      "read_coverage_inclusive": [
+        1,
+        386
+      ],
+      "actual_read_chunks_inclusive": [
+        [
+          1,
+          130
+        ],
+        [
+          131,
+          255
+        ],
+        [
+          256,
+          386
+        ]
+      ],
+      "first_saved_timestamp": "00:00:00",
+      "last_saved_timestamp": "00:31:19",
+      "reading_completed_utc": "2026-12-08T19:34:53.056453+00:00",
+      "audio_listened": false,
+      "new_asr_performed": false,
+      "proof_ledger_file": "ledger-leitura.jsonl",
+      "proof_ledger_line": 9,
+      "proof_ledger_sha256": "5730f9695eb0cbaa4c194856d4cd584202e4434a7687740e2b64df9668de8e39",
+      "fixed_catalog_file": "catalogo-fixo.jsonl",
+      "fixed_catalog_line": 9,
+      "fixed_catalog_sha256": "405f38dcd0bfbadeefc15d02dc503ddf66ae80a78f48545faba2ad5205d45d78",
+      "before_version_table_sha256": "e6cd0bb2819c80c310f2178d74c2ff2ca7c204af22b12cec0da1406b279f1720",
+      "processing_command_status": "não preservado no log histórico; não reconstruído",
+      "limitations": "ASR existente, com erros/repetições/regressões possíveis; não equivale a escuta, precisão validada ou leitura de páginas/livros/cursos remetidos"
+    },
+    {
+      "guid": "09cf83e6-088c-473d-bc85-2cea57f6dc4c",
+      "episode": 216,
+      "language": "en",
+      "version": "original_v3",
+      "title": "216: How to nourish deeply",
+      "guest_identification": "Holly Davis",
+      "host_identification": "Hilda Labrada Gore",
+      "page_url": "https://wisetraditions.libsyn.com/216-how-to-nourish-deeply",
+      "requested_url_sha256": "682550780a203f8d786a4d73c99307a232ee73c55637c5e6504ec283eaf43e2e",
+      "media_url": "https://traffic.libsyn.com/secure/wisetraditions/How_to_nourish_deeply.mp3?dest-id=323969",
+      "publication_date_rss": "Mon, 25 Nov 2019 11:00:00 +0000",
+      "rss_duration": "38:36",
+      "verified_status_historical": "verified",
+      "verified_duration_seconds": 2315.743855,
+      "verified_first_timestamp": "00:00:00",
+      "verified_last_timestamp": "00:38:31",
+      "txt_sha256": "cc7919d6cfab1c3a00bf3254f13d8b45eb63ab18431add38472d071d72a3e78a",
+      "mp3_sha256": "ad04f550987b8b65a6550b89bc1a50de2b4d01bbc4cc1e7c93b8c65ed4b024e1",
+      "processing_log_sha256": "67d5de3a2b18e6eb10d86a7b105de5143dac24e13520909d69fdf0da812f7df9",
+      "verified_json_sha256": "8dbfdec3340437aafb8ae1cc3731580e3b9dc6ddc945453439da729c503283ae",
+      "txt_lines": 493,
+      "txt_chars": 41299,
+      "txt_bytes": 41299,
+      "prior_table_exact_reading_proof": false,
+      "read_by": "delegated_agent_semantic_reading",
+      "whole_saved_original_v3_txt_read": true,
+      "read_coverage_inclusive": [
+        1,
+        493
+      ],
+      "actual_read_chunks_inclusive": [
+        [
+          1,
+          165
+        ],
+        [
+          166,
+          330
+        ],
+        [
+          331,
+          493
+        ]
+      ],
+      "first_saved_timestamp": "00:00:00",
+      "last_saved_timestamp": "00:38:31",
+      "reading_completed_utc": "2026-12-08T19:35:23.608516+00:00",
+      "audio_listened": false,
+      "new_asr_performed": false,
+      "proof_ledger_file": "ledger-leitura.jsonl",
+      "proof_ledger_line": 10,
+      "proof_ledger_sha256": "5730f9695eb0cbaa4c194856d4cd584202e4434a7687740e2b64df9668de8e39",
+      "fixed_catalog_file": "catalogo-fixo.jsonl",
+      "fixed_catalog_line": 10,
+      "fixed_catalog_sha256": "405f38dcd0bfbadeefc15d02dc503ddf66ae80a78f48545faba2ad5205d45d78",
+      "before_version_table_sha256": "e6cd0bb2819c80c310f2178d74c2ff2ca7c204af22b12cec0da1406b279f1720",
+      "processing_command_status": "não preservado no log histórico; não reconstruído",
+      "limitations": "ASR existente, com erros/repetições/regressões possíveis; não equivale a escuta, precisão validada ou leitura de páginas/livros/cursos remetidos"
+    },
+    {
+      "guid": "f17087e1e0da4dcfbc9e04b20954d965",
+      "episode": 215,
+      "language": "en",
+      "version": "original_v3",
+      "title": "215: Kefir: a unique probiotic drink",
+      "guest_identification": "Victor Coletto",
+      "host_identification": "Hilda Labrada Gore",
+      "page_url": "https://wisetraditions.libsyn.com/215-kefir-a-unique-probiotic-drink",
+      "requested_url_sha256": "57afe5f952cf1cfc3058f27c8c0815543cc9161b8f120be0eab760070d217ce6",
+      "media_url": "https://traffic.libsyn.com/secure/wisetraditions/Drink_kefir.mp3?dest-id=323969",
+      "publication_date_rss": "Mon, 18 Nov 2019 11:00:00 +0000",
+      "rss_duration": "27:55",
+      "verified_status_historical": "verified",
+      "verified_duration_seconds": 1674.652041,
+      "verified_first_timestamp": "00:00:00",
+      "verified_last_timestamp": "00:27:49",
+      "txt_sha256": "bdfe2e3399a275538dca9ef2bec188161c36a4b13bdb537b644e1284bff72b34",
+      "mp3_sha256": "0495c7d0aaf69be4cd2038adcd6eee072ce385f774194297bd48496dd81825f6",
+      "processing_log_sha256": "55eb1bfe3a7e4b553dddd9f0cd461a0491f51dfb10d1a062f5a0a60e1d7aecb9",
+      "verified_json_sha256": "66967c2bae60db4660894c7347f64cd7aad19ae8a350ecc72d1891a0822151be",
+      "txt_lines": 382,
+      "txt_chars": 30633,
+      "txt_bytes": 30633,
+      "prior_table_exact_reading_proof": false,
+      "read_by": "delegated_agent_semantic_reading",
+      "whole_saved_original_v3_txt_read": true,
+      "read_coverage_inclusive": [
+        1,
+        382
+      ],
+      "actual_read_chunks_inclusive": [
+        [
+          1,
+          130
+        ],
+        [
+          131,
+          255
+        ],
+        [
+          256,
+          382
+        ]
+      ],
+      "first_saved_timestamp": "00:00:00",
+      "last_saved_timestamp": "00:27:49",
+      "reading_completed_utc": "2026-12-08T19:36:01.173268+00:00",
+      "audio_listened": false,
+      "new_asr_performed": false,
+      "proof_ledger_file": "ledger-leitura.jsonl",
+      "proof_ledger_line": 11,
+      "proof_ledger_sha256": "5730f9695eb0cbaa4c194856d4cd584202e4434a7687740e2b64df9668de8e39",
+      "fixed_catalog_file": "catalogo-fixo.jsonl",
+      "fixed_catalog_line": 11,
+      "fixed_catalog_sha256": "405f38dcd0bfbadeefc15d02dc503ddf66ae80a78f48545faba2ad5205d45d78",
+      "before_version_table_sha256": "e6cd0bb2819c80c310f2178d74c2ff2ca7c204af22b12cec0da1406b279f1720",
+      "processing_command_status": "não preservado no log histórico; não reconstruído",
+      "limitations": "ASR existente, com erros/repetições/regressões possíveis; não equivale a escuta, precisão validada ou leitura de páginas/livros/cursos remetidos"
+    },
+    {
+      "guid": "ab57cf4a251148f180a3e8b8505d4af2",
+      "episode": 213,
+      "language": "en",
+      "version": "original_v3",
+      "title": "213: Yes to meat",
+      "guest_identification": "Sally Fallon Morell",
+      "host_identification": "Hilda Labrada Gore",
+      "page_url": "https://wisetraditions.libsyn.com/213-yes-to-meat",
+      "requested_url_sha256": "c9861fb055e95330a965f60fddccd28f256f893e7c12f3e839f49e1b8992c82c",
+      "media_url": "https://traffic.libsyn.com/secure/wisetraditions/Yes_to_meat.mp3?dest-id=323969",
+      "publication_date_rss": "Mon, 04 Nov 2019 11:00:00 +0000",
+      "rss_duration": "34:51",
+      "verified_status_historical": "verified",
+      "verified_duration_seconds": 2090.72712,
+      "verified_first_timestamp": "00:00:00",
+      "verified_last_timestamp": "00:34:46",
+      "txt_sha256": "a7f61f34a07fb78fa5948462d92db5f061d8a73be087cc89cca0a7775e3e8d59",
+      "mp3_sha256": "a4f56e381685bdf259520fcaae9b7f1d6c0da27064839ac9c289aec7206110e1",
+      "processing_log_sha256": "7dd3ca587d923c43ba8629c42b4c54e6796ade05868d3794c693ebfc7816c81b",
+      "verified_json_sha256": "67dd0b1cc4499030a0daae0c1654f551b3e6cda64c2c5abb7c5aa10f38c5fdb1",
+      "txt_lines": 447,
+      "txt_chars": 39394,
+      "txt_bytes": 39394,
+      "prior_table_exact_reading_proof": false,
+      "read_by": "delegated_agent_semantic_reading",
+      "whole_saved_original_v3_txt_read": true,
+      "read_coverage_inclusive": [
+        1,
+        447
+      ],
+      "actual_read_chunks_inclusive": [
+        [
+          1,
+          150
+        ],
+        [
+          151,
+          300
+        ],
+        [
+          301,
+          447
+        ]
+      ],
+      "first_saved_timestamp": "00:00:00",
+      "last_saved_timestamp": "00:34:46",
+      "reading_completed_utc": "2026-12-08T19:36:28.302011+00:00",
+      "audio_listened": false,
+      "new_asr_performed": false,
+      "proof_ledger_file": "ledger-leitura.jsonl",
+      "proof_ledger_line": 12,
+      "proof_ledger_sha256": "5730f9695eb0cbaa4c194856d4cd584202e4434a7687740e2b64df9668de8e39",
+      "fixed_catalog_file": "catalogo-fixo.jsonl",
+      "fixed_catalog_line": 12,
+      "fixed_catalog_sha256": "405f38dcd0bfbadeefc15d02dc503ddf66ae80a78f48545faba2ad5205d45d78",
+      "before_version_table_sha256": "e6cd0bb2819c80c310f2178d74c2ff2ca7c204af22b12cec0da1406b279f1720",
+      "processing_command_status": "não preservado no log histórico; não reconstruído",
+      "limitations": "ASR existente, com erros/repetições/regressões possíveis; não equivale a escuta, precisão validada ou leitura de páginas/livros/cursos remetidos"
+    },
+    {
+      "guid": "af313688f2064c0e9dd0b2fbd8659217",
+      "episode": 212,
+      "language": "en",
+      "version": "original_v3",
+      "title": "212: A place for wonder",
+      "guest_identification": "Alexis Earley",
+      "host_identification": "Hilda Labrada Gore",
+      "page_url": "https://wisetraditions.libsyn.com/212-a-place-for-wonder",
+      "requested_url_sha256": "fdb7da9d737ce5ddfa84b304fa56894e8e4bee32b6e6ab42402b3ed8679751d4",
+      "media_url": "https://traffic.libsyn.com/secure/wisetraditions/A_place_for_wonder.mp3?dest-id=323969",
+      "publication_date_rss": "Mon, 28 Oct 2019 10:00:00 +0000",
+      "rss_duration": "33:26",
+      "verified_status_historical": "verified",
+      "verified_duration_seconds": 2005.532018,
+      "verified_first_timestamp": "00:00:00",
+      "verified_last_timestamp": "00:33:12",
+      "txt_sha256": "f8b4a953bd121d0a2973f101b24a6f2a1c82570ece653a64e304de34b2321303",
+      "mp3_sha256": "d36954a144114375722c762fed6bb9eb0554b60538e4018993575df8ef7e5e11",
+      "processing_log_sha256": "e976cdeb8955505a993c5f709feedd19ba7e3a6b9ccb4973a67314125d5140c4",
+      "verified_json_sha256": "2bd7b6d2dbdb689b21df36ab43206567b0a77733a3bed8eb511efe7c80807b90",
+      "txt_lines": 347,
+      "txt_chars": 33368,
+      "txt_bytes": 33368,
+      "prior_table_exact_reading_proof": false,
+      "read_by": "delegated_agent_semantic_reading",
+      "whole_saved_original_v3_txt_read": true,
+      "read_coverage_inclusive": [
+        1,
+        347
+      ],
+      "actual_read_chunks_inclusive": [
+        [
+          1,
+          120
+        ],
+        [
+          121,
+          235
+        ],
+        [
+          236,
+          347
+        ]
+      ],
+      "first_saved_timestamp": "00:00:00",
+      "last_saved_timestamp": "00:33:12",
+      "reading_completed_utc": "2026-12-08T19:36:57.059463+00:00",
+      "audio_listened": false,
+      "new_asr_performed": false,
+      "proof_ledger_file": "ledger-leitura.jsonl",
+      "proof_ledger_line": 13,
+      "proof_ledger_sha256": "5730f9695eb0cbaa4c194856d4cd584202e4434a7687740e2b64df9668de8e39",
+      "fixed_catalog_file": "catalogo-fixo.jsonl",
+      "fixed_catalog_line": 13,
+      "fixed_catalog_sha256": "405f38dcd0bfbadeefc15d02dc503ddf66ae80a78f48545faba2ad5205d45d78",
+      "before_version_table_sha256": "e6cd0bb2819c80c310f2178d74c2ff2ca7c204af22b12cec0da1406b279f1720",
+      "processing_command_status": "não preservado no log histórico; não reconstruído",
+      "limitations": "ASR existente, com erros/repetições/regressões possíveis; não equivale a escuta, precisão validada ou leitura de páginas/livros/cursos remetidos"
+    },
+    {
+      "guid": "c9fdcd5c6a78420b8d8550678286dc91",
+      "episode": 211,
+      "language": "en",
+      "version": "original_v3",
+      "title": "211: Bonus: Wise Traditions conference lineup",
+      "guest_identification": "Sally Fallon Morell",
+      "host_identification": "Hilda Labrada Gore",
+      "page_url": "https://wisetraditions.libsyn.com/211-bonus-wise-traditions-conference-lineup",
+      "requested_url_sha256": "abb9c4082a7b8424d59158bc0dd229a693b185dd975982b891cd965348f81fa5",
+      "media_url": "https://traffic.libsyn.com/secure/wisetraditions/Wise_Traditions_conference_lineup.mp3?dest-id=323969",
+      "publication_date_rss": "Wed, 23 Oct 2019 20:00:00 +0000",
+      "rss_duration": "21:46",
+      "verified_status_historical": "verified",
+      "verified_duration_seconds": 1305.499955,
+      "verified_first_timestamp": "00:00:01",
+      "verified_last_timestamp": "00:21:11",
+      "txt_sha256": "a9b11fd5a0e9ec03e57b5ae44adce16cb1d7e7b382107c511591160540141af7",
+      "mp3_sha256": "5485b6048d4905235af6622ebfb95bac8a0434510d4ed63ef1c07a640f30b7c7",
+      "processing_log_sha256": "8036ebe94ba2ddbf2be8765d3cfe2947508eb3b3d099e4157b08c799b578da65",
+      "verified_json_sha256": "b73d295782435d57f02846f201908ffcd948571ef0c7c881d2f443b4e9e9dd3e",
+      "txt_lines": 270,
+      "txt_chars": 23584,
+      "txt_bytes": 23584,
+      "prior_table_exact_reading_proof": false,
+      "read_by": "delegated_agent_semantic_reading",
+      "whole_saved_original_v3_txt_read": true,
+      "read_coverage_inclusive": [
+        1,
+        270
+      ],
+      "actual_read_chunks_inclusive": [
+        [
+          1,
+          135
+        ],
+        [
+          136,
+          270
+        ]
+      ],
+      "first_saved_timestamp": "00:00:01",
+      "last_saved_timestamp": "00:21:11",
+      "reading_completed_utc": "2026-12-08T19:39:24.663391+00:00",
+      "audio_listened": false,
+      "new_asr_performed": false,
+      "proof_ledger_file": "ledger-leitura.jsonl",
+      "proof_ledger_line": 14,
+      "proof_ledger_sha256": "5730f9695eb0cbaa4c194856d4cd584202e4434a7687740e2b64df9668de8e39",
+      "fixed_catalog_file": "catalogo-fixo.jsonl",
+      "fixed_catalog_line": 14,
+      "fixed_catalog_sha256": "405f38dcd0bfbadeefc15d02dc503ddf66ae80a78f48545faba2ad5205d45d78",
+      "before_version_table_sha256": "e6cd0bb2819c80c310f2178d74c2ff2ca7c204af22b12cec0da1406b279f1720",
+      "processing_command_status": "não preservado no log histórico; não reconstruído",
+      "limitations": "ASR existente, com erros/repetições/regressões possíveis; não equivale a escuta, precisão validada ou leitura de páginas/livros/cursos remetidos"
+    },
+    {
+      "guid": "faa41e5ac9504cde821719ba824cb36e",
+      "episode": 210,
+      "language": "en",
+      "version": "original_v3",
+      "title": "210: Wheat you can eat",
+      "guest_identification": "Bob Quinn",
+      "host_identification": "Hilda Labrada Gore",
+      "page_url": "https://wisetraditions.libsyn.com/210-wheat-you-can-eat",
+      "requested_url_sha256": "aaf6c22f5929d4605e5fd90d964cbc1684677b638eb1efb409a6cded33a3732a",
+      "media_url": "https://traffic.libsyn.com/secure/wisetraditions/Wheat_you_can_eat.mp3?dest-id=323969",
+      "publication_date_rss": "Mon, 21 Oct 2019 10:00:00 +0000",
+      "rss_duration": "32:48",
+      "verified_status_historical": "verified",
+      "verified_duration_seconds": 1967.59585,
+      "verified_first_timestamp": "00:00:00",
+      "verified_last_timestamp": "00:32:41",
+      "txt_sha256": "9b9a80df1903722d7a2f2fb7446eb638c6bcc8ddc11d433c61cb46dd004ad82d",
+      "mp3_sha256": "64cb088b35997ee6efe1d0afa4ed2adb624f0090419688a743615311afacf0a9",
+      "processing_log_sha256": "3603d4e60f2e3c16723437df1486459648008ec715823f62140a8aa2a958b88b",
+      "verified_json_sha256": "432bae9c18f63b62f27bdaa829bdf266178bbdbfec084482155ef103a8d4823f",
+      "txt_lines": 415,
+      "txt_chars": 38022,
+      "txt_bytes": 38022,
+      "prior_table_exact_reading_proof": false,
+      "read_by": "delegated_agent_semantic_reading",
+      "whole_saved_original_v3_txt_read": true,
+      "read_coverage_inclusive": [
+        1,
+        415
+      ],
+      "actual_read_chunks_inclusive": [
+        [
+          1,
+          140
+        ],
+        [
+          141,
+          280
+        ],
+        [
+          281,
+          415
+        ]
+      ],
+      "first_saved_timestamp": "00:00:00",
+      "last_saved_timestamp": "00:32:41",
+      "reading_completed_utc": "2026-12-08T19:39:43.991509+00:00",
+      "audio_listened": false,
+      "new_asr_performed": false,
+      "proof_ledger_file": "ledger-leitura.jsonl",
+      "proof_ledger_line": 15,
+      "proof_ledger_sha256": "5730f9695eb0cbaa4c194856d4cd584202e4434a7687740e2b64df9668de8e39",
+      "fixed_catalog_file": "catalogo-fixo.jsonl",
+      "fixed_catalog_line": 15,
+      "fixed_catalog_sha256": "405f38dcd0bfbadeefc15d02dc503ddf66ae80a78f48545faba2ad5205d45d78",
+      "before_version_table_sha256": "e6cd0bb2819c80c310f2178d74c2ff2ca7c204af22b12cec0da1406b279f1720",
+      "processing_command_status": "não preservado no log histórico; não reconstruído",
+      "limitations": "ASR existente, com erros/repetições/regressões possíveis; não equivale a escuta, precisão validada ou leitura de páginas/livros/cursos remetidos"
+    },
+    {
+      "guid": "a739cb3e54294cda979cae63d5316646",
+      "episode": 209,
+      "language": "en",
+      "version": "original_v3",
+      "title": "209: The wine you should drink",
+      "guest_identification": "Todd White",
+      "host_identification": "Hilda Labrada Gore",
+      "page_url": "https://wisetraditions.libsyn.com/209-the-wine-you-should-drink",
+      "requested_url_sha256": "c70f149cc76d2b6b0a4ffdaf5b446647a8e1bbc84fe1b280f4122df6adf9df2d",
+      "media_url": "https://traffic.libsyn.com/secure/wisetraditions/The_wine_you_should_drink.mp3?dest-id=323969",
+      "publication_date_rss": "Mon, 14 Oct 2019 10:00:00 +0000",
+      "rss_duration": "32:38",
+      "verified_status_historical": "verified",
+      "verified_duration_seconds": 1956.975102,
+      "verified_first_timestamp": "00:00:00",
+      "verified_last_timestamp": "00:32:27",
+      "txt_sha256": "c3994826676061379340cc29ac97582d757fcb4bcfff448415f35620e4be39b1",
+      "mp3_sha256": "de9117cb0cb429d545f0880464a129186040fc93cb3ee5dc3f4e2206bf05981f",
+      "processing_log_sha256": "d8094a3034a5fd12a8fa83565f51c3c8332e3859c55e1b1220123d0038f400fb",
+      "verified_json_sha256": "709b1799d7eef9e78dc7494a828ce3344bf652e94dc531164de398374634502a",
+      "txt_lines": 377,
+      "txt_chars": 34012,
+      "txt_bytes": 34012,
+      "prior_table_exact_reading_proof": false,
+      "read_by": "delegated_agent_semantic_reading",
+      "whole_saved_original_v3_txt_read": true,
+      "read_coverage_inclusive": [
+        1,
+        377
+      ],
+      "actual_read_chunks_inclusive": [
+        [
+          1,
+          125
+        ],
+        [
+          126,
+          250
+        ],
+        [
+          251,
+          377
+        ]
+      ],
+      "first_saved_timestamp": "00:00:00",
+      "last_saved_timestamp": "00:32:27",
+      "reading_completed_utc": "2026-12-08T19:40:05.370268+00:00",
+      "audio_listened": false,
+      "new_asr_performed": false,
+      "proof_ledger_file": "ledger-leitura.jsonl",
+      "proof_ledger_line": 16,
+      "proof_ledger_sha256": "5730f9695eb0cbaa4c194856d4cd584202e4434a7687740e2b64df9668de8e39",
+      "fixed_catalog_file": "catalogo-fixo.jsonl",
+      "fixed_catalog_line": 16,
+      "fixed_catalog_sha256": "405f38dcd0bfbadeefc15d02dc503ddf66ae80a78f48545faba2ad5205d45d78",
+      "before_version_table_sha256": "e6cd0bb2819c80c310f2178d74c2ff2ca7c204af22b12cec0da1406b279f1720",
+      "processing_command_status": "não preservado no log histórico; não reconstruído",
+      "limitations": "ASR existente, com erros/repetições/regressões possíveis; não equivale a escuta, precisão validada ou leitura de páginas/livros/cursos remetidos"
+    },
+    {
+      "guid": "3134baafd22249eba21b6665805af35d",
+      "episode": 208,
+      "language": "en",
+      "version": "original_v3",
+      "title": "208: Stressed out",
+      "guest_identification": "Timothy Weeks",
+      "host_identification": "Hilda Labrada Gore",
+      "page_url": "https://wisetraditions.libsyn.com/208-stressed-out",
+      "requested_url_sha256": "b16b0e9aa9258486799b504fc68cb5f88f45413fd08687622c3fcd3dc50e3daa",
+      "media_url": "https://traffic.libsyn.com/secure/wisetraditions/Stressed_out.mp3?dest-id=323969",
+      "publication_date_rss": "Mon, 07 Oct 2019 10:00:00 +0000",
+      "rss_duration": "35:47",
+      "verified_status_historical": "verified",
+      "verified_duration_seconds": 2145.99932,
+      "verified_first_timestamp": "00:00:00",
+      "verified_last_timestamp": "00:35:39",
+      "txt_sha256": "c9d299c36b69f8bc9a5d3d7279bb214bf6f3fab7ef63fd0dfd7c8b8b1b384295",
+      "mp3_sha256": "9a7a068fad611a35b4c4a76069c5dabf152b8d17f91661c92db42a453701b336",
+      "processing_log_sha256": "25b430efc4d154751fa3c1fa4b97a60a8e09c7c569ad87d738df15e32a474fcc",
+      "verified_json_sha256": "7d706fc6858eb28bc301729a2f45262926e15f3d4116a66230e3d987947219cc",
+      "txt_lines": 357,
+      "txt_chars": 36418,
+      "txt_bytes": 36418,
+      "prior_table_exact_reading_proof": false,
+      "read_by": "delegated_agent_semantic_reading",
+      "whole_saved_original_v3_txt_read": true,
+      "read_coverage_inclusive": [
+        1,
+        357
+      ],
+      "actual_read_chunks_inclusive": [
+        [
+          1,
+          120
+        ],
+        [
+          121,
+          240
+        ],
+        [
+          241,
+          357
+        ]
+      ],
+      "first_saved_timestamp": "00:00:00",
+      "last_saved_timestamp": "00:35:39",
+      "reading_completed_utc": "2026-12-08T19:40:21.921616+00:00",
+      "audio_listened": false,
+      "new_asr_performed": false,
+      "proof_ledger_file": "ledger-leitura.jsonl",
+      "proof_ledger_line": 17,
+      "proof_ledger_sha256": "5730f9695eb0cbaa4c194856d4cd584202e4434a7687740e2b64df9668de8e39",
+      "fixed_catalog_file": "catalogo-fixo.jsonl",
+      "fixed_catalog_line": 17,
+      "fixed_catalog_sha256": "405f38dcd0bfbadeefc15d02dc503ddf66ae80a78f48545faba2ad5205d45d78",
+      "before_version_table_sha256": "e6cd0bb2819c80c310f2178d74c2ff2ca7c204af22b12cec0da1406b279f1720",
+      "processing_command_status": "não preservado no log histórico; não reconstruído",
+      "limitations": "ASR existente, com erros/repetições/regressões possíveis; não equivale a escuta, precisão validada ou leitura de páginas/livros/cursos remetidos"
+    },
+    {
+      "guid": "bfb765c600f343c78bba834785f1200e",
+      "episode": 207,
+      "language": "en",
+      "version": "original_v3",
+      "title": "207: EMFs and cancer (part 2)",
+      "guest_identification": "Brandon LaGreca",
+      "host_identification": "Hilda Labrada Gore",
+      "page_url": "https://wisetraditions.libsyn.com/207-emfs-and-cancer-part-2-1",
+      "requested_url_sha256": "4250edcec344bbced2ade8236b289049c6879788408a533fcc7af5e984a3a738",
+      "media_url": "https://traffic.libsyn.com/secure/wisetraditions/207_EMFs_and_cancer_part_2.mp3?dest-id=323969",
+      "publication_date_rss": "Tue, 01 Oct 2019 03:08:01 +0000",
+      "rss_duration": "31:30",
+      "verified_status_historical": "verified",
+      "verified_duration_seconds": 1889.863605,
+      "verified_first_timestamp": "00:00:00",
+      "verified_last_timestamp": "00:31:22",
+      "txt_sha256": "91f0ca2cdeb683b28e22f5fccaae5872bd3afc54645f10d114e7b8f7853e645a",
+      "mp3_sha256": "f6fa02fe0ad49d12492089c49b17ef63ab4b8d06f75819e9137d06ddd5d7e875",
+      "processing_log_sha256": "f84e75d8dfd60b30dd6b30269066407687a48ebe3e94801d5d6cc8006deac74e",
+      "verified_json_sha256": "005ce9fa58f7b0f501280980ee27187332c80bc812beaaaf08a096e1ac14dcd7",
+      "txt_lines": 361,
+      "txt_chars": 35923,
+      "txt_bytes": 35923,
+      "prior_table_exact_reading_proof": false,
+      "read_by": "delegated_agent_semantic_reading",
+      "whole_saved_original_v3_txt_read": true,
+      "read_coverage_inclusive": [
+        1,
+        361
+      ],
+      "actual_read_chunks_inclusive": [
+        [
+          1,
+          120
+        ],
+        [
+          121,
+          240
+        ],
+        [
+          241,
+          361
+        ]
+      ],
+      "first_saved_timestamp": "00:00:00",
+      "last_saved_timestamp": "00:31:22",
+      "reading_completed_utc": "2026-12-08T19:40:38.205496+00:00",
+      "audio_listened": false,
+      "new_asr_performed": false,
+      "proof_ledger_file": "ledger-leitura.jsonl",
+      "proof_ledger_line": 18,
+      "proof_ledger_sha256": "5730f9695eb0cbaa4c194856d4cd584202e4434a7687740e2b64df9668de8e39",
+      "fixed_catalog_file": "catalogo-fixo.jsonl",
+      "fixed_catalog_line": 18,
+      "fixed_catalog_sha256": "405f38dcd0bfbadeefc15d02dc503ddf66ae80a78f48545faba2ad5205d45d78",
+      "before_version_table_sha256": "e6cd0bb2819c80c310f2178d74c2ff2ca7c204af22b12cec0da1406b279f1720",
+      "processing_command_status": "não preservado no log histórico; não reconstruído",
+      "limitations": "ASR existente, com erros/repetições/regressões possíveis; não equivale a escuta, precisão validada ou leitura de páginas/livros/cursos remetidos"
+    },
+    {
+      "guid": "36d2ea72f4be4f7ebb8125a3bae942e5",
+      "episode": 206,
+      "language": "en",
+      "version": "original_v3",
+      "title": "206: EMFs and cancer",
+      "guest_identification": "Brandon LaGreca",
+      "host_identification": "Hilda Labrada Gore",
+      "page_url": "https://wisetraditions.libsyn.com/206-emfs-and-cancer",
+      "requested_url_sha256": "63f26c41a37709d2139d6d5dd9d167bc0224c70bd3a939780accc027da5ed50b",
+      "media_url": "https://traffic.libsyn.com/secure/wisetraditions/EMFs_and_Cancer_part_1.mp3?dest-id=323969",
+      "publication_date_rss": "Mon, 23 Sep 2019 10:00:00 +0000",
+      "rss_duration": "34:47",
+      "verified_status_historical": "verified",
+      "verified_duration_seconds": 2086.29161,
+      "verified_first_timestamp": "00:00:00",
+      "verified_last_timestamp": "00:34:40",
+      "txt_sha256": "713f26e64b60b501126d1151f1ae009148897a5854cba06a2e5a060e95b6cf32",
+      "mp3_sha256": "7d3086f7a6b1e2a849183a2a295dec27df560c3d6e110565127b3b55929f7338",
+      "processing_log_sha256": "3a689d263475cf582a6fd3e0870eca5e3e7ce1fb6a7028e102c4a0bed9602a73",
+      "verified_json_sha256": "38aed45c71e535b1196cd64d7dc3fea922e12c4569647db2281c3651fe5042d4",
+      "txt_lines": 392,
+      "txt_chars": 39207,
+      "txt_bytes": 39207,
+      "prior_table_exact_reading_proof": false,
+      "read_by": "delegated_agent_semantic_reading",
+      "whole_saved_original_v3_txt_read": true,
+      "read_coverage_inclusive": [
+        1,
+        392
+      ],
+      "actual_read_chunks_inclusive": [
+        [
+          1,
+          130
+        ],
+        [
+          131,
+          260
+        ],
+        [
+          261,
+          392
+        ]
+      ],
+      "first_saved_timestamp": "00:00:00",
+      "last_saved_timestamp": "00:34:40",
+      "reading_completed_utc": "2026-12-08T19:40:58.569605+00:00",
+      "audio_listened": false,
+      "new_asr_performed": false,
+      "proof_ledger_file": "ledger-leitura.jsonl",
+      "proof_ledger_line": 19,
+      "proof_ledger_sha256": "5730f9695eb0cbaa4c194856d4cd584202e4434a7687740e2b64df9668de8e39",
+      "fixed_catalog_file": "catalogo-fixo.jsonl",
+      "fixed_catalog_line": 19,
+      "fixed_catalog_sha256": "405f38dcd0bfbadeefc15d02dc503ddf66ae80a78f48545faba2ad5205d45d78",
+      "before_version_table_sha256": "e6cd0bb2819c80c310f2178d74c2ff2ca7c204af22b12cec0da1406b279f1720",
+      "processing_command_status": "não preservado no log histórico; não reconstruído",
+      "limitations": "ASR existente, com erros/repetições/regressões possíveis; não equivale a escuta, precisão validada ou leitura de páginas/livros/cursos remetidos"
+    },
+    {
+      "guid": "d4d0d1e33f994c2e88e39f25f127395e",
+      "episode": 205,
+      "language": "en",
+      "version": "original_v3",
+      "title": "205: The oldest foods on earth",
+      "guest_identification": "John Newton",
+      "host_identification": "Hilda Labrada Gore",
+      "page_url": "https://wisetraditions.libsyn.com/205-the-oldest-foods-on-earth",
+      "requested_url_sha256": "0c55d03c41917c4d89668e2e6b49aef61553100d97fa4ba262af9600278e4b0f",
+      "media_url": "https://traffic.libsyn.com/secure/wisetraditions/205_oldest_foods_on_earth.mp3?dest-id=323969",
+      "publication_date_rss": "Mon, 16 Sep 2019 10:00:00 +0000",
+      "rss_duration": "29:24",
+      "verified_status_historical": "verified",
+      "verified_duration_seconds": 1763.069728,
+      "verified_first_timestamp": "00:00:00",
+      "verified_last_timestamp": "00:29:19",
+      "txt_sha256": "2c3669a26dd8cfbaca2732a6e0dc8b6edf1774ce7dbcf18c8e726724aeecf7bc",
+      "mp3_sha256": "e8b0a0b300642e180a289f52af943e5d6a687e1b59c9c67cbada4285639e0126",
+      "processing_log_sha256": "b45609f56310ecab73cc95d23f5569c6601cfd9c8eba833dc7b415d9c8f72843",
+      "verified_json_sha256": "d0503b32a1e4c17eaa9b06147c9e1b0407b64cc2a8ac7d6141dec903b2536946",
+      "txt_lines": 337,
+      "txt_chars": 31779,
+      "txt_bytes": 31779,
+      "prior_table_exact_reading_proof": false,
+      "read_by": "delegated_agent_semantic_reading",
+      "whole_saved_original_v3_txt_read": true,
+      "read_coverage_inclusive": [
+        1,
+        337
+      ],
+      "actual_read_chunks_inclusive": [
+        [
+          1,
+          115
+        ],
+        [
+          116,
+          225
+        ],
+        [
+          226,
+          337
+        ]
+      ],
+      "first_saved_timestamp": "00:00:00",
+      "last_saved_timestamp": "00:29:19",
+      "reading_completed_utc": "2026-12-08T19:41:17.519950+00:00",
+      "audio_listened": false,
+      "new_asr_performed": false,
+      "proof_ledger_file": "ledger-leitura.jsonl",
+      "proof_ledger_line": 20,
+      "proof_ledger_sha256": "5730f9695eb0cbaa4c194856d4cd584202e4434a7687740e2b64df9668de8e39",
+      "fixed_catalog_file": "catalogo-fixo.jsonl",
+      "fixed_catalog_line": 20,
+      "fixed_catalog_sha256": "405f38dcd0bfbadeefc15d02dc503ddf66ae80a78f48545faba2ad5205d45d78",
+      "before_version_table_sha256": "e6cd0bb2819c80c310f2178d74c2ff2ca7c204af22b12cec0da1406b279f1720",
+      "processing_command_status": "não preservado no log histórico; não reconstruído",
+      "limitations": "ASR existente, com erros/repetições/regressões possíveis; não equivale a escuta, precisão validada ou leitura de páginas/livros/cursos remetidos"
+    }
+  ]
+}

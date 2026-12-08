@@ -401,3 +401,6 @@
 - [Tabelas completas:239resultadosUBE e80mediçõesVitaK](wiki/temas/resultados-wapf-laudos44.md)
 
 - [WAPF:quatro figuras e a identificação analítica de vitaminaD](wiki/fontes/wapf-imagens-a061-quatro.md)
+
+- [Wise Traditions: vinte ASRs EN completos,228–205 selecionados](wiki/fontes/wapf-audio-en20b-leituras.md)
+- [Gelatina, sopa de ossos, tutano e kefir: caderno dos vinte ASRs](wiki/temas/receitas-wapf-audio-en20b.md)

@@ -284,3 +284,5 @@ O [cadernoB42](receitas-wapf-comentarios-b42.md#sorvete-de-cranberry-gelatina-é
 A [souse de partes suínas e ossos de pescoço bovino](receitas-wapf-corpos-b123.md#carne-suína-gelificada-hogs-head-souse-meat) usa pés, orelhas, focinhos e rabos, depois refrigeração. O original drena a água da cocção; não é uma dose conhecida de gelatina dissolvida no caldo. A ficha preserva medidas e divergências, com pão/crackers como acompanhamentos separados.
 
 O [episódio247](../fontes/wapf-audio-en247-leitura.md) não mede açúcar residual da kombucha: a avaliação de sabor narrada não estabelece carboidratos zero nas balas. Também não fornece equivalência para substituir o açúcar de uma fermentação por adoçante.
+
+O [EN227](receitas-wapf-audio-en20b.md#gel-de-gelatina-explicação-geral-não-fórmula-completa) descreve aquecer/resfriar água com gelatina em uma analogia e diz97%de água sem base declarada. Não é fórmula reproduzível e não autoriza calcular3%de gelatina.

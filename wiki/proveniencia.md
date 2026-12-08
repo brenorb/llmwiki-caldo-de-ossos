@@ -323,3 +323,7 @@ Os [44laudos](fontes/wapf-laudos44-vitaminas.md) têm49páginas textuais/visuais
 ## Figuras A061 e identidade analítica
 
 A [nota das quatro imagens](fontes/wapf-imagens-a061-quatro.md) registra4rasters/8painéis inteiros vistos por subagente/principal; hashes e contextoHTMLfocal conferidos. Sem segunda íntegra da página ou fontes externas. Resposta de detector sem unidade não virouIU/ng; tempos exatos da figura4 são da legenda, não digitalização. Crítica à identidade do pico atribuída ao autor, sem renomear analitos ou extrapolar para produtos atuais/caldo.
+
+## Vinte ASRs EN adicionais
+
+O [lote20B](fontes/wapf-audio-en20b-leituras.md) reúne7279linhas/684.868caracteres completos por subagente. Principal conferiu80hashes/faixas/identidades, leu derivações e focais227/220/219/215, sem segunda íntegra. Percentual sem base não virou receita, quatro refeições não viraram rendimento de caldo e kefir permanece separado.20logs têm totais anunciados/concluídos iguais na checagem de linhas completas; QA anterior com duplicação por substring preservado privadamente. Delta87/90 na base426/435, sem novaASR/escuta; snapshot anterior conciliado ao atual porGUID/SHA.

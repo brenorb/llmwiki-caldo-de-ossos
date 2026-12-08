@@ -1,0 +1,3160 @@
+{
+  "data": "2026-12-08",
+  "universo_catalogado": {
+    "PDF_SHA256_distintos": 486,
+    "paginas_soma_atual": 15372,
+    "paginas_total_historico": 15374,
+    "limite": "divergência preservada; não recontagem física global nem site completo"
+  },
+  "lotes_conciliados": "44 laudos, seis anexos e leituras exatas anteriores; apenas estes quinze objetos são derivados aqui",
+  "escopo_derivacao": {
+    "objetos": 15,
+    "paginas_fisicas_lidas_texto_visual": 189,
+    "TXT_linhas": 9448,
+    "TXT_caracteres": 804710
+  },
+  "fontes_congeladas": [
+    {
+      "lote": 5,
+      "manifesto_sha256": "e03a5209aa49a71a81fb791714cd37e24391df12f207619e6de03a7871ed98c8",
+      "culinaria_json_sha256": "09e057a5f9bfed6fadc6ac1293d793d2990a94d3fce1d8592f123da0b3499916"
+    },
+    {
+      "lote": 10,
+      "manifesto_sha256": "cbf2641258021dd862168c655fdb7a2fdf606bd6d67634845f7140c653999189",
+      "culinaria_json_sha256": "d2047c9d3b94fc1b03748855bb4e5f10d38f9cbacb4b0ca6739653472507979d"
+    }
+  ],
+  "objetos": [
+    {
+      "ID": "PDF5-01",
+      "URL": "https://www.westonaprice.org/wp-content/flip-books/Winter2016/WiseTraditions-Winter-2016.pdf",
+      "URL_final": "https://www.westonaprice.org/wp-content/flip-books/Winter2016/WiseTraditions-Winter-2016.pdf",
+      "aliases_exatos": [
+        "https://www.westonaprice.org/wp-content/flip-books/Winter2016/WiseTraditions-Winter-2016.pdf"
+      ],
+      "titulo": "Wise Traditions, Winter 2016, vol. 17, n. 4",
+      "autor_observado": "The Weston A. Price Foundation; edição Sally Fallon Morell e Kathy Kramer; autorias individuais variam por artigo",
+      "data_editorial_observada": "Winter 2016; data editorial sazonal, sem dia/mês declarados",
+      "idioma_observado": "inglês",
+      "versao": {
+        "PDF_sha256": "63ae3d5790d5b76b894d73fa30bc8ff057f0a5eb024e36d296de101b4d6472f7",
+        "PDF_bytes": 76000012,
+        "TXT_sha256": "860c9fa17b3f50010608799a6a2a3333f729ffd33ff01093f88d392c65d09581",
+        "TXT_linhas": 6675,
+        "TXT_caracteres": 569290,
+        "datas_tecnicas_arquivo": {
+          "CreationDate": "Thu Jan 26 15:54:36 2017 -02",
+          "ModDate": "Thu Jan 26 16:34:09 2017 -02"
+        },
+        "HTTP": 200,
+        "adquirido_UTC": "2026-12-08T20:20:30.763384+00:00",
+        "SHA_igual_catalogo": true
+      },
+      "paginas_fisicas": 120,
+      "paginas_impressas": "capa/expediente, 1–116, eventos e contracapa; diferença física/ impressa geralmente +2",
+      "faixa_paginas_lidas": [
+        1,
+        120
+      ],
+      "faixa_linhas_TXT_completo": [
+        1,
+        6675
+      ],
+      "provas_por_pagina": [
+        {
+          "pagina_fisica": 1,
+          "TXT_pagina_sha256": "ac0864e73e6e13fa771254417b8b6e368208df673e59645b00fd3f4aa6fc7154",
+          "faixa_linhas_lida": [
+            1,
+            125
+          ],
+          "TXT_pagina_caracteres": 7274,
+          "render_sha256": "a6adfb9414ea6d69896d28e39c62cb885e3c4b44eebb76aa8a3e3c3ef889970f",
+          "texto_inteiro_lido": true,
+          "visual_inteiro_examinado": true
+        },
+        {
+          "pagina_fisica": 2,
+          "TXT_pagina_sha256": "5f94798ad04d8b33136d7d97ff812ab58659ddea86810fe002f41d04dc3dbb44",
+          "faixa_linhas_lida": [
+            1,
+            376
+          ],
+          "TXT_pagina_caracteres": 27145,
+          "render_sha256": "658eeedb0cecce69454f08d5bc66afbcd6d7dc9e86b83c44d03e6dcecd9dfb09",
+          "texto_inteiro_lido": true,
+          "visual_inteiro_examinado": true
+        },
+        {
+          "pagina_fisica": 3,
+          "TXT_pagina_sha256": "1ca0c6775bfd6cb1915be757af8fbe7f3050c34b16fa04d86885158264dae95a",
+          "faixa_linhas_lida": [
+            1,
+            48
+          ],
+          "TXT_pagina_caracteres": 3364,
+          "render_sha256": "90436425e2edeceb49e1aad3064471fe6a907cee81fa042e34827c874b489211",
+          "texto_inteiro_lido": true,
+          "visual_inteiro_examinado": true
+        },
+        {
+          "pagina_fisica": 4,
+          "TXT_pagina_sha256": "88d12551d7677d4bfcf3648b2525cf40a9a3e4c81f9f1fa997887f46e82d18d1",
+          "faixa_linhas_lida": [
+            1,
+            88
+          ],
+          "TXT_pagina_caracteres": 5741,
+          "render_sha256": "2761eb565bdde013ef39ed728d6a3da51cb2914bad4483eb7e2f81b6d6b5b315",
+          "texto_inteiro_lido": true,
+          "visual_inteiro_examinado": true
+        },
+        {
+          "pagina_fisica": 5,
+          "TXT_pagina_sha256": "1ee609315b138975efbd35753545864e3b0922c769b2274e2c6a19df9c13ae2b",
+          "faixa_linhas_lida": [
+            1,
+            36
+          ],
+          "TXT_pagina_caracteres": 3653,
+          "render_sha256": "8139e41873cb9c9489d48802a369c841851bc88625030670cc98b89c6dea4db9",
+          "texto_inteiro_lido": true,
+          "visual_inteiro_examinado": true
+        },
+        {
+          "pagina_fisica": 6,
+          "TXT_pagina_sha256": "b83e887be4d4797666b76d1bf89512af33220cfd00681be456ac1179372b70e5",
+          "faixa_linhas_lida": [
+            1,
+            45
+          ],
+          "TXT_pagina_caracteres": 5416,
+          "render_sha256": "0642946469292b3acc59a1ec47fc755a5880b018351ba0175df29550fea31e2e",
+          "texto_inteiro_lido": true,
+          "visual_inteiro_examinado": true
+        },
+        {
+          "pagina_fisica": 7,
+          "TXT_pagina_sha256": "643bf77a08cbcc073a0e270557d0d1505d876780a88d047bbee36b2616af9986",
+          "faixa_linhas_lida": [
+            1,
+            45
+          ],
+          "TXT_pagina_caracteres": 5541,
+          "render_sha256": "996951c8364942dc564226b62bf2a931567de2fff80ad0f80162d9764b1c9644",
+          "texto_inteiro_lido": true,
+          "visual_inteiro_examinado": true
+        },
+        {
+          "pagina_fisica": 8,
+          "TXT_pagina_sha256": "8d74397a8b9bd72363dc618961adf14493d37fc710b67c3fc4f2c80475597085",
+          "faixa_linhas_lida": [
+            1,
+            34
+          ],
+          "TXT_pagina_caracteres": 3337,
+          "render_sha256": "4d1d0d1c5194ed7844c2492ca85bf931a98051b5ed0d8daf20c4b527835fac79",
+          "texto_inteiro_lido": true,
+          "visual_inteiro_examinado": true
+        },
+        {
+          "pagina_fisica": 9,
+          "TXT_pagina_sha256": "61c4dbb9bb7b82fe013d28bdacad435a1068e933766f29a553ac58e581df84e8",
+          "faixa_linhas_lida": [
+            1,
+            29
+          ],
+          "TXT_pagina_caracteres": 2265,
+          "render_sha256": "e84812e688ecd543fae8a6e40a7f092dc3d46bf427bba898b4837b6fe6d42926",
+          "texto_inteiro_lido": true,
+          "visual_inteiro_examinado": true
+        },
+        {
+          "pagina_fisica": 10,
+          "TXT_pagina_sha256": "92975b42a3b539d53ccc26a1d88fe73a3d73b9ab133cad6e0e1d5250c55a0ab4",
+          "faixa_linhas_lida": [
+            1,
+            35
+          ],
+          "TXT_pagina_caracteres": 3859,
+          "render_sha256": "fac97bcf3958b9d5cd77fec16d2d6a218c36f7798760ff360fd11d9aa04a671e",
+          "texto_inteiro_lido": true,
+          "visual_inteiro_examinado": true
+        },
+        {
+          "pagina_fisica": 11,
+          "TXT_pagina_sha256": "4b9a11193bfb4c12f7e3fa1eb23fe555026f9c2cb8124cae55e3519ebbb17241",
+          "faixa_linhas_lida": [
+            1,
+            46
+          ],
+          "TXT_pagina_caracteres": 5519,
+          "render_sha256": "4ff1943a3e68864d615c6953c64fc8a2207a1429450db6b947fb0b56bbf929d8",
+          "texto_inteiro_lido": true,
+          "visual_inteiro_examinado": true
+        },
+        {
+          "pagina_fisica": 12,
+          "TXT_pagina_sha256": "1aef3bd7b145746981a2bda9cf03442e131e6222e99cef3128c391e83b390510",
+          "faixa_linhas_lida": [
+            1,
+            47
+          ],
+          "TXT_pagina_caracteres": 5493,
+          "render_sha256": "221c50a8d4770e131d01c8c478f026ff4305fe6d1d9b9662f9dffc5730e891f0",
+          "texto_inteiro_lido": true,
+          "visual_inteiro_examinado": true
+        },
+        {
+          "pagina_fisica": 13,
+          "TXT_pagina_sha256": "0cc82e06412d8e84530a6e7c55ed360bd1df42bbae04188d7cbcab18da958872",
+          "faixa_linhas_lida": [
+            1,
+            45
+          ],
+          "TXT_pagina_caracteres": 5310,
+          "render_sha256": "a610c10b8e3cda66b015b51b48c3744d7d1032d7699b2befee1146a2716f2edf",
+          "texto_inteiro_lido": true,
+          "visual_inteiro_examinado": true
+        },
+        {
+          "pagina_fisica": 14,
+          "TXT_pagina_sha256": "568910662b7bdc4a5cab9ab3537c9500e940f16f277321b220a37188b2fb4fd8",
+          "faixa_linhas_lida": [
+            1,
+            50
+          ],
+          "TXT_pagina_caracteres": 5909,
+          "render_sha256": "9aa8f63e7527aa672930a2eac1d4e1ebc3965e62174eccb3fc86b4f961401de3",
+          "texto_inteiro_lido": true,
+          "visual_inteiro_examinado": true
+        },
+        {
+          "pagina_fisica": 15,
+          "TXT_pagina_sha256": "12ce536278156365bac51176a8d1605f2e7c9b367d7943031690938b99635681",
+          "faixa_linhas_lida": [
+            1,
+            24
+          ],
+          "TXT_pagina_caracteres": 1382,
+          "render_sha256": "9f4c4adf0d80b527c3968e0b9e091794166d244b9857866e0376c34b9306789c",
+          "texto_inteiro_lido": true,
+          "visual_inteiro_examinado": true
+        },
+        {
+          "pagina_fisica": 16,
+          "TXT_pagina_sha256": "aa043916a6f6788154d6119f6ea081e380a9b92643a1e661b997173bc9b34905",
+          "faixa_linhas_lida": [
+            1,
+            51
+          ],
+          "TXT_pagina_caracteres": 5913,
+          "render_sha256": "bc4f0b15f33f447e825bb0a618e19519dd9286efedc841a369f14c60682a2769",
+          "texto_inteiro_lido": true,
+          "visual_inteiro_examinado": true
+        },
+        {
+          "pagina_fisica": 17,
+          "TXT_pagina_sha256": "39eaecb2f218c558fca88b44f4490ecbacb411b9c7956e62daab545e17d0731c",
+          "faixa_linhas_lida": [
+            1,
+            54
+          ],
+          "TXT_pagina_caracteres": 5468,
+          "render_sha256": "ddb6993104f0107a2a8ff95b650cf752853386c401551b487294b251ffc6807a",
+          "texto_inteiro_lido": true,
+          "visual_inteiro_examinado": true
+        },
+        {
+          "pagina_fisica": 18,
+          "TXT_pagina_sha256": "a564744edd6a571bb1c6a936907c83c6d7014d86f881d9dcbdc1e88d51e96077",
+          "faixa_linhas_lida": [
+            1,
+            54
+          ],
+          "TXT_pagina_caracteres": 4817,
+          "render_sha256": "ead03be820f60c0770032df39dcc4c1d81fa13a05402a2a09e2f4bbc501377fc",
+          "texto_inteiro_lido": true,
+          "visual_inteiro_examinado": true
+        },
+        {
+          "pagina_fisica": 19,
+          "TXT_pagina_sha256": "ac107d9e80458493f30f2799cefd38569b2dd875b3b3cbb6780c4886b60601f0",
+          "faixa_linhas_lida": [
+            1,
+            54
+          ],
+          "TXT_pagina_caracteres": 5498,
+          "render_sha256": "d615d12e5a0740ecb1e66e78ebc0f4c29ff9c27489d1971cd536cef9fdb351b4",
+          "texto_inteiro_lido": true,
+          "visual_inteiro_examinado": true
+        },
+        {
+          "pagina_fisica": 20,
+          "TXT_pagina_sha256": "790ee9550819398b4475dcba6947efcfc9eb8254d6f8553d5cd95ab7cd919eec",
+          "faixa_linhas_lida": [
+            1,
+            51
+          ],
+          "TXT_pagina_caracteres": 5720,
+          "render_sha256": "036ea688836b43983f5ff18be4a8a9d9e97d500846ccc1d7784eee6c2cf2f160",
+          "texto_inteiro_lido": true,
+          "visual_inteiro_examinado": true
+        },
+        {
+          "pagina_fisica": 21,
+          "TXT_pagina_sha256": "a99fa826a513ae7b1c1699f22d22d539455be99382f8212c48467d3348cd12f7",
+          "faixa_linhas_lida": [
+            1,
+            56
+          ],
+          "TXT_pagina_caracteres": 4097,
+          "render_sha256": "5ff141f5d64b74b4624d27c9981d04056b412e78646de07f831dbcc746c37f3e",
+          "texto_inteiro_lido": true,
+          "visual_inteiro_examinado": true
+        },
+        {
+          "pagina_fisica": 22,
+          "TXT_pagina_sha256": "b4f3c232e0626dd0929723e201eacb0c53cca40ab436d74958fb4f0dcf3212b0",
+          "faixa_linhas_lida": [
+            1,
+            26
+          ],
+          "TXT_pagina_caracteres": 1378,
+          "render_sha256": "99f083c9e9123bae6dc0c741e7927e8536be527615247ad7e69d8b50b666e35f",
+          "texto_inteiro_lido": true,
+          "visual_inteiro_examinado": true
+        },
+        {
+          "pagina_fisica": 23,
+          "TXT_pagina_sha256": "b2153dff49143048dc709dbef606f2dbf60f1eb5978423a9d0f85b2b64ec3d65",
+          "faixa_linhas_lida": [
+            1,
+            52
+          ],
+          "TXT_pagina_caracteres": 5069,
+          "render_sha256": "1b6deb559394b835a6ff69878774ba0cc3ed4772e77dbf6f0056410c0b723912",
+          "texto_inteiro_lido": true,
+          "visual_inteiro_examinado": true
+        },
+        {
+          "pagina_fisica": 24,
+          "TXT_pagina_sha256": "da433f9b3337b419b8be7999f865318eb2819ff91f7fac7f528a89c2832ba8b6",
+          "faixa_linhas_lida": [
+            1,
+            55
+          ],
+          "TXT_pagina_caracteres": 5762,
+          "render_sha256": "9111e61f4d526246225cd97efc621925ba75d1cb63b14d2a07c129e76dab142e",
+          "texto_inteiro_lido": true,
+          "visual_inteiro_examinado": true
+        },
+        {
+          "pagina_fisica": 25,
+          "TXT_pagina_sha256": "aaaee2d2d7ed477d9b9d2944655e513ab4dc4ce344c44316cc4311b6f3e704e7",
+          "faixa_linhas_lida": [
+            1,
+            54
+          ],
+          "TXT_pagina_caracteres": 5130,
+          "render_sha256": "560d1733cefc4a652a37febbf6e9b31cb7e6bbe125bccef9e36e68bd062d53c2",
+          "texto_inteiro_lido": true,
+          "visual_inteiro_examinado": true
+        },
+        {
+          "pagina_fisica": 26,
+          "TXT_pagina_sha256": "dc3ba187d0f507b368e6399082c06609225464fcd6e610bf9d28f010628511b5",
+          "faixa_linhas_lida": [
+            1,
+            56
+          ],
+          "TXT_pagina_caracteres": 5329,
+          "render_sha256": "63a5b0198f2c833ad3b3543da6132a05cf5919068fe1841a4ca476a4619b3ef5",
+          "texto_inteiro_lido": true,
+          "visual_inteiro_examinado": true
+        },
+        {
+          "pagina_fisica": 27,
+          "TXT_pagina_sha256": "6f28effa2c10dede17afe965d051e93ed90777d8c2ccd6f02c1d8ba96b32d968",
+          "faixa_linhas_lida": [
+            1,
+            55
+          ],
+          "TXT_pagina_caracteres": 4773,
+          "render_sha256": "e0ebd2cd7bfcd0b4df319782888e89e1344538979e7c07fc9874654ab5a39d52",
+          "texto_inteiro_lido": true,
+          "visual_inteiro_examinado": true
+        },
+        {
+          "pagina_fisica": 28,
+          "TXT_pagina_sha256": "556a4eba55cc75465f8e36bbb78dbd73807ae03e6797488c22b60bcc96c5e00e",
+          "faixa_linhas_lida": [
+            1,
+            54
+          ],
+          "TXT_pagina_caracteres": 3934,
+          "render_sha256": "387bb1f7c2c9bdea9107103f2347e680af3fb7283a52fef3062aed09a4ad136a",
+          "texto_inteiro_lido": true,
+          "visual_inteiro_examinado": true
+        },
+        {
+          "pagina_fisica": 29,
+          "TXT_pagina_sha256": "159ccde2ca1b0f0b36a2fbc5a4bcc8ccadc8565892bb08e8ebc62977dd761599",
+          "faixa_linhas_lida": [
+            1,
+            54
+          ],
+          "TXT_pagina_caracteres": 5527,
+          "render_sha256": "f8f402b9c7584d92e173a31ad48b3a339579491ec57e43350c318fc4a64a5bae",
+          "texto_inteiro_lido": true,
+          "visual_inteiro_examinado": true
+        },
+        {
+          "pagina_fisica": 30,
+          "TXT_pagina_sha256": "38b6691d440ae49aa725c2b6dcd418a8d8f2794b940bc2b47aba6587935dcce5",
+          "faixa_linhas_lida": [
+            1,
+            63
+          ],
+          "TXT_pagina_caracteres": 7534,
+          "render_sha256": "49945e62974a15e06aaad2b00ce6bf4f37637248f4f6919c410772816daae406",
+          "texto_inteiro_lido": true,
+          "visual_inteiro_examinado": true
+        },
+        {
+          "pagina_fisica": 31,
+          "TXT_pagina_sha256": "9156722e6342b4eb8e88a0cb82deb23e03ec8cb7768db91d0c7308a5683161fe",
+          "faixa_linhas_lida": [
+            1,
+            23
+          ],
+          "TXT_pagina_caracteres": 1314,
+          "render_sha256": "12d9f3fcc00e715a7f3bc412e5f65680bf964a90d2bc2a0225e5d4ad978288b6",
+          "texto_inteiro_lido": true,
+          "visual_inteiro_examinado": true
+        },
+        {
+          "pagina_fisica": 32,
+          "TXT_pagina_sha256": "270d8b35e2c2dc9761bcf1568ea14bc6a2b6657b32cea0fcba977b910e860d06",
+          "faixa_linhas_lida": [
+            1,
+            51
+          ],
+          "TXT_pagina_caracteres": 5868,
+          "render_sha256": "d93093e1a0768422ad0466a658255b56e092ebcd8d6477513c8d19350599d3ec",
+          "texto_inteiro_lido": true,
+          "visual_inteiro_examinado": true
+        },
+        {
+          "pagina_fisica": 33,
+          "TXT_pagina_sha256": "c357038dc19789d55659758ca4e58a8abc8983d08ee63b2bcef04f8212a327be",
+          "faixa_linhas_lida": [
+            1,
+            54
+          ],
+          "TXT_pagina_caracteres": 5434,
+          "render_sha256": "04a187376c559186c97c921880ff472c5026168aa3bc672a537f6f85531d9b26",
+          "texto_inteiro_lido": true,
+          "visual_inteiro_examinado": true
+        },
+        {
+          "pagina_fisica": 34,
+          "TXT_pagina_sha256": "e8f489f8274b5098a56d66286d153c562bd20e13569b980fa3791dcefac8826a",
+          "faixa_linhas_lida": [
+            1,
+            51
+          ],
+          "TXT_pagina_caracteres": 5678,
+          "render_sha256": "578f814f3c303eb5dbe8bc8176c5277d71fd088ee0bec613df359483b2f0c6d1",
+          "texto_inteiro_lido": true,
+          "visual_inteiro_examinado": true
+        },
+        {
+          "pagina_fisica": 35,
+          "TXT_pagina_sha256": "fd54e32c0048f58d06ca8616ce84f397a3509b9719394936cd229450fac9b25b",
+          "faixa_linhas_lida": [
+            1,
+            55
+          ],
+          "TXT_pagina_caracteres": 5172,
+          "render_sha256": "a6750c8649bd12c92a4eb2b5311fe4e740717f106395b263b1d80006604a0116",
+          "texto_inteiro_lido": true,
+          "visual_inteiro_examinado": true
+        },
+        {
+          "pagina_fisica": 36,
+          "TXT_pagina_sha256": "dbcf09d00417ede88b143bf036bd9fa720a011e41152f025af05f42d63cddbaa",
+          "faixa_linhas_lida": [
+            1,
+            32
+          ],
+          "TXT_pagina_caracteres": 1854,
+          "render_sha256": "3d4b2afb994af0ab54d856d6f973a329952f4f6bfcc8c2ff74ff37766356569b",
+          "texto_inteiro_lido": true,
+          "visual_inteiro_examinado": true
+        },
+        {
+          "pagina_fisica": 37,
+          "TXT_pagina_sha256": "a21560aef4bda3c2ed4b9c528b9f9a4c6f6c1e853992b2a70163ce5be2230616",
+          "faixa_linhas_lida": [
+            1,
+            53
+          ],
+          "TXT_pagina_caracteres": 5186,
+          "render_sha256": "07d99e54b24b603843c176245be791b1b121def4f8eb8bc9befa0f16f99f9d2f",
+          "texto_inteiro_lido": true,
+          "visual_inteiro_examinado": true
+        },
+        {
+          "pagina_fisica": 38,
+          "TXT_pagina_sha256": "9a85ab13a2a3cb2d8f6be0950f433ac39eaf8792ef0a5ae8a1cce26d669583a9",
+          "faixa_linhas_lida": [
+            1,
+            39
+          ],
+          "TXT_pagina_caracteres": 3765,
+          "render_sha256": "3884998775329c6319b0a288507962408c14e57c3534d0ad82666180b886b57e",
+          "texto_inteiro_lido": true,
+          "visual_inteiro_examinado": true
+        },
+        {
+          "pagina_fisica": 39,
+          "TXT_pagina_sha256": "c8185c25cebaa3e79453fab0db2529167478e701ccd02919fc13c13bf04b34cd",
+          "faixa_linhas_lida": [
+            1,
+            52
+          ],
+          "TXT_pagina_caracteres": 5354,
+          "render_sha256": "e79155f4a36e0c4af1759725a2b0e47b2778b35a1fbf6c7e111b74b5fbaa5dd1",
+          "texto_inteiro_lido": true,
+          "visual_inteiro_examinado": true
+        },
+        {
+          "pagina_fisica": 40,
+          "TXT_pagina_sha256": "a737b6fd5f20115567a6f2ec621bb639af45477ffc0d7a3b25f3b6bd1d94b299",
+          "faixa_linhas_lida": [
+            1,
+            41
+          ],
+          "TXT_pagina_caracteres": 4146,
+          "render_sha256": "5d24ffcaf34d54ccb814bc49ed776c0a665bf1bb2d3efa2b8b8f7277866310b6",
+          "texto_inteiro_lido": true,
+          "visual_inteiro_examinado": true
+        },
+        {
+          "pagina_fisica": 41,
+          "TXT_pagina_sha256": "2ad76bc25831578b2e6796f54561a18a51d813ba23ef100a28999807eede29f3",
+          "faixa_linhas_lida": [
+            1,
+            54
+          ],
+          "TXT_pagina_caracteres": 4877,
+          "render_sha256": "d84620d5ff16b198df78ca6b914c2cf851a49c43232d19fdbf28a666f4c95fac",
+          "texto_inteiro_lido": true,
+          "visual_inteiro_examinado": true
+        },
+        {
+          "pagina_fisica": 42,
+          "TXT_pagina_sha256": "d02a1ddc7fb16131c3b0b6dcf5591067fdce78982ec7c41a88a18fbf06c594f9",
+          "faixa_linhas_lida": [
+            1,
+            47
+          ],
+          "TXT_pagina_caracteres": 5102,
+          "render_sha256": "87a6c4ab468043434e6e8a9d1febd38f5b05bd8589e1a39559f8e7a9879c1d86",
+          "texto_inteiro_lido": true,
+          "visual_inteiro_examinado": true
+        },
+        {
+          "pagina_fisica": 43,
+          "TXT_pagina_sha256": "47f8120a73da60c312b8c7a2953f6be78679a889a46c80c18fb2d1ec22d68c30",
+          "faixa_linhas_lida": [
+            1,
+            28
+          ],
+          "TXT_pagina_caracteres": 1610,
+          "render_sha256": "0a1d2baa637f6dd4e1cb8a64ad3b7eae416ca185720b78e90f7b61df3bf55fc5",
+          "texto_inteiro_lido": true,
+          "visual_inteiro_examinado": true
+        },
+        {
+          "pagina_fisica": 44,
+          "TXT_pagina_sha256": "10159b68c429d70c202c6176ad46404d314f11d64fb51a941f003dc15df1fd50",
+          "faixa_linhas_lida": [
+            1,
+            51
+          ],
+          "TXT_pagina_caracteres": 5882,
+          "render_sha256": "1bc969887701d43b87e8871db6c7ca95923da1b2bbc6d4eaff6e43785f7e54f4",
+          "texto_inteiro_lido": true,
+          "visual_inteiro_examinado": true
+        },
+        {
+          "pagina_fisica": 45,
+          "TXT_pagina_sha256": "9b6b176972b6b5b763bd57cde2dff581a60fb855c9b2cb41797b4b5505ab474a",
+          "faixa_linhas_lida": [
+            1,
+            56
+          ],
+          "TXT_pagina_caracteres": 5116,
+          "render_sha256": "a2462b4842333904e79190a8d4c8fc7ecabebd029b0ececfe5887ed2fd0d6516",
+          "texto_inteiro_lido": true,
+          "visual_inteiro_examinado": true
+        },
+        {
+          "pagina_fisica": 46,
+          "TXT_pagina_sha256": "c37262fa5b45cc843fe1d933f6c7d0290f066aa40a12ce50335b6e9efc64fb99",
+          "faixa_linhas_lida": [
+            1,
+            53
+          ],
+          "TXT_pagina_caracteres": 4403,
+          "render_sha256": "d6d8ba0f931aa5f074555012d18a42c9430a1d2cab7abe844e2f5e746812ccc6",
+          "texto_inteiro_lido": true,
+          "visual_inteiro_examinado": true
+        },
+        {
+          "pagina_fisica": 47,
+          "TXT_pagina_sha256": "315c0eb9cfd186e5205f5670695043d61b2d584320df43801e36f107d54ad2e3",
+          "faixa_linhas_lida": [
+            1,
+            97
+          ],
+          "TXT_pagina_caracteres": 9344,
+          "render_sha256": "b36372ea22464034e9cac068e0201ec99127b53c69a76d0433b9eee60d564b93",
+          "texto_inteiro_lido": true,
+          "visual_inteiro_examinado": true
+        },
+        {
+          "pagina_fisica": 48,
+          "TXT_pagina_sha256": "361d34f20a34a4aecd7de1a00c987778f2237fdfb225b53bdfc0151b054f1ee9",
+          "faixa_linhas_lida": [
+            1,
+            59
+          ],
+          "TXT_pagina_caracteres": 5659,
+          "render_sha256": "ad8e334ff6a72491dfedfbedc0e1001757ad2aae89da25bec29f67484c787e2c",
+          "texto_inteiro_lido": true,
+          "visual_inteiro_examinado": true
+        },
+        {
+          "pagina_fisica": 49,
+          "TXT_pagina_sha256": "4f2a8eab09239b475562de4a1acbb0302912291813f43127fb5a138b27b8a74b",
+          "faixa_linhas_lida": [
+            1,
+            52
+          ],
+          "TXT_pagina_caracteres": 5617,
+          "render_sha256": "764bfa996c1e2c792fad544d04ad4310d5c1991171bb7306c7227581c7947b3a",
+          "texto_inteiro_lido": true,
+          "visual_inteiro_examinado": true
+        },
+        {
+          "pagina_fisica": 50,
+          "TXT_pagina_sha256": "69a1a8049351d192daef3fd2965ad75dd7fd9353eb7fa41d2965bdd60bab0fff",
+          "faixa_linhas_lida": [
+            1,
+            56
+          ],
+          "TXT_pagina_caracteres": 5076,
+          "render_sha256": "eea49631f9ff5ed7db7ba1480cb7b696c9285c08021b3c4cd80a28223e736369",
+          "texto_inteiro_lido": true,
+          "visual_inteiro_examinado": true
+        },
+        {
+          "pagina_fisica": 51,
+          "TXT_pagina_sha256": "cfe6d550604095b84394793408c0bcf90a4c4cb21ae2e38752fa956b7efab442",
+          "faixa_linhas_lida": [
+            1,
+            86
+          ],
+          "TXT_pagina_caracteres": 9983,
+          "render_sha256": "d043812a65b48c7b24d16bc750a7d25406092834be6abed9a09d1445cb62d0b6",
+          "texto_inteiro_lido": true,
+          "visual_inteiro_examinado": true
+        },
+        {
+          "pagina_fisica": 52,
+          "TXT_pagina_sha256": "75f2d8d182533a3e14250a0eb7fa651ea9ca0692537c3e39c53607b4a30dcc7c",
+          "faixa_linhas_lida": [
+            1,
+            33
+          ],
+          "TXT_pagina_caracteres": 2603,
+          "render_sha256": "9ece2c3ee319d44c1cc52fe5ff87d75cf1d30a4baa05c578e5af1741525f680e",
+          "texto_inteiro_lido": true,
+          "visual_inteiro_examinado": true
+        },
+        {
+          "pagina_fisica": 53,
+          "TXT_pagina_sha256": "be439e5e7fa6df51a680640f58e38b7a5918f616099d504bc6e59eb7e551d6d1",
+          "faixa_linhas_lida": [
+            1,
+            53
+          ],
+          "TXT_pagina_caracteres": 5001,
+          "render_sha256": "381673f0830899e0efb995145e64ba539d1cd7eaeb5c9a1d80907b01e34e1c3d",
+          "texto_inteiro_lido": true,
+          "visual_inteiro_examinado": true
+        },
+        {
+          "pagina_fisica": 54,
+          "TXT_pagina_sha256": "265320489102ddbea5e899356e5a4394fe8ddc28381baedf93cddc6bf3aed4e2",
+          "faixa_linhas_lida": [
+            1,
+            55
+          ],
+          "TXT_pagina_caracteres": 2786,
+          "render_sha256": "2aeef789a80fa9d42409aa914cc4616f5bb0b3c712b5c1c9a6a0dee51b8f8ebe",
+          "texto_inteiro_lido": true,
+          "visual_inteiro_examinado": true
+        },
+        {
+          "pagina_fisica": 55,
+          "TXT_pagina_sha256": "5de9280b93af8cf36db492540f3ea9ca616258cc0e2c82bdd2bc4ecf068b6a0d",
+          "faixa_linhas_lida": [
+            1,
+            54
+          ],
+          "TXT_pagina_caracteres": 4844,
+          "render_sha256": "4bbc7360e6a617f32d902495933f3845d70394324d505729ac3b5c7c41e916a5",
+          "texto_inteiro_lido": true,
+          "visual_inteiro_examinado": true
+        },
+        {
+          "pagina_fisica": 56,
+          "TXT_pagina_sha256": "d80a95f60bc78ca78728de2d87e28e1813b537c9506c96896e8b0bcf52de5bb1",
+          "faixa_linhas_lida": [
+            1,
+            53
+          ],
+          "TXT_pagina_caracteres": 5465,
+          "render_sha256": "1a27db28891814b9dfdc04898f6733f59e1314b73b568cc6e0df7765bdcc494a",
+          "texto_inteiro_lido": true,
+          "visual_inteiro_examinado": true
+        },
+        {
+          "pagina_fisica": 57,
+          "TXT_pagina_sha256": "fb125b16096f86c9d69fa3f6e9511cdcd781e3e93ca00d315a8ad7cca7c1c2eb",
+          "faixa_linhas_lida": [
+            1,
+            43
+          ],
+          "TXT_pagina_caracteres": 3512,
+          "render_sha256": "4833df03b15bb90da4f494cf8d54c09fcd0d083851e9debab7b73a71b77a82c0",
+          "texto_inteiro_lido": true,
+          "visual_inteiro_examinado": true
+        },
+        {
+          "pagina_fisica": 58,
+          "TXT_pagina_sha256": "726f4f13d2b51881b36c67e5b4fd30014a41446c77ae872714bd0ea877b49889",
+          "faixa_linhas_lida": [
+            1,
+            51
+          ],
+          "TXT_pagina_caracteres": 5185,
+          "render_sha256": "702f549db4f523db3074474240ce10a8b02d09800fecf8764e26febc5a9de747",
+          "texto_inteiro_lido": true,
+          "visual_inteiro_examinado": true
+        },
+        {
+          "pagina_fisica": 59,
+          "TXT_pagina_sha256": "c9f47ebb6aee5001c69b3596d69fdc1a6e659538e5144938ed580cf4d32dfdbf",
+          "faixa_linhas_lida": [
+            1,
+            51
+          ],
+          "TXT_pagina_caracteres": 4720,
+          "render_sha256": "86ab5a7f8c9afb366d3b0bd478596123cf8634096eb18daf8305f1171a654539",
+          "texto_inteiro_lido": true,
+          "visual_inteiro_examinado": true
+        },
+        {
+          "pagina_fisica": 60,
+          "TXT_pagina_sha256": "04b605c1270ffdafbef2c490d0c3ddff53b3156801608300428e9b22747c9706",
+          "faixa_linhas_lida": [
+            1,
+            51
+          ],
+          "TXT_pagina_caracteres": 5363,
+          "render_sha256": "8e732e97370b1801082891cb94252bd1e978c7096f63cd87943a047c3870442a",
+          "texto_inteiro_lido": true,
+          "visual_inteiro_examinado": true
+        },
+        {
+          "pagina_fisica": 61,
+          "TXT_pagina_sha256": "cfbf254cc41844d8ab8237ed934b2622fc544f498210a73d0a38a9f3238f9e43",
+          "faixa_linhas_lida": [
+            1,
+            54
+          ],
+          "TXT_pagina_caracteres": 5128,
+          "render_sha256": "bbc5212fa2398bed1ffc43aa6703b020d95037f18bb01629465a37d094b1af7f",
+          "texto_inteiro_lido": true,
+          "visual_inteiro_examinado": true
+        },
+        {
+          "pagina_fisica": 62,
+          "TXT_pagina_sha256": "f1e236be4c1d0ea9d2f025ab257c2da8836342e08cab1b153270dfa9298f34c7",
+          "faixa_linhas_lida": [
+            1,
+            51
+          ],
+          "TXT_pagina_caracteres": 5702,
+          "render_sha256": "bd584169f22c0c8a51379fd26198cd42809071a4eeddc4949df11e65c12c30c2",
+          "texto_inteiro_lido": true,
+          "visual_inteiro_examinado": true
+        },
+        {
+          "pagina_fisica": 63,
+          "TXT_pagina_sha256": "478206a659aad6769b1ce8fdc9bce620131817576b9a917a92896aaff4be3def",
+          "faixa_linhas_lida": [
+            1,
+            61
+          ],
+          "TXT_pagina_caracteres": 5250,
+          "render_sha256": "9e3e4076713128c4a854ba3655dea41f29774561d195943b35ff98670a7524f2",
+          "texto_inteiro_lido": true,
+          "visual_inteiro_examinado": true
+        },
+        {
+          "pagina_fisica": 64,
+          "TXT_pagina_sha256": "025899f8fd531dc2823b18042c5a91b15c98c79a2e726b86b8b61ae774a71038",
+          "faixa_linhas_lida": [
+            1,
+            52
+          ],
+          "TXT_pagina_caracteres": 5230,
+          "render_sha256": "62352147d3b0d20a2c90ff6dc957782a8d06c6b99e6c1ba7a8da0068ab281775",
+          "texto_inteiro_lido": true,
+          "visual_inteiro_examinado": true
+        },
+        {
+          "pagina_fisica": 65,
+          "TXT_pagina_sha256": "0871ca0e7184f3a32f0f951fd9aa33d33eafa7c0fcb67b753cff863a002602e6",
+          "faixa_linhas_lida": [
+            1,
+            53
+          ],
+          "TXT_pagina_caracteres": 5073,
+          "render_sha256": "a565570011ec4eae0594e74decc0c8a1966acedc2843ffe81f9cb83bdc10b742",
+          "texto_inteiro_lido": true,
+          "visual_inteiro_examinado": true
+        },
+        {
+          "pagina_fisica": 66,
+          "TXT_pagina_sha256": "3e9b703917e7a14487b45ca3350568355b225d63cdbeef931fa58d05040a2020",
+          "faixa_linhas_lida": [
+            1,
+            52
+          ],
+          "TXT_pagina_caracteres": 5037,
+          "render_sha256": "d1ec07ce6c5aa886c80ea00e3f8ca279b7e0a3c12c1a487567433dd72fe3f20d",
+          "texto_inteiro_lido": true,
+          "visual_inteiro_examinado": true
+        },
+        {
+          "pagina_fisica": 67,
+          "TXT_pagina_sha256": "8141033871cf93aa262aba4ec3bdceef26673d5915cfe83fa130a0bccc1532cc",
+          "faixa_linhas_lida": [
+            1,
+            54
+          ],
+          "TXT_pagina_caracteres": 5137,
+          "render_sha256": "7b2a7add3a181b014dcb4ba6c26f5a9a8c75ebed383db7b769bc5b1efd4d877c",
+          "texto_inteiro_lido": true,
+          "visual_inteiro_examinado": true
+        },
+        {
+          "pagina_fisica": 68,
+          "TXT_pagina_sha256": "32c6bb3ba81d2c876de9ba867f6ba33e1690a7aea803236c95f18be986941738",
+          "faixa_linhas_lida": [
+            1,
+            53
+          ],
+          "TXT_pagina_caracteres": 5099,
+          "render_sha256": "33ea6b3af0276ff30afa204212407134b4d8d1c766819e22000e0650258c1e70",
+          "texto_inteiro_lido": true,
+          "visual_inteiro_examinado": true
+        },
+        {
+          "pagina_fisica": 69,
+          "TXT_pagina_sha256": "58d9be26a6f3f731677ba516d4181469aab3e5667f576976916a1b0146a1cd5c",
+          "faixa_linhas_lida": [
+            1,
+            51
+          ],
+          "TXT_pagina_caracteres": 5749,
+          "render_sha256": "7789208eae1aa2ab0a30d0b8e6d8dcc484720bc81ddeb8f3a2a0b4e4b8ba5a1d",
+          "texto_inteiro_lido": true,
+          "visual_inteiro_examinado": true
+        },
+        {
+          "pagina_fisica": 70,
+          "TXT_pagina_sha256": "d5f29d2e88b3a190f4d6638e0ca6b912bda812ea5529511757cdd7b4c1beba3c",
+          "faixa_linhas_lida": [
+            1,
+            51
+          ],
+          "TXT_pagina_caracteres": 3921,
+          "render_sha256": "a946c0e8a8bd1b53cc680a0c7d2c49d5bb561537da9139f045b452d79d8a59fd",
+          "texto_inteiro_lido": true,
+          "visual_inteiro_examinado": true
+        },
+        {
+          "pagina_fisica": 71,
+          "TXT_pagina_sha256": "7806f90b659d4b490928fa78019f125e6a7e90b6b41073360eb6092d89dda7f8",
+          "faixa_linhas_lida": [
+            1,
+            47
+          ],
+          "TXT_pagina_caracteres": 4884,
+          "render_sha256": "ef7937c5132b0667f69454242e49fb89f9bf51b30d5fd5bcb9471ada23a900b3",
+          "texto_inteiro_lido": true,
+          "visual_inteiro_examinado": true
+        },
+        {
+          "pagina_fisica": 72,
+          "TXT_pagina_sha256": "605504554766cdb7254807db3cdfec300739df21386de4c761dde58dd15a72b1",
+          "faixa_linhas_lida": [
+            1,
+            47
+          ],
+          "TXT_pagina_caracteres": 5087,
+          "render_sha256": "8c49acd73055dc033b15e01a658aa36697b09a9f307f09738ee681dc566c83f9",
+          "texto_inteiro_lido": true,
+          "visual_inteiro_examinado": true
+        },
+        {
+          "pagina_fisica": 73,
+          "TXT_pagina_sha256": "ac59a1b8f1024f80c6e8b1386e0a9c735c319c9c871a824e745a4db1078f192a",
+          "faixa_linhas_lida": [
+            1,
+            50
+          ],
+          "TXT_pagina_caracteres": 5071,
+          "render_sha256": "1261bac1956d002207ced20a4d9ca4937810fefb0c180fb5b63b45f620c47c65",
+          "texto_inteiro_lido": true,
+          "visual_inteiro_examinado": true
+        },
+        {
+          "pagina_fisica": 74,
+          "TXT_pagina_sha256": "4be8e790f9dccb5a1e5d7c226a591c67372067ceeb2714f6193dede604070659",
+          "faixa_linhas_lida": [
+            1,
+            47
+          ],
+          "TXT_pagina_caracteres": 4896,
+          "render_sha256": "33697af18b7fb52365770e6e5fd506260dcc0d4686d89e40ea8160bc07ceaf6e",
+          "texto_inteiro_lido": true,
+          "visual_inteiro_examinado": true
+        },
+        {
+          "pagina_fisica": 75,
+          "TXT_pagina_sha256": "f5a2eb06c7a5e7c94b360790cd6163d0eb70d741323c47548f07ec60c5ca67a6",
+          "faixa_linhas_lida": [
+            1,
+            48
+          ],
+          "TXT_pagina_caracteres": 4735,
+          "render_sha256": "e4f028420716c0e130230562bbef2430ebf35f970b03fb5290a23290496f44b9",
+          "texto_inteiro_lido": true,
+          "visual_inteiro_examinado": true
+        },
+        {
+          "pagina_fisica": 76,
+          "TXT_pagina_sha256": "3e4ef7caa3e7765f1d30e3bcf6d00646f7f2344207d6807404c2c70bd129aa21",
+          "faixa_linhas_lida": [
+            1,
+            54
+          ],
+          "TXT_pagina_caracteres": 4280,
+          "render_sha256": "ebb4f92c9378a579195fc2238796ebe9a33d4089dfd785af7207af79878971f9",
+          "texto_inteiro_lido": true,
+          "visual_inteiro_examinado": true
+        },
+        {
+          "pagina_fisica": 77,
+          "TXT_pagina_sha256": "6b16c856c3fb3ad5b4e0363c524cd1a697c07d22a018d38c62bbc05d0c24fbf4",
+          "faixa_linhas_lida": [
+            1,
+            59
+          ],
+          "TXT_pagina_caracteres": 4633,
+          "render_sha256": "558dcac7cd2168848c42d838b2abc76a24e1e2013153e1314268020dafca35ca",
+          "texto_inteiro_lido": true,
+          "visual_inteiro_examinado": true
+        },
+        {
+          "pagina_fisica": 78,
+          "TXT_pagina_sha256": "9959e722444935218650ceb2ebf20d8bfc107e5ada2acdebce00a0b143c47772",
+          "faixa_linhas_lida": [
+            1,
+            49
+          ],
+          "TXT_pagina_caracteres": 4726,
+          "render_sha256": "7ce90fa37c7f40046521ec04ea728207951e3c59dcfa210ce8af4963d7331d11",
+          "texto_inteiro_lido": true,
+          "visual_inteiro_examinado": true
+        },
+        {
+          "pagina_fisica": 79,
+          "TXT_pagina_sha256": "bb1d82e0148ee28264e86cb8f191fb8e78a7d96da9b7075b18d67198695df738",
+          "faixa_linhas_lida": [
+            1,
+            54
+          ],
+          "TXT_pagina_caracteres": 4727,
+          "render_sha256": "4ea752c4a0a291e379a1cc8eca4998ad7e0d36b9ba3d9225e0457d4f33299538",
+          "texto_inteiro_lido": true,
+          "visual_inteiro_examinado": true
+        },
+        {
+          "pagina_fisica": 80,
+          "TXT_pagina_sha256": "a9046a32e4a4ec6841e76ed989a7db1388aabf3c3bf101bd53dff53de9186af7",
+          "faixa_linhas_lida": [
+            1,
+            52
+          ],
+          "TXT_pagina_caracteres": 5620,
+          "render_sha256": "68487459018e8456aa9ca260f13ea413700dfa7a6df18e27b8ceeba08b93d5d2",
+          "texto_inteiro_lido": true,
+          "visual_inteiro_examinado": true
+        },
+        {
+          "pagina_fisica": 81,
+          "TXT_pagina_sha256": "142643ee9a01d50c3b03f963849769ea190d577cb6acb659026a3c8674769125",
+          "faixa_linhas_lida": [
+            1,
+            52
+          ],
+          "TXT_pagina_caracteres": 5180,
+          "render_sha256": "d6fa81782849620f3b044364f4ffda8b9d967cc1cb694121dede02597304fe11",
+          "texto_inteiro_lido": true,
+          "visual_inteiro_examinado": true
+        },
+        {
+          "pagina_fisica": 82,
+          "TXT_pagina_sha256": "a4136b7b0c9ae880378fa6a583f00bc7e4166d58069417f1d28b79a47a1cc54d",
+          "faixa_linhas_lida": [
+            1,
+            42
+          ],
+          "TXT_pagina_caracteres": 3474,
+          "render_sha256": "0998c181efadad241dd9eb20a7aeed8991c9f45f8604d0af83a69c69f2a072b0",
+          "texto_inteiro_lido": true,
+          "visual_inteiro_examinado": true
+        },
+        {
+          "pagina_fisica": 83,
+          "TXT_pagina_sha256": "c279e58636e9d98dcb0b8a2f8e46b809199f1eba7f176a079b312a81fb75b69c",
+          "faixa_linhas_lida": [
+            1,
+            54
+          ],
+          "TXT_pagina_caracteres": 5313,
+          "render_sha256": "76394f77310033926cd88f1903860017ec29f7aa5fdd267dbcf092166539a88a",
+          "texto_inteiro_lido": true,
+          "visual_inteiro_examinado": true
+        },
+        {
+          "pagina_fisica": 84,
+          "TXT_pagina_sha256": "68aa377da35e74b505125689cf2569f2be69f640d34d27b4561c1017e42d5d35",
+          "faixa_linhas_lida": [
+            1,
+            52
+          ],
+          "TXT_pagina_caracteres": 5408,
+          "render_sha256": "6205f4f7458fe28189a8137afd37da6a158143f5f4db7ac0363d7b9a62ee5bb3",
+          "texto_inteiro_lido": true,
+          "visual_inteiro_examinado": true
+        },
+        {
+          "pagina_fisica": 85,
+          "TXT_pagina_sha256": "a878f41c217fe1871ac51657c2f44cc35fa902e1cfc943680431281199dc2f2b",
+          "faixa_linhas_lida": [
+            1,
+            60
+          ],
+          "TXT_pagina_caracteres": 6270,
+          "render_sha256": "ada0b73202b11fdf29092e6a0364029052b83027df449508a7e4bd96571c94fe",
+          "texto_inteiro_lido": true,
+          "visual_inteiro_examinado": true
+        },
+        {
+          "pagina_fisica": 86,
+          "TXT_pagina_sha256": "aaa16a0391b68d98ef8b6d5cfc0cfe4f1e50f1c59f48c118375910f7821b30bf",
+          "faixa_linhas_lida": [
+            1,
+            58
+          ],
+          "TXT_pagina_caracteres": 6361,
+          "render_sha256": "6a5a6a35c38767788e0a01b220460a1546fe938fdd3ba0e85d03ba2a26ef61af",
+          "texto_inteiro_lido": true,
+          "visual_inteiro_examinado": true
+        },
+        {
+          "pagina_fisica": 87,
+          "TXT_pagina_sha256": "076b3989f98406698a9178d68b6fc873ead41cf02417064dbcebc7b3752bfc72",
+          "faixa_linhas_lida": [
+            1,
+            38
+          ],
+          "TXT_pagina_caracteres": 2498,
+          "render_sha256": "3f32229edab61ab9058476bd9cabbd6622ac8d56083af25e66e741685cc08c4c",
+          "texto_inteiro_lido": true,
+          "visual_inteiro_examinado": true
+        },
+        {
+          "pagina_fisica": 88,
+          "TXT_pagina_sha256": "e11e2618df5ee34ea3f8213e2f4aa2cae4ba05bed0cccdd169981879e3fd5e7f",
+          "faixa_linhas_lida": [
+            1,
+            66
+          ],
+          "TXT_pagina_caracteres": 5028,
+          "render_sha256": "9855290c4e9a3ca1a1f95e091a9b05a9a73627fafa67536c4157709a57ae2b10",
+          "texto_inteiro_lido": true,
+          "visual_inteiro_examinado": true
+        },
+        {
+          "pagina_fisica": 89,
+          "TXT_pagina_sha256": "95495b839cc15fb3516ebddf77b1e159727986b73f63fcbe85050bf588624ed0",
+          "faixa_linhas_lida": [
+            1,
+            45
+          ],
+          "TXT_pagina_caracteres": 3758,
+          "render_sha256": "e60cf12cb3dba00fa42b94115601a933ce05b40ce9e6280b6708647b4292d84e",
+          "texto_inteiro_lido": true,
+          "visual_inteiro_examinado": true
+        },
+        {
+          "pagina_fisica": 90,
+          "TXT_pagina_sha256": "f0d30e7312a63ddddf2ce15fa1306e4d0063fcdb5265c1bb5f13a1f2ef2701c7",
+          "faixa_linhas_lida": [
+            1,
+            56
+          ],
+          "TXT_pagina_caracteres": 4117,
+          "render_sha256": "a6c6d3a8c97e48beccbca0fd0a03da32a3330cd3686acfa2cac9d89cd34d3399",
+          "texto_inteiro_lido": true,
+          "visual_inteiro_examinado": true
+        },
+        {
+          "pagina_fisica": 91,
+          "TXT_pagina_sha256": "f638fb0e9f4bd83154a0026ca6c763415bfeac0827bb9848aa3ad18183cb5e3a",
+          "faixa_linhas_lida": [
+            1,
+            70
+          ],
+          "TXT_pagina_caracteres": 5124,
+          "render_sha256": "5dcc77855e3e11b5a646c9d5a1f20d7c3fa17c8a9170233ed646c58caef6c609",
+          "texto_inteiro_lido": true,
+          "visual_inteiro_examinado": true
+        },
+        {
+          "pagina_fisica": 92,
+          "TXT_pagina_sha256": "fbf7769a955071935ca607deca223c4a7057470d15253c7e8add1cd378d254d9",
+          "faixa_linhas_lida": [
+            1,
+            69
+          ],
+          "TXT_pagina_caracteres": 4998,
+          "render_sha256": "d7d3ecade8bf472a3c80baed309e0c169988d363eb3bcc7fbf57db54e525dc51",
+          "texto_inteiro_lido": true,
+          "visual_inteiro_examinado": true
+        },
+        {
+          "pagina_fisica": 93,
+          "TXT_pagina_sha256": "aeed64b105271d3d0971403c725245fc97fb3b3c60188ebb21493bb5ea71b74b",
+          "faixa_linhas_lida": [
+            1,
+            71
+          ],
+          "TXT_pagina_caracteres": 5401,
+          "render_sha256": "898a884089e95d248cdccc660d00628283aacc7811813ec4d006b743277f0fd5",
+          "texto_inteiro_lido": true,
+          "visual_inteiro_examinado": true
+        },
+        {
+          "pagina_fisica": 94,
+          "TXT_pagina_sha256": "05065860578109a60c912466f61057daa482cbd95304b2cfe5453175425eae63",
+          "faixa_linhas_lida": [
+            1,
+            64
+          ],
+          "TXT_pagina_caracteres": 4895,
+          "render_sha256": "2a9c4c590b603c9688e0efeeb48b72a1e0729d8ab133a6b8839f008a8f0d0fd8",
+          "texto_inteiro_lido": true,
+          "visual_inteiro_examinado": true
+        },
+        {
+          "pagina_fisica": 95,
+          "TXT_pagina_sha256": "cf3a669a207d08752dd0e30da8d7b57c34845aacb87b5066f0f379c6fac353dd",
+          "faixa_linhas_lida": [
+            1,
+            67
+          ],
+          "TXT_pagina_caracteres": 5309,
+          "render_sha256": "61f48fa2f258cab68302001ff480b0e7e77a018b1bf0027e103d4720042f33d1",
+          "texto_inteiro_lido": true,
+          "visual_inteiro_examinado": true
+        },
+        {
+          "pagina_fisica": 96,
+          "TXT_pagina_sha256": "60aa158c260d682aab8f819468a4398588bd0e0cbd88948d045062d1110c876f",
+          "faixa_linhas_lida": [
+            1,
+            72
+          ],
+          "TXT_pagina_caracteres": 5620,
+          "render_sha256": "da7c0c44258d474cd5f710322c9e4f23f41f7fe75f3f45122560c507263f8cf1",
+          "texto_inteiro_lido": true,
+          "visual_inteiro_examinado": true
+        },
+        {
+          "pagina_fisica": 97,
+          "TXT_pagina_sha256": "29256368af9a627796b512cc11d63ee9fdcfb71ea8ede4cd0fa7a27e85891c57",
+          "faixa_linhas_lida": [
+            1,
+            72
+          ],
+          "TXT_pagina_caracteres": 5350,
+          "render_sha256": "49befd27005a529603a13728eca31b1dd0757648966ae7f9a78b298ae99edbde",
+          "texto_inteiro_lido": true,
+          "visual_inteiro_examinado": true
+        },
+        {
+          "pagina_fisica": 98,
+          "TXT_pagina_sha256": "d2872b1e70ed4f20e8d0fcc088b0f4f00c8db908589fac8e58232135f0c948e4",
+          "faixa_linhas_lida": [
+            1,
+            71
+          ],
+          "TXT_pagina_caracteres": 4282,
+          "render_sha256": "ddeedea29c5ad976d7ff89ed7eb836a11b2e236ac01e75a59bcbb2e2a3743e40",
+          "texto_inteiro_lido": true,
+          "visual_inteiro_examinado": true
+        },
+        {
+          "pagina_fisica": 99,
+          "TXT_pagina_sha256": "f03fd61bfa1205dfdbfe1fbf257d808f8c32c9310091b7ea8e20d19c47b2b7e6",
+          "faixa_linhas_lida": [
+            1,
+            70
+          ],
+          "TXT_pagina_caracteres": 3492,
+          "render_sha256": "0f4e8ca246d1233642fe789f8bed63fe603ee61ccd6367811869187991ae51b3",
+          "texto_inteiro_lido": true,
+          "visual_inteiro_examinado": true
+        },
+        {
+          "pagina_fisica": 100,
+          "TXT_pagina_sha256": "9b5aadae790b0f0aa1bc0003def11246e16c1a3b24cf77160400ecb2524fc997",
+          "faixa_linhas_lida": [
+            1,
+            83
+          ],
+          "TXT_pagina_caracteres": 9385,
+          "render_sha256": "2ab036cc33fd04062ebd125cc0e8f1efa84bb981f838bf3453b73ce78f638850",
+          "texto_inteiro_lido": true,
+          "visual_inteiro_examinado": true
+        },
+        {
+          "pagina_fisica": 101,
+          "TXT_pagina_sha256": "6649b57d76f14fd28b0577d2277a49f05a2606e6784ebba03b69841e5101993a",
+          "faixa_linhas_lida": [
+            1,
+            70
+          ],
+          "TXT_pagina_caracteres": 9034,
+          "render_sha256": "6f49e03ff2a9180cb9d531f027b816ab417d04df26dc766897339ad8965487fb",
+          "texto_inteiro_lido": true,
+          "visual_inteiro_examinado": true
+        },
+        {
+          "pagina_fisica": 102,
+          "TXT_pagina_sha256": "fc2c2eca27612b89667b9f621af09fa6d04e1723bf5bca849429990c5def4d70",
+          "faixa_linhas_lida": [
+            1,
+            58
+          ],
+          "TXT_pagina_caracteres": 2244,
+          "render_sha256": "838ec3b6129a62da629f2991002c758aa0d18dde0e5d6614aca2ddd1552c8373",
+          "texto_inteiro_lido": true,
+          "visual_inteiro_examinado": true
+        },
+        {
+          "pagina_fisica": 103,
+          "TXT_pagina_sha256": "0701170cf6c1bc2db321dc161f7098db5b816af178a372037ee2cb0956b10b8d",
+          "faixa_linhas_lida": [
+            1,
+            47
+          ],
+          "TXT_pagina_caracteres": 3786,
+          "render_sha256": "057b4d310bc7bc87877108ddc83121d0dc6b817246c364278e8719e6c126ba7f",
+          "texto_inteiro_lido": true,
+          "visual_inteiro_examinado": true
+        },
+        {
+          "pagina_fisica": 104,
+          "TXT_pagina_sha256": "a6ab2b7a92cec9c6d158d44c5008b0567660aeb2d099b0c5a5e50bb36d56b6b2",
+          "faixa_linhas_lida": [
+            1,
+            19
+          ],
+          "TXT_pagina_caracteres": 448,
+          "render_sha256": "cf7fc54805b701dae43e63015eac6b1d5d0dd03b3d9c6370ab63320e4b9412ff",
+          "texto_inteiro_lido": true,
+          "visual_inteiro_examinado": true
+        },
+        {
+          "pagina_fisica": 105,
+          "TXT_pagina_sha256": "b131996fded70f1c36ab3a116a704af7424ca239a03c42bc27708ec5c4a98e91",
+          "faixa_linhas_lida": [
+            1,
+            22
+          ],
+          "TXT_pagina_caracteres": 1505,
+          "render_sha256": "8ed37ce7df6e7b46dd4b45eef3667326ee104094f4ec2844669b40091af6e074",
+          "texto_inteiro_lido": true,
+          "visual_inteiro_examinado": true
+        },
+        {
+          "pagina_fisica": 106,
+          "TXT_pagina_sha256": "43a8abaced18abcde435adcc83b09076bae16d1ae0419c03d721ac6ecbee037e",
+          "faixa_linhas_lida": [
+            1,
+            14
+          ],
+          "TXT_pagina_caracteres": 387,
+          "render_sha256": "c6b836e9cb14edfe28c10ef5fbc2b3318930bb8f7ac10804789ead227c36e80f",
+          "texto_inteiro_lido": true,
+          "visual_inteiro_examinado": true
+        },
+        {
+          "pagina_fisica": 107,
+          "TXT_pagina_sha256": "afb84efa23c546a1069f67b88a42666a17462be11e1893c2043945f5ccb10dfd",
+          "faixa_linhas_lida": [
+            1,
+            29
+          ],
+          "TXT_pagina_caracteres": 881,
+          "render_sha256": "18dd38bd6728f5748b300550abe6db9096c669a50adb8b023c6673f050cc0a1e",
+          "texto_inteiro_lido": true,
+          "visual_inteiro_examinado": true
+        },
+        {
+          "pagina_fisica": 108,
+          "TXT_pagina_sha256": "a8ebe7a316dfbb4dce852e0deb7abc1918226ee86dff6387607466915e0de51f",
+          "faixa_linhas_lida": [
+            1,
+            35
+          ],
+          "TXT_pagina_caracteres": 1716,
+          "render_sha256": "3862f1c33ea670746aa25702f93692bd4dc7201034686634c4c448c3b823bd69",
+          "texto_inteiro_lido": true,
+          "visual_inteiro_examinado": true
+        },
+        {
+          "pagina_fisica": 109,
+          "TXT_pagina_sha256": "2a67029d1be886746923e900050ec99af2ad320faa52e85b45e588fbb38ca2b6",
+          "faixa_linhas_lida": [
+            1,
+            14
+          ],
+          "TXT_pagina_caracteres": 383,
+          "render_sha256": "bb43f722bb9c02ff44e94f2d9e04c30b2fc4d8f5e291719616c1730c5c25c5ec",
+          "texto_inteiro_lido": true,
+          "visual_inteiro_examinado": true
+        },
+        {
+          "pagina_fisica": 110,
+          "TXT_pagina_sha256": "f0598d2a5edc3670fa2ce85b217e24329ace3b0fd864556b1007909bd03cbe48",
+          "faixa_linhas_lida": [
+            1,
+            46
+          ],
+          "TXT_pagina_caracteres": 4064,
+          "render_sha256": "ceae2bfb5d9250d38dfca014ca5a8340690ad69ef9453982243e83e6bc1004d6",
+          "texto_inteiro_lido": true,
+          "visual_inteiro_examinado": true
+        },
+        {
+          "pagina_fisica": 111,
+          "TXT_pagina_sha256": "8f7c7c333af37de805a230439b6dd03549bef360393769b862f7a9ef8d57a650",
+          "faixa_linhas_lida": [
+            1,
+            19
+          ],
+          "TXT_pagina_caracteres": 956,
+          "render_sha256": "7cd5be8efe58e56c4a1d377d83778aa2fbcd921e692591060679b5907af4dffe",
+          "texto_inteiro_lido": true,
+          "visual_inteiro_examinado": true
+        },
+        {
+          "pagina_fisica": 112,
+          "TXT_pagina_sha256": "c2bfd0012d45ba5f2f670bac162368e39a9dbf1f3e2d1ef54675e80ad596c6c9",
+          "faixa_linhas_lida": [
+            1,
+            9
+          ],
+          "TXT_pagina_caracteres": 322,
+          "render_sha256": "80b077afba37315b71f60d1de81c3462a24129d2aa13ba15a1c78e69b452eec1",
+          "texto_inteiro_lido": true,
+          "visual_inteiro_examinado": true
+        },
+        {
+          "pagina_fisica": 113,
+          "TXT_pagina_sha256": "a9587798891a482216829826cd9dbac559653ca60068831efcaa25a5281357ea",
+          "faixa_linhas_lida": [
+            1,
+            22
+          ],
+          "TXT_pagina_caracteres": 840,
+          "render_sha256": "2639cd4921a68902ca708acc6aaf05a7c6319f92cd982b6f98e3c98c2971c30f",
+          "texto_inteiro_lido": true,
+          "visual_inteiro_examinado": true
+        },
+        {
+          "pagina_fisica": 114,
+          "TXT_pagina_sha256": "2bb59a7a9bbdc3d62d9d4fa751eb7d4a81b8ea92e611c62c07a31e87841f53e9",
+          "faixa_linhas_lida": [
+            1,
+            32
+          ],
+          "TXT_pagina_caracteres": 1096,
+          "render_sha256": "dc535cc60cffb5aff0f1e762097a5ac3bdf1bfeb4f442107eec72a9c1e8523a3",
+          "texto_inteiro_lido": true,
+          "visual_inteiro_examinado": true
+        },
+        {
+          "pagina_fisica": 115,
+          "TXT_pagina_sha256": "97f64f039f7462fbd0885276f921606e96742485bceb2037ec2b01221cfca7cf",
+          "faixa_linhas_lida": [
+            1,
+            28
+          ],
+          "TXT_pagina_caracteres": 1677,
+          "render_sha256": "3e10c06bf2f90b4a9ad553a2dbd0015e90226e4923ad6ed0ae5a43924d1ab22a",
+          "texto_inteiro_lido": true,
+          "visual_inteiro_examinado": true
+        },
+        {
+          "pagina_fisica": 116,
+          "TXT_pagina_sha256": "bc3e7db6d37437750e7c997aa88efb39f59d6cdfb8580b3567f9e163d40e493d",
+          "faixa_linhas_lida": [
+            1,
+            57
+          ],
+          "TXT_pagina_caracteres": 3681,
+          "render_sha256": "fb708fb8793187d0a93aaccec69fca376f3da74f93cb91af26a73b15f50831c9",
+          "texto_inteiro_lido": true,
+          "visual_inteiro_examinado": true
+        },
+        {
+          "pagina_fisica": 117,
+          "TXT_pagina_sha256": "1783b1d5202b6c9f1994fedeec2518e54b65d4b2b50db9e26612eb8c1bea4bf8",
+          "faixa_linhas_lida": [
+            1,
+            50
+          ],
+          "TXT_pagina_caracteres": 3261,
+          "render_sha256": "1974754b87fc610cbce92243848bdb2ed2b067f5eef5826b055e572b2198651f",
+          "texto_inteiro_lido": true,
+          "visual_inteiro_examinado": true
+        },
+        {
+          "pagina_fisica": 118,
+          "TXT_pagina_sha256": "66d578b19856c632cc859673c65d2e2cafe2c058520f40edfa118bf229631280",
+          "faixa_linhas_lida": [
+            1,
+            51
+          ],
+          "TXT_pagina_caracteres": 3096,
+          "render_sha256": "6ec95c8e3a72529279bd4bf6a0a4779678e38a2fe442a403ff446303904e5301",
+          "texto_inteiro_lido": true,
+          "visual_inteiro_examinado": true
+        },
+        {
+          "pagina_fisica": 119,
+          "TXT_pagina_sha256": "391c6095aee693532198243d7114850229b36a1d9e1aa9456c9d9efd036ba234",
+          "faixa_linhas_lida": [
+            1,
+            115
+          ],
+          "TXT_pagina_caracteres": 5911,
+          "render_sha256": "7a5313436321f1088eb8555b771305e4c86a849508ee3298ef52f8a8814aae7d",
+          "texto_inteiro_lido": true,
+          "visual_inteiro_examinado": true
+        },
+        {
+          "pagina_fisica": 120,
+          "TXT_pagina_sha256": "d8c4aa65e97a75fe23f8ad7d79adbf8a5e4139343b832c190ba47babdab771d2",
+          "faixa_linhas_lida": [
+            1,
+            151
+          ],
+          "TXT_pagina_caracteres": 9558,
+          "render_sha256": "038dbfbb05dbcb91b469818c29c7231261f7fbf2919238fd7ebeba1c67d0e9d1",
+          "texto_inteiro_lido": true,
+          "visual_inteiro_examinado": true
+        }
+      ],
+      "leitor": "agente /root/retomar_c; não leitura humana",
+      "nota_propria": "Periódico Winter 2016 inteiro: receitas, história culinária, relatos, hipóteses, ativismo e publicidade. Inclui caldo/tutano iraniano, arroz com caldo, gelatina de fruta e transporte/aproveitamento de alimentos. Nenhum ensaio próprio de ingestão de caldo.",
+      "limites": [
+        "Prova exata apenas deste hash/objeto; referências, livros, mídias e links citados não herdam leitura.",
+        "Originais/TXT/renders privados preservados por hash; nenhum copiado para estes derivados.",
+        "Alegações clínicas ou de composição não equivalem a resultados de caldo; receitas não testadas neste trabalho."
+      ]
+    },
+    {
+      "ID": "PDF5-02",
+      "URL": "https://www.westonaprice.org/wp-content/uploads/0-18yrs-child-combined-schedule.pdf",
+      "URL_final": "https://www.westonaprice.org/wp-content/uploads/0-18yrs-child-combined-schedule.pdf",
+      "aliases_exatos": [
+        "https://www.westonaprice.org/wp-content/uploads/0-18yrs-child-combined-schedule.pdf"
+      ],
+      "titulo": "Recommended Child and Adolescent Immunization Schedule for ages 18 years or younger, United States 2025",
+      "autor_observado": "U.S. Centers for Disease Control and Prevention / ACIP; cópia hospedada pela WAPF",
+      "data_editorial_observada": "Revised 07/02/2025 (formato original americano; 2 de julho de 2025)",
+      "idioma_observado": "inglês",
+      "versao": {
+        "PDF_sha256": "41c6980abcd4680f8853d4a0534eaec38967ab97770dc2696bb356662308ec27",
+        "PDF_bytes": 422295,
+        "TXT_sha256": "a3962cbc45650225bcdb199eacbfee465e075b9b148e267c85343d801d500c18",
+        "TXT_linhas": 1105,
+        "TXT_caracteres": 159280,
+        "datas_tecnicas_arquivo": {
+          "CreationDate": "Wed Jul  9 13:40:48 2025 -03",
+          "ModDate": "Wed Jul  9 13:40:53 2025 -03"
+        },
+        "HTTP": 200,
+        "adquirido_UTC": "2026-12-08T20:20:30.763876+00:00",
+        "SHA_igual_catalogo": true
+      },
+      "paginas_fisicas": 18,
+      "paginas_impressas": "1–18",
+      "faixa_paginas_lidas": [
+        1,
+        18
+      ],
+      "faixa_linhas_TXT_completo": [
+        1,
+        1105
+      ],
+      "provas_por_pagina": [
+        {
+          "pagina_fisica": 1,
+          "TXT_pagina_sha256": "f8bdba0ea2c45207f274da384506e1bf21ddf77d4007b9a215135b0f5b50f95a",
+          "faixa_linhas_lida": [
+            1,
+            77
+          ],
+          "TXT_pagina_caracteres": 12218,
+          "render_sha256": "373762dac22e55abccb3b1deae56f4ccdc70f35840fd73b06473ec75c38dee71",
+          "texto_inteiro_lido": true,
+          "visual_inteiro_examinado": true
+        },
+        {
+          "pagina_fisica": 2,
+          "TXT_pagina_sha256": "3240e0877b1aa4ee1acc6d428d18ad7aed24072c12e898ad0957a065760ba371",
+          "faixa_linhas_lida": [
+            1,
+            68
+          ],
+          "TXT_pagina_caracteres": 7645,
+          "render_sha256": "3ab06f2d51568c56c6aab7dcdc0b76acf404453ff847e7332873116a9a2f73d1",
+          "texto_inteiro_lido": true,
+          "visual_inteiro_examinado": true
+        },
+        {
+          "pagina_fisica": 3,
+          "TXT_pagina_sha256": "dce20adddced0f6e9739001b8f0d3258013163fcf8845794e9467b27825a2577",
+          "faixa_linhas_lida": [
+            1,
+            69
+          ],
+          "TXT_pagina_caracteres": 11870,
+          "render_sha256": "ce80e5cccc8060dfb6ba01383ae434426551890ccdf965e14556df2b31fee0a1",
+          "texto_inteiro_lido": true,
+          "visual_inteiro_examinado": true
+        },
+        {
+          "pagina_fisica": 4,
+          "TXT_pagina_sha256": "fb06ef1edd7b802eb4575412685a48f44aceb4c691669286dca5c74087e24b27",
+          "faixa_linhas_lida": [
+            1,
+            67
+          ],
+          "TXT_pagina_caracteres": 6192,
+          "render_sha256": "a32478db8be555e2cfea1f0a39d992a5ba64e4aadebfc8ed20c36254e0346b06",
+          "texto_inteiro_lido": true,
+          "visual_inteiro_examinado": true
+        },
+        {
+          "pagina_fisica": 5,
+          "TXT_pagina_sha256": "f2c06262211f1dcc1995ad2cf3b3a2beacd0f50612d00bbebef0ffad77132a8a",
+          "faixa_linhas_lida": [
+            1,
+            69
+          ],
+          "TXT_pagina_caracteres": 9442,
+          "render_sha256": "46ec0780cb87ec2a7234fd444964254c0cc6bb0da4fbd9fa502e15797ea40d57",
+          "texto_inteiro_lido": true,
+          "visual_inteiro_examinado": true
+        },
+        {
+          "pagina_fisica": 6,
+          "TXT_pagina_sha256": "1c84e2de536e21693223865d1dcb3902474b6882c8b9fb32d1c50e1af89b9e3b",
+          "faixa_linhas_lida": [
+            1,
+            71
+          ],
+          "TXT_pagina_caracteres": 10793,
+          "render_sha256": "88fc23f4529a14baf729b3331d378f1eba35202ca13b3024a2664a8d7c98087e",
+          "texto_inteiro_lido": true,
+          "visual_inteiro_examinado": true
+        },
+        {
+          "pagina_fisica": 7,
+          "TXT_pagina_sha256": "eae718ea1582f2a1af20f8790752182f2c640bd1646798a7d7f2882494724b90",
+          "faixa_linhas_lida": [
+            1,
+            58
+          ],
+          "TXT_pagina_caracteres": 9562,
+          "render_sha256": "301aff269b2787e3466845527cb6a3ae87dc7964a0e06fa0e93f274e530dd003",
+          "texto_inteiro_lido": true,
+          "visual_inteiro_examinado": true
+        },
+        {
+          "pagina_fisica": 8,
+          "TXT_pagina_sha256": "1c1662fbae0af3141a6e8911e3e59fa43459a3b05ed618048849214f16867233",
+          "faixa_linhas_lida": [
+            1,
+            62
+          ],
+          "TXT_pagina_caracteres": 8933,
+          "render_sha256": "3b5079f7b15535643d6c2da6f46689b316bf22c4ce4f94d0ecc9885d1ca314a9",
+          "texto_inteiro_lido": true,
+          "visual_inteiro_examinado": true
+        },
+        {
+          "pagina_fisica": 9,
+          "TXT_pagina_sha256": "7f3216bd835c801a83e08715382a6331668a08f43bbb46ed14ea7bea33b17c59",
+          "faixa_linhas_lida": [
+            1,
+            56
+          ],
+          "TXT_pagina_caracteres": 8526,
+          "render_sha256": "5b236ac3e69a85abba288bb384f8001419321e3c32eb865129f1c9d14b2401ba",
+          "texto_inteiro_lido": true,
+          "visual_inteiro_examinado": true
+        },
+        {
+          "pagina_fisica": 10,
+          "TXT_pagina_sha256": "d981984d2c3aae7f011ecfa584235cce7c46eae1ec0f45f0396af473e566eca4",
+          "faixa_linhas_lida": [
+            1,
+            55
+          ],
+          "TXT_pagina_caracteres": 6823,
+          "render_sha256": "46daf2e7397f8181a922e9180968470408f5748dcddd737d30f5b8865e8a06fa",
+          "texto_inteiro_lido": true,
+          "visual_inteiro_examinado": true
+        },
+        {
+          "pagina_fisica": 11,
+          "TXT_pagina_sha256": "f5ff21d5c215616a2f15082577e1163e60c33f92ad3dad6d89d305f3e85b52b3",
+          "faixa_linhas_lida": [
+            1,
+            65
+          ],
+          "TXT_pagina_caracteres": 9920,
+          "render_sha256": "597f0ae332840e3d1351f740ffc010770905c6f3d076ee5da7ef138492244f7e",
+          "texto_inteiro_lido": true,
+          "visual_inteiro_examinado": true
+        },
+        {
+          "pagina_fisica": 12,
+          "TXT_pagina_sha256": "58c23c88ce9bd8bcf7671e8a1e902499b7280dc9ded0fe6a309b8b528537cc4b",
+          "faixa_linhas_lida": [
+            1,
+            57
+          ],
+          "TXT_pagina_caracteres": 8770,
+          "render_sha256": "40e8f0af50f27f0c47819b861dbf558950a22a93565c5ae1a0b1fea39322fb37",
+          "texto_inteiro_lido": true,
+          "visual_inteiro_examinado": true
+        },
+        {
+          "pagina_fisica": 13,
+          "TXT_pagina_sha256": "93d03b6f65adc837328557872a8d1f7767422d068f9a1061aaa78bb8a33a9861",
+          "faixa_linhas_lida": [
+            1,
+            61
+          ],
+          "TXT_pagina_caracteres": 9416,
+          "render_sha256": "3ad2269de8aa929e38b8b4376cddeac7d69d1c503aecb6409f590cf2ca0a2552",
+          "texto_inteiro_lido": true,
+          "visual_inteiro_examinado": true
+        },
+        {
+          "pagina_fisica": 14,
+          "TXT_pagina_sha256": "6fd80ee0ccf9f7923d247c3531b572f5123015580f285b5e7c50a94668d71098",
+          "faixa_linhas_lida": [
+            1,
+            62
+          ],
+          "TXT_pagina_caracteres": 9329,
+          "render_sha256": "29c2506a646bb6da3cabd69bc46cfeea8c16c472ff426b84c31f9e11c180047e",
+          "texto_inteiro_lido": true,
+          "visual_inteiro_examinado": true
+        },
+        {
+          "pagina_fisica": 15,
+          "TXT_pagina_sha256": "ea8a0669e2139b99c9f6e3ea971100811125f7ac4d0065f9a54e0ee0cb863330",
+          "faixa_linhas_lida": [
+            1,
+            31
+          ],
+          "TXT_pagina_caracteres": 1432,
+          "render_sha256": "fe24867e9d7f4c45b3f169ffef18e58f3846e2850256ba3b4cc1948c6f738064",
+          "texto_inteiro_lido": true,
+          "visual_inteiro_examinado": true
+        },
+        {
+          "pagina_fisica": 16,
+          "TXT_pagina_sha256": "43f292c1a886bbb444ba08aad8892f29db1c1345c48dc4a55d47c9d96ddae33a",
+          "faixa_linhas_lida": [
+            1,
+            62
+          ],
+          "TXT_pagina_caracteres": 11281,
+          "render_sha256": "bf46614147f7dd007262a127240b552e96aa3f036fb422f1472540ae07fbee02",
+          "texto_inteiro_lido": true,
+          "visual_inteiro_examinado": true
+        },
+        {
+          "pagina_fisica": 17,
+          "TXT_pagina_sha256": "863ddcb3066704f1d9bff26480877bc925afa7ad3c5a483d6d2ffd4ee56a67b4",
+          "faixa_linhas_lida": [
+            1,
+            73
+          ],
+          "TXT_pagina_caracteres": 15204,
+          "render_sha256": "71f8262b8115626800be67dfd6aa1c82bdbc0ac87d020c2f51e827d286fdd026",
+          "texto_inteiro_lido": true,
+          "visual_inteiro_examinado": true
+        },
+        {
+          "pagina_fisica": 18,
+          "TXT_pagina_sha256": "f29e486806492c4abb860176c99856e99d3fedd6c51910e6278498ea6f4b3ab2",
+          "faixa_linhas_lida": [
+            1,
+            24
+          ],
+          "TXT_pagina_caracteres": 1906,
+          "render_sha256": "93230c4b2cd93c6921ed96dd498c4745a8ae2f020e27fb0f765ed76ca643917d",
+          "texto_inteiro_lido": true,
+          "visual_inteiro_examinado": true
+        }
+      ],
+      "leitor": "agente /root/retomar_c; não leitura humana",
+      "nota_propria": "Cópia de calendário clínico CDC/ACIP de 2025; não documento autoral WAPF, receita ou ensaio alimentar. Não valida vigência em 2026 e não deriva esquemas operacionais.",
+      "limites": [
+        "Prova exata apenas deste hash/objeto; referências, livros, mídias e links citados não herdam leitura.",
+        "Originais/TXT/renders privados preservados por hash; nenhum copiado para estes derivados.",
+        "Alegações clínicas ou de composição não equivalem a resultados de caldo; receitas não testadas neste trabalho."
+      ]
+    },
+    {
+      "ID": "PDF5-03",
+      "URL": "https://www.westonaprice.org/wp-content/uploads/110706-comments-fda-inspection-enforcement-final.pdf",
+      "URL_final": "https://www.westonaprice.org/wp-content/uploads/110706-comments-fda-inspection-enforcement-final.pdf",
+      "aliases_exatos": [
+        "https://www.westonaprice.org/wp-content/uploads/110706-comments-fda-inspection-enforcement-final.pdf"
+      ],
+      "titulo": "Joint comments WAPF/FARFA to FDA",
+      "autor_observado": "Weston A. Price Foundation e Farm and Ranch Freedom Alliance; assinam Sally Fallon e Judith McGeary",
+      "data_editorial_observada": "2011-07-06",
+      "idioma_observado": "inglês",
+      "versao": {
+        "PDF_sha256": "c7ec6556b95e20935e28063814e095ac609a186651bfdc378c55783410aac95a",
+        "PDF_bytes": 15194,
+        "TXT_sha256": "ba993fbabbd84f28609da511eef64a0bd5275b496dba2a63393ec4b4b0832d9c",
+        "TXT_linhas": 104,
+        "TXT_caracteres": 5826,
+        "datas_tecnicas_arquivo": {
+          "CreationDate": "Wed Jul  6 13:57:21 2011 -03",
+          "ModDate": "Wed Jul  6 13:57:21 2011 -03"
+        },
+        "HTTP": 200,
+        "adquirido_UTC": "2026-12-08T20:20:31.450914+00:00",
+        "SHA_igual_catalogo": true
+      },
+      "paginas_fisicas": 3,
+      "paginas_impressas": "1–3",
+      "faixa_paginas_lidas": [
+        1,
+        3
+      ],
+      "faixa_linhas_TXT_completo": [
+        1,
+        104
+      ],
+      "provas_por_pagina": [
+        {
+          "pagina_fisica": 1,
+          "TXT_pagina_sha256": "a13a530f3af66be576f066ab5e4a89a7d9b50c832258eb56130b4bb3f55b1477",
+          "faixa_linhas_lida": [
+            1,
+            43
+          ],
+          "TXT_pagina_caracteres": 2332,
+          "render_sha256": "a02a1057fcafcdf2a77f2fe292c0afe816e842a498d9b68eed072cdd16e1111b",
+          "texto_inteiro_lido": true,
+          "visual_inteiro_examinado": true
+        },
+        {
+          "pagina_fisica": 2,
+          "TXT_pagina_sha256": "d39b8469558e67e439321e89212f02af432d202181882ee4febe659c1484111f",
+          "faixa_linhas_lida": [
+            1,
+            45
+          ],
+          "TXT_pagina_caracteres": 3272,
+          "render_sha256": "7f9590485f27655db64590e710c7d05af405fc312597577262a1f4536da12f96",
+          "texto_inteiro_lido": true,
+          "visual_inteiro_examinado": true
+        },
+        {
+          "pagina_fisica": 3,
+          "TXT_pagina_sha256": "8bd6d9292e12536c6571fed8636242b8d6abce735825912f2cc4230d418286e7",
+          "faixa_linhas_lida": [
+            1,
+            13
+          ],
+          "TXT_pagina_caracteres": 219,
+          "render_sha256": "3b95a933120743614159c720b16863c466ad7ea50c8e1a545500fc390f0b2527",
+          "texto_inteiro_lido": true,
+          "visual_inteiro_examinado": true
+        }
+      ],
+      "leitor": "agente /root/retomar_c; não leitura humana",
+      "nota_propria": "Comentários institucionais WAPF/FARFA sobre fiscalização e detenção administrativa pela FDA em 2011. Não receita ou estudo de caldo.",
+      "limites": [
+        "Prova exata apenas deste hash/objeto; referências, livros, mídias e links citados não herdam leitura.",
+        "Originais/TXT/renders privados preservados por hash; nenhum copiado para estes derivados.",
+        "Alegações clínicas ou de composição não equivalem a resultados de caldo; receitas não testadas neste trabalho."
+      ]
+    },
+    {
+      "ID": "PDF5-04",
+      "URL": "https://www.westonaprice.org/wp-content/uploads/11Principles-chapter1.pdf",
+      "URL_final": "https://www.westonaprice.org/wp-content/uploads/11Principles-chapter1.pdf",
+      "aliases_exatos": [
+        "https://www.westonaprice.org/wp-content/uploads/11Principles-chapter1.pdf"
+      ],
+      "titulo": "11 Dietary Principles — First Principle",
+      "autor_observado": "institucional WAPF; autor individual e data não declarados neste excerto",
+      "data_editorial_observada": "não declarada no corpo deste excerto; datas técnicas registradas separadamente em versao.datas_tecnicas_arquivo",
+      "idioma_observado": "inglês",
+      "versao": {
+        "PDF_sha256": "3f05c9d6a1f03fa2c661535851b99004c5a75a4b08df8ce97ff912cda4e05c3d",
+        "PDF_bytes": 469188,
+        "TXT_sha256": "9c5181336146d5637b5e63706d4e68a48fefa28804e294155cf8faeb75b00f85",
+        "TXT_linhas": 159,
+        "TXT_caracteres": 7218,
+        "datas_tecnicas_arquivo": {
+          "CreationDate": "Fri Sep 23 18:10:17 2022 -03",
+          "ModDate": "Thu Nov 17 02:40:04 2022 -03"
+        },
+        "HTTP": 200,
+        "adquirido_UTC": "2026-12-08T20:20:31.817846+00:00",
+        "SHA_igual_catalogo": true
+      },
+      "paginas_fisicas": 5,
+      "paginas_impressas": "7–11",
+      "faixa_paginas_lidas": [
+        1,
+        5
+      ],
+      "faixa_linhas_TXT_completo": [
+        1,
+        159
+      ],
+      "provas_por_pagina": [
+        {
+          "pagina_fisica": 1,
+          "TXT_pagina_sha256": "19c53bd015e944b6b15b7bf32d9e9b65a6f369295a8a1197af0ff68294681823",
+          "faixa_linhas_lida": [
+            1,
+            20
+          ],
+          "TXT_pagina_caracteres": 448,
+          "render_sha256": "989c3a1454f83a22f5613b1673701ecc8ceb4cdc853c1fa91498efc985ff1925",
+          "texto_inteiro_lido": true,
+          "visual_inteiro_examinado": true
+        },
+        {
+          "pagina_fisica": 2,
+          "TXT_pagina_sha256": "5b9e9ec59f73c534000d9be0a30408dc0e44875aaf18e900ef00862fa3517a91",
+          "faixa_linhas_lida": [
+            1,
+            36
+          ],
+          "TXT_pagina_caracteres": 1894,
+          "render_sha256": "8ae6d2727de1fa647bee8751d0460c0cd56f2866bba8539deac93b0e98c4dfc6",
+          "texto_inteiro_lido": true,
+          "visual_inteiro_examinado": true
+        },
+        {
+          "pagina_fisica": 3,
+          "TXT_pagina_sha256": "93708bde21b1f0761f28c5bff83598ed5c59cc232c6fd28648080fc9c34e1ce5",
+          "faixa_linhas_lida": [
+            1,
+            28
+          ],
+          "TXT_pagina_caracteres": 1447,
+          "render_sha256": "9db4c0cd3e5b6ecedffdb1462552ae22d7f18cf49bfc04850f5cffaa97d1bf1a",
+          "texto_inteiro_lido": true,
+          "visual_inteiro_examinado": true
+        },
+        {
+          "pagina_fisica": 4,
+          "TXT_pagina_sha256": "27100dfc9b37a809abceab6b19880c2d98e5be4e36738486484765a34b5ae41b",
+          "faixa_linhas_lida": [
+            1,
+            39
+          ],
+          "TXT_pagina_caracteres": 2317,
+          "render_sha256": "a6928d714c8f14fd217273c272b452f1049bb9cd553bcf88ddd2ca8290b615c4",
+          "texto_inteiro_lido": true,
+          "visual_inteiro_examinado": true
+        },
+        {
+          "pagina_fisica": 5,
+          "TXT_pagina_sha256": "9f86bf377563eb9764a61eaba099bfb55003a5e70af493253bb9e8cef1f0671a",
+          "faixa_linhas_lida": [
+            1,
+            31
+          ],
+          "TXT_pagina_caracteres": 1107,
+          "render_sha256": "e9b595f89f81a4223cb1fc445cbb73a12c87392973eb793624f83d7c8a3cd403",
+          "texto_inteiro_lido": true,
+          "visual_inteiro_examinado": true
+        }
+      ],
+      "leitor": "agente /root/retomar_c; não leitura humana",
+      "nota_propria": "Primeiro princípio: refinados e tabela de substituições alimentares; sem fórmula completa de caldo/gelatina/tutano.",
+      "limites": [
+        "Prova exata apenas deste hash/objeto; referências, livros, mídias e links citados não herdam leitura.",
+        "Originais/TXT/renders privados preservados por hash; nenhum copiado para estes derivados.",
+        "Alegações clínicas ou de composição não equivalem a resultados de caldo; receitas não testadas neste trabalho."
+      ]
+    },
+    {
+      "ID": "PDF5-05",
+      "URL": "https://www.westonaprice.org/wp-content/uploads/11Principles-chapter10.pdf",
+      "URL_final": "https://www.westonaprice.org/wp-content/uploads/11Principles-chapter10.pdf",
+      "aliases_exatos": [
+        "https://www.westonaprice.org/wp-content/uploads/11Principles-chapter10.pdf"
+      ],
+      "titulo": "11 Dietary Principles — Tenth Principle",
+      "autor_observado": "institucional WAPF; autor individual e data não declarados neste excerto",
+      "data_editorial_observada": "não declarada no corpo deste excerto; datas técnicas registradas separadamente em versao.datas_tecnicas_arquivo",
+      "idioma_observado": "inglês",
+      "versao": {
+        "PDF_sha256": "cf4020fcd6e307fc422a518136ef8845d7ad234a55cfaa968f1d88f099af6533",
+        "PDF_bytes": 395031,
+        "TXT_sha256": "56ceafa4951a66c188357860bd4284140388d3beda208d8a542870a875a6f9f2",
+        "TXT_linhas": 82,
+        "TXT_caracteres": 2995,
+        "datas_tecnicas_arquivo": {
+          "CreationDate": "Fri Sep 23 18:10:17 2022 -03",
+          "ModDate": "Thu Nov 17 02:49:06 2022 -03"
+        },
+        "HTTP": 200,
+        "adquirido_UTC": "2026-12-08T20:20:32.476543+00:00",
+        "SHA_igual_catalogo": true
+      },
+      "paginas_fisicas": 3,
+      "paginas_impressas": "51–53",
+      "faixa_paginas_lidas": [
+        1,
+        3
+      ],
+      "faixa_linhas_TXT_completo": [
+        1,
+        82
+      ],
+      "provas_por_pagina": [
+        {
+          "pagina_fisica": 1,
+          "TXT_pagina_sha256": "01781ed7e955e64f838068060860974fe60dc43346032aa901a62fbb94008e28",
+          "faixa_linhas_lida": [
+            1,
+            16
+          ],
+          "TXT_pagina_caracteres": 222,
+          "render_sha256": "75afcd6259c6fda6ec003fe881df28505e766dc00827b9fd8365e00a30e92a69",
+          "texto_inteiro_lido": true,
+          "visual_inteiro_examinado": true
+        },
+        {
+          "pagina_fisica": 2,
+          "TXT_pagina_sha256": "eeac34180db5313938f5ee507ce2114f439dfcc3f7c9c7a80d895cfc9f0e3deb",
+          "faixa_linhas_lida": [
+            1,
+            30
+          ],
+          "TXT_pagina_caracteres": 1521,
+          "render_sha256": "4d9164665115b7845b6064d5f082286085a1b008e653dae10172c7569ff389f1",
+          "texto_inteiro_lido": true,
+          "visual_inteiro_examinado": true
+        },
+        {
+          "pagina_fisica": 3,
+          "TXT_pagina_sha256": "4ac504edf218d7431c97ae04909e4886d1566b0d76be077b8c5cf6d9bf850779",
+          "faixa_linhas_lida": [
+            1,
+            33
+          ],
+          "TXT_pagina_caracteres": 1249,
+          "render_sha256": "4c09b9041ee7e9fb2394de9966ae80c1105d0b8e97fa9d67f1e747c989fde866",
+          "texto_inteiro_lido": true,
+          "visual_inteiro_examinado": true
+        }
+      ],
+      "leitor": "agente /root/retomar_c; não leitura humana",
+      "nota_propria": "Décimo princípio: ossos, partes conjuntivas, caldo e usos; sem proporções, parâmetros de preparo, rendimento ou composição medida.",
+      "limites": [
+        "Prova exata apenas deste hash/objeto; referências, livros, mídias e links citados não herdam leitura.",
+        "Originais/TXT/renders privados preservados por hash; nenhum copiado para estes derivados.",
+        "Alegações clínicas ou de composição não equivalem a resultados de caldo; receitas não testadas neste trabalho."
+      ]
+    },
+    {
+      "ID": "PDF10-01",
+      "URL": "https://www.westonaprice.org/wp-content/uploads/11Principles-chapter11.pdf",
+      "URL_final": "https://www.westonaprice.org/wp-content/uploads/11Principles-chapter11.pdf",
+      "aliases_exatos": [
+        "https://www.westonaprice.org/wp-content/uploads/11Principles-chapter11.pdf"
+      ],
+      "titulo": "11 Dietary Principles — Eleventh Principle",
+      "autor_observado": "institucional WAPF; autor individual não declarado no excerto",
+      "data_editorial_observada": "não declarada no corpo deste excerto; datas técnicas registradas separadamente em versao.datas_tecnicas_arquivo",
+      "idioma_observado": "inglês",
+      "versao": {
+        "PDF_sha256": "7e9e084633e22cea75566950cd05b37bb64b67ff3ac890dfccc7ff6b50c88e97",
+        "PDF_bytes": 397682,
+        "TXT_sha256": "d43c8b3c07d24f384e1098bef699d3dfde8d612a147e3371dc664fcfc6d91eb0",
+        "TXT_linhas": 103,
+        "TXT_caracteres": 4306,
+        "datas_tecnicas_arquivo": {
+          "CreationDate": "Fri Sep 23 18:10:17 2022 -03",
+          "ModDate": "Thu Nov 17 02:50:22 2022 -03"
+        },
+        "HTTP": 200,
+        "adquirido_UTC": "2026-12-08T20:46:51.254095+00:00",
+        "SHA_igual_catalogo": true
+      },
+      "paginas_fisicas": 3,
+      "paginas_impressas": "55–57",
+      "faixa_paginas_lidas": [
+        1,
+        3
+      ],
+      "faixa_linhas_TXT_completo": [
+        1,
+        103
+      ],
+      "provas_por_pagina": [
+        {
+          "pagina_fisica": 1,
+          "TXT_pagina_sha256": "d9ff9fee4298d628306543139f3d80bcfe229793ae346c6cab2a21ee7f105278",
+          "faixa_linhas_lida": [
+            1,
+            20
+          ],
+          "TXT_pagina_caracteres": 426,
+          "render_sha256": "a47d4cc8363efb73aecb11bf3eeddc9a46b80f2b2dbc7f975ec44af8d5e9d112",
+          "texto_inteiro_lido": true,
+          "visual_inteiro_examinado": true
+        },
+        {
+          "pagina_fisica": 2,
+          "TXT_pagina_sha256": "ffb542c688298b5c37d046bc833666083de6854bdbd533dc351581d89db50c4d",
+          "faixa_linhas_lida": [
+            1,
+            40
+          ],
+          "TXT_pagina_caracteres": 2335,
+          "render_sha256": "8ac44137cffc249e15811e473d5bfd28253b9e6a2153f3b3d14552d701f7d0d8",
+          "texto_inteiro_lido": true,
+          "visual_inteiro_examinado": true
+        },
+        {
+          "pagina_fisica": 3,
+          "TXT_pagina_sha256": "9c83409b55cfc61ee69152d9305cd0c684af5ff79c669e64fc606b2c2b31044c",
+          "faixa_linhas_lida": [
+            1,
+            40
+          ],
+          "TXT_pagina_caracteres": 1542,
+          "render_sha256": "0c6cfde5ba3499061e9114ca00f8f0837c8190090ee1157cbe921077a08cfc08",
+          "texto_inteiro_lido": true,
+          "visual_inteiro_examinado": true
+        }
+      ],
+      "leitor": "agente /root/retomar_c; não leitura humana",
+      "nota_propria": "p2 física/impressa56 inclui sopas gelatinosas entre alimentos associados pela narrativa a reprodução e desenvolvimento. Não fornece espécie, ingredientes, quantidades, preparação, dose, tempo, rendimento ou teor de vitaminas. A riqueza em A/D/K2 é alegação para lista heterogênea, não análise de qualquer sopa ou caldo.",
+      "limites": [
+        "Excerto físico inteiro; não todo o livro nem outros capítulos por associação.",
+        "Nenhuma receita completa nova de caldo; menções gerais e alegações editoriais separadas.",
+        "Referências externas e estudos mencionados não abertos neste lote; originais/TXT/renders privados, sem cópias aqui."
+      ]
+    },
+    {
+      "ID": "PDF10-02",
+      "URL": "https://www.westonaprice.org/wp-content/uploads/11Principles-chapter2.pdf",
+      "URL_final": "https://www.westonaprice.org/wp-content/uploads/11Principles-chapter2.pdf",
+      "aliases_exatos": [
+        "https://www.westonaprice.org/wp-content/uploads/11Principles-chapter2.pdf"
+      ],
+      "titulo": "11 Dietary Principles — Second Principle",
+      "autor_observado": "institucional WAPF; autor individual não declarado no excerto",
+      "data_editorial_observada": "não declarada no corpo deste excerto; datas técnicas registradas separadamente em versao.datas_tecnicas_arquivo",
+      "idioma_observado": "inglês",
+      "versao": {
+        "PDF_sha256": "02389cb9b63919e06831fe66867ec2ddd756cfaf481a53290c7e86bfefda608d",
+        "PDF_bytes": 358778,
+        "TXT_sha256": "c662a01afd66fc4d70901192f4e9926802c0cd3220625e815979f9ba5bff4c88",
+        "TXT_linhas": 294,
+        "TXT_caracteres": 15014,
+        "datas_tecnicas_arquivo": {
+          "CreationDate": "Fri Sep 23 18:10:17 2022 -03",
+          "ModDate": "Thu Nov 17 02:41:35 2022 -03"
+        },
+        "HTTP": 200,
+        "adquirido_UTC": "2026-12-08T20:46:51.254513+00:00",
+        "SHA_igual_catalogo": true
+      },
+      "paginas_fisicas": 8,
+      "paginas_impressas": "13–20",
+      "faixa_paginas_lidas": [
+        1,
+        8
+      ],
+      "faixa_linhas_TXT_completo": [
+        1,
+        294
+      ],
+      "provas_por_pagina": [
+        {
+          "pagina_fisica": 1,
+          "TXT_pagina_sha256": "689fc31497511b7f3d3a506ec434e53e35f78e788fd51ed8b07b85d50923e88e",
+          "faixa_linhas_lida": [
+            1,
+            19
+          ],
+          "TXT_pagina_caracteres": 379,
+          "render_sha256": "a00bb5d70642db776454cf5559d24c95c13032f9851240c6bb09c75faf33cac3",
+          "texto_inteiro_lido": true,
+          "visual_inteiro_examinado": true
+        },
+        {
+          "pagina_fisica": 2,
+          "TXT_pagina_sha256": "91ef9c6b4e6ac4617f1011e8b1820b14bab8783cf0bdf1c099103bb5cc10ba9e",
+          "faixa_linhas_lida": [
+            1,
+            40
+          ],
+          "TXT_pagina_caracteres": 2362,
+          "render_sha256": "87f4558f69d6e177851330637533e38493b94bad528d3b27beff485b774b2b2f",
+          "texto_inteiro_lido": true,
+          "visual_inteiro_examinado": true
+        },
+        {
+          "pagina_fisica": 3,
+          "TXT_pagina_sha256": "e19dc3f2c3e7b08451c7118f7549095c968d29c58e049c6f4efafe3940162a3d",
+          "faixa_linhas_lida": [
+            1,
+            39
+          ],
+          "TXT_pagina_caracteres": 2240,
+          "render_sha256": "998ce06fac9c631eee4ff661d4f98a5f12783e038bf41d59e962fc5af9634979",
+          "texto_inteiro_lido": true,
+          "visual_inteiro_examinado": true
+        },
+        {
+          "pagina_fisica": 4,
+          "TXT_pagina_sha256": "fbe9e13a3eff537a9257f5eb5c029ab2e9a67741598e16b2acb5f9894f444f74",
+          "faixa_linhas_lida": [
+            1,
+            40
+          ],
+          "TXT_pagina_caracteres": 2436,
+          "render_sha256": "040ea738e0fccf4ef94d6d4f87d470d5b2d22995e97785f236677a8bb4c31e78",
+          "texto_inteiro_lido": true,
+          "visual_inteiro_examinado": true
+        },
+        {
+          "pagina_fisica": 5,
+          "TXT_pagina_sha256": "5923f4a1e1d6c92c72e202b6c194cc34b77d02e663b062af738c51892613eee4",
+          "faixa_linhas_lida": [
+            1,
+            39
+          ],
+          "TXT_pagina_caracteres": 2291,
+          "render_sha256": "65559a0f14f2353d8cc8e26e55fecaa515028c34c4baac319f3e80213b45e930",
+          "texto_inteiro_lido": true,
+          "visual_inteiro_examinado": true
+        },
+        {
+          "pagina_fisica": 6,
+          "TXT_pagina_sha256": "378eb5fd9e640209119299f492bdaf6ce348986446d8cf927001db6e7ebcec9a",
+          "faixa_linhas_lida": [
+            1,
+            40
+          ],
+          "TXT_pagina_caracteres": 2277,
+          "render_sha256": "b9c95b8a6e8a5862f0d3ec21c118d1bd09ae887b94876a238aba601ea9d1f7e1",
+          "texto_inteiro_lido": true,
+          "visual_inteiro_examinado": true
+        },
+        {
+          "pagina_fisica": 7,
+          "TXT_pagina_sha256": "ace08b776e364ef85d7b93919f159fba8f030fd77f75cd5ab8266650b5cd3067",
+          "faixa_linhas_lida": [
+            1,
+            33
+          ],
+          "TXT_pagina_caracteres": 1756,
+          "render_sha256": "1ca0f7fc0e9946deb54cee704587dcd7934d6cd3f107efe0d2978395e73daeae",
+          "texto_inteiro_lido": true,
+          "visual_inteiro_examinado": true
+        },
+        {
+          "pagina_fisica": 8,
+          "TXT_pagina_sha256": "dcdfcc4e363a35281b10cb80761a42875a4c73e9cabd40768300ea29ab99b153",
+          "faixa_linhas_lida": [
+            1,
+            36
+          ],
+          "TXT_pagina_caracteres": 1265,
+          "render_sha256": "bb47d63c8ac83349d11307e12a480d28877031d60c2ea7af6cfcff4b1afcae65",
+          "texto_inteiro_lido": true,
+          "visual_inteiro_examinado": true
+        }
+      ],
+      "leitor": "agente /root/retomar_c; não leitura humana",
+      "nota_propria": "p5 física/impressa17 descreve ossos de animais fermentados OU moídos em pó adicionados a comida, como prática de obtenção de cálcio. Não caldo extraído, sem espécie, proporção, granulometria, fermentação, temperatura, duração, rendimento ou segurança. p1 menciona ossos no consumo do animal inteiro. p5 glicina é aminoácido citado sem dose ou intervenção de caldo/gelatina.",
+      "limites": [
+        "Excerto físico inteiro; não todo o livro nem outros capítulos por associação.",
+        "Nenhuma receita completa nova de caldo; menções gerais e alegações editoriais separadas.",
+        "Referências externas e estudos mencionados não abertos neste lote; originais/TXT/renders privados, sem cópias aqui."
+      ]
+    },
+    {
+      "ID": "PDF10-03",
+      "URL": "https://www.westonaprice.org/wp-content/uploads/11Principles-chapter3.pdf",
+      "URL_final": "https://www.westonaprice.org/wp-content/uploads/11Principles-chapter3.pdf",
+      "aliases_exatos": [
+        "https://www.westonaprice.org/wp-content/uploads/11Principles-chapter3.pdf"
+      ],
+      "titulo": "11 Dietary Principles — Third Principle",
+      "autor_observado": "institucional WAPF; autor individual não declarado no excerto",
+      "data_editorial_observada": "não declarada no corpo deste excerto; datas técnicas registradas separadamente em versao.datas_tecnicas_arquivo",
+      "idioma_observado": "inglês",
+      "versao": {
+        "PDF_sha256": "1d079af69959a038cefb098fa3e905475e46e5ed4e0ca2194524883e02ea9323",
+        "PDF_bytes": 295925,
+        "TXT_sha256": "66dd59a271c7fe89585451bbf8c7708d23245d292bb2c207b6c4179ce89bceb2",
+        "TXT_linhas": 144,
+        "TXT_caracteres": 6533,
+        "datas_tecnicas_arquivo": {
+          "CreationDate": "Fri Sep 23 18:10:17 2022 -03",
+          "ModDate": "Thu Nov 17 02:42:39 2022 -03"
+        },
+        "HTTP": 200,
+        "adquirido_UTC": "2026-12-08T20:46:51.762169+00:00",
+        "SHA_igual_catalogo": true
+      },
+      "paginas_fisicas": 4,
+      "paginas_impressas": "21–24",
+      "faixa_paginas_lidas": [
+        1,
+        4
+      ],
+      "faixa_linhas_TXT_completo": [
+        1,
+        144
+      ],
+      "provas_por_pagina": [
+        {
+          "pagina_fisica": 1,
+          "TXT_pagina_sha256": "2b3709037e77078ae60b034dfd1f5feed257e8bd2ec4cf923b1dad4cd6ef9d28",
+          "faixa_linhas_lida": [
+            1,
+            25
+          ],
+          "TXT_pagina_caracteres": 607,
+          "render_sha256": "af878cb86e346c971c8fb9fffc728449e1909b7b79f95362890bcb2d36e50c57",
+          "texto_inteiro_lido": true,
+          "visual_inteiro_examinado": true
+        },
+        {
+          "pagina_fisica": 2,
+          "TXT_pagina_sha256": "81fc5c76c9aa79a81e0bf3187993451851b0f2e3af300c9bafaeda2bcf149ab3",
+          "faixa_linhas_lida": [
+            1,
+            39
+          ],
+          "TXT_pagina_caracteres": 2316,
+          "render_sha256": "abf902f2ded37eb0fce09b17f5f8ec02c05daf03c8d0920839450e57fc28235f",
+          "texto_inteiro_lido": true,
+          "visual_inteiro_examinado": true
+        },
+        {
+          "pagina_fisica": 3,
+          "TXT_pagina_sha256": "bb9529627e1f1666e4787356a63843ee5eb4c91e3c5b410ad76df3c69a3dd8a6",
+          "faixa_linhas_lida": [
+            1,
+            36
+          ],
+          "TXT_pagina_caracteres": 1912,
+          "render_sha256": "a858db6b6a2227589b0a1db398f3a7f1f59d832b51028f960fb1779d17ca987e",
+          "texto_inteiro_lido": true,
+          "visual_inteiro_examinado": true
+        },
+        {
+          "pagina_fisica": 4,
+          "TXT_pagina_sha256": "2e7f7bde54b7fe81440c5ccc6496830d3d20834530aab763f3b02405247cefaa",
+          "faixa_linhas_lida": [
+            1,
+            40
+          ],
+          "TXT_pagina_caracteres": 1694,
+          "render_sha256": "e69a911726788cb29c05a9f2ef012ee61ae8296ad0e110f9252a8966e348a391",
+          "texto_inteiro_lido": true,
+          "visual_inteiro_examinado": true
+        }
+      ],
+      "leitor": "agente /root/retomar_c; não leitura humana",
+      "nota_propria": "Nenhuma preparação de caldo, gelatina, colágeno ou tutano no objeto inteiro.",
+      "limites": [
+        "Excerto físico inteiro; não todo o livro nem outros capítulos por associação.",
+        "Nenhuma receita completa nova de caldo; menções gerais e alegações editoriais separadas.",
+        "Referências externas e estudos mencionados não abertos neste lote; originais/TXT/renders privados, sem cópias aqui."
+      ]
+    },
+    {
+      "ID": "PDF10-04",
+      "URL": "https://www.westonaprice.org/wp-content/uploads/11Principles-chapter4.pdf",
+      "URL_final": "https://www.westonaprice.org/wp-content/uploads/11Principles-chapter4.pdf",
+      "aliases_exatos": [
+        "https://www.westonaprice.org/wp-content/uploads/11Principles-chapter4.pdf"
+      ],
+      "titulo": "11 Dietary Principles — Fourth Principle",
+      "autor_observado": "institucional WAPF; autor individual não declarado no excerto",
+      "data_editorial_observada": "não declarada no corpo deste excerto; datas técnicas registradas separadamente em versao.datas_tecnicas_arquivo",
+      "idioma_observado": "inglês",
+      "versao": {
+        "PDF_sha256": "bc97e56478a023580d777dccb8207655c267dad0f1766ccb90b28ad5197ef69d",
+        "PDF_bytes": 304096,
+        "TXT_sha256": "a253012192cd01cab19ae17669a8196751f1be24b9b36384b7a3a07cf7ca3fc6",
+        "TXT_linhas": 91,
+        "TXT_caracteres": 3779,
+        "datas_tecnicas_arquivo": {
+          "CreationDate": "Fri Sep 23 18:10:17 2022 -03",
+          "ModDate": "Thu Nov 17 02:43:31 2022 -03"
+        },
+        "HTTP": 200,
+        "adquirido_UTC": "2026-12-08T20:46:51.762350+00:00",
+        "SHA_igual_catalogo": true
+      },
+      "paginas_fisicas": 3,
+      "paginas_impressas": "25–27",
+      "faixa_paginas_lidas": [
+        1,
+        3
+      ],
+      "faixa_linhas_TXT_completo": [
+        1,
+        91
+      ],
+      "provas_por_pagina": [
+        {
+          "pagina_fisica": 1,
+          "TXT_pagina_sha256": "50df06cdd210ca9aa560ca56a00ce45d1c3df925cb59808581a6a1d70756e06a",
+          "faixa_linhas_lida": [
+            1,
+            17
+          ],
+          "TXT_pagina_caracteres": 288,
+          "render_sha256": "5987288fd62a4ef7936d99209eff0f2f173319a6413a4114e1b07b3b304e653d",
+          "texto_inteiro_lido": true,
+          "visual_inteiro_examinado": true
+        },
+        {
+          "pagina_fisica": 2,
+          "TXT_pagina_sha256": "b6a588403f65f9d64c7435a8323549952a5bc603a0243d7f88ebd4374ab03162",
+          "faixa_linhas_lida": [
+            1,
+            40
+          ],
+          "TXT_pagina_caracteres": 2384,
+          "render_sha256": "85f01a540ec22ff181048d2c4f75a6c4003ef2e9f6b92fe7f1006e8022791835",
+          "texto_inteiro_lido": true,
+          "visual_inteiro_examinado": true
+        },
+        {
+          "pagina_fisica": 3,
+          "TXT_pagina_sha256": "71d513dc215a2e264c8f057927ba96e171378ecc622a41ad1ceb1a9139f105d9",
+          "faixa_linhas_lida": [
+            1,
+            31
+          ],
+          "TXT_pagina_caracteres": 1104,
+          "render_sha256": "516ea2276d90c28a854afcc43eb60ebece273e0d213901c847b02c662ca9ff3f",
+          "texto_inteiro_lido": true,
+          "visual_inteiro_examinado": true
+        }
+      ],
+      "leitor": "agente /root/retomar_c; não leitura humana",
+      "nota_propria": "Nenhuma receita de caldo, gelatina, colágeno ou tutano no arquivo inteiro.",
+      "limites": [
+        "Excerto físico inteiro; não todo o livro nem outros capítulos por associação.",
+        "Nenhuma receita completa nova de caldo; menções gerais e alegações editoriais separadas.",
+        "Referências externas e estudos mencionados não abertos neste lote; originais/TXT/renders privados, sem cópias aqui."
+      ]
+    },
+    {
+      "ID": "PDF10-05",
+      "URL": "https://www.westonaprice.org/wp-content/uploads/11Principles-chapter5.pdf",
+      "URL_final": "https://www.westonaprice.org/wp-content/uploads/11Principles-chapter5.pdf",
+      "aliases_exatos": [
+        "https://www.westonaprice.org/wp-content/uploads/11Principles-chapter5.pdf"
+      ],
+      "titulo": "11 Dietary Principles — Fifth Principle",
+      "autor_observado": "institucional WAPF; autor individual não declarado no excerto",
+      "data_editorial_observada": "não declarada no corpo deste excerto; datas técnicas registradas separadamente em versao.datas_tecnicas_arquivo",
+      "idioma_observado": "inglês",
+      "versao": {
+        "PDF_sha256": "a075dbcd71a01b2d59ef752c09467624e7c870df804d200437110eb85da3589b",
+        "PDF_bytes": 271522,
+        "TXT_sha256": "688798b794604940c516fcecd293803007797f44c6f376b26df09d4756a2cbd9",
+        "TXT_linhas": 100,
+        "TXT_caracteres": 4232,
+        "datas_tecnicas_arquivo": {
+          "CreationDate": "Fri Sep 23 18:10:17 2022 -03",
+          "ModDate": "Thu Nov 17 02:44:29 2022 -03"
+        },
+        "HTTP": 200,
+        "adquirido_UTC": "2026-12-08T20:46:52.370001+00:00",
+        "SHA_igual_catalogo": true
+      },
+      "paginas_fisicas": 3,
+      "paginas_impressas": "29–31",
+      "faixa_paginas_lidas": [
+        1,
+        3
+      ],
+      "faixa_linhas_TXT_completo": [
+        1,
+        100
+      ],
+      "provas_por_pagina": [
+        {
+          "pagina_fisica": 1,
+          "TXT_pagina_sha256": "c2a0da86cb11603f65b03c0c48b8d87e5a05e8203f36cdf4386a5d7d68ec101f",
+          "faixa_linhas_lida": [
+            1,
+            17
+          ],
+          "TXT_pagina_caracteres": 306,
+          "render_sha256": "463485d0924f6e57099174eecf014fe7033273214df989ceffd2ce4be9638dc9",
+          "texto_inteiro_lido": true,
+          "visual_inteiro_examinado": true
+        },
+        {
+          "pagina_fisica": 2,
+          "TXT_pagina_sha256": "1d4ce342f29ab70656135f8350ea824c27d4a9cb5c6b9621a09f99aee501e502",
+          "faixa_linhas_lida": [
+            1,
+            39
+          ],
+          "TXT_pagina_caracteres": 2433,
+          "render_sha256": "6851c83f2de47645c344b044af32a4c55d3da77ef2ade9d232bce428bd7a3a50",
+          "texto_inteiro_lido": true,
+          "visual_inteiro_examinado": true
+        },
+        {
+          "pagina_fisica": 3,
+          "TXT_pagina_sha256": "5cfec8abe081bcda9e1eb0198c596fb9e8a68a47792cc95aeadd8fc87a686ba9",
+          "faixa_linhas_lida": [
+            1,
+            41
+          ],
+          "TXT_pagina_caracteres": 1490,
+          "render_sha256": "e0cc4e4dfa7c45ccf2e5404268e9f0d6f7a6a68a036df1ab8574aacabf3de7e4",
+          "texto_inteiro_lido": true,
+          "visual_inteiro_examinado": true
+        }
+      ],
+      "leitor": "agente /root/retomar_c; não leitura humana",
+      "nota_propria": "Nenhuma preparação de caldo, gelatina, colágeno ou tutano no arquivo inteiro.",
+      "limites": [
+        "Excerto físico inteiro; não todo o livro nem outros capítulos por associação.",
+        "Nenhuma receita completa nova de caldo; menções gerais e alegações editoriais separadas.",
+        "Referências externas e estudos mencionados não abertos neste lote; originais/TXT/renders privados, sem cópias aqui."
+      ]
+    },
+    {
+      "ID": "PDF10-06",
+      "URL": "https://www.westonaprice.org/wp-content/uploads/11Principles-chapter6.pdf",
+      "URL_final": "https://www.westonaprice.org/wp-content/uploads/11Principles-chapter6.pdf",
+      "aliases_exatos": [
+        "https://www.westonaprice.org/wp-content/uploads/11Principles-chapter6.pdf"
+      ],
+      "titulo": "11 Dietary Principles — Sixth Principle",
+      "autor_observado": "institucional WAPF; autor individual não declarado no excerto",
+      "data_editorial_observada": "não declarada no corpo deste excerto; datas técnicas registradas separadamente em versao.datas_tecnicas_arquivo",
+      "idioma_observado": "inglês",
+      "versao": {
+        "PDF_sha256": "f8b42037a53ba3f8a6bd7338e7e75af40fa5e2e2fb2dbb3f01dc87de3848f840",
+        "PDF_bytes": 297878,
+        "TXT_sha256": "6176bfb915ce1119ec5b018396849001717c06a1041efeb05f09d18ef2adcfce",
+        "TXT_linhas": 160,
+        "TXT_caracteres": 7500,
+        "datas_tecnicas_arquivo": {
+          "CreationDate": "Fri Sep 23 18:10:17 2022 -03",
+          "ModDate": "Thu Nov 17 02:45:19 2022 -03"
+        },
+        "HTTP": 200,
+        "adquirido_UTC": "2026-12-08T20:46:52.539403+00:00",
+        "SHA_igual_catalogo": true
+      },
+      "paginas_fisicas": 5,
+      "paginas_impressas": "33–37",
+      "faixa_paginas_lidas": [
+        1,
+        5
+      ],
+      "faixa_linhas_TXT_completo": [
+        1,
+        160
+      ],
+      "provas_por_pagina": [
+        {
+          "pagina_fisica": 1,
+          "TXT_pagina_sha256": "995ae118583c857c6ac10579f59929f37e07f7158fad2b7d390e741de564523a",
+          "faixa_linhas_lida": [
+            1,
+            18
+          ],
+          "TXT_pagina_caracteres": 337,
+          "render_sha256": "9278c5c5f44bdc0e8cea3df1d619fbcb2756214682abc97506c39bbd94c8af3b",
+          "texto_inteiro_lido": true,
+          "visual_inteiro_examinado": true
+        },
+        {
+          "pagina_fisica": 2,
+          "TXT_pagina_sha256": "b0378b257ce6fed7b6c6d9721c3d6dcd2b18622e128ac91b0416d387527a6f1f",
+          "faixa_linhas_lida": [
+            1,
+            39
+          ],
+          "TXT_pagina_caracteres": 2247,
+          "render_sha256": "668116e7770b81214251df18e62f09fb0da75e92ac95cf72109e9c1dda24bcf2",
+          "texto_inteiro_lido": true,
+          "visual_inteiro_examinado": true
+        },
+        {
+          "pagina_fisica": 3,
+          "TXT_pagina_sha256": "68917e57818fe73dee5147f53c89a7a06e2fdbf36d6ddc7efff8636585342ff3",
+          "faixa_linhas_lida": [
+            1,
+            38
+          ],
+          "TXT_pagina_caracteres": 2285,
+          "render_sha256": "541c1f4180a93b23b52f15a642815684c42f1f490acd8c4e114baafd05840953",
+          "texto_inteiro_lido": true,
+          "visual_inteiro_examinado": true
+        },
+        {
+          "pagina_fisica": 4,
+          "TXT_pagina_sha256": "2ac56c90e8534688d66d319ebaf068d114a18d4b7bf09bfaa6c96172eea714a6",
+          "faixa_linhas_lida": [
+            1,
+            29
+          ],
+          "TXT_pagina_caracteres": 1469,
+          "render_sha256": "eda1901a3913ba1214b79e67efb99b64c3b05d76016732ff11ad29495ca25323",
+          "texto_inteiro_lido": true,
+          "visual_inteiro_examinado": true
+        },
+        {
+          "pagina_fisica": 5,
+          "TXT_pagina_sha256": "67c3f33274f2b1cc5d9cdeba44eef827cb7f189b9542c7550aedfe7dee34adb5",
+          "faixa_linhas_lida": [
+            1,
+            31
+          ],
+          "TXT_pagina_caracteres": 1157,
+          "render_sha256": "8fcf8735a4d07524a35e83328a5bc56a26c107f33add8972fd30c721fd6036bc",
+          "texto_inteiro_lido": true,
+          "visual_inteiro_examinado": true
+        }
+      ],
+      "leitor": "agente /root/retomar_c; não leitura humana",
+      "nota_propria": "Nenhum uso de caldo/gelatina/colágeno/tutano no arquivo inteiro; não importar a receita de arroz com caldo do periódico anterior.",
+      "limites": [
+        "Excerto físico inteiro; não todo o livro nem outros capítulos por associação.",
+        "Nenhuma receita completa nova de caldo; menções gerais e alegações editoriais separadas.",
+        "Referências externas e estudos mencionados não abertos neste lote; originais/TXT/renders privados, sem cópias aqui."
+      ]
+    },
+    {
+      "ID": "PDF10-07",
+      "URL": "https://www.westonaprice.org/wp-content/uploads/11Principles-chapter7.pdf",
+      "URL_final": "https://www.westonaprice.org/wp-content/uploads/11Principles-chapter7.pdf",
+      "aliases_exatos": [
+        "https://www.westonaprice.org/wp-content/uploads/11Principles-chapter7.pdf"
+      ],
+      "titulo": "11 Dietary Principles — Seventh Principle",
+      "autor_observado": "institucional WAPF; autor individual não declarado no excerto",
+      "data_editorial_observada": "não declarada no corpo deste excerto; datas técnicas registradas separadamente em versao.datas_tecnicas_arquivo",
+      "idioma_observado": "inglês",
+      "versao": {
+        "PDF_sha256": "a9574248bf3e7eebda3e64f8022fd496e84d5d9af353d6eabd9efd4975916c6d",
+        "PDF_bytes": 270588,
+        "TXT_sha256": "476a66b8a22d35bd46ebf4a0348552d318a8e917474d2f180ee685c9115b30de",
+        "TXT_linhas": 121,
+        "TXT_caracteres": 5327,
+        "datas_tecnicas_arquivo": {
+          "CreationDate": "Fri Sep 23 18:10:17 2022 -03",
+          "ModDate": "Thu Nov 17 02:46:11 2022 -03"
+        },
+        "HTTP": 200,
+        "adquirido_UTC": "2026-12-08T20:46:52.554900+00:00",
+        "SHA_igual_catalogo": true
+      },
+      "paginas_fisicas": 4,
+      "paginas_impressas": "39–42",
+      "faixa_paginas_lidas": [
+        1,
+        4
+      ],
+      "faixa_linhas_TXT_completo": [
+        1,
+        121
+      ],
+      "provas_por_pagina": [
+        {
+          "pagina_fisica": 1,
+          "TXT_pagina_sha256": "3aaba09d90e2bf3b72b3381dcff97895684c6dfe9daca7a4d81881eaf21e7dc3",
+          "faixa_linhas_lida": [
+            1,
+            20
+          ],
+          "TXT_pagina_caracteres": 451,
+          "render_sha256": "070df4cce83f70740b3440ab19d3c5b8e82c914fd37f83ba2416e0dd92fe7138",
+          "texto_inteiro_lido": true,
+          "visual_inteiro_examinado": true
+        },
+        {
+          "pagina_fisica": 2,
+          "TXT_pagina_sha256": "943b7f626856aa21e9c52335772f98644331bf54ee469eea44c0ec8038d2ce92",
+          "faixa_linhas_lida": [
+            1,
+            39
+          ],
+          "TXT_pagina_caracteres": 2422,
+          "render_sha256": "33bdff8d8a2b507006b3fe272df9f37124ac27e8e47f9664704ee638dc081e84",
+          "texto_inteiro_lido": true,
+          "visual_inteiro_examinado": true
+        },
+        {
+          "pagina_fisica": 3,
+          "TXT_pagina_sha256": "ec05a505c96e8445a4b6743eed952fe191da6a78b9cb3f929640a4aec438a643",
+          "faixa_linhas_lida": [
+            1,
+            26
+          ],
+          "TXT_pagina_caracteres": 1308,
+          "render_sha256": "5f43aa1788d84c89582b8b5265d516603e4d98f3193d4e8d124ae48a240ee388",
+          "texto_inteiro_lido": true,
+          "visual_inteiro_examinado": true
+        },
+        {
+          "pagina_fisica": 4,
+          "TXT_pagina_sha256": "47ed943f029b50b39e8fbf4f5fd8cdfa98832487153fe0814647b1b9692b66b0",
+          "faixa_linhas_lida": [
+            1,
+            32
+          ],
+          "TXT_pagina_caracteres": 1142,
+          "render_sha256": "601fb0525c8729d80c85035df37a4a7e3df38dd01b59297cea2c33a64c9ffccd",
+          "texto_inteiro_lido": true,
+          "visual_inteiro_examinado": true
+        }
+      ],
+      "leitor": "agente /root/retomar_c; não leitura humana",
+      "nota_propria": "Nenhuma preparação de caldo/gelatina/colágeno/tutano no objeto inteiro.",
+      "limites": [
+        "Excerto físico inteiro; não todo o livro nem outros capítulos por associação.",
+        "Nenhuma receita completa nova de caldo; menções gerais e alegações editoriais separadas.",
+        "Referências externas e estudos mencionados não abertos neste lote; originais/TXT/renders privados, sem cópias aqui."
+      ]
+    },
+    {
+      "ID": "PDF10-08",
+      "URL": "https://www.westonaprice.org/wp-content/uploads/11Principles-chapter8.pdf",
+      "URL_final": "https://www.westonaprice.org/wp-content/uploads/11Principles-chapter8.pdf",
+      "aliases_exatos": [
+        "https://www.westonaprice.org/wp-content/uploads/11Principles-chapter8.pdf"
+      ],
+      "titulo": "11 Dietary Principles — Eighth Principle",
+      "autor_observado": "institucional WAPF; autor individual não declarado no excerto",
+      "data_editorial_observada": "não declarada no corpo deste excerto; datas técnicas registradas separadamente em versao.datas_tecnicas_arquivo",
+      "idioma_observado": "inglês",
+      "versao": {
+        "PDF_sha256": "556f2eac4e935252a030983e5fe286d45a8845a92068cd3d3f2a530cf53cdfbd",
+        "PDF_bytes": 343865,
+        "TXT_sha256": "811783d869f23be6613785d9ae445c3ff64bf31549f15ada2006afaa4c88acda",
+        "TXT_linhas": 90,
+        "TXT_caracteres": 3592,
+        "datas_tecnicas_arquivo": {
+          "CreationDate": "Fri Sep 23 18:10:17 2022 -03",
+          "ModDate": "Thu Nov 17 02:47:25 2022 -03"
+        },
+        "HTTP": 200,
+        "adquirido_UTC": "2026-12-08T20:46:52.715410+00:00",
+        "SHA_igual_catalogo": true
+      },
+      "paginas_fisicas": 3,
+      "paginas_impressas": "43–45",
+      "faixa_paginas_lidas": [
+        1,
+        3
+      ],
+      "faixa_linhas_TXT_completo": [
+        1,
+        90
+      ],
+      "provas_por_pagina": [
+        {
+          "pagina_fisica": 1,
+          "TXT_pagina_sha256": "1ffc7411022236f4d3e24cfb83cf452e7cfa057107e88dfedb501dc8e1a7997c",
+          "faixa_linhas_lida": [
+            1,
+            20
+          ],
+          "TXT_pagina_caracteres": 404,
+          "render_sha256": "b9e62d4b24774937d53eee274b0da97361a4d9cde7db54fe1cc440b0bbf9cf18",
+          "texto_inteiro_lido": true,
+          "visual_inteiro_examinado": true
+        },
+        {
+          "pagina_fisica": 2,
+          "TXT_pagina_sha256": "3ad2180750e2da9f7db0895340aecd02a86549663bc6891b68884e0bd9f8ea8a",
+          "faixa_linhas_lida": [
+            1,
+            39
+          ],
+          "TXT_pagina_caracteres": 2176,
+          "render_sha256": "ae09120368f5a91eae6898249eb31f6a0bf6766ccd60c9d241f960de8a75f918",
+          "texto_inteiro_lido": true,
+          "visual_inteiro_examinado": true
+        },
+        {
+          "pagina_fisica": 3,
+          "TXT_pagina_sha256": "4ebc0eee16423f611497e6cceeeb133908cb6e3e01bdb1d8a57ff6c45749e120",
+          "faixa_linhas_lida": [
+            1,
+            28
+          ],
+          "TXT_pagina_caracteres": 1009,
+          "render_sha256": "064aaa73775312f10309905f036a82996786b637d3b6f9e40e9aaedc695a07e9",
+          "texto_inteiro_lido": true,
+          "visual_inteiro_examinado": true
+        }
+      ],
+      "leitor": "agente /root/retomar_c; não leitura humana",
+      "nota_propria": "Nenhuma fórmula de caldo/gelatina/colágeno/tutano ou teor desses alimentos.",
+      "limites": [
+        "Excerto físico inteiro; não todo o livro nem outros capítulos por associação.",
+        "Nenhuma receita completa nova de caldo; menções gerais e alegações editoriais separadas.",
+        "Referências externas e estudos mencionados não abertos neste lote; originais/TXT/renders privados, sem cópias aqui."
+      ]
+    },
+    {
+      "ID": "PDF10-09",
+      "URL": "https://www.westonaprice.org/wp-content/uploads/11Principles-chapter9.pdf",
+      "URL_final": "https://www.westonaprice.org/wp-content/uploads/11Principles-chapter9.pdf",
+      "aliases_exatos": [
+        "https://www.westonaprice.org/wp-content/uploads/11Principles-chapter9.pdf"
+      ],
+      "titulo": "11 Dietary Principles — Ninth Principle",
+      "autor_observado": "institucional WAPF; autor individual não declarado no excerto",
+      "data_editorial_observada": "não declarada no corpo deste excerto; datas técnicas registradas separadamente em versao.datas_tecnicas_arquivo",
+      "idioma_observado": "inglês",
+      "versao": {
+        "PDF_sha256": "ef10669ff2b566fe3dd60e989953c706c9bd1dee6041f00ded51380c8cc68489",
+        "PDF_bytes": 343576,
+        "TXT_sha256": "ad6baa95c7bb3e38ce5eeb10fe4a95f06a67f7ac76a4dea78fbeca553c956fbd",
+        "TXT_linhas": 74,
+        "TXT_caracteres": 2804,
+        "datas_tecnicas_arquivo": {
+          "CreationDate": "Fri Sep 23 18:10:17 2022 -03",
+          "ModDate": "Thu Nov 17 02:48:17 2022 -03"
+        },
+        "HTTP": 200,
+        "adquirido_UTC": "2026-12-08T20:46:52.887487+00:00",
+        "SHA_igual_catalogo": true
+      },
+      "paginas_fisicas": 3,
+      "paginas_impressas": "47–49",
+      "faixa_paginas_lidas": [
+        1,
+        3
+      ],
+      "faixa_linhas_TXT_completo": [
+        1,
+        74
+      ],
+      "provas_por_pagina": [
+        {
+          "pagina_fisica": 1,
+          "TXT_pagina_sha256": "d85234790da4188fa63d2813ea007e99a12f6e1442112a7b2070678c94b8ec78",
+          "faixa_linhas_lida": [
+            1,
+            13
+          ],
+          "TXT_pagina_caracteres": 114,
+          "render_sha256": "bedff74955841859a06e22a0bd4401e7358e38b8b665f82a950318bd2538ce9b",
+          "texto_inteiro_lido": true,
+          "visual_inteiro_examinado": true
+        },
+        {
+          "pagina_fisica": 2,
+          "TXT_pagina_sha256": "a2d1fa1fc0c33223492e848f763b08a1e8ad8e10b4bd214ba68c431fec1d8962",
+          "faixa_linhas_lida": [
+            1,
+            35
+          ],
+          "TXT_pagina_caracteres": 1890,
+          "render_sha256": "f6e0e00e66b6d7b3e47ea0dd9c075f523d09b89ffa6de31ab5ca13e07e8a81b8",
+          "texto_inteiro_lido": true,
+          "visual_inteiro_examinado": true
+        },
+        {
+          "pagina_fisica": 3,
+          "TXT_pagina_sha256": "2c192563681d0c3b71612f0a977c57dd56b9af8900e56cedaeae5dcd2f79875c",
+          "faixa_linhas_lida": [
+            1,
+            23
+          ],
+          "TXT_pagina_caracteres": 797,
+          "render_sha256": "e106e23c3fd8b3b8b2aaeb7dd540023cb34e07b89b6b4ec8fd1c91f16aa2940c",
+          "texto_inteiro_lido": true,
+          "visual_inteiro_examinado": true
+        }
+      ],
+      "leitor": "agente /root/retomar_c; não leitura humana",
+      "nota_propria": "Nenhuma preparação de caldo/gelatina/colágeno/tutano no objeto inteiro.",
+      "limites": [
+        "Excerto físico inteiro; não todo o livro nem outros capítulos por associação.",
+        "Nenhuma receita completa nova de caldo; menções gerais e alegações editoriais separadas.",
+        "Referências externas e estudos mencionados não abertos neste lote; originais/TXT/renders privados, sem cópias aqui."
+      ]
+    },
+    {
+      "ID": "PDF10-10",
+      "URL": "https://www.westonaprice.org/wp-content/uploads/11Principles-intro.pdf",
+      "URL_final": "https://www.westonaprice.org/wp-content/uploads/11Principles-intro.pdf",
+      "aliases_exatos": [
+        "https://www.westonaprice.org/wp-content/uploads/11Principles-intro.pdf"
+      ],
+      "titulo": "11 Dietary Principles — Introduction",
+      "autor_observado": "institucional WAPF; autor individual não declarado no excerto",
+      "data_editorial_observada": "não declarada no corpo deste excerto; datas técnicas registradas separadamente em versao.datas_tecnicas_arquivo",
+      "idioma_observado": "inglês",
+      "versao": {
+        "PDF_sha256": "61ac3812d363cd6b1a02d9c12e2b8520c11d1ca5df45fdb0be5ea7f3f2d1e5be",
+        "PDF_bytes": 68559,
+        "TXT_sha256": "741582d321e09ab8188582e2dc98caab279b4419b6eb1d0b33bac95e9997ac33",
+        "TXT_linhas": 146,
+        "TXT_caracteres": 7014,
+        "datas_tecnicas_arquivo": {
+          "CreationDate": "Fri Sep 23 18:10:17 2022 -03",
+          "ModDate": "Thu Nov 17 02:40:34 2022 -03"
+        },
+        "HTTP": 200,
+        "adquirido_UTC": "2026-12-08T20:46:52.976379+00:00",
+        "SHA_igual_catalogo": true
+      },
+      "paginas_fisicas": 4,
+      "paginas_impressas": "3–6",
+      "faixa_paginas_lidas": [
+        1,
+        4
+      ],
+      "faixa_linhas_TXT_completo": [
+        1,
+        146
+      ],
+      "provas_por_pagina": [
+        {
+          "pagina_fisica": 1,
+          "TXT_pagina_sha256": "e208d3724ca1ccd50221cbaf6b8adcf5f9b2880342b742d3049ede2c01bad34c",
+          "faixa_linhas_lida": [
+            1,
+            27
+          ],
+          "TXT_pagina_caracteres": 1474,
+          "render_sha256": "683d7d37f4254b6c74c0870ac2e38632e45001bbbc5a0d59d7c01466113c6155",
+          "texto_inteiro_lido": true,
+          "visual_inteiro_examinado": true
+        },
+        {
+          "pagina_fisica": 2,
+          "TXT_pagina_sha256": "9a5fb769f6875cfa97d05e51e54bad14dd10d47e6484a6f81c859e4e0e53942a",
+          "faixa_linhas_lida": [
+            1,
+            38
+          ],
+          "TXT_pagina_caracteres": 1952,
+          "render_sha256": "0a7f1c8b3e099caf705d871eae4aae521eb46a05be30d6a907ea6fdb61f2018a",
+          "texto_inteiro_lido": true,
+          "visual_inteiro_examinado": true
+        },
+        {
+          "pagina_fisica": 3,
+          "TXT_pagina_sha256": "a61fe72a9a7f6956ee75f95eaab1cac5e6da05db4d8c391cedb52e01c2a35ec7",
+          "faixa_linhas_lida": [
+            1,
+            38
+          ],
+          "TXT_pagina_caracteres": 2100,
+          "render_sha256": "3d7edbdfcf7e33133d3a9e5c28fe170de9475d9051911562718bac439925d1d7",
+          "texto_inteiro_lido": true,
+          "visual_inteiro_examinado": true
+        },
+        {
+          "pagina_fisica": 4,
+          "TXT_pagina_sha256": "85a70ef84fb11aa9a84af44872305af6d29dfe0d0bc66c45830b27c8fa5e541e",
+          "faixa_linhas_lida": [
+            1,
+            39
+          ],
+          "TXT_pagina_caracteres": 1484,
+          "render_sha256": "117d878db0f2fd89577b9152b7bc6243595a77b96fee6af992cef0cd91298dd0",
+          "texto_inteiro_lido": true,
+          "visual_inteiro_examinado": true
+        }
+      ],
+      "leitor": "agente /root/retomar_c; não leitura humana",
+      "nota_propria": "p2 física/impressa4 inclui caldo, gordura e miúdos na descrição dos Alpes suíços, com laticínios crus, pão rye sourdough e vegetais sazonais. Espécie do caldo, ingredientes, quantidades, método, tempo, temperatura, rendimento e composição ausentes.",
+      "limites": [
+        "Excerto físico inteiro; não todo o livro nem outros capítulos por associação.",
+        "Nenhuma receita completa nova de caldo; menções gerais e alegações editoriais separadas.",
+        "Referências externas e estudos mencionados não abertos neste lote; originais/TXT/renders privados, sem cópias aqui."
+      ]
+    }
+  ],
+  "revisao_principal": {
+    "date": "2026-12-08",
+    "manifest_original_files_rehashed": 523,
+    "derivative_manifest_files_rehashed": 7,
+    "physical_pdfinfo_objects": 15,
+    "physical_pages": 189,
+    "original_PDF_and_complete_TXT_hashes_checked": 30,
+    "page_TXT_and_render_hash_pairs_checked": 189,
+    "page_reading_ranges_and_flags_checked": 189,
+    "whole_TXT_lines": 9448,
+    "whole_TXT_chars": 804710,
+    "catalogue_distinct_SHA": 486,
+    "catalogue_pages_recomputed": 15372,
+    "historical_pages_preserved": 15374,
+    "global_physical_page_reconciliation_done": false,
+    "root_derivatives_read_full": {
+      "source_note": true,
+      "culinary_MD_ranges": [
+        [
+          1,
+          208
+        ],
+        [
+          209,
+          402
+        ],
+        [
+          403,
+          596
+        ],
+        [
+          597,
+          787
+        ]
+      ],
+      "culinary_MD_outputs": [
+        "63a07f",
+        "ec114c",
+        "e1f482",
+        "f1b940"
+      ],
+      "QA_summary_and_focal_lime_addendum": true
+    },
+    "root_full_original_pdf_reading_repeated": false,
+    "root_original_visual_pages_examined_in_full": {
+      "PDF5-01": [
+        43,
+        45,
+        46,
+        50,
+        52,
+        53,
+        54,
+        55,
+        105,
+        109
+      ]
+    },
+    "root_source_article_byline_metadata": {
+      "physical43": "Soroush Niknamian",
+      "physical52": "Maureen Diaz"
+    },
+    "root_culinary_refinement_needed": "Milk pint transported with external freezer pack in lunch bag; ice is not an added milk ingredient. Frozen derivative says com gelo; preserve frozen sources and distinguish refinement.",
+    "objects": [
+      {
+        "ID": "PDF5-01",
+        "pages": 120,
+        "PDF_sha256": "63ae3d5790d5b76b894d73fa30bc8ff057f0a5eb024e36d296de101b4d6472f7",
+        "TXT_sha256": "860c9fa17b3f50010608799a6a2a3333f729ffd33ff01093f88d392c65d09581",
+        "whole_text_visual_proof_by_delegated_agent": true
+      },
+      {
+        "ID": "PDF5-02",
+        "pages": 18,
+        "PDF_sha256": "41c6980abcd4680f8853d4a0534eaec38967ab97770dc2696bb356662308ec27",
+        "TXT_sha256": "a3962cbc45650225bcdb199eacbfee465e075b9b148e267c85343d801d500c18",
+        "whole_text_visual_proof_by_delegated_agent": true
+      },
+      {
+        "ID": "PDF5-03",
+        "pages": 3,
+        "PDF_sha256": "c7ec6556b95e20935e28063814e095ac609a186651bfdc378c55783410aac95a",
+        "TXT_sha256": "ba993fbabbd84f28609da511eef64a0bd5275b496dba2a63393ec4b4b0832d9c",
+        "whole_text_visual_proof_by_delegated_agent": true
+      },
+      {
+        "ID": "PDF5-04",
+        "pages": 5,
+        "PDF_sha256": "3f05c9d6a1f03fa2c661535851b99004c5a75a4b08df8ce97ff912cda4e05c3d",
+        "TXT_sha256": "9c5181336146d5637b5e63706d4e68a48fefa28804e294155cf8faeb75b00f85",
+        "whole_text_visual_proof_by_delegated_agent": true
+      },
+      {
+        "ID": "PDF5-05",
+        "pages": 3,
+        "PDF_sha256": "cf4020fcd6e307fc422a518136ef8845d7ad234a55cfaa968f1d88f099af6533",
+        "TXT_sha256": "56ceafa4951a66c188357860bd4284140388d3beda208d8a542870a875a6f9f2",
+        "whole_text_visual_proof_by_delegated_agent": true
+      },
+      {
+        "ID": "PDF10-01",
+        "pages": 3,
+        "PDF_sha256": "7e9e084633e22cea75566950cd05b37bb64b67ff3ac890dfccc7ff6b50c88e97",
+        "TXT_sha256": "d43c8b3c07d24f384e1098bef699d3dfde8d612a147e3371dc664fcfc6d91eb0",
+        "whole_text_visual_proof_by_delegated_agent": true
+      },
+      {
+        "ID": "PDF10-02",
+        "pages": 8,
+        "PDF_sha256": "02389cb9b63919e06831fe66867ec2ddd756cfaf481a53290c7e86bfefda608d",
+        "TXT_sha256": "c662a01afd66fc4d70901192f4e9926802c0cd3220625e815979f9ba5bff4c88",
+        "whole_text_visual_proof_by_delegated_agent": true
+      },
+      {
+        "ID": "PDF10-03",
+        "pages": 4,
+        "PDF_sha256": "1d079af69959a038cefb098fa3e905475e46e5ed4e0ca2194524883e02ea9323",
+        "TXT_sha256": "66dd59a271c7fe89585451bbf8c7708d23245d292bb2c207b6c4179ce89bceb2",
+        "whole_text_visual_proof_by_delegated_agent": true
+      },
+      {
+        "ID": "PDF10-04",
+        "pages": 3,
+        "PDF_sha256": "bc97e56478a023580d777dccb8207655c267dad0f1766ccb90b28ad5197ef69d",
+        "TXT_sha256": "a253012192cd01cab19ae17669a8196751f1be24b9b36384b7a3a07cf7ca3fc6",
+        "whole_text_visual_proof_by_delegated_agent": true
+      },
+      {
+        "ID": "PDF10-05",
+        "pages": 3,
+        "PDF_sha256": "a075dbcd71a01b2d59ef752c09467624e7c870df804d200437110eb85da3589b",
+        "TXT_sha256": "688798b794604940c516fcecd293803007797f44c6f376b26df09d4756a2cbd9",
+        "whole_text_visual_proof_by_delegated_agent": true
+      },
+      {
+        "ID": "PDF10-06",
+        "pages": 5,
+        "PDF_sha256": "f8b42037a53ba3f8a6bd7338e7e75af40fa5e2e2fb2dbb3f01dc87de3848f840",
+        "TXT_sha256": "6176bfb915ce1119ec5b018396849001717c06a1041efeb05f09d18ef2adcfce",
+        "whole_text_visual_proof_by_delegated_agent": true
+      },
+      {
+        "ID": "PDF10-07",
+        "pages": 4,
+        "PDF_sha256": "a9574248bf3e7eebda3e64f8022fd496e84d5d9af353d6eabd9efd4975916c6d",
+        "TXT_sha256": "476a66b8a22d35bd46ebf4a0348552d318a8e917474d2f180ee685c9115b30de",
+        "whole_text_visual_proof_by_delegated_agent": true
+      },
+      {
+        "ID": "PDF10-08",
+        "pages": 3,
+        "PDF_sha256": "556f2eac4e935252a030983e5fe286d45a8845a92068cd3d3f2a530cf53cdfbd",
+        "TXT_sha256": "811783d869f23be6613785d9ae445c3ff64bf31549f15ada2006afaa4c88acda",
+        "whole_text_visual_proof_by_delegated_agent": true
+      },
+      {
+        "ID": "PDF10-09",
+        "pages": 3,
+        "PDF_sha256": "ef10669ff2b566fe3dd60e989953c706c9bd1dee6041f00ded51380c8cc68489",
+        "TXT_sha256": "ad6baa95c7bb3e38ce5eeb10fe4a95f06a67f7ac76a4dea78fbeca553c956fbd",
+        "whole_text_visual_proof_by_delegated_agent": true
+      },
+      {
+        "ID": "PDF10-10",
+        "pages": 4,
+        "PDF_sha256": "61ac3812d363cd6b1a02d9c12e2b8520c11d1ca5df45fdb0be5ea7f3f2d1e5be",
+        "TXT_sha256": "741582d321e09ab8188582e2dc98caab279b4419b6eb1d0b33bac95e9997ac33",
+        "whole_text_visual_proof_by_delegated_agent": true
+      }
+    ]
+  },
+  "manifesto_derivacao_C_sha256": "bc2fd82817cae5b21381f7b8cc5ac92fd2e326c223a3d02e6a72071e1fdcc3ad",
+  "creditos_focais_confirmados": [
+    {
+      "objeto": "PDF5-01",
+      "artigo": "Iran’s Traditional Foods: A Heritage Worth Renewing",
+      "autor": "Soroush Niknamian",
+      "pagina_fisica_byline": 43,
+      "alcance": "Autoria do artigo; caixa de receita não atribui autoria individual adicional."
+    },
+    {
+      "objeto": "PDF5-01",
+      "artigo": "Meals on the Go: Preparing Healthy Family Meals for Work, School and Travel",
+      "autor": "Maureen Diaz",
+      "pagina_fisica_byline": 52
+    }
+  ]
+}

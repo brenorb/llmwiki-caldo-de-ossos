@@ -286,3 +286,7 @@ A [souse de partes suínas e ossos de pescoço bovino](receitas-wapf-corpos-b123
 O [episódio247](../fontes/wapf-audio-en247-leitura.md) não mede açúcar residual da kombucha: a avaliação de sabor narrada não estabelece carboidratos zero nas balas. Também não fornece equivalência para substituir o açúcar de uma fermentação por adoçante.
 
 O [EN227](receitas-wapf-audio-en20b.md#gel-de-gelatina-explicação-geral-não-fórmula-completa) descreve aquecer/resfriar água com gelatina em uma analogia e diz97%de água sem base declarada. Não é fórmula reproduzível e não autoriza calcular3%de gelatina.
+
+## Gelatina de fruta de Maureen Diaz, no periódico WAPF
+
+A [ficha do Winter2016](receitas-wapf-pdfs15.md#gelatin-fruit-snacks) usa2cups de suco sem açúcar adicionado,1cup de fruta congelada em purê,½cup de gelatina e¼cup de mel. Hidrata5min, dissolve no aquecimento suave e acrescenta mel/fruta fora do fogo, antes de moldar e refrigerar até firmar. Não há gramas/Bloom, rendimento ou prazo. Suco/fruta/mel impedem tratar o original como açúcar zero; trocar adoçante ou reduzir mel é proposta nossa sem proporção testada ou macros recalculados.

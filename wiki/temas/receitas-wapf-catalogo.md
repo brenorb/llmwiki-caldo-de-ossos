@@ -589,3 +589,7 @@ Os cadernos de [caldos, vinagres e aproveitamentos](receitas-wapf-audio-es15.md)
 ## Medidas recuperadas em quatro versões ASR novas
 
 O [caderno atualizado deEP176/177/166/159](receitas-wapf-reparo-culinario-es4.md) preserva geleia com **300g de mel/1kg de fruta**, cocção15min e banho-maria15min descritos pela fonte; prazo de despensa não adotado como seguro. Reúne sorvete com maple/leite opcional, molho com1gema/1colher de chá de mostarda/1de mel e tepache com água/3–6dias. Molhos fermentados e grãos mantêm parâmetros ausentes. Mel/fruta/maple/açúcar continuam originais; propostas com adoçantes não foram testadas. Cada textoASR mantém sua versão própria, sem apagar oV3 anterior.
+
+## Gelatina de fruta, ab-goosht e refeições com caldo no periódico
+
+O [caderno de quinze PDFs](receitas-wapf-pdfs15.md) acrescenta gelatina com2cups de suco/1cup de fruta/½cup de gelatina/¼cup de mel, ensopado de cordeiro com tutano/9cups de água/2h+1h, arroz com caldo/coco, ovos pochê e reaproveitamento da carne do caldo. Originais com suco, mel, arroz, leguminosas, batata, tâmaras e açúcar de cura continuam identificados. Adaptações com menos carboidratos são propostas nossas não testadas. Prazos de guarda e transporte não são protocolos validados.

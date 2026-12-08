@@ -121,3 +121,7 @@ Cada preparação conserva a própria base de comparação. A tabela registra os
 ### Tutano: alegação antiga e painel posterior
 
 Um artigo WAPF de 2010 alega29 µg de K2 e677 IU de vitamina A por 100 g de tutano, sem laudo individual recuperado ou identificação da forma de K2. Isso fica separado dos3µg deMK-4 do painel Eurofins acima: não são amostras/formas diretamente comparáveis, não se fez média e nenhum valor determina o conteúdo do caldo. [Comparação de fontes e rastreabilidade](../fontes/allbritton-2010-tutano.md)
+
+## Publicidade de2016 sem laudo de composição
+
+Um anúncio Salt, Fire & Time no periódico WAPF Winter2016, página física105/impressa103, afirma **“2 oz. gelatin/cup”** e cozimento de72h para sua oferta de caldos bovino/cordeiro/peru/frango. É **alegação comercial de anúncio**, sem definição de ounce, base seca/úmida, método analítico, lote ou laudo. Não foi convertido para gramas, porcentagem, dose de colágeno ou composição de outros caldos. A própria revisão visual confirmou o texto; não analisou o produto. [Fonte e limites](../fontes/wapf-pdfs15-leitura.md)

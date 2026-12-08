@@ -1,0 +1,369 @@
+{
+  "data": "2026-12-08",
+  "private_derivative_manifest_sha256": "bc2fd82817cae5b21381f7b8cc5ac92fd2e326c223a3d02e6a72071e1fdcc3ad",
+  "private_C_QA_identity_sha256": "46a018ab199b174084613cefe5409a26aa3203284effc3b8183752893dd69edb",
+  "private_C_QA_final_sha256": "abb9ba41877861522b7c5f2168e6f9aa2441a3e0793889c93dea60c725f164c6",
+  "delivered_C_identity_before_root_refinements": {
+    "fields": 308,
+    "numeric_occurrences": 143,
+    "same_source_facts_to_C_public_JSON": true
+  },
+  "root_integrity_review": {
+    "date": "2026-12-08",
+    "manifest_original_files_rehashed": 523,
+    "derivative_manifest_files_rehashed": 7,
+    "physical_pdfinfo_objects": 15,
+    "physical_pages": 189,
+    "original_PDF_and_complete_TXT_hashes_checked": 30,
+    "page_TXT_and_render_hash_pairs_checked": 189,
+    "page_reading_ranges_and_flags_checked": 189,
+    "whole_TXT_lines": 9448,
+    "whole_TXT_chars": 804710,
+    "catalogue_distinct_SHA": 486,
+    "catalogue_pages_recomputed": 15372,
+    "historical_pages_preserved": 15374,
+    "global_physical_page_reconciliation_done": false,
+    "root_derivatives_read_full": {
+      "source_note": true,
+      "culinary_MD_ranges": [
+        [
+          1,
+          208
+        ],
+        [
+          209,
+          402
+        ],
+        [
+          403,
+          596
+        ],
+        [
+          597,
+          787
+        ]
+      ],
+      "culinary_MD_outputs": [
+        "63a07f",
+        "ec114c",
+        "e1f482",
+        "f1b940"
+      ],
+      "QA_summary_and_focal_lime_addendum": true
+    },
+    "root_full_original_pdf_reading_repeated": false,
+    "root_original_visual_pages_examined_in_full": {
+      "PDF5-01": [
+        43,
+        45,
+        46,
+        50,
+        52,
+        53,
+        54,
+        55,
+        105,
+        109
+      ]
+    },
+    "root_source_article_byline_metadata": {
+      "physical43": "Soroush Niknamian",
+      "physical52": "Maureen Diaz"
+    },
+    "root_culinary_refinement_needed": "Milk pint transported with external freezer pack in lunch bag; ice is not an added milk ingredient. Frozen derivative says com gelo; preserve frozen sources and distinguish refinement.",
+    "objects": [
+      {
+        "ID": "PDF5-01",
+        "pages": 120,
+        "PDF_sha256": "63ae3d5790d5b76b894d73fa30bc8ff057f0a5eb024e36d296de101b4d6472f7",
+        "TXT_sha256": "860c9fa17b3f50010608799a6a2a3333f729ffd33ff01093f88d392c65d09581",
+        "whole_text_visual_proof_by_delegated_agent": true
+      },
+      {
+        "ID": "PDF5-02",
+        "pages": 18,
+        "PDF_sha256": "41c6980abcd4680f8853d4a0534eaec38967ab97770dc2696bb356662308ec27",
+        "TXT_sha256": "a3962cbc45650225bcdb199eacbfee465e075b9b148e267c85343d801d500c18",
+        "whole_text_visual_proof_by_delegated_agent": true
+      },
+      {
+        "ID": "PDF5-03",
+        "pages": 3,
+        "PDF_sha256": "c7ec6556b95e20935e28063814e095ac609a186651bfdc378c55783410aac95a",
+        "TXT_sha256": "ba993fbabbd84f28609da511eef64a0bd5275b496dba2a63393ec4b4b0832d9c",
+        "whole_text_visual_proof_by_delegated_agent": true
+      },
+      {
+        "ID": "PDF5-04",
+        "pages": 5,
+        "PDF_sha256": "3f05c9d6a1f03fa2c661535851b99004c5a75a4b08df8ce97ff912cda4e05c3d",
+        "TXT_sha256": "9c5181336146d5637b5e63706d4e68a48fefa28804e294155cf8faeb75b00f85",
+        "whole_text_visual_proof_by_delegated_agent": true
+      },
+      {
+        "ID": "PDF5-05",
+        "pages": 3,
+        "PDF_sha256": "cf4020fcd6e307fc422a518136ef8845d7ad234a55cfaa968f1d88f099af6533",
+        "TXT_sha256": "56ceafa4951a66c188357860bd4284140388d3beda208d8a542870a875a6f9f2",
+        "whole_text_visual_proof_by_delegated_agent": true
+      },
+      {
+        "ID": "PDF10-01",
+        "pages": 3,
+        "PDF_sha256": "7e9e084633e22cea75566950cd05b37bb64b67ff3ac890dfccc7ff6b50c88e97",
+        "TXT_sha256": "d43c8b3c07d24f384e1098bef699d3dfde8d612a147e3371dc664fcfc6d91eb0",
+        "whole_text_visual_proof_by_delegated_agent": true
+      },
+      {
+        "ID": "PDF10-02",
+        "pages": 8,
+        "PDF_sha256": "02389cb9b63919e06831fe66867ec2ddd756cfaf481a53290c7e86bfefda608d",
+        "TXT_sha256": "c662a01afd66fc4d70901192f4e9926802c0cd3220625e815979f9ba5bff4c88",
+        "whole_text_visual_proof_by_delegated_agent": true
+      },
+      {
+        "ID": "PDF10-03",
+        "pages": 4,
+        "PDF_sha256": "1d079af69959a038cefb098fa3e905475e46e5ed4e0ca2194524883e02ea9323",
+        "TXT_sha256": "66dd59a271c7fe89585451bbf8c7708d23245d292bb2c207b6c4179ce89bceb2",
+        "whole_text_visual_proof_by_delegated_agent": true
+      },
+      {
+        "ID": "PDF10-04",
+        "pages": 3,
+        "PDF_sha256": "bc97e56478a023580d777dccb8207655c267dad0f1766ccb90b28ad5197ef69d",
+        "TXT_sha256": "a253012192cd01cab19ae17669a8196751f1be24b9b36384b7a3a07cf7ca3fc6",
+        "whole_text_visual_proof_by_delegated_agent": true
+      },
+      {
+        "ID": "PDF10-05",
+        "pages": 3,
+        "PDF_sha256": "a075dbcd71a01b2d59ef752c09467624e7c870df804d200437110eb85da3589b",
+        "TXT_sha256": "688798b794604940c516fcecd293803007797f44c6f376b26df09d4756a2cbd9",
+        "whole_text_visual_proof_by_delegated_agent": true
+      },
+      {
+        "ID": "PDF10-06",
+        "pages": 5,
+        "PDF_sha256": "f8b42037a53ba3f8a6bd7338e7e75af40fa5e2e2fb2dbb3f01dc87de3848f840",
+        "TXT_sha256": "6176bfb915ce1119ec5b018396849001717c06a1041efeb05f09d18ef2adcfce",
+        "whole_text_visual_proof_by_delegated_agent": true
+      },
+      {
+        "ID": "PDF10-07",
+        "pages": 4,
+        "PDF_sha256": "a9574248bf3e7eebda3e64f8022fd496e84d5d9af353d6eabd9efd4975916c6d",
+        "TXT_sha256": "476a66b8a22d35bd46ebf4a0348552d318a8e917474d2f180ee685c9115b30de",
+        "whole_text_visual_proof_by_delegated_agent": true
+      },
+      {
+        "ID": "PDF10-08",
+        "pages": 3,
+        "PDF_sha256": "556f2eac4e935252a030983e5fe286d45a8845a92068cd3d3f2a530cf53cdfbd",
+        "TXT_sha256": "811783d869f23be6613785d9ae445c3ff64bf31549f15ada2006afaa4c88acda",
+        "whole_text_visual_proof_by_delegated_agent": true
+      },
+      {
+        "ID": "PDF10-09",
+        "pages": 3,
+        "PDF_sha256": "ef10669ff2b566fe3dd60e989953c706c9bd1dee6041f00ded51380c8cc68489",
+        "TXT_sha256": "ad6baa95c7bb3e38ce5eeb10fe4a95f06a67f7ac76a4dea78fbeca553c956fbd",
+        "whole_text_visual_proof_by_delegated_agent": true
+      },
+      {
+        "ID": "PDF10-10",
+        "pages": 4,
+        "PDF_sha256": "61ac3812d363cd6b1a02d9c12e2b8520c11d1ca5df45fdb0be5ea7f3f2d1e5be",
+        "TXT_sha256": "741582d321e09ab8188582e2dc98caab279b4419b6eb1d0b33bac95e9997ac33",
+        "whole_text_visual_proof_by_delegated_agent": true
+      }
+    ]
+  },
+  "root_field_refinements": [
+    {
+      "field": [
+        "lote5_fatos",
+        "preparacoes_e_mencoes_alvo",
+        6,
+        "ingredientes"
+      ],
+      "before": "2 lamb shanks; 4 lamb necks (não fabricar peso/corte em português); 2 cebolas médias; 1/2 cup grão-de-bico e 1/2 cup feijão branco, de molho durante a noite; 1 teaspoon cúrcuma; 2 limas persas; 2 tablespoons extrato de tomate; 4 tomates; 3 batatas; 2 teaspoons canela; sal e pimenta sem medida; 9 cups água no método.",
+      "after": "2 lamb shanks; 4 lamb necks; pesos dos cortes não informados; 2 cebolas médias; 1/2 cup grão-de-bico e 1/2 cup feijão branco, de molho durante a noite; 1 teaspoon cúrcuma; 2 limas persas; 2 tablespoons extrato de tomate; 4 tomates; 3 batatas; 2 teaspoons canela; sal e pimenta sem medida; 9 cups água no método."
+    },
+    {
+      "field": [
+        "lote5_fatos",
+        "preparacoes_e_mencoes_alvo",
+        6,
+        "metodo_proprio"
+      ],
+      "before": "Lavar/secar e temperar a carne. Pôr cebola picada em panela pesada e carne sobre ela. Perfurar as limas, juntar com leguminosas escorridas, cúrcuma, canela e água. Tampar e cozinhar em fogo médio por 2 horas, retirando espuma. Misturar extrato e tomates; acrescentar batatas e ajustar tempero. Tampar por mais 1 hora. Coar sobre tigela, separar carne dos ossos; retirar tutano e acrescentá-lo à sopa OU carne. Voltar caldo à panela, ajustar tempero. Amassar ou processar carne, leguminosas, batatas e tomates. Servir caldo primeiro, com canela opcional e pedaços de pão persa; sólidos separados, com ervas frescas persas, lima fresca e pão. Opções finais: cebola frita OU ralada, canela, vegetais picados.",
+      "after": "Lavar/secar e temperar a carne. Pôr cebola picada em panela pesada e carne sobre ela. Perfurar as limas, juntar com leguminosas escorridas, cúrcuma, canela e água. Tampar e cozinhar em fogo médio por 2 horas, retirando espuma. Misturar extrato e tomates; acrescentar batatas e ajustar tempero. Tampar por mais 1 hora. Coar sobre tigela, separar carne dos ossos; retirar tutano e acrescentá-lo à sopa OU carne. Voltar caldo à panela, ajustar tempero. Amassar ou processar carne, leguminosas, batatas e tomates. Servir o caldo primeiro; canela e pedaços de pão persa na sopa são opcionais. Servir os sólidos separadamente com ervas frescas persas, lima fresca e pão. Opções finais: cebola frita OU ralada, canela, vegetais picados."
+    },
+    {
+      "field": [
+        "lote5_fatos",
+        "preparacoes_e_mencoes_alvo",
+        6,
+        "carboidratos"
+      ],
+      "before": "não quantificados; contém leguminosas, tomate/batata e pão opcional; não classificar zero carboidrato",
+      "after": "não quantificados; contém leguminosas, tomate/batata e pão no serviço; a adição de pão à sopa é opcional na fonte; não classificar zero carboidrato"
+    },
+    {
+      "field": [
+        "lote5_fatos",
+        "adjacentes_com_medidas_e_ausencias",
+        4,
+        "preparacoes",
+        2,
+        "detalhes"
+      ],
+      "before": "Ovos 1 dúzia OU mais em água+pitada de bicarbonato, sem tempo; salada/deviled/maionese caseira sem fórmula; smoothie iogurte cru+frutas pequenas congeladas+baunilha+mel+gema crua sem medidas; leite cru em pote de 1 pint com gelo; jello caseiro e cheesecake de cream cheese orgânico+mel+base de tâmaras e castanhas sem proporções, gelo para transporte. Pâté/comidas mistas e produtos de categoria sem receitas.",
+      "after": "Ovos 1 dúzia OU mais em água+pitada de bicarbonato, sem tempo; salada/deviled/maionese caseira sem fórmula; smoothie iogurte cru+frutas pequenas congeladas+baunilha+mel+gema crua sem medidas; leite cru em pote de 1 pint, transportado com placa de gelo externa na bolsa; jello caseiro e cheesecake de cream cheese orgânico+mel+base de tâmaras e castanhas sem proporções, gelo para transporte. Pâté/comidas mistas e produtos de categoria sem receitas."
+    },
+    {
+      "field": [
+        "propostas_low_carb_nossas_nao_testadas",
+        0,
+        "proposta_nossa_nao_testada"
+      ],
+      "before": "Para testar menor presença de carboidratos, omitir o pão opcional de serviço. Reduzir ou omitir batatas/leguminosas alteraria a formulação e a textura; não estabelecemos substituição, proporções, rendimento ou valores nutricionais. A receita original conserva todas essas quantidades.",
+      "after": "Omitir o pão ao servir é uma adaptação nossa para testar menor presença de carboidratos; a fonte já permite escolher se coloca pedaços de pão na sopa. Reduzir ou omitir batatas/leguminosas alteraria a formulação e a textura; não estabelecemos substituição, proporções, rendimento ou valores nutricionais. A receita original conserva todas essas quantidades."
+    },
+    {
+      "field": [
+        "propostas_low_carb_nossas_nao_testadas",
+        2,
+        "proposta_nossa_nao_testada"
+      ],
+      "before": "Reduzir mel ou escolher fruta menos doce são possibilidades para ensaio. Qualquer troca de suco/fruta/adoçante exige testar sabor e gelificação; nenhuma quantidade substituta, Bloom ou relação em gramas foi definida. A preparação original com suco, fruta e mel não é açúcar zero.",
+      "after": "Reduzir mel, experimentar adoçante culinário ou escolher fruta menos doce são propostas nossas para ensaio, sem equivalência definida para 1/4 cup de mel. Qualquer troca de suco/fruta/adoçante exige testar sabor e gelificação; nenhuma quantidade substituta, Bloom ou relação em gramas foi definida. A preparação original com suco, fruta e mel não é açúcar zero."
+    }
+  ],
+  "root_focal_lime_addendum": {
+    "data": "2026-12-08",
+    "natureza": "adendo próprio de distinção entre corpo narrativo e quadro culinário; congelado5 preservado",
+    "conferencia": [
+      {
+        "objeto": "PDF5-01",
+        "pagina_fisica": 45,
+        "pagina_impressa": 43,
+        "TXT_sha256": "9b6b176972b6b5b763bd57cde2dff581a60fb855c9b2cb41797b4b5505ab474a",
+        "faixa_TXT": [
+          1,
+          56
+        ],
+        "alcance": "conferência focal do TXT; não acrescenta página ou nova leitura integral"
+      },
+      {
+        "objeto": "PDF5-01",
+        "pagina_fisica": 46,
+        "pagina_impressa": 44,
+        "TXT_sha256": "c37262fa5b45cc843fe1d933f6c7d0290f066aa40a12ce50335b6e9efc64fb99",
+        "faixa_TXT": [
+          1,
+          53
+        ],
+        "alcance": "conferência focal do TXT; não acrescenta página ou nova leitura integral"
+      }
+    ],
+    "constatacao": "Na página física 45, o corpo narrativo do artigo descreve lima seca entre ingredientes de ab-goosht. Na página física 46, o quadro culinário lista 2 limas persas e orienta perfurá-las, sem declarar explicitamente ali se são secas. O acompanhamento de lima fresca está separado ao servir. Não foi fabricada equivalência de massa, variedade, hidratação ou substituição entre as menções. As 2 limas e demais medidas do quadro permanecem intactas nos fatos derivados do JSON congelado.",
+    "limites": "Sem abrir a receita externa citada e sem testar preparo."
+  },
+  "source_articles_credit_confirmed": [
+    {
+      "objeto": "PDF5-01",
+      "artigo": "Iran’s Traditional Foods: A Heritage Worth Renewing",
+      "autor": "Soroush Niknamian",
+      "pagina_fisica_byline": 43,
+      "alcance": "Autoria do artigo; caixa de receita não atribui autoria individual adicional."
+    },
+    {
+      "objeto": "PDF5-01",
+      "artigo": "Meals on the Go: Preparing Healthy Family Meals for Work, School and Travel",
+      "autor": "Maureen Diaz",
+      "pagina_fisica_byline": 52
+    }
+  ],
+  "limits": [
+    "The C identity check describes its immutable delivered files before these explicit root refinements.",
+    "Root complete derivative reading/focal original-page visual reading does not repeat the full15PDF reading by delegated agent.",
+    "Commercial2ozgelatin/cup remains a2016 advertisement without assay/ounce definition; no grams, percentages or clinical dose inferred.",
+    "CDC/ACIP clinical schedule is a historical2025 hosted copy; no current clinical protocol adopted.",
+    "The486catalogue page sum15372 was recomputed from rows; global physical15374historical reconciliation remains open."
+  ],
+  "final_culinary_string_leaf_correspondence": {
+    "string_leaves": 256,
+    "verbatim_matches_in_public_MD": 254,
+    "metadata_exclusions": [
+      {
+        "field": [
+          "lote5_fatos",
+          "natureza"
+        ],
+        "reason": "Raw preserves the original C wording caderno privado; public MD describes síntese própria."
+      },
+      {
+        "field": [
+          "lote10_fatos",
+          "nature"
+        ],
+        "reason": "Raw preserves the original C wording privada; public MD removes that workflow label."
+      }
+    ],
+    "culinary_field_missing": 0
+  },
+  "independent_focal_review_B": {
+    "manifest_sha256": "2daee8c19a94ee87c7eb33e04677d3b9bd270d528e9a0874b43d13310a325a76",
+    "review_units": 57,
+    "distinct_selected_pages": 53,
+    "objects_focally_reviewed": 13,
+    "text_pages": 38,
+    "complete_page_renders": 21,
+    "text_and_visual_overlap": true,
+    "original_pdf_hashes_reconciled": 15,
+    "new_material_culinary_errors": 0,
+    "open_findings_in_checked_scope": 0,
+    "six_root_changed_leaves_confirmed": true,
+    "C_note_and_cookbook_completely_read_by_reviewer": true,
+    "root_final_review": "Campos alterados, introdução, autorias, links e descrições de revisão; não nova leitura integral do tema final.",
+    "scope": "Confronto focal documental, não segunda íntegra dos quinze PDFs, validação clínica, teste culinário ou validação sanitária.",
+    "final_scalar_correspondence": {
+      "total": 331,
+      "literal": 322,
+      "metadata_rephrased": 2,
+      "boolean_true_rendered_as_sim": 7,
+      "includes_control_metadata": true,
+      "different_scope_from_C_308_fields": true
+    },
+    "reviewed_snapshot_before_this_QA_addendum": [
+      {
+        "file": "wiki/fontes/wapf-pdfs15-leitura.md",
+        "sha256": "a8f4165177ac88cefe03b452c13b9278160ef43585c580b282249db2bd9cefd9",
+        "bytes": 6210
+      },
+      {
+        "file": "wiki/temas/receitas-wapf-pdfs15.md",
+        "sha256": "b4ca2b2c5ccfa30ad82d0d16f37f7fc198cc3841e5316ee445db8337d6fee5c4",
+        "bytes": 39725
+      },
+      {
+        "file": "raw/wapf-pdfs15-leitura-2026-12-08.json",
+        "sha256": "fb0d8573884c9d5b9f6435bc50b3fedff3d21b48ff36a2a2491822416f6d1ca5",
+        "bytes": 123364
+      },
+      {
+        "file": "raw/wapf-pdfs15-culinaria-2026-12-08.json",
+        "sha256": "14b3a8d0d64af7daf90d74746bb48d5213c1c61268babf05dadf7d1a0ac94829",
+        "bytes": 35904
+      },
+      {
+        "file": "raw/wapf-pdfs15-revisao-2026-12-08.json",
+        "sha256": "e38dec71cb72835c880b1ab70e5366116040aef30e8a7c95f3110072308efa8e",
+        "bytes": 15662
+      }
+    ],
+    "private_originals_and_snapshots_published": false
+  }
+}

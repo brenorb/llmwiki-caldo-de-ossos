@@ -300,3 +300,7 @@ O MDA sugere [uma pequena pitada de açafrão em caldo/sopa de frango e sementes
 ## Caldo com limão e menções dos ASRs espanhóis
 
 O [EP178](receitas-wapf-audio-es15.md#ep178--caldo-com-limão) sugere caldo de ossos com um pouco de limão, sem doses ou receita-base. O [segundo caderno](receitas-wapf-audio-es18.md#caldos-ossos-e-usos-alimentares) registra caldo em pão salgado, chucrute em sopa/caldo, carne/ossos/verduras cozidos por horas e caldinho de galo. Não há quantidades de água/ossos, tempos completos ou rendimento; escolha uma ficha medida desta página para cozinhar, sem converter as alegações digestivas em benefício demonstrado.
+
+## Ab-goosht com tutano e ovos pochê no caldo
+
+O [ab-goosht/dizi do periódico WAPF](receitas-wapf-pdfs15.md#ab-goosht--dizi-ensopado-de-cordeiro) preserva2lamb shanks/4lamb necks, leguminosas/batata e9cups de água,2h+1h; tutano entra no caldoOUna carne, conforme a fonte. Pão na sopa é opcional, e os sólidos são servidos separadamente. A [mesma leitura](receitas-wapf-pdfs15.md) registra ovos pochê com ghee/alho/cúrcuma/gengibre/tamari e coco opcional, sem doses; arroz com caldo e coco tem medidas próprias. Campos ausentes não foram completados ou classificados como keto.

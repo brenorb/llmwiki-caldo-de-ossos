@@ -77,3 +77,7 @@ No [lote10B](../fontes/wapf-audio-en10b-leituras.md), EN232 atribui ao caldo pro
 | [EP168, caldo/colágeno em intervenção infantil](receitas-wapf-audio-es18.md#contextos-de-saúde-infância-e-cosmética). | Opinião/alegação em contexto clínico, sem estudo controlado de caldo apresentado. Não originou receita infantil ou recomendação terapêutica da wiki. |
 
 Essas leituras acrescentam registro das alegações e seus contextos; **não acrescentam ensaios clínicos diretos de caldo ou laudos de composição**. Leitura integral do ASR pelo agente não é conferência por escuta.
+
+## Relato esportivo e publicidade no periódico de2016
+
+O artigo Fueling the Modern Athlete relata caldo em triatlo, descreve digestibilidade e compara-o a uma bebida esportiva. Não apresenta receita, eletrólitos medidos ou comparação controlada de desempenho; alegada estabilidade no calor/frio não é teste de segurança. O anúncio de72h/2oz de gelatina porcup é publicidade sem laudo. Textos vizinhos sobre microbioma/fertilidade e glifosato também não apresentam ensaio próprio de ingestão de caldo ou detecção quantitativa no líquido. [Periódico completo lido pelo agente e limites das afirmações](../fontes/wapf-pdfs15-leitura.md)

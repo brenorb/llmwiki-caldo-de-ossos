@@ -307,3 +307,7 @@ O [EN245](fontes/wapf-audio-en245-leitura.md) tem484linhas/37.076caracteres lido
 ## B173 sem hits e união849
 
 O [B173](fontes/wapf-health-sem-hits-b173.md) reúne173corpos completos,8572linhas/2.484.355caracteres, com346hashes e173bylines/datas reconferidos. Principal leu as derivações completas, inclusive tabela168/registro crítico, e focais culinários; não segunda íntegra dos173originais.29idiomas suplementados por conferência focal com hashes, sem recontar corpos. A [união849](../raw/wapf-health-negativos-provas849-2026-12-08.json) é disjunta da676, restando173Afora da prova pública. Segundo slug sensível omitido; identidade exata por SHA da URL, WPID não é outra URL. Traduções não compartilham automaticamente formulação ou prova; minerais narrados não são ensaio do caldo.
+
+## Seis anexos, notas e tabela A049
+
+A [fonte dos seis anexos](fontes/wapf-anexos-a-seis.md) declara475páginas/slides em texto/visual e todas as notas dos4PPTs por agente. Principal conferiu originais/textos/mapas/notas/475imagens porhash, leu caderno/parecer/limites e focais culinários; não segunda íntegra. Baby103PDF e104PPT separados, com oculto98, sem transferência. Caldo½xícara/2–24h pertence às notas; custard300graus sem escala; contextos adicionais de ossos/cabeça/pele preservados. A049lida visualmente pelos dois agentes, sem causalidade ou teor de caldo.20HTML anteriores validados sem nova leitura/contagem; PDFs complementares e destinos externos fora desta prova.

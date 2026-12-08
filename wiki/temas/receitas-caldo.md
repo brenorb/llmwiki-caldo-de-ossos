@@ -286,3 +286,7 @@ A [ficha completa do caldo de ganso](receita-wapf-goose-stock.md) usa carcaça/p
 ## Osso suíno depois de um ensopado
 
 No [episódio249 da WAPF](../fontes/wapf-audio-en249-leitura.md), o convidado descreve usar o osso de um *pork butt* depois de fazer um ensopado. Não informa água, massa, ingredientes completos, tempo, temperatura ou rendimento. A continuação por vários dias fica ambígua; não é instrução de conservação. Para cozinhar, escolha uma das fichas medidas acima. O episódio não permite classificar o ensopado ou seu caldo como keto por porção.
+
+## Caldo de frango nas notas da apresentação WAPF
+
+A [ficha das notas80–81](receitas-wapf-anexos-a.md#caldo-de-frango--parte-iii-slides-e-notas-8081) preserva frango inteiro ou pescoços/dorsos, pés/cabeças opcionais, cebola/cenoura/aipo, cerca de½xícara de vinagre e água até cobrir, com2–24h de fervura branda. Massas/volume/teor de minerais e rendimento não são informados. Essas medidas vêm das notas de palestrante, não apenas do slide visível.

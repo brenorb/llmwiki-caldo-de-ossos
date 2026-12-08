@@ -390,3 +390,6 @@
 
 - [WAPF B173: textos completos, traduções e limites](wiki/fontes/wapf-health-sem-hits-b173.md)
 - [Caldo nas traduções, pele suína e chá com estévia: caderno B173](wiki/temas/receitas-wapf-sem-hits-b173.md)
+
+- [WAPF: seis anexos, notas de palestrante e tabela A049](wiki/fontes/wapf-anexos-a-seis.md)
+- [Caldo de frango, patê e custard de tutano dos anexos](wiki/temas/receitas-wapf-anexos-a.md)

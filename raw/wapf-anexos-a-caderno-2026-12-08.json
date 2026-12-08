@@ -1,0 +1,363 @@
+{
+  "redacao": "Paráfrase própria documental; sem conversões inventadas, contatos, nomes privados ou protocolos clínicos operacionais",
+  "fontes_hashes": {
+    "PDF-BringingUpBaby": "22fcf748d910d5d8fdb855240ed16c210dd78e2fff6d84e7afb12c066c098194",
+    "PDF-HealthyPregnancy": "338038cc8077c4820f6205f09036e3189e6d817f6a5a78cbbb62f54e817f26c9",
+    "PPT-BringingUpBaby": "7a2a72efc5ac2e6cabb546ce57c22d63df08c5f39e5d6027dbf645a6acb84ab0",
+    "PPT-TradDietsforHealthChildren-PartI": "f7330d1600164b1d282e259d70a7545a3226ce07795c068043d09f25c69cec54",
+    "PPT-TradDietsforHealthChildren-PartIII": "ce8025e2bb12b74ffe652277369dd3c4c880d2b88e8494b4254d9396b2ba13c6",
+    "PPT-TradDietsforHealthChildren-PartII": "be869fe666f5ad207348c2690e0b2235419041460b11ea151fc1d2b5baa0af94"
+  },
+  "preparacoes_mencoes": [
+    {
+      "id": "caldo-frango-notas",
+      "origem": "PPT Parte III: slides 80–81 e notas mapeadas 80–81",
+      "classe": "preparação alvo culinária",
+      "ingredientes_medidas": [
+        "Frango inteiro OU pescoços e dorsos: massa ausente",
+        "Slide inclui pés no frango; notas admitem acrescentar pés e cabeças se disponíveis",
+        "Cebola, cenoura e aipo: quantidades ausentes",
+        "Vinagre: cerca de ½ xícara, apenas nas notas",
+        "Água filtrada no slide; fria até cobrir nas notas"
+      ],
+      "metodo_relatado": "A fonte põe frango e vegetais picados na panela, acrescenta vinagre e água, aquece lentamente até fervura branda, retira a espuma, tampa e cozinha. Retira os sólidos e coa para recipientes; menciona geladeira ou congelador e uso em sopas, molhos e gravy.",
+      "tempo_temperatura": "2–24 horas de fervura branda; temperatura numérica ausente",
+      "rendimento": "Ausente",
+      "carboidratos": "Não medidos na fonte; não classificar como zero",
+      "adaptacoes_nossas": "Nenhuma; paráfrase documental",
+      "ausencias": [
+        "Massa de frango, quantidades de vegetais/água, sal e volume final ausentes",
+        "Prazo e condições de resfriamento/conservação ausentes",
+        "Cálcio, gelatina e carboidratos não medidos"
+      ],
+      "limite_evidencia": "A medida de vinagre e o tempo estão nas notas, não no texto visível. Alegações de extração de cálcio e riqueza em gelatina são editoriais; não foram medidos neste caldo."
+    },
+    {
+      "id": "pate-fígado",
+      "origem": "PPT Parte I slides 73–74, continuação na Parte II slide 1; notas correspondentes",
+      "classe": "preparação alvo com caldo",
+      "ingredientes_medidas": [
+        "Fígados de frango de criação a pasto",
+        "Manteiga OU banha para refogar",
+        "Brandy OU vinho branco, opcional",
+        "Caldo de frango OU de carne bovina",
+        "Mostarda seca, endro, alecrim, sal e pimenta",
+        "Manteiga amolecida no processamento, etapa distinta da gordura inicial",
+        "Crackers integrais OU torradas para servir"
+      ],
+      "metodo_relatado": "Fígados cortados ao meio são refogados até dourar; a fonte acrescenta bebida opcional, caldo e temperos e reduz. Processa com manteiga amolecida, acerta o sal, refrigera e serve.",
+      "tempo_temperatura": "Tempo, temperatura e duração da refrigeração ausentes",
+      "rendimento": "Ausente",
+      "carboidratos": "Não medidos na fonte; não classificar como zero",
+      "adaptacoes_nossas": "Nenhuma; paráfrase documental",
+      "ausencias": [
+        "Todas as massas e volumes ausentes",
+        "Rendimento e temperatura interna ausentes",
+        "Caldo não tem receita própria neste bloco"
+      ],
+      "limite_evidencia": "Descrição culinária/editorial em apresentação; não ensaio de composição ou validação sanitária."
+    },
+    {
+      "id": "custard-medula",
+      "origem": "PPT Parte III slide 4, texto e imagem",
+      "classe": "preparação alvo de medula",
+      "ingredientes_medidas": [
+        "1 xícara de creme de leite espesso",
+        "2 onças de medula óssea",
+        "2 gemas e 1 ovo inteiro",
+        "Sal marinho e pimenta a gosto",
+        "Manteiga para untar quatro ramequins; quantidade ausente",
+        "Ossos e água para retirar a medula; quantidades ausentes"
+      ],
+      "metodo_relatado": "A fonte cozinha os ossos em fervura branda para retirar a medula, mistura medula, creme e ovos, tempera e distribui em quatro ramequins untados. Assa em banho-maria, deixa esfriar, desenforma e serve com carne.",
+      "tempo_temperatura": "300 graus, escala não explicitada; cerca de 20 minutos ou até firmar. Duração da fervura inicial ausente.",
+      "rendimento": "4 porções",
+      "carboidratos": "Não medidos na fonte; não classificar como zero",
+      "adaptacoes_nossas": "Nenhuma; paráfrase documental",
+      "ausencias": [
+        "Escala de temperatura não explicitada; não convertida",
+        "Massa de ossos, água e manteiga ausentes",
+        "Não é caldo pronto nem gelatina culinária adicionada"
+      ],
+      "limite_evidencia": "Descrição culinária/editorial em apresentação; não ensaio de composição ou validação sanitária."
+    },
+    {
+      "id": "aveia-demolhada",
+      "origem": "PDF Baby 87–89; PPT Baby 87–89 com notas; PPT Parte III 68–70 com notas; PDF gestação 48 apenas fotografia",
+      "classe": "preparação adjacente recorrente",
+      "ingredientes_medidas": [
+        "Aveia em flocos e água morna: quantidades ausentes",
+        "1 colher de sopa de soro de leite OU iogurte OU vinagre OU suco de limão",
+        "Mais água e sal: quantidades ausentes",
+        "Manteiga OU creme; notas dos PPTs mencionam meio tablete de manteiga ou mais, sem converter massa",
+        "Adoçante natural; notas especificam mel cru OU xarope de bordo",
+        "Coco E/OU nozes crocantes opcionais; notas também dizem nozes picadas e coco seco"
+      ],
+      "metodo_relatado": "Demolho coberto de um dia para o outro. No dia seguinte, ferve água com sal, acrescenta a aveia, mexe, tampa e deixa repousar antes de servir com as coberturas.",
+      "tempo_temperatura": "Uma noite de demolho; 1 minuto de fervura após adicionar aveia; repouso coberto de vários minutos.",
+      "rendimento": "Ausente",
+      "carboidratos": "Não medidos na fonte; não classificar como zero",
+      "adaptacoes_nossas": "Nenhuma; paráfrase documental",
+      "ausencias": [
+        "Massa de aveia, volumes de água, sal, coberturas e rendimento ausentes",
+        "Graduações dos medidores fotografados não tomadas como doses",
+        "PDF gestação tem só a imagem servida, sem herdar o método dos outros objetos"
+      ],
+      "limite_evidencia": "Medidas de meio tablete e alternativas de adoçante vêm das notas dos dois PPTs. O relato pessoal de tolerância não valida tratamento de alergia."
+    },
+    {
+      "id": "gravy-mencao",
+      "origem": "PPT Baby notas nativas 100 (página visível 99)",
+      "classe": "menção alvo",
+      "ingredientes_medidas": [
+        "Caldo e gordura, sem quantidades"
+      ],
+      "metodo_relatado": "Definição de gravy como combinação de caldo e gordura; não há sequência própria de preparo.",
+      "tempo_temperatura": "Ausente",
+      "rendimento": "Ausente",
+      "carboidratos": "Não medidos na fonte; não classificar como zero",
+      "adaptacoes_nossas": "Nenhuma; paráfrase documental",
+      "ausencias": [
+        "Proporção, espessante, tempo, temperatura e rendimento ausentes"
+      ],
+      "limite_evidencia": "Comparação editorial com alimentos processados; as alegações sobre glutamato, obesidade e proteção nervosa não são composição medida do molho."
+    },
+    {
+      "id": "tofu-caldo-peixe",
+      "origem": "PPT Parte III notas 51",
+      "classe": "menção alvo",
+      "ingredientes_medidas": [
+        "Tofu em pequena quantidade",
+        "Caldo de peixe sem quantidade"
+      ],
+      "metodo_relatado": "Relato de consumo asiático de tofu em caldo de peixe, sem receita.",
+      "tempo_temperatura": "Ausente",
+      "rendimento": "Ausente",
+      "carboidratos": "Não medidos na fonte; não classificar como zero",
+      "adaptacoes_nossas": "Nenhuma; paráfrase documental",
+      "ausencias": [
+        "Espécie, ingredientes do caldo, medidas, método, tempo e rendimento ausentes"
+      ],
+      "limite_evidencia": "Menção cultural não estabelece tradição médica chinesa. As alegações de compensação mineral e suporte tireoidiano não foram verificadas."
+    },
+    {
+      "id": "figado-pure-infante",
+      "origem": "PDF Baby e PPT Baby slide 38",
+      "classe": "contexto infantil; registro crítico",
+      "ingredientes_medidas": [
+        "Fígado, manteiga e sal, sem medidas",
+        "Diluentes alternativos: água OU caldo OU creme OU leite cru"
+      ],
+      "metodo_relatado": "A apresentação descreve purê diluído, sem método de cocção do fígado. Permanece registro de proposta infantil da fonte, sem adaptação para ficha adulta.",
+      "tempo_temperatura": "Ausente",
+      "rendimento": "Ausente",
+      "carboidratos": "Não medidos na fonte; não classificar como zero",
+      "adaptacoes_nossas": "Nenhuma; paráfrase documental",
+      "ausencias": [
+        "Medidas, temperatura, tempo, rendimento e adequação infantil não demonstrados"
+      ],
+      "limite_evidencia": "Descrição culinária/editorial em apresentação; não ensaio de composição ou validação sanitária."
+    },
+    {
+      "id": "caldo-pure-infante",
+      "origem": "PDF/PPT Baby 39; PPT Parte III 74",
+      "classe": "contexto infantil; registro crítico",
+      "ingredientes_medidas": [
+        "Sopas em purê com creme no Baby",
+        "Caldo de ossos misturado a vegetais e carne em purê na Parte III"
+      ],
+      "metodo_relatado": "Menções de alimentação infantil, sem receita completa. Não se fundem em uma fórmula única.",
+      "tempo_temperatura": "Ausente",
+      "rendimento": "Ausente",
+      "carboidratos": "Não medidos na fonte; não classificar como zero",
+      "adaptacoes_nossas": "Nenhuma; paráfrase documental",
+      "ausencias": [
+        "Quantidades, cocção, faixas etárias validadas, rendimento e dados nutricionais ausentes"
+      ],
+      "limite_evidencia": "Descrição culinária/editorial em apresentação; não ensaio de composição ou validação sanitária."
+    },
+    {
+      "id": "caldo-potassio",
+      "origem": "PDF gestação página física 83, impressa 84",
+      "classe": "proposta terapêutica gestacional; registro crítico",
+      "ingredientes_medidas": [
+        "Cascas de batata; nenhum outro ingrediente definido"
+      ],
+      "metodo_relatado": "Somente menção a caldo de potássio no contexto de inchaço na gestação; não há fórmula nem instrução culinária.",
+      "tempo_temperatura": "Ausente",
+      "rendimento": "Ausente",
+      "carboidratos": "Não medidos na fonte; não classificar como zero",
+      "adaptacoes_nossas": "Nenhuma; paráfrase documental",
+      "ausencias": [
+        "Massa, volume, método, tempo, rendimento e teor de potássio ausentes"
+      ],
+      "limite_evidencia": "Proposta editorial de intervenção, não medida de potássio e não protocolo recomendado."
+    },
+    {
+      "id": "capsula-gelatina",
+      "origem": "PPT Parte II slide 2: rótulo fotografado ampliado completo",
+      "classe": "rótulo de suplemento; menção alvo",
+      "ingredientes_medidas": [
+        "Rótulo: 6 cápsulas = 3.000 mg de fígado bovino liofilizado; 180 cápsulas/30 porções",
+        "Outro ingrediente: cápsula de gelatina bovina, massa ausente",
+        "Equivalência publicitária: 6 cápsulas aproximadamente 1 onça de fígado cru fresco; massa seca e equivalente fresco são objetos distintos"
+      ],
+      "metodo_relatado": "O rótulo sugere abrir e adicionar o pó a caldos, sopas ou ensopados, sem dose culinária.",
+      "tempo_temperatura": "Ausente",
+      "rendimento": "Ausente",
+      "carboidratos": "Não medidos na fonte; não classificar como zero",
+      "adaptacoes_nossas": "Nenhuma; paráfrase documental",
+      "ausencias": [
+        "Massa de gelatina e composição de caldo ausentes",
+        "Não há receita de caldo nem validação das alegações de pureza/benefício"
+      ],
+      "limite_evidencia": "Contatos do rótulo omitidos. Valores pertencem ao produto seco, não a caldo ou gelatina consumida em preparo."
+    },
+    {
+      "id": "gelatina-prenatal",
+      "origem": "PDF gestação página física 68, impressa 69",
+      "classe": "ingrediente de suplemento; registro crítico",
+      "ingredientes_medidas": [
+        "Gelatina na lista de ingredientes de vitamina pré-natal; quantidade ausente"
+      ],
+      "metodo_relatado": "Não é preparação culinária ou receita de gelatina.",
+      "tempo_temperatura": "Ausente",
+      "rendimento": "Ausente",
+      "carboidratos": "Não medidos na fonte; não classificar como zero",
+      "adaptacoes_nossas": "Nenhuma; paráfrase documental",
+      "ausencias": [
+        "Dose específica da gelatina, receita e composição de caldo ausentes"
+      ],
+      "limite_evidencia": "Descrição culinária/editorial em apresentação; não ensaio de composição ou validação sanitária."
+    },
+    {
+      "id": "bone-jelly-historica",
+      "origem": "PDF/PPT Baby 33; PPT Parte III 1; PPT Baby notas 99",
+      "classe": "relato histórico de alimentação",
+      "ingredientes_medidas": [
+        "Gelatina de ossos e medula na lista atribuída a Clara Davis",
+        "Preparações de medula substituindo leite em relato atribuído a Price",
+        "Pasta de ossos moídos OU ossos cozidos em água nas notas Baby"
+      ],
+      "metodo_relatado": "Citações históricas e categorias de alimentos, sem receita reconstituível; não há substituição de leite adotada por nós.",
+      "tempo_temperatura": "Ausente",
+      "rendimento": "Ausente",
+      "carboidratos": "Não medidos na fonte; não classificar como zero",
+      "adaptacoes_nossas": "Nenhuma; paráfrase documental",
+      "ausencias": [
+        "Ingredientes completos, medidas, cocção, tempo e rendimento ausentes"
+      ],
+      "limite_evidencia": "Descrição culinária/editorial em apresentação; não ensaio de composição ou validação sanitária."
+    },
+    {
+      "id": "caviar-adjacente",
+      "origem": "PPT Parte II slide 5 e notas 3; PDF gestação 28 somente foto",
+      "classe": "preparação adjacente",
+      "ingredientes_medidas": [
+        "1 onça de caviar, nas notas 3",
+        "Torrada OU crackers, cebola picada e creme azedo; sem quantidades"
+      ],
+      "metodo_relatado": "Serviço de caviar com acompanhamentos; sem cocção descrita.",
+      "tempo_temperatura": "Ausente",
+      "rendimento": "Ausente",
+      "carboidratos": "Não medidos na fonte; não classificar como zero",
+      "adaptacoes_nossas": "Nenhuma; paráfrase documental",
+      "ausencias": [
+        "Rendimento e quantidades dos acompanhamentos ausentes"
+      ],
+      "limite_evidencia": "A alegação de 17.000 IU de vitamina D por colher de sopa no slide 4 remete a testes externos ainda só catalogados nesta frente. Não é dado de caldo."
+    },
+    {
+      "id": "slacker-adjacente",
+      "origem": "PPT Parte III notas 36",
+      "classe": "relato histórico de bebida fermentada",
+      "ingredientes_medidas": [
+        "1 xícara de aveia",
+        "1 xícara de melaço",
+        "1 xícara de vinagre",
+        "1 galão de água"
+      ],
+      "metodo_relatado": "Relato de mistura deixada durante a noite para fermentar.",
+      "tempo_temperatura": "Uma noite; temperatura ausente",
+      "rendimento": "Ausente",
+      "carboidratos": "Não medidos na fonte; não classificar como zero",
+      "adaptacoes_nossas": "Nenhuma; paráfrase documental",
+      "ausencias": [
+        "Cultura, pH, teor alcoólico, carboidratos residuais e rendimento final ausentes"
+      ],
+      "limite_evidencia": "A fonte chama bebidas desse grupo de não alcoólicas, mas não fornece análise desta mistura. Relato histórico não é processo de conservação validado."
+    }
+  ],
+  "adjacentes_apenas_indexados": [
+    {
+      "origem": "Parte I notas 6, 8, 13, 21",
+      "itens": "Sopa de ossos suíça; cabeça de bacalhau recheada de aveia/fígado; óleo de foca batido com frutas/ovas e neve; peixe fermentado; porco em forno de terra e preparações de taro/fígado de tubarão. Sem nova ficha exaustiva desses pratos adjacentes."
+    },
+    {
+      "origem": "PPT Baby notas 81 e Parte III 65/notas",
+      "itens": "Milho com cal e pão Cherokee fermentado por duas semanas envolto em palha; pozol em folha de bananeira por duas semanas e bebida de milho fermentado. Sem validação sanitária ou protocolo operacional adotado."
+    },
+    {
+      "origem": "Parte I 68",
+      "itens": "Café da manhã adjacente: 2 ovos, 2 fatias grossas de bacon, abacaxi na gordura do bacon, torrada de fermentação natural com 2 colheres de sopa de manteiga, copo de leite cru, ½ grapefruit e óleo de fígado sem dose; nenhum caldo."
+    },
+    {
+      "origem": "Partes I/III e Baby/gestação, demais slides",
+      "itens": "Demais fotos, listas de alimentos, ovos, carnes, laticínios, lactofermentados, suplementos, cafés da manhã e capas lidos como contexto; não foram convertidos em novas receitas completas."
+    }
+  ],
+  "matriz_evidencia": [
+    {
+      "relato": "Caldo fornece cálcio/gelatina, melhora digestão, cartilagem, desintoxicação, dopamina ou fadiga",
+      "tipo": "Alegação editorial de slides/notas",
+      "limite": "Sem ensaio de caldo, amostra, método analítico, concentração ou comparação clínica nestes documentos."
+    },
+    {
+      "relato": "Dietas tradicionais teriam 4 vezes minerais e 10 vezes vitaminas lipossolúveis",
+      "tipo": "Resumo atribuído a observações históricas de dieta inteira",
+      "limite": "Não é fator multiplicativo da composição de caldo."
+    },
+    {
+      "relato": "Alimentação infantil, gestacional, fórmulas caseiras, suplementação e condutas médicas",
+      "tipo": "Orientações editoriais, hipóteses, relatos e referências secundárias",
+      "limite": "Registradas criticamente; doses e condutas operacionais não reproduzidas no derivado público, sem recomendação clínica."
+    },
+    {
+      "relato": "Estudos de leite cru, desenvolvimento, asma, vacinas e mortalidade",
+      "tipo": "Tabelas/fotos/gráficos secundários, relatos animais e referências",
+      "limite": "Originais dos estudos não lidos nesta frente. Gráficos ecológicos e fotografias não demonstram causalidade nem segurança atual."
+    },
+    {
+      "relato": "Propriedades do suplemento de fígado",
+      "tipo": "Rótulo/publicidade observado em imagem",
+      "limite": "Dose de produto seco e alegação de equivalente fresco não são dose de gelatina nem composição do caldo."
+    },
+    {
+      "relato": "Pratos asiáticos e referências ao consumo de caldo",
+      "tipo": "Descrição cultural editorial",
+      "limite": "Sem atribuição automática a medicina tradicional chinesa."
+    }
+  ],
+  "root_additional_contexts": [
+    {
+      "origin": "PartI notes6",
+      "object": "Swiss bone soup, often veal bones in whole-animal context",
+      "limits": "No mass,water,seasoning,method,time,temperature,yield or analysis; diet-wide historical health observations not broth effect."
+    },
+    {
+      "origin": "PartI notes8",
+      "object": "Cod head stuffed with oats and chopped cod liver",
+      "limits": "No quantities,method,time,temperature,yield or macros. Oats retained as carbohydrate ingredient; no tested substitution."
+    },
+    {
+      "origin": "PartI notes13",
+      "object": "Marrow among organs eaten in historical account",
+      "limits": "No specific preparation or amounts; fish fermentation described separately is not a marrow method."
+    },
+    {
+      "origin": "PartI notes21",
+      "object": "Whole pig with skin/fat/organs roasted in underground pit",
+      "limits": "No quantities,time,temperature or yield; taro fermentation and shark-liver oil extraction are separate processes, not imported into pork method."
+    }
+  ]
+}

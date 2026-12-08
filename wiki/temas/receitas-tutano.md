@@ -34,3 +34,5 @@ O [caderno complementar](receitas-wapf-medidas-health4.md) registra as fórmulas
 
 
 A [alegação de K2 no tutano emAllbritton 2010](../fontes/allbritton-2010-tutano.md) é distinta do painel analítico posterior e não fornece dose de vitamina por receita de caldo/custard. Medidas de ossos não quantificam a massa de tutano consumida.
+
+O [custard da ParteIII/4](receitas-wapf-anexos-a.md#custard-de-tutano--parte-iii-slide-4) tem1cup de creme,2ounces de tutano,2gemas e1ovo, para4porções. Preserva≈20min a300graus com escala ausente, conferida também na imagem; essa lacuna não foi preenchida por outra versão da receita.

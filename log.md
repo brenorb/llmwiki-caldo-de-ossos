@@ -1342,3 +1342,7 @@ Lido o [EN245](wiki/fontes/wapf-audio-en245-leitura.md) inteiro,484linhas/37.076
 ## [2026-12-08] ingestão | B173, caldo em traduções e chá com estévia
 
 Publicado [B173](wiki/fontes/wapf-health-sem-hits-b173.md),173corpos/8572linhas/2.484.355caracteres, com346hashes/faixas e173bylines/datas conferidos. [Caderno](wiki/temas/receitas-wapf-sem-hits-b173.md) preserva cinco menções incompletas, três limites, ingredientes de ficção e adjacentes; chá com pitada de estévia não estabelece macro ou troca na fermentação.29idiomas complementados com prova focal, sem recontar leitura. Slug/título de caso omitidos. União849/1022,173Afora da prova pública; não conclui todo o site.
+
+## [2026-12-08] ingestão | Seis anexos, caldo nas notas e custard de tutano
+
+Publicados [seis anexos](wiki/fontes/wapf-anexos-a-seis.md),475páginas/slides lidos em texto/visual por agente, notas4PPTs e tabelaA049. Revisor conferiu hashes originais/textos/mapas/notas/475imagens e focais; [fichas](wiki/temas/receitas-wapf-anexos-a.md) preservam medidas nas notas, receitas parciais e carboidratos. BabyPDF/PPT têm103/104objetos, oculto98 separado. Fontecultural não virou medicina chinesa ou efeito clínico;20HTML conciliados sem nova contagem. Originais/cookies/contatos não publicados.

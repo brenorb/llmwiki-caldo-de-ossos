@@ -1,0 +1,3287 @@
+{
+  "data": "2026-12-08",
+  "objetos": 6,
+  "paginas_slides_fisicos_total": 475,
+  "leitura_texto_notas_completa": true,
+  "exame_visual_completo": true,
+  "items": [
+    {
+      "id": "PDF-BringingUpBaby",
+      "url_literal": "https://www.westonaprice.org/wp-content/uploads/BringingUpBaby.pdf",
+      "url_transporte": "https://www.westonaprice.org/wp-content/uploads/BringingUpBaby.pdf",
+      "pagina_origem": "A041",
+      "origem_localizador": [
+        {
+          "item_id": "A041",
+          "page_url": "https://www.westonaprice.org/health-topics/childrens-health/bring-up-baby/",
+          "html_sha256": "c941fe8daadd581e999fad2c19c3131b9644562629bd77020a658901ee0699a0",
+          "html_line": 421,
+          "attribute": "href",
+          "selector": ".entry-content a[href=\"https://www.westonaprice.org/wp-content/uploads/BringingUpBaby.pdf\"]"
+        }
+      ],
+      "formato_original": "pdf",
+      "sha256_original": "22fcf748d910d5d8fdb855240ed16c210dd78e2fff6d84e7afb12c066c098194",
+      "bytes_original": 5206301,
+      "idioma_observado": "inglês",
+      "autor_visivel": "Sem novo crédito de autoria visível específico neste objeto; atribuição de conjunto/página à WAPF/Sally Fallon Morell, sem preencher por transferência",
+      "data_original_http_last_modified": "Tue, 10 Apr 2018 16:19:00 GMT",
+      "data_do_conteudo": "Sem data editorial única demonstrada; metadados técnicos e anúncios de livros não datam cada afirmação",
+      "paginas_pdf_representation": 103,
+      "slides_nativos": null,
+      "texto_chars": 26397,
+      "sha256_texto_extraido": "89f12f3685589775041418d65b243353572b4b9b8fbf38848583da76c78e771e",
+      "sha256_paginas_json": "c0ef39e709aeff6e2e99ca980646cdc0321550e5f8347dd88e1651356657a5b4",
+      "leitura": {
+        "key": "PDF-BringingUpBaby",
+        "text_pages": [
+          [
+            1,
+            103
+          ]
+        ],
+        "text_outputs": [
+          "7f7e1f 1–30",
+          "44b90c 31–65",
+          "b225a3 66–103"
+        ],
+        "visual_pages": [
+          [
+            1,
+            103
+          ]
+        ],
+        "visual_outputs": [
+          "functions.exec view_image PDF páginas1–8",
+          "functions.exec view_image PDF páginas9–16",
+          "functions.exec view_image PDF páginas17–28"
+        ],
+        "notes": "Não há notas de palestrante neste PDF ligado",
+        "paginas_sha256": "c0ef39e709aeff6e2e99ca980646cdc0321550e5f8347dd88e1651356657a5b4",
+        "fully_read_with_visual": true
+      },
+      "prova_aquisicao_anterior": "Nenhuma aquisição/leitura exata localizada na busca em 8.150 metadados; remissões anteriores não equivalem a aquisição. Aquisição nova em 08/12/2026.",
+      "leitor": "agente, não humano",
+      "limites": "Todas as páginas/slides físicos e notas disponíveis lidos; todas as páginas renderizadas examinadas. Imagens pequenas podem ter texto incidental ilegível; não há declaração de leitura de livros, vídeos, estudos ou sites citados. Conversão de PPT por LibreOffice pode substituir fontes, sobrepor ou cortar caixas; texto XML e notas foram conferidos separadamente."
+    },
+    {
+      "id": "PDF-HealthyPregnancy",
+      "url_literal": "https://www.westonaprice.org/wp-content/uploads/HealthyPregnancy.pdf",
+      "url_transporte": "https://www.westonaprice.org/wp-content/uploads/HealthyPregnancy.pdf",
+      "pagina_origem": "A045",
+      "origem_localizador": [
+        {
+          "item_id": "A045",
+          "page_url": "https://www.westonaprice.org/health-topics/childrens-health/healthy-pregnancy-presentation-by-sally-fallon-morell/",
+          "html_sha256": "9d7ca1e57d5b147368a71833f4d8e488a88bfbaf7272b0ae59be8861047101b2",
+          "html_line": 420,
+          "attribute": "href",
+          "selector": ".entry-content a[href=\"https://www.westonaprice.org/wp-content/uploads/HealthyPregnancy.pdf\"]"
+        }
+      ],
+      "formato_original": "pdf",
+      "sha256_original": "338038cc8077c4820f6205f09036e3189e6d817f6a5a78cbbb62f54e817f26c9",
+      "bytes_original": 4643661,
+      "idioma_observado": "inglês",
+      "autor_visivel": "Sally Fallon Morell",
+      "data_original_http_last_modified": "Tue, 03 Jan 2023 14:55:54 GMT",
+      "data_do_conteudo": "Sem data editorial única demonstrada; metadados técnicos e anúncios de livros não datam cada afirmação",
+      "paginas_pdf_representation": 95,
+      "slides_nativos": null,
+      "texto_chars": 37099,
+      "sha256_texto_extraido": "dcf0dcb5318a5a0a09abc6c69de786ed594e7684f283136b95d6a68ca92d5aed",
+      "sha256_paginas_json": "24665ff92259ac9a583d9a0a3ce566cfebd469428b1f47ff8e5d88698955bcf8",
+      "leitura": {
+        "key": "PDF-HealthyPregnancy",
+        "text_pages": [
+          [
+            1,
+            95
+          ]
+        ],
+        "text_outputs": [
+          "703db8 1–28",
+          "e7f432 29–58",
+          "9c0d4a 59–95"
+        ],
+        "visual_pages": [
+          [
+            1,
+            95
+          ]
+        ],
+        "paginas_sha256": "24665ff92259ac9a583d9a0a3ce566cfebd469428b1f47ff8e5d88698955bcf8",
+        "fully_read_with_visual": true
+      },
+      "prova_aquisicao_anterior": "Nenhuma aquisição/leitura exata localizada na busca em 8.150 metadados; remissões anteriores não equivalem a aquisição. Aquisição nova em 08/12/2026.",
+      "leitor": "agente, não humano",
+      "limites": "Todas as páginas/slides físicos e notas disponíveis lidos; todas as páginas renderizadas examinadas. Imagens pequenas podem ter texto incidental ilegível; não há declaração de leitura de livros, vídeos, estudos ou sites citados. Conversão de PPT por LibreOffice pode substituir fontes, sobrepor ou cortar caixas; texto XML e notas foram conferidos separadamente."
+    },
+    {
+      "id": "PPT-BringingUpBaby",
+      "url_literal": "https://www.westonaprice.org/wp-content/uploads/BringingUpBaby.ppt",
+      "url_transporte": "https://www.westonaprice.org/wp-content/uploads/BringingUpBaby.ppt",
+      "pagina_origem": "A041",
+      "origem_localizador": [
+        {
+          "item_id": "A041",
+          "page_url": "https://www.westonaprice.org/health-topics/childrens-health/bring-up-baby/",
+          "html_sha256": "c941fe8daadd581e999fad2c19c3131b9644562629bd77020a658901ee0699a0",
+          "html_line": 420,
+          "attribute": "href",
+          "selector": ".entry-content a[href=\"https://www.westonaprice.org/wp-content/uploads/BringingUpBaby.ppt\"]"
+        }
+      ],
+      "formato_original": "ppt",
+      "sha256_original": "7a2a72efc5ac2e6cabb546ce57c22d63df08c5f39e5d6027dbf645a6acb84ab0",
+      "bytes_original": 22702080,
+      "idioma_observado": "inglês",
+      "autor_visivel": "Sem novo crédito de autoria visível específico neste objeto; atribuição de conjunto/página à WAPF/Sally Fallon Morell, sem preencher por transferência",
+      "data_original_http_last_modified": "Thu, 05 Oct 2017 14:38:11 GMT",
+      "data_do_conteudo": "Sem data editorial única demonstrada; metadados técnicos e anúncios de livros não datam cada afirmação",
+      "paginas_pdf_representation": 103,
+      "slides_nativos": 104,
+      "texto_chars": 27224,
+      "sha256_texto_extraido": "620d687e581b85c0e745aa7a73dc32ae54545cbc8300905d27f8ab29d7d37ade",
+      "sha256_paginas_json": "60ba4a82f91a9f388bd6e229c7b018fac6aabf9a074a11d83111acb65d73f800",
+      "leitura": {
+        "key": "PPT-BringingUpBaby",
+        "native_slides": 104,
+        "visible_export_pages": 103,
+        "text_visible_pages": [
+          [
+            1,
+            103
+          ]
+        ],
+        "text_outputs": [
+          "a233d1 1–51",
+          "32e85b 52–103"
+        ],
+        "hidden_native_slide_98_text_read_output": "e0f9b9: todos os 5 itens do sal + notas; imagem completa vista separadamente",
+        "notes_native_slides": [
+          [
+            1,
+            104
+          ]
+        ],
+        "notes_outputs": [
+          "089765 1–50",
+          "25327d 51–76",
+          "20c30f 77–104"
+        ],
+        "visual_pages": [
+          [
+            1,
+            103
+          ]
+        ],
+        "paginas_sha256": "60ba4a82f91a9f388bd6e229c7b018fac6aabf9a074a11d83111acb65d73f800",
+        "notas-mapeadas_sha256": "3cd430c0f6ec996ca0422e578171cb57d8af7f9a9444ea1caa2fb79463e4eacc",
+        "visual_native_slides": [
+          [
+            1,
+            104
+          ]
+        ],
+        "hidden_native_98_visual_read": true,
+        "fully_read_with_visual": true,
+        "visual_outputs": [
+          "view_image todos os visíveis 1–103; oculto nativo 98 no PDF exportado com ExportHiddenSlides=true"
+        ]
+      },
+      "prova_aquisicao_anterior": "Nenhuma aquisição/leitura exata localizada na busca em 8.150 metadados; remissões anteriores não equivalem a aquisição. Aquisição nova em 08/12/2026.",
+      "leitor": "agente, não humano",
+      "limites": "Todas as páginas/slides físicos e notas disponíveis lidos; todas as páginas renderizadas examinadas. Imagens pequenas podem ter texto incidental ilegível; não há declaração de leitura de livros, vídeos, estudos ou sites citados. Conversão de PPT por LibreOffice pode substituir fontes, sobrepor ou cortar caixas; texto XML e notas foram conferidos separadamente.",
+      "sha256_notas_mapeadas": "3cd430c0f6ec996ca0422e578171cb57d8af7f9a9444ea1caa2fb79463e4eacc"
+    },
+    {
+      "id": "PPT-TradDietsforHealthChildren-PartI",
+      "url_literal": "http://www.westonaprice.org/wp-content/uploads/TradDietsforHealthChildren-PartI.ppt",
+      "url_transporte": "https://www.westonaprice.org/wp-content/uploads/TradDietsforHealthChildren-PartI.ppt",
+      "pagina_origem": "A050",
+      "origem_localizador": [
+        {
+          "item_id": "A050",
+          "page_url": "https://www.westonaprice.org/health-topics/childrens-health/traditional-diets-for-healthy-children/",
+          "html_sha256": "633393ee7c6d1771cfab0ee279de01482ed1a97d1820502b458f1a14680cc008",
+          "html_line": 418,
+          "attribute": "href",
+          "selector": ".entry-content a[href=\"http://www.westonaprice.org/wp-content/uploads/TradDietsforHealthChildren-PartI.ppt\"]"
+        }
+      ],
+      "formato_original": "ppt",
+      "sha256_original": "f7330d1600164b1d282e259d70a7545a3226ce07795c068043d09f25c69cec54",
+      "bytes_original": 6540800,
+      "idioma_observado": "inglês",
+      "autor_visivel": "Sally Fallon Morell",
+      "data_original_http_last_modified": "Thu, 05 Oct 2017 14:38:17 GMT",
+      "data_do_conteudo": "Sem data editorial única demonstrada; metadados técnicos e anúncios de livros não datam cada afirmação",
+      "paginas_pdf_representation": 74,
+      "slides_nativos": 74,
+      "texto_chars": 21078,
+      "sha256_texto_extraido": "4e91b20b8a5827e15a7d406c91fbf84f36c6a42fbccb423271627c46cfb5af88",
+      "sha256_paginas_json": "1fd509b8e58ef4676246d9a280a6832d6debb0239cd73b5191640c7fa3745d86",
+      "leitura": {
+        "key": "PPT-TradDietsforHealthChildren-PartI",
+        "text_pages": [
+          [
+            1,
+            74
+          ]
+        ],
+        "text_outputs": [
+          "3b1b13 1–39",
+          "4f9bd0 40–74"
+        ],
+        "notes_native_slides": [
+          [
+            1,
+            74
+          ]
+        ],
+        "notes_outputs": [
+          "4689d4 1–18",
+          "50c909 19–36",
+          "b2ae83 37–54",
+          "083551 55–74"
+        ],
+        "visual_pages": [
+          [
+            1,
+            74
+          ]
+        ],
+        "paginas_sha256": "1fd509b8e58ef4676246d9a280a6832d6debb0239cd73b5191640c7fa3745d86",
+        "notas-mapeadas_sha256": "1fdaf9ab7e63ab262ae3ceb3ce51fc8f6b17faf01f2019f72689c0dde7a62b70",
+        "fully_read_with_visual": true
+      },
+      "prova_aquisicao_anterior": "Nenhuma aquisição/leitura exata localizada na busca em 8.150 metadados; remissões anteriores não equivalem a aquisição. Aquisição nova em 08/12/2026.",
+      "leitor": "agente, não humano",
+      "limites": "Todas as páginas/slides físicos e notas disponíveis lidos; todas as páginas renderizadas examinadas. Imagens pequenas podem ter texto incidental ilegível; não há declaração de leitura de livros, vídeos, estudos ou sites citados. Conversão de PPT por LibreOffice pode substituir fontes, sobrepor ou cortar caixas; texto XML e notas foram conferidos separadamente.",
+      "sha256_notas_mapeadas": "1fdaf9ab7e63ab262ae3ceb3ce51fc8f6b17faf01f2019f72689c0dde7a62b70"
+    },
+    {
+      "id": "PPT-TradDietsforHealthChildren-PartIII",
+      "url_literal": "http://www.westonaprice.org/wp-content/uploads/TradDietsforHealthChildren-PartIII.ppt",
+      "url_transporte": "https://www.westonaprice.org/wp-content/uploads/TradDietsforHealthChildren-PartIII.ppt",
+      "pagina_origem": "A050",
+      "origem_localizador": [
+        {
+          "item_id": "A050",
+          "page_url": "https://www.westonaprice.org/health-topics/childrens-health/traditional-diets-for-healthy-children/",
+          "html_sha256": "633393ee7c6d1771cfab0ee279de01482ed1a97d1820502b458f1a14680cc008",
+          "html_line": 420,
+          "attribute": "href",
+          "selector": ".entry-content a[href=\"http://www.westonaprice.org/wp-content/uploads/TradDietsforHealthChildren-PartIII.ppt\"]"
+        }
+      ],
+      "formato_original": "ppt",
+      "sha256_original": "ce8025e2bb12b74ffe652277369dd3c4c880d2b88e8494b4254d9396b2ba13c6",
+      "bytes_original": 9976320,
+      "idioma_observado": "inglês",
+      "autor_visivel": "Sem novo crédito de autoria visível específico neste objeto; atribuição de conjunto/página à WAPF/Sally Fallon Morell, sem preencher por transferência",
+      "data_original_http_last_modified": "Thu, 05 Oct 2017 14:38:18 GMT",
+      "data_do_conteudo": "Sem data editorial única demonstrada; metadados técnicos e anúncios de livros não datam cada afirmação",
+      "paginas_pdf_representation": 93,
+      "slides_nativos": 93,
+      "texto_chars": 29484,
+      "sha256_texto_extraido": "45091b19759841f3a63cd212b41fdbc6dc46c22eb35acaea67a1bc1829588b24",
+      "sha256_paginas_json": "68a8eda941a4b507708f21d638278746d337eb52001276eb7823110e9585f031",
+      "leitura": {
+        "key": "PPT-TradDietsforHealthChildren-PartIII",
+        "text_pages": [
+          [
+            1,
+            93
+          ]
+        ],
+        "text_outputs": [
+          "3d0ae6 1–31",
+          "97b54b 32–63",
+          "2b75e9 64–93"
+        ],
+        "notes_native_slides": [
+          [
+            1,
+            93
+          ]
+        ],
+        "notes_outputs": [
+          "a2d689 1–24",
+          "988eaf 25–48",
+          "deeadd 49–72",
+          "bbac33 73–93"
+        ],
+        "visual_pages": [
+          [
+            1,
+            93
+          ]
+        ],
+        "paginas_sha256": "68a8eda941a4b507708f21d638278746d337eb52001276eb7823110e9585f031",
+        "notas-mapeadas_sha256": "083d51ac97b2d27133f6e1302ab0033fd5901f556af304c308a15bc58a4625c3",
+        "fully_read_with_visual": true
+      },
+      "prova_aquisicao_anterior": "Nenhuma aquisição/leitura exata localizada na busca em 8.150 metadados; remissões anteriores não equivalem a aquisição. Aquisição nova em 08/12/2026.",
+      "leitor": "agente, não humano",
+      "limites": "Todas as páginas/slides físicos e notas disponíveis lidos; todas as páginas renderizadas examinadas. Imagens pequenas podem ter texto incidental ilegível; não há declaração de leitura de livros, vídeos, estudos ou sites citados. Conversão de PPT por LibreOffice pode substituir fontes, sobrepor ou cortar caixas; texto XML e notas foram conferidos separadamente.",
+      "sha256_notas_mapeadas": "083d51ac97b2d27133f6e1302ab0033fd5901f556af304c308a15bc58a4625c3"
+    },
+    {
+      "id": "PPT-TradDietsforHealthChildren-PartII",
+      "url_literal": "http://www.westonaprice.org/wp-content/uploads/TradDietsforHealthChildren-PartII.ppt",
+      "url_transporte": "https://www.westonaprice.org/wp-content/uploads/TradDietsforHealthChildren-PartII.ppt",
+      "pagina_origem": "A050",
+      "origem_localizador": [
+        {
+          "item_id": "A050",
+          "page_url": "https://www.westonaprice.org/health-topics/childrens-health/traditional-diets-for-healthy-children/",
+          "html_sha256": "633393ee7c6d1771cfab0ee279de01482ed1a97d1820502b458f1a14680cc008",
+          "html_line": 419,
+          "attribute": "href",
+          "selector": ".entry-content a[href=\"http://www.westonaprice.org/wp-content/uploads/TradDietsforHealthChildren-PartII.ppt\"]"
+        }
+      ],
+      "formato_original": "ppt",
+      "sha256_original": "be869fe666f5ad207348c2690e0b2235419041460b11ea151fc1d2b5baa0af94",
+      "bytes_original": 9459712,
+      "idioma_observado": "inglês",
+      "autor_visivel": "Sem novo crédito de autoria visível específico neste objeto; atribuição de conjunto/página à WAPF/Sally Fallon Morell, sem preencher por transferência",
+      "data_original_http_last_modified": "Thu, 05 Oct 2017 14:38:19 GMT",
+      "data_do_conteudo": "Sem data editorial única demonstrada; metadados técnicos e anúncios de livros não datam cada afirmação",
+      "paginas_pdf_representation": 6,
+      "slides_nativos": 6,
+      "texto_chars": 1257,
+      "sha256_texto_extraido": "dee1b87ef0ee4f1c07f7c31bbfd2eb813f2bb63713717c60190e71e59109811f",
+      "sha256_paginas_json": "004b94d25b7d600b6f21dd8daae069a7fe7a0794551c4877aa74c0d6623c4da5",
+      "leitura": {
+        "key": "PPT-TradDietsforHealthChildren-PartII",
+        "text_pages": [
+          [
+            1,
+            6
+          ]
+        ],
+        "text_outputs": [
+          "672483 1–6"
+        ],
+        "notes_native_slides": [
+          [
+            1,
+            6
+          ]
+        ],
+        "notes_outputs": [
+          "97d84b 1–6"
+        ],
+        "visual_pages": [
+          [
+            1,
+            6
+          ]
+        ],
+        "visual_outputs": [
+          "functions.exec view_image seis páginas completas; focal2 imagem2000px ampliada"
+        ],
+        "fully_read_with_visual": true,
+        "paginas_sha256": "004b94d25b7d600b6f21dd8daae069a7fe7a0794551c4877aa74c0d6623c4da5",
+        "notas-mapeadas_sha256": "30359097ec6f4047b34fa1ff23bd61363fa46a868ccbe0ec34b09e839286a567"
+      },
+      "prova_aquisicao_anterior": "Nenhuma aquisição/leitura exata localizada na busca em 8.150 metadados; remissões anteriores não equivalem a aquisição. Aquisição nova em 08/12/2026.",
+      "leitor": "agente, não humano",
+      "limites": "Todas as páginas/slides físicos e notas disponíveis lidos; todas as páginas renderizadas examinadas. Imagens pequenas podem ter texto incidental ilegível; não há declaração de leitura de livros, vídeos, estudos ou sites citados. Conversão de PPT por LibreOffice pode substituir fontes, sobrepor ou cortar caixas; texto XML e notas foram conferidos separadamente.",
+      "sha256_notas_mapeadas": "30359097ec6f4047b34fa1ff23bd61363fa46a868ccbe0ec34b09e839286a567"
+    }
+  ],
+  "scope": "Six exact directly linked documents, all available text/notes and page images examined by delegated agent; not whole website or external destinations.",
+  "private_frozen_manifest_sha256": "c5a8701f592e7a63fa9a6be7437ad87748a6f86ef9bc5e096eab64c22b120b40",
+  "root_revalidation": {
+    "manifest_files_rehashed": 10,
+    "originals_rehashed": 7,
+    "document_texts_rehashed": 6,
+    "page_maps_rehashed": 6,
+    "note_maps_rehashed": 4,
+    "render_hashes_revalidated": 475,
+    "all_six_originals_reread_by_root": false,
+    "own_critical_culinary_note_and_source_note_read": true,
+    "root_focal_notes": {
+      "PartI": [
+        6,
+        8,
+        13,
+        21,
+        73,
+        74
+      ],
+      "PartII": [
+        1
+      ],
+      "PartIII": [
+        4,
+        80,
+        81
+      ]
+    },
+    "root_focal_visual": [
+      "PartIII slide4",
+      "A049 complete table"
+    ],
+    "root_additional_culinary_contexts": "PartI notes6 bone soup;8 cod head with oats/liver;13 marrow;21 whole pig including skin, added explicitly to synthesis.",
+    "twenty_HTML_originals_ledgers_proof_hashes_revalidated": true,
+    "twenty_HTML_proof_groups": {
+      "A124 íntegra existente conferida": 9,
+      "A173 íntegra existente conferida": 8,
+      "Lote positivo3 íntegra existente conferida": 3
+    }
+  },
+  "visual_limits": {
+    "alcance": "Todos os 475 slides/páginas físicos dos seis objetos; 474 renderizações visíveis e 1 oculto, além da imagem A049. Todos os textos extraídos e todas as notas dos quatro PPTs lidos.",
+    "observacoes": [
+      "Baby PDF e PPT página física/visível 32 mostram retângulo preto, não declaração de escuta de mídia. Relações externas catalogadas separadamente.",
+      "PPTs convertidos podem apresentar fontes substituídas e caixas sobrepostas/cortadas; XML textual e notas completam texto nativo. PDF original também contém elementos sobrepostos. Não reconstruímos texto ilegível de miniaturas.",
+      "Baby 35: tabela por 100 g com mg/mcg/IU e células com ?; nenhum caldo. Baby 63: tabela qualitativa de 14 componentes por 5 tipos de leite, sem doses. Baby 64: mortalidade 1900–1965, eixo 0–45 sem denominador explícito.",
+      "Gestação 27 vs Parte I 71: B12 1,84/111,3 MG versus mcg; divergência preservada. Nenhum caldo nas colunas. Gestação 48 só fotografia de aveia.",
+      "Parte III 13: comparação ecológica de gordura saturada em % das calorias e mortes por 100.000/ano; Parte III 22: g por pessoa/dia, 1910–1993; Parte III 46: números relativos de doenças por categoria, laticínios=1. Não são composição de caldo.",
+      "Parte III 85: quatro gráficos históricos de mortes por milhão e anos; não constituem teste de vacina ou causalidade, nem teor nutricional.",
+      "Baby 97: título seis gorduras, cinco na linha textual; gordura de pato aparece na imagem como sexta. Não corrigir a imagem para caber no TXT.",
+      "Fotos de caldo/sopa sem legenda de ingredientes não geram fórmula; graduações de jarras não viram medidas de receita. Capas de livros, DVDs e folhetos foram vistas, seus conteúdos não."
+    ]
+  },
+  "render_proofs": [
+    {
+      "id": "PDF-BringingUpBaby",
+      "renders_examinados": [
+        {
+          "arquivo": "renders/PDF-BringingUpBaby/pagina-001.jpg",
+          "sha256": "46e427cd345df077e0f524eed091998f9cbc5ca3af4a48e4996660900e25904f"
+        },
+        {
+          "arquivo": "renders/PDF-BringingUpBaby/pagina-002.jpg",
+          "sha256": "de77f17001e5e2bf87728a23db02b545a691bef77a5b0dc5dc0daed99f2fb951"
+        },
+        {
+          "arquivo": "renders/PDF-BringingUpBaby/pagina-003.jpg",
+          "sha256": "b91e660c27a506b26d33d897f08ce4bd9e7f83eb8a4f6995ae3fc004bef41c1a"
+        },
+        {
+          "arquivo": "renders/PDF-BringingUpBaby/pagina-004.jpg",
+          "sha256": "8ee066618f0da1d34961cc25a96931e52aaba82778bba17f426d1bc2807f8906"
+        },
+        {
+          "arquivo": "renders/PDF-BringingUpBaby/pagina-005.jpg",
+          "sha256": "93476e574589f98c8495dea04554c8700c6484f5b61dad64a5a53ebf890f098d"
+        },
+        {
+          "arquivo": "renders/PDF-BringingUpBaby/pagina-006.jpg",
+          "sha256": "e7f0f3567045e14176c4095f1b7826970fd130ed2eed175dbae7b2b5da433913"
+        },
+        {
+          "arquivo": "renders/PDF-BringingUpBaby/pagina-007.jpg",
+          "sha256": "a5d6b326ce1f16ae85750a3fd8b47baa5e266e1912c946c4bbcf43800beff5b4"
+        },
+        {
+          "arquivo": "renders/PDF-BringingUpBaby/pagina-008.jpg",
+          "sha256": "cb75a9939218da5b0012c193a7613cf21f1f49104fc9c47237e6370b74e44290"
+        },
+        {
+          "arquivo": "renders/PDF-BringingUpBaby/pagina-009.jpg",
+          "sha256": "3dc86936695a8ab85cd85e070b8f287124bb765b9d30a4a15160cb880ac94497"
+        },
+        {
+          "arquivo": "renders/PDF-BringingUpBaby/pagina-010.jpg",
+          "sha256": "f394f477b35af2dd9e5f92cb10fccc60531426bfca47e7e13a59179d96f8f5b5"
+        },
+        {
+          "arquivo": "renders/PDF-BringingUpBaby/pagina-011.jpg",
+          "sha256": "fbf1581fb39077f48a6c0bf9bc93d37a23fd533c5077457d8c9483a8417f2718"
+        },
+        {
+          "arquivo": "renders/PDF-BringingUpBaby/pagina-012.jpg",
+          "sha256": "f82f85ad02943187655c66f6a5772f468f0f8b7f251cc8ec12ec352326b2e60e"
+        },
+        {
+          "arquivo": "renders/PDF-BringingUpBaby/pagina-013.jpg",
+          "sha256": "86b13019f9c00c535d0ab332da96436ebfcc56273a2134c70128a5165c12577a"
+        },
+        {
+          "arquivo": "renders/PDF-BringingUpBaby/pagina-014.jpg",
+          "sha256": "1bd496a51cc74b5981dda4f0b0437ded5739e1344cce1f28243fe649aff4fc54"
+        },
+        {
+          "arquivo": "renders/PDF-BringingUpBaby/pagina-015.jpg",
+          "sha256": "c32af03a9d526f6c297e687eec9467077875d07a0e34a3c7f7262ad4c97798a0"
+        },
+        {
+          "arquivo": "renders/PDF-BringingUpBaby/pagina-016.jpg",
+          "sha256": "a74c7ad1e1584d000d9a94839081508e208b1ab29179d7b98c3bcef96b178ae7"
+        },
+        {
+          "arquivo": "renders/PDF-BringingUpBaby/pagina-017.jpg",
+          "sha256": "60675175711b452a236ba8d34e5f3172ba329c549128a8e385d2069bb70716b1"
+        },
+        {
+          "arquivo": "renders/PDF-BringingUpBaby/pagina-018.jpg",
+          "sha256": "45e143d6b75b7f5b70e5102cd120cb681e59c10f56b567f4bcee62587ef27b03"
+        },
+        {
+          "arquivo": "renders/PDF-BringingUpBaby/pagina-019.jpg",
+          "sha256": "b10a328082d369f6acea7d215ee44fcbc0f05bc5650eb3fc29e3cea12daccd90"
+        },
+        {
+          "arquivo": "renders/PDF-BringingUpBaby/pagina-020.jpg",
+          "sha256": "fa9263f33a956e16be2b427c250264f7272a5a73a59ea3619db76eac49658123"
+        },
+        {
+          "arquivo": "renders/PDF-BringingUpBaby/pagina-021.jpg",
+          "sha256": "c8a6ed739c00e3e99fe7d1942411f85068895eab3306c821917268c0082f333d"
+        },
+        {
+          "arquivo": "renders/PDF-BringingUpBaby/pagina-022.jpg",
+          "sha256": "45b2a1c4fa9ad22ea1ca7dc1f99b5de60a694af8a5cd424465d10e3717d24dee"
+        },
+        {
+          "arquivo": "renders/PDF-BringingUpBaby/pagina-023.jpg",
+          "sha256": "fc5a1dc6a5dede324048553cca6d18a1da43d7cb48f88c2f7c230a4face1f3f8"
+        },
+        {
+          "arquivo": "renders/PDF-BringingUpBaby/pagina-024.jpg",
+          "sha256": "39d5ee5050964a0ebb4bf5f758d77177a7e3bca230e47a20f35842389b097010"
+        },
+        {
+          "arquivo": "renders/PDF-BringingUpBaby/pagina-025.jpg",
+          "sha256": "9841797a9304b363755b87a78a307df9277fc14477077ee7104d9f20515e5bc6"
+        },
+        {
+          "arquivo": "renders/PDF-BringingUpBaby/pagina-026.jpg",
+          "sha256": "c3af6a095fa6a4832ae50fa9e5e78de9775e1bcf8a553cb47fb47234e147c95c"
+        },
+        {
+          "arquivo": "renders/PDF-BringingUpBaby/pagina-027.jpg",
+          "sha256": "68b6f927aebb592d60a9361dfc9f70944d621924a92505e22ad4d79afc7883d5"
+        },
+        {
+          "arquivo": "renders/PDF-BringingUpBaby/pagina-028.jpg",
+          "sha256": "9010dffdc39153a222dd3e1093b36b224fcfab7350b8d77434b5b6697c027f4c"
+        },
+        {
+          "arquivo": "renders/PDF-BringingUpBaby/pagina-029.jpg",
+          "sha256": "7cfc78d9d995b522295a17a5302a72bcc979f75a781292d791ca31f4184ff80d"
+        },
+        {
+          "arquivo": "renders/PDF-BringingUpBaby/pagina-030.jpg",
+          "sha256": "c2fb6f14856df73e2e80a4ae581a4c13fc1283fec7eed4891f8c7f38fd3d1e29"
+        },
+        {
+          "arquivo": "renders/PDF-BringingUpBaby/pagina-031.jpg",
+          "sha256": "8af3eb46cde29c854462409ac889dbe5b7964c38bf227954948c98d0b4b9cfaf"
+        },
+        {
+          "arquivo": "renders/PDF-BringingUpBaby/pagina-032.jpg",
+          "sha256": "d3f7a329865bd3ab58d029f52caa388395d850b0b5675a12acc2af1621e834d0"
+        },
+        {
+          "arquivo": "renders/PDF-BringingUpBaby/pagina-033.jpg",
+          "sha256": "8f6ee624066d64fb61af17835e184f97f91589af6d009cdade3ca2aea98ad34c"
+        },
+        {
+          "arquivo": "renders/PDF-BringingUpBaby/pagina-034.jpg",
+          "sha256": "1505c789ee751ffa912cd6ee2e22c169043beb54714465b1fbdf3aeea2b81b94"
+        },
+        {
+          "arquivo": "renders/PDF-BringingUpBaby/pagina-035.jpg",
+          "sha256": "bea87be3371c72408aaf913f7309610d848ff5f44fcf443368f7116da568d6d3"
+        },
+        {
+          "arquivo": "renders/PDF-BringingUpBaby/pagina-036.jpg",
+          "sha256": "74fec41f564d1f272ab4bf93491faa6f73c2760608bfc789a680a7f4da52bb6a"
+        },
+        {
+          "arquivo": "renders/PDF-BringingUpBaby/pagina-037.jpg",
+          "sha256": "08e41334373d8671f09b38f7434261ec01e66b2a30340e3d2a96f1dbdd3f1036"
+        },
+        {
+          "arquivo": "renders/PDF-BringingUpBaby/pagina-038.jpg",
+          "sha256": "276a9da1047cfacbec885d9f7c504ba14832545852146691c91405ec0d1e80fe"
+        },
+        {
+          "arquivo": "renders/PDF-BringingUpBaby/pagina-039.jpg",
+          "sha256": "ab8812a76cda3f4478d9f9cb950e3e88d872a68a46eb2e63c164755ba2984230"
+        },
+        {
+          "arquivo": "renders/PDF-BringingUpBaby/pagina-040.jpg",
+          "sha256": "92a9778e01e5126c4ae8be71e5bc6fb9030a9d0d887a19ad922977b58ee71d48"
+        },
+        {
+          "arquivo": "renders/PDF-BringingUpBaby/pagina-041.jpg",
+          "sha256": "a52f1954c9d1e71c0b4fe987d2eb7018c9eb3de660ca723ab78429977cf7d1a5"
+        },
+        {
+          "arquivo": "renders/PDF-BringingUpBaby/pagina-042.jpg",
+          "sha256": "a6c03f96247647f4b4d0e400a94b904a4d09305e9a4e03b3ec4edea0d6787474"
+        },
+        {
+          "arquivo": "renders/PDF-BringingUpBaby/pagina-043.jpg",
+          "sha256": "dd0375c35861506a9777fadc332bb6debfefa2ddc78a7e7ea8dcdca7c8c386f5"
+        },
+        {
+          "arquivo": "renders/PDF-BringingUpBaby/pagina-044.jpg",
+          "sha256": "1d1f87b37327ba834ba91c0a9cf9f459386a49b2bfdf48d24cc6e11751cdb85f"
+        },
+        {
+          "arquivo": "renders/PDF-BringingUpBaby/pagina-045.jpg",
+          "sha256": "cdadce19cd352a03a794741b8875ef488aeada950e3d03bfc17c69238be221c7"
+        },
+        {
+          "arquivo": "renders/PDF-BringingUpBaby/pagina-046.jpg",
+          "sha256": "b65ce79780847611f0e61aaef27c33bbc6908dc3b3f7c6334be838312adc141d"
+        },
+        {
+          "arquivo": "renders/PDF-BringingUpBaby/pagina-047.jpg",
+          "sha256": "2eac823db971fff5818aa0e8dcfb116313f4a78042bec2a9a4c2625ac907a3f6"
+        },
+        {
+          "arquivo": "renders/PDF-BringingUpBaby/pagina-048.jpg",
+          "sha256": "9873335c1ed5d94fcab723c7c7971ce45af73111f772df34e01f7044ffb8a0ca"
+        },
+        {
+          "arquivo": "renders/PDF-BringingUpBaby/pagina-049.jpg",
+          "sha256": "0a5e53e7445087a5a071cbddebea308ba5ab66ca9ba3f411837feb8840b68919"
+        },
+        {
+          "arquivo": "renders/PDF-BringingUpBaby/pagina-050.jpg",
+          "sha256": "4036cbc4bb52061589fef3e0215222093a1bee5ad9b07bdf0ce02d64b088c383"
+        },
+        {
+          "arquivo": "renders/PDF-BringingUpBaby/pagina-051.jpg",
+          "sha256": "e1d38b50a6c996722a931144bc32e27ecb5fcacbcd9c980d0c029bab3f358aa9"
+        },
+        {
+          "arquivo": "renders/PDF-BringingUpBaby/pagina-052.jpg",
+          "sha256": "36716365a0ee5229a3534a4df700ba14aedcdc2804dea8ee5a3d77397b37a466"
+        },
+        {
+          "arquivo": "renders/PDF-BringingUpBaby/pagina-053.jpg",
+          "sha256": "bdff3eaf1e91f70b1c975317af12401058e4ff760030753475c9a8a2b46730f5"
+        },
+        {
+          "arquivo": "renders/PDF-BringingUpBaby/pagina-054.jpg",
+          "sha256": "8d844c869cd8b3ffa3854bf467a6413e8d6443c03038b9923fc2e2f1a19c5d0b"
+        },
+        {
+          "arquivo": "renders/PDF-BringingUpBaby/pagina-055.jpg",
+          "sha256": "ce13119a0b16ceb9bd0a1634d2b57bbad3bfa9b8c6ccf81d926a9ccc34a37ca5"
+        },
+        {
+          "arquivo": "renders/PDF-BringingUpBaby/pagina-056.jpg",
+          "sha256": "0cfc320e8f2922fba8d4e93b86417003d028a2014607a4fd3193c5a9eab0e1ab"
+        },
+        {
+          "arquivo": "renders/PDF-BringingUpBaby/pagina-057.jpg",
+          "sha256": "7ee83eff6ddfa19fca445e09832b22a899ba2e4c8b967eec57d338578139c005"
+        },
+        {
+          "arquivo": "renders/PDF-BringingUpBaby/pagina-058.jpg",
+          "sha256": "146bb03b8170465bac500ddae6714b7173e9f725bd7466aed51bdd9beda24997"
+        },
+        {
+          "arquivo": "renders/PDF-BringingUpBaby/pagina-059.jpg",
+          "sha256": "f22f536c968b0e29a402839939dd56d13dce8a2800b05ffd6ba4ae47e0ab7e2a"
+        },
+        {
+          "arquivo": "renders/PDF-BringingUpBaby/pagina-060.jpg",
+          "sha256": "da8ccde29c33d0db00abdedded954ee4f39aaff16b412467aa8217c259b47170"
+        },
+        {
+          "arquivo": "renders/PDF-BringingUpBaby/pagina-061.jpg",
+          "sha256": "57ce7950424ee19ccceaaf82831b52dd819d501b24a95757ffa121790da1291b"
+        },
+        {
+          "arquivo": "renders/PDF-BringingUpBaby/pagina-062.jpg",
+          "sha256": "60a69ec6f83853a47945a58a0731aa00762ced7b7e7b18502bab90b5c8dbc7e6"
+        },
+        {
+          "arquivo": "renders/PDF-BringingUpBaby/pagina-063.jpg",
+          "sha256": "4c10addabab38719f1e3d9a9044a0ef951138dec47721c0557f1997a6e40ed80"
+        },
+        {
+          "arquivo": "renders/PDF-BringingUpBaby/pagina-064.jpg",
+          "sha256": "d276e7f4d21e4e09df622e1f24cd0e11959c59e3643864a53f2e0f719bb2b4c7"
+        },
+        {
+          "arquivo": "renders/PDF-BringingUpBaby/pagina-065.jpg",
+          "sha256": "ce585dccee0182ad25262e68489538be49dbf1c0f6e724df0ee269e12662aca1"
+        },
+        {
+          "arquivo": "renders/PDF-BringingUpBaby/pagina-066.jpg",
+          "sha256": "8b56cafc2c500d3c23806f7091804aabc1e4b2748cc1cc4f9847a2b519e1beaf"
+        },
+        {
+          "arquivo": "renders/PDF-BringingUpBaby/pagina-067.jpg",
+          "sha256": "243b6d98e71291e5d4a33dd0fa87157194395f64e6dee26e5dcc0ed32e2cae02"
+        },
+        {
+          "arquivo": "renders/PDF-BringingUpBaby/pagina-068.jpg",
+          "sha256": "816491e681934639295b2f674cc76d96081ca3398344051f015ad537334549d5"
+        },
+        {
+          "arquivo": "renders/PDF-BringingUpBaby/pagina-069.jpg",
+          "sha256": "48a99640d2f097f905d7eb817debaf6012cf3bc727afa7d3fb172f913921bed9"
+        },
+        {
+          "arquivo": "renders/PDF-BringingUpBaby/pagina-070.jpg",
+          "sha256": "a5c5ce371066f3c59b91e817bcc5fa60cd1015e56ad5498b309833a72209c326"
+        },
+        {
+          "arquivo": "renders/PDF-BringingUpBaby/pagina-071.jpg",
+          "sha256": "3212a078a837be73264527753c7fa7511d0daaa5d5ae9f92ecc967325745178b"
+        },
+        {
+          "arquivo": "renders/PDF-BringingUpBaby/pagina-072.jpg",
+          "sha256": "74d9cb4374ccfa5cdafbf6a7b6173374eea445e0dc894602bada7300d6a605d3"
+        },
+        {
+          "arquivo": "renders/PDF-BringingUpBaby/pagina-073.jpg",
+          "sha256": "361e23e8b89990c5fd5f6ea38373f301927e4f2170cee7b427010d92847b4a92"
+        },
+        {
+          "arquivo": "renders/PDF-BringingUpBaby/pagina-074.jpg",
+          "sha256": "fe43b986597e120e108d8bd2ffd2733af799f1cabce4af7b9ae98e90eee5e89b"
+        },
+        {
+          "arquivo": "renders/PDF-BringingUpBaby/pagina-075.jpg",
+          "sha256": "c6b50379f1dbb812adc7034a3df656aec6865680638ad3e5b1cce0211cd2ef24"
+        },
+        {
+          "arquivo": "renders/PDF-BringingUpBaby/pagina-076.jpg",
+          "sha256": "7dae9b357d366d07ea0775d678bdc7ee717b57c71f5af8e21348a845f012a076"
+        },
+        {
+          "arquivo": "renders/PDF-BringingUpBaby/pagina-077.jpg",
+          "sha256": "acfdc17cf7a095a14841fe02824b562e744123be93daf3c0f3d0504fb0f6010c"
+        },
+        {
+          "arquivo": "renders/PDF-BringingUpBaby/pagina-078.jpg",
+          "sha256": "e9726e503087be74d83c271cb0c2c6806151a5e7d5d69b1a1b98061f2aca1ff5"
+        },
+        {
+          "arquivo": "renders/PDF-BringingUpBaby/pagina-079.jpg",
+          "sha256": "a6d4b614636ae50c8b87a06e778791eeddc260799b9f0a9c960d437556848838"
+        },
+        {
+          "arquivo": "renders/PDF-BringingUpBaby/pagina-080.jpg",
+          "sha256": "b6c650d2e2f64f534bd492d66e2a092ac73d155656db4c68cbc75082c4e1ea27"
+        },
+        {
+          "arquivo": "renders/PDF-BringingUpBaby/pagina-081.jpg",
+          "sha256": "9a3c78df12adcc6517e67a15a9c6d6e6cba37848881e9c4e1c52dc5a187c4e52"
+        },
+        {
+          "arquivo": "renders/PDF-BringingUpBaby/pagina-082.jpg",
+          "sha256": "9efe44b795aede96fa93bae16f68217f256b65da42aaefebd398007b31e19e80"
+        },
+        {
+          "arquivo": "renders/PDF-BringingUpBaby/pagina-083.jpg",
+          "sha256": "a0fdab7b4f9cc069a581d5a9729d2ecd8d4644af65fd8f140fc702358e125748"
+        },
+        {
+          "arquivo": "renders/PDF-BringingUpBaby/pagina-084.jpg",
+          "sha256": "a92d04b4414efc1128e0c143ada9bac3096271ff89c4f66d01113e089deac02a"
+        },
+        {
+          "arquivo": "renders/PDF-BringingUpBaby/pagina-085.jpg",
+          "sha256": "c0e011da46e1c4f20b3e4208088b3df44c20c5be355ed47648fc0172ae6eeaa9"
+        },
+        {
+          "arquivo": "renders/PDF-BringingUpBaby/pagina-086.jpg",
+          "sha256": "387edadddec09f6242acaed9615cfcb5cf49e561222bcf911284e84e3be4f59e"
+        },
+        {
+          "arquivo": "renders/PDF-BringingUpBaby/pagina-087.jpg",
+          "sha256": "cd005e1ed3abb2ebc1cf38d924e1ceb7d75be4cfb195e3fb2e8f128f0ff44f78"
+        },
+        {
+          "arquivo": "renders/PDF-BringingUpBaby/pagina-088.jpg",
+          "sha256": "aa3834a0d8e2391cd8762ffdc76b79dd7f533b8ececfa7f25dd059cbba0ceb5c"
+        },
+        {
+          "arquivo": "renders/PDF-BringingUpBaby/pagina-089.jpg",
+          "sha256": "1660f0785610c2d520276ef64556d4056b7217933f4c7bac2edb8fe6a8c29c6a"
+        },
+        {
+          "arquivo": "renders/PDF-BringingUpBaby/pagina-090.jpg",
+          "sha256": "205c9e3c138679c2da1d0659f09f499223f5e91fce0c313b0741ae666265beb0"
+        },
+        {
+          "arquivo": "renders/PDF-BringingUpBaby/pagina-091.jpg",
+          "sha256": "da11d9fbde59c2f8ebc5b9fcdd217837f9b693f5c71199ac04118b4351eec9f7"
+        },
+        {
+          "arquivo": "renders/PDF-BringingUpBaby/pagina-092.jpg",
+          "sha256": "e75971f84cc2de19a5de6c520c0321799db2e98d93ef30438adda81777b28e22"
+        },
+        {
+          "arquivo": "renders/PDF-BringingUpBaby/pagina-093.jpg",
+          "sha256": "3d77d02590379cf480e7dd7d1b259981be99203090e5bbc8cf6bd34a415416ae"
+        },
+        {
+          "arquivo": "renders/PDF-BringingUpBaby/pagina-094.jpg",
+          "sha256": "4d0c0fa23732f46bb7ebfeeaa32850b85625500eb1ae5528e79ae2a41d10bee4"
+        },
+        {
+          "arquivo": "renders/PDF-BringingUpBaby/pagina-095.jpg",
+          "sha256": "6e8294d6f2b72a2ef6e2d4f85e6c7a230e59977b4d79d19655b3c5f7a7a01648"
+        },
+        {
+          "arquivo": "renders/PDF-BringingUpBaby/pagina-096.jpg",
+          "sha256": "692dd83bd259cd46c57449a69227e15fc4587257460dfe0567f0289a6aee5cc3"
+        },
+        {
+          "arquivo": "renders/PDF-BringingUpBaby/pagina-097.jpg",
+          "sha256": "e7f019125e9e0bb1ef54fb4d2f3c0875e6bc2af259d1377c0ecded3dc52700a3"
+        },
+        {
+          "arquivo": "renders/PDF-BringingUpBaby/pagina-098.jpg",
+          "sha256": "9dea91603be437618908fff6ffa0c031609d457ff38cd5e543658ba050a17d06"
+        },
+        {
+          "arquivo": "renders/PDF-BringingUpBaby/pagina-099.jpg",
+          "sha256": "c078a225d0f727066b8efff79060667423ca82c5b903cf88f4f71fcb0726e39d"
+        },
+        {
+          "arquivo": "renders/PDF-BringingUpBaby/pagina-100.jpg",
+          "sha256": "fcbbf8d5ee64c1228c943bf9760e3059b52509b23c1a4775a0a1bab73a806e36"
+        },
+        {
+          "arquivo": "renders/PDF-BringingUpBaby/pagina-101.jpg",
+          "sha256": "697630fde0cc1c6c91c39680d4da578922557cceaa4110338ae26f153c9bc329"
+        },
+        {
+          "arquivo": "renders/PDF-BringingUpBaby/pagina-102.jpg",
+          "sha256": "d1a42d1eef7677b846e1f95cc9c983a77f2be97db5b82fbc8f4c850bdcd1a979"
+        },
+        {
+          "arquivo": "renders/PDF-BringingUpBaby/pagina-103.jpg",
+          "sha256": "60b2352bb1d259ae35e1a8b38cdfff02e6158d3f786d21b655dcf98af947571e"
+        }
+      ]
+    },
+    {
+      "id": "PDF-HealthyPregnancy",
+      "renders_examinados": [
+        {
+          "arquivo": "renders/PDF-HealthyPregnancy/pagina-01.jpg",
+          "sha256": "35a6ef4662ec50d2aecdf90c30ef3da3cd94f518fb1fffa3869dd803edcd6318"
+        },
+        {
+          "arquivo": "renders/PDF-HealthyPregnancy/pagina-02.jpg",
+          "sha256": "65ea38f06bdf60ffc400b3c0084d0bfdc4ed6d86ba33fc29fc508834fa65dfa5"
+        },
+        {
+          "arquivo": "renders/PDF-HealthyPregnancy/pagina-03.jpg",
+          "sha256": "152f8eb7bb871f8572ec46a1be46ff7a011ba684d813ec5c8f7c05ebbc8d353b"
+        },
+        {
+          "arquivo": "renders/PDF-HealthyPregnancy/pagina-04.jpg",
+          "sha256": "3a749d7dddd8843453cee8a81913c44e3216510b81c547b33f83cee107435dd7"
+        },
+        {
+          "arquivo": "renders/PDF-HealthyPregnancy/pagina-05.jpg",
+          "sha256": "a444290eba44e6e5e99eaa954c92d703f72cc254d0316e880e6597a85f4e7a12"
+        },
+        {
+          "arquivo": "renders/PDF-HealthyPregnancy/pagina-06.jpg",
+          "sha256": "a9229f354d1c902bbbbf65f2b4532e73bd55262b737152c7d0d5f4e87a5f0bf6"
+        },
+        {
+          "arquivo": "renders/PDF-HealthyPregnancy/pagina-07.jpg",
+          "sha256": "573138a9f28bdd67dc7c0263cbf39e887471da45a1186e5e8148aa97ee94abef"
+        },
+        {
+          "arquivo": "renders/PDF-HealthyPregnancy/pagina-08.jpg",
+          "sha256": "10090e4140a90bf232622a40c0fd0876ba3c3da2b2b15eee45a22f0aa1fddc9f"
+        },
+        {
+          "arquivo": "renders/PDF-HealthyPregnancy/pagina-09.jpg",
+          "sha256": "35cc8a6daeda79983396359b87dc2c7d9954c70d278ed2aef0b0452e7eab29f2"
+        },
+        {
+          "arquivo": "renders/PDF-HealthyPregnancy/pagina-10.jpg",
+          "sha256": "24010f90d750a9538c086e7626484d66999ae2392982a3213eea6833549a3a29"
+        },
+        {
+          "arquivo": "renders/PDF-HealthyPregnancy/pagina-11.jpg",
+          "sha256": "6d51b1b813d3b72fc83f4f433c5d369d04e43ca05c82d4cc61db357a53e54554"
+        },
+        {
+          "arquivo": "renders/PDF-HealthyPregnancy/pagina-12.jpg",
+          "sha256": "65a0562a159175e3f728cd4dfb33ba8ced757dcb3de784ca454681be553bc072"
+        },
+        {
+          "arquivo": "renders/PDF-HealthyPregnancy/pagina-13.jpg",
+          "sha256": "f18ea33da8deda7438dacdf3c59da8b49653c687a1501526d21dcb3a2f7c7d3b"
+        },
+        {
+          "arquivo": "renders/PDF-HealthyPregnancy/pagina-14.jpg",
+          "sha256": "12617b1194794bb8586175b97b644bb279420dc992ab0d17a440287e1bd64d6c"
+        },
+        {
+          "arquivo": "renders/PDF-HealthyPregnancy/pagina-15.jpg",
+          "sha256": "93a6ab796d945a825174fb31372098682cecfe2e17d07d97b758514d25dddfa8"
+        },
+        {
+          "arquivo": "renders/PDF-HealthyPregnancy/pagina-16.jpg",
+          "sha256": "eb7f134e0d70de2bba72c746f97a2c623be8b5bf4c4c5f6d2dc2eaf869c5a334"
+        },
+        {
+          "arquivo": "renders/PDF-HealthyPregnancy/pagina-17.jpg",
+          "sha256": "824654ed7524a86789deda1c0d80f5bc20dff8293c9b8c1dcb3e5a6864188e85"
+        },
+        {
+          "arquivo": "renders/PDF-HealthyPregnancy/pagina-18.jpg",
+          "sha256": "2dbaf8ae298d0d8a006e38fd780272002fdc529c087c46ce5ed0a77a9a6f7164"
+        },
+        {
+          "arquivo": "renders/PDF-HealthyPregnancy/pagina-19.jpg",
+          "sha256": "68641009276b3760dc2704feb76550ad42ac4be09013786342ae49337c625b97"
+        },
+        {
+          "arquivo": "renders/PDF-HealthyPregnancy/pagina-20.jpg",
+          "sha256": "8b6d757550cd4077622506cb0c5c182e737277e0f5081acbd55ed8936ae20c7f"
+        },
+        {
+          "arquivo": "renders/PDF-HealthyPregnancy/pagina-21.jpg",
+          "sha256": "81b38b1876ca35e6af5c1e3c37c3510022c08a18723ee3f8eb6b64a92f8f0a50"
+        },
+        {
+          "arquivo": "renders/PDF-HealthyPregnancy/pagina-22.jpg",
+          "sha256": "087fe78170dff8cd4b559d3a9e7adf1c3b0e5459dfa38a56cfd8c0eda89f8541"
+        },
+        {
+          "arquivo": "renders/PDF-HealthyPregnancy/pagina-23.jpg",
+          "sha256": "4dff6bebe1c398e2b078c123bf47699c80a9aad50ce3947febceb348b20d357a"
+        },
+        {
+          "arquivo": "renders/PDF-HealthyPregnancy/pagina-24.jpg",
+          "sha256": "e0f9a7d5fa0794c737c8076507af6a2bb0f9b2d50b256c3fdd4cf77ab552b3de"
+        },
+        {
+          "arquivo": "renders/PDF-HealthyPregnancy/pagina-25.jpg",
+          "sha256": "c8f24c8bd8239505457d25aaaebb32626c30e56340b8dd6c195915c00a1eb5fd"
+        },
+        {
+          "arquivo": "renders/PDF-HealthyPregnancy/pagina-26.jpg",
+          "sha256": "7b8cd427bb934d3b2c94fbda24784101bb77f77b9ef3dae8a6c68ca2353124b8"
+        },
+        {
+          "arquivo": "renders/PDF-HealthyPregnancy/pagina-27.jpg",
+          "sha256": "1818a7f17b419ba266edcc80f53b7db48029223eaff816a2cbe9814625b7ba13"
+        },
+        {
+          "arquivo": "renders/PDF-HealthyPregnancy/pagina-28.jpg",
+          "sha256": "9a82b89b5381676d456e40d25cb2fb1a2552f497075b699d313c804c7f012242"
+        },
+        {
+          "arquivo": "renders/PDF-HealthyPregnancy/pagina-29.jpg",
+          "sha256": "74cb4e2376ea53ce472bb2e423fc10cb42646549b3c3a0e21655aa63617fe84b"
+        },
+        {
+          "arquivo": "renders/PDF-HealthyPregnancy/pagina-30.jpg",
+          "sha256": "b0abd2acece0fc68c176b955430e79b8197ccc232718ba7b95220cda0025f971"
+        },
+        {
+          "arquivo": "renders/PDF-HealthyPregnancy/pagina-31.jpg",
+          "sha256": "ee9f6f71bf8569bb0caede089c1219d615344f04a8368410beb23b374dadcecf"
+        },
+        {
+          "arquivo": "renders/PDF-HealthyPregnancy/pagina-32.jpg",
+          "sha256": "e93fad43e9b8b78d9ef773111c5fe8b894a0729633f513900999df58cdefd2e6"
+        },
+        {
+          "arquivo": "renders/PDF-HealthyPregnancy/pagina-33.jpg",
+          "sha256": "feab1ffd00bf6d7ea2db7151e807f69d3abbf6701f7eb7dc1b7b534fb14db099"
+        },
+        {
+          "arquivo": "renders/PDF-HealthyPregnancy/pagina-34.jpg",
+          "sha256": "c84bb5d4608d7963c424c995d409712ccbb65cebbb333eacd775f259ff277066"
+        },
+        {
+          "arquivo": "renders/PDF-HealthyPregnancy/pagina-35.jpg",
+          "sha256": "113cd010f4a31540408146f27c534d32c1f7b7d5fbc42444b6978135d2d2ca35"
+        },
+        {
+          "arquivo": "renders/PDF-HealthyPregnancy/pagina-36.jpg",
+          "sha256": "16f46d3facf32b3adeb27e92582280fe5e2e6ad69216d4c3827a69356bc81287"
+        },
+        {
+          "arquivo": "renders/PDF-HealthyPregnancy/pagina-37.jpg",
+          "sha256": "e3cb59223909b64fa81d31e30195c1ddb594a55b03d4225cceb2284f6fe7f3cf"
+        },
+        {
+          "arquivo": "renders/PDF-HealthyPregnancy/pagina-38.jpg",
+          "sha256": "42f59677f1f1942baf1ce9ec46ebbfea4e56a1ab468700cf2e69e2edd0119810"
+        },
+        {
+          "arquivo": "renders/PDF-HealthyPregnancy/pagina-39.jpg",
+          "sha256": "bfb90d145ae1e68131b1318633447b76a51bbd34796f822dd4c34d3a25b1b510"
+        },
+        {
+          "arquivo": "renders/PDF-HealthyPregnancy/pagina-40.jpg",
+          "sha256": "122aeae945fa934f7ca7661de040d1717ecdfa9f4fcd4147d70145eb42b5ea0a"
+        },
+        {
+          "arquivo": "renders/PDF-HealthyPregnancy/pagina-41.jpg",
+          "sha256": "6e4e3e3637602ab0523e181e7324460169fe423f04914da84929ef5de54f0cad"
+        },
+        {
+          "arquivo": "renders/PDF-HealthyPregnancy/pagina-42.jpg",
+          "sha256": "104088be7317737633c870dd77797110b772db502585266d720cb195acd73d7d"
+        },
+        {
+          "arquivo": "renders/PDF-HealthyPregnancy/pagina-43.jpg",
+          "sha256": "6d3a9f002d9fc5216a4b9b1a91772c37c5d65e2586f92834c8762269634e7119"
+        },
+        {
+          "arquivo": "renders/PDF-HealthyPregnancy/pagina-44.jpg",
+          "sha256": "48b327dc4a20b3d58d974f05e4541d8532ee128bdf859fa45c1f9bd42332bf3e"
+        },
+        {
+          "arquivo": "renders/PDF-HealthyPregnancy/pagina-45.jpg",
+          "sha256": "1ea698ef4bc0fa3b8f9570c8f634196654866be1342f0d40474443697abd08eb"
+        },
+        {
+          "arquivo": "renders/PDF-HealthyPregnancy/pagina-46.jpg",
+          "sha256": "848b43b36ceb88d824791c7d22a0e48a89dd8b6b2abc5cfcfe4c9bde16338064"
+        },
+        {
+          "arquivo": "renders/PDF-HealthyPregnancy/pagina-47.jpg",
+          "sha256": "6e3da87159395cbae2e9648ab5ff6cd29584284924b47072617a035cc8c1697a"
+        },
+        {
+          "arquivo": "renders/PDF-HealthyPregnancy/pagina-48.jpg",
+          "sha256": "a446a3b44dd6f3389968ddd1dab38f88a3854c9afdd31ecb840111e8abfd60b7"
+        },
+        {
+          "arquivo": "renders/PDF-HealthyPregnancy/pagina-49.jpg",
+          "sha256": "1ff344596b45225edac6dd7a1fdbfd22a6530ace32fa6778d9fdf4b88f82d995"
+        },
+        {
+          "arquivo": "renders/PDF-HealthyPregnancy/pagina-50.jpg",
+          "sha256": "9207c7a17fa05d24619a3bfa6b276896b6d6e4d123abb039ef846b1de4efb64e"
+        },
+        {
+          "arquivo": "renders/PDF-HealthyPregnancy/pagina-51.jpg",
+          "sha256": "3a9e777ca2f1cc803c62963d043f277de76b4df9ff6514a7a49503bda806cee6"
+        },
+        {
+          "arquivo": "renders/PDF-HealthyPregnancy/pagina-52.jpg",
+          "sha256": "fd10cb57048fa4a899a6b313e2c4ace69b4b909b009c1d2c9fa9cb6dfae9b396"
+        },
+        {
+          "arquivo": "renders/PDF-HealthyPregnancy/pagina-53.jpg",
+          "sha256": "b506721b7c47faad4140d2036cf6d7046dd99adef349ba5fd9462095ccf9ff1b"
+        },
+        {
+          "arquivo": "renders/PDF-HealthyPregnancy/pagina-54.jpg",
+          "sha256": "7c1643a9bd5ce59eceb8703a631c52ef58d9519ff04bca9dd0173cd978472285"
+        },
+        {
+          "arquivo": "renders/PDF-HealthyPregnancy/pagina-55.jpg",
+          "sha256": "9d0d37e5c5015b212af36bc7545fde4796339110d84ad336b28194cfaec3a9c4"
+        },
+        {
+          "arquivo": "renders/PDF-HealthyPregnancy/pagina-56.jpg",
+          "sha256": "632c97d397d44a8fbda371e283939e858479feb10545cbfb40fa953d87d62335"
+        },
+        {
+          "arquivo": "renders/PDF-HealthyPregnancy/pagina-57.jpg",
+          "sha256": "96ddb45729af3b5c4eeed91b753ede984d26cf12703a9c2b08f4491b6a8be2c2"
+        },
+        {
+          "arquivo": "renders/PDF-HealthyPregnancy/pagina-58.jpg",
+          "sha256": "21d3deae8c0256598c5d06bc80ff31aa7ad6e7856976d10efc42149b8177fa69"
+        },
+        {
+          "arquivo": "renders/PDF-HealthyPregnancy/pagina-59.jpg",
+          "sha256": "727c6c09f84056cb4dcf6418e23da74fa334fb612256722c2831272fd7fde290"
+        },
+        {
+          "arquivo": "renders/PDF-HealthyPregnancy/pagina-60.jpg",
+          "sha256": "ed3f5e422870c54706cd884ed690ca1f41d36382799f91527df551abbe9a5d98"
+        },
+        {
+          "arquivo": "renders/PDF-HealthyPregnancy/pagina-61.jpg",
+          "sha256": "1777d91ab21d98d541d58c1a8e12f8a4b2dcf61f65d7b427e0fa39c9f6b6b800"
+        },
+        {
+          "arquivo": "renders/PDF-HealthyPregnancy/pagina-62.jpg",
+          "sha256": "17015c4fbacb279bb971b700c7933f20b8ac534c8448b2fb3af5377599632107"
+        },
+        {
+          "arquivo": "renders/PDF-HealthyPregnancy/pagina-63.jpg",
+          "sha256": "1c92bc521bb2aa88f4c13b444680fb7b1c42c3232f3b9b2e014f3cc977a6092b"
+        },
+        {
+          "arquivo": "renders/PDF-HealthyPregnancy/pagina-64.jpg",
+          "sha256": "774551e280e9e53b5d8271e883344c4ef7a8ff506d15c7d14f32f8fc6e86836e"
+        },
+        {
+          "arquivo": "renders/PDF-HealthyPregnancy/pagina-65.jpg",
+          "sha256": "02aab9c7104fd869e5357b1d3bcb53b698e9b3b669a641942d3513aab89edfba"
+        },
+        {
+          "arquivo": "renders/PDF-HealthyPregnancy/pagina-66.jpg",
+          "sha256": "6728b2acf9a89db214ccf0a687f5e98cbd01206cb6625ffe1955395172253e00"
+        },
+        {
+          "arquivo": "renders/PDF-HealthyPregnancy/pagina-67.jpg",
+          "sha256": "28994f7c47ecd74e4457e0f1da6a96dc715aa63fa3554f5c01777e24657ba6b7"
+        },
+        {
+          "arquivo": "renders/PDF-HealthyPregnancy/pagina-68.jpg",
+          "sha256": "a4cfd724b875333a8eb1ed7a653f745afd6c5cff8621a94406c066564b6da0df"
+        },
+        {
+          "arquivo": "renders/PDF-HealthyPregnancy/pagina-69.jpg",
+          "sha256": "8a6fbfe5a93feca378622aae0f8c83a0c361f054ebcf62555ec5678ae73e378a"
+        },
+        {
+          "arquivo": "renders/PDF-HealthyPregnancy/pagina-70.jpg",
+          "sha256": "aa7b9f7b3df9d3befadebd5bccac3a24c113db9d9cb7b40f1b45f9b1bb81a76d"
+        },
+        {
+          "arquivo": "renders/PDF-HealthyPregnancy/pagina-71.jpg",
+          "sha256": "6cdd30871d5634a819273037e4b77aa058ed8793d26a2dc49fbd4ae5250f5a41"
+        },
+        {
+          "arquivo": "renders/PDF-HealthyPregnancy/pagina-72.jpg",
+          "sha256": "ed24a6cb7fcf37b46b1c5e3899cab8a4d2745a24ead8808fd3c68d21492290b6"
+        },
+        {
+          "arquivo": "renders/PDF-HealthyPregnancy/pagina-73.jpg",
+          "sha256": "509ebb5f1dd6189f8663de6539b192482bd01a04acad44588a05180992dee098"
+        },
+        {
+          "arquivo": "renders/PDF-HealthyPregnancy/pagina-74.jpg",
+          "sha256": "713cd613c28e62517c1d2612357d8d2b6ff3a9c3e3715bc237bcdf7ea2a27b33"
+        },
+        {
+          "arquivo": "renders/PDF-HealthyPregnancy/pagina-75.jpg",
+          "sha256": "f0c2b1b31f0c7710315ac371791fcfc069dde479cb59474578655ac68664138b"
+        },
+        {
+          "arquivo": "renders/PDF-HealthyPregnancy/pagina-76.jpg",
+          "sha256": "5fe22dece04698446a5adb157e9d671fb23316bdb1cea6935fdbcbeed1604a30"
+        },
+        {
+          "arquivo": "renders/PDF-HealthyPregnancy/pagina-77.jpg",
+          "sha256": "91a8b8a2bec9352951b838570329a45d6f969b024a0800c5e8206ca14ec40cdb"
+        },
+        {
+          "arquivo": "renders/PDF-HealthyPregnancy/pagina-78.jpg",
+          "sha256": "7666fa1a3bab5ad1ad85fb3f496a81f3843158dc780e51c957a9e23d60e0bb4c"
+        },
+        {
+          "arquivo": "renders/PDF-HealthyPregnancy/pagina-79.jpg",
+          "sha256": "1e7b2543d68bdf8480faaec7c7fabe76f9b19b7165813e0d4948db55089bb6d3"
+        },
+        {
+          "arquivo": "renders/PDF-HealthyPregnancy/pagina-80.jpg",
+          "sha256": "cadb574d7b009de3bf8605c82af2f01fda3c79919bd8070edadbe26ae17ac9a7"
+        },
+        {
+          "arquivo": "renders/PDF-HealthyPregnancy/pagina-81.jpg",
+          "sha256": "0f82bdb289f7a95b2ee7edfdf803c4ccefaec6702c42843bed97b5f220cbc3f3"
+        },
+        {
+          "arquivo": "renders/PDF-HealthyPregnancy/pagina-82.jpg",
+          "sha256": "73e384f4bf9971cd272a1eae761b97ed6016b5f2568dc1639cb1d511daa89c05"
+        },
+        {
+          "arquivo": "renders/PDF-HealthyPregnancy/pagina-83.jpg",
+          "sha256": "e9ac10eda426e14a752b115f9c53cc81936d40b2d3f5f4e620b838c9ab91e3d2"
+        },
+        {
+          "arquivo": "renders/PDF-HealthyPregnancy/pagina-84.jpg",
+          "sha256": "e289cf03a6336b28a72ec0199b309c6fb5e5843d514f0a277ae4e1f86915a82a"
+        },
+        {
+          "arquivo": "renders/PDF-HealthyPregnancy/pagina-85.jpg",
+          "sha256": "f7edc73ba76efb0419fadac7bd0819dfb983fe3e057def6661f8cf9a966a0f4f"
+        },
+        {
+          "arquivo": "renders/PDF-HealthyPregnancy/pagina-86.jpg",
+          "sha256": "1f1baf3af7bf1f680c5f45070c550ecc6c1183d93c3e00c6049648d8bdf3b69a"
+        },
+        {
+          "arquivo": "renders/PDF-HealthyPregnancy/pagina-87.jpg",
+          "sha256": "63e2e060ecfb4d65fec94964b0a71f503e81a312c4ad9afd871b9d52bb5aa44c"
+        },
+        {
+          "arquivo": "renders/PDF-HealthyPregnancy/pagina-88.jpg",
+          "sha256": "f7b797524e644dcae25a17eef90823236f4a8c29242c6ddb479e70a9b625a84a"
+        },
+        {
+          "arquivo": "renders/PDF-HealthyPregnancy/pagina-89.jpg",
+          "sha256": "27cce4606300330fc6126be6f18c4dbd3fb4439673bed6d74a68eb276a7a0303"
+        },
+        {
+          "arquivo": "renders/PDF-HealthyPregnancy/pagina-90.jpg",
+          "sha256": "542372b5b40f8c6137c968b9dcc9ac162e6e42ae7d3b1dc06c50763fdde75be1"
+        },
+        {
+          "arquivo": "renders/PDF-HealthyPregnancy/pagina-91.jpg",
+          "sha256": "90815041ed1b66619f8c22a800ec232ed6009cc577c17158ea182d6085d0bcea"
+        },
+        {
+          "arquivo": "renders/PDF-HealthyPregnancy/pagina-92.jpg",
+          "sha256": "fc785d9aca5ee451abf57a992cfa4f499768a2d61b8943fa75584ad8a3ed8638"
+        },
+        {
+          "arquivo": "renders/PDF-HealthyPregnancy/pagina-93.jpg",
+          "sha256": "a4b1710ec833852f685c6c7e6378628ce17c1f4aa00b98a512eee80ed785b5f8"
+        },
+        {
+          "arquivo": "renders/PDF-HealthyPregnancy/pagina-94.jpg",
+          "sha256": "d36afdaf46c9a8263fd5af475483893344ebe646e49e89e9e42fe09244f998f3"
+        },
+        {
+          "arquivo": "renders/PDF-HealthyPregnancy/pagina-95.jpg",
+          "sha256": "ed77c9662ca7700f7281b796892b5a151f6737d428ef31dcc5f26f11b5ab32f9"
+        }
+      ]
+    },
+    {
+      "id": "PPT-BringingUpBaby",
+      "renders_examinados": [
+        {
+          "arquivo": "renders/PPT-BringingUpBaby/pagina-001.jpg",
+          "sha256": "d54deeafeb0044d4fe2f193a7d32ffff72b5763a607ceaeb2f325d6918dc16f5"
+        },
+        {
+          "arquivo": "renders/PPT-BringingUpBaby/pagina-002.jpg",
+          "sha256": "91a1646877e44f9224e0a01166c54e9eeb6b201bc0abdf84f33b51e3c9f54352"
+        },
+        {
+          "arquivo": "renders/PPT-BringingUpBaby/pagina-003.jpg",
+          "sha256": "4f430d96c9499e414514b0877189079b9bc43ff65ee94ee66f3edc506acce5b4"
+        },
+        {
+          "arquivo": "renders/PPT-BringingUpBaby/pagina-004.jpg",
+          "sha256": "5f1654929b57dfebff72826eac33f8fc0764140e5a5e3adb02eab0f9e100f052"
+        },
+        {
+          "arquivo": "renders/PPT-BringingUpBaby/pagina-005.jpg",
+          "sha256": "8a2f3298e12c0a307415de7db70668c313b5ae606091828ab3aa1f3e32b796fe"
+        },
+        {
+          "arquivo": "renders/PPT-BringingUpBaby/pagina-006.jpg",
+          "sha256": "9612248379ea3ec0667543dd94234ede05e0331258147cfb04e522ff891e8e9a"
+        },
+        {
+          "arquivo": "renders/PPT-BringingUpBaby/pagina-007.jpg",
+          "sha256": "2c94ccb9217190d80d81ce5172c46029664811a2088920abebb2fbc0088508ad"
+        },
+        {
+          "arquivo": "renders/PPT-BringingUpBaby/pagina-008.jpg",
+          "sha256": "287d18693ce438371b03faef4ad5bf97db8dde7ba26c88130cef48d028b31b20"
+        },
+        {
+          "arquivo": "renders/PPT-BringingUpBaby/pagina-009.jpg",
+          "sha256": "6f28ed278fb46a60815aab5db9cd74b2b80b0bcbc383ed8ea7b32b9b3b13c68e"
+        },
+        {
+          "arquivo": "renders/PPT-BringingUpBaby/pagina-010.jpg",
+          "sha256": "59fb6b18ebefbe69754c54e47f7596e2db7d40ca052ca9452534ddf3ff03d655"
+        },
+        {
+          "arquivo": "renders/PPT-BringingUpBaby/pagina-011.jpg",
+          "sha256": "1f983c5c226a111e00adc0ce7fbacb47c0ba70900cf4e63fdebfef780ed3739e"
+        },
+        {
+          "arquivo": "renders/PPT-BringingUpBaby/pagina-012.jpg",
+          "sha256": "f9087c4486b824cd2bc946b9bc33727d1e42785b26aa5b3136de7561195a534f"
+        },
+        {
+          "arquivo": "renders/PPT-BringingUpBaby/pagina-013.jpg",
+          "sha256": "4d2c1b1515e597edfbddcc205a3a2622e2adccadb70a9bbd39f0a089fd01799d"
+        },
+        {
+          "arquivo": "renders/PPT-BringingUpBaby/pagina-014.jpg",
+          "sha256": "e91bfefb2fce412e45256e6e481469d39467c54d60b34b2e8eb689be6d847748"
+        },
+        {
+          "arquivo": "renders/PPT-BringingUpBaby/pagina-015.jpg",
+          "sha256": "57b0d4c7ba5ed81dd29c86c19ce55564437225ef70c1b31552878bfc33f0705c"
+        },
+        {
+          "arquivo": "renders/PPT-BringingUpBaby/pagina-016.jpg",
+          "sha256": "16efd2aa9fcdd6c3d180411ea78985f0f56e41fd97cfd775ac7135368f3c6904"
+        },
+        {
+          "arquivo": "renders/PPT-BringingUpBaby/pagina-017.jpg",
+          "sha256": "d4062b26a775271168975507b259e30ff7136ee8084116d35efafd972522141f"
+        },
+        {
+          "arquivo": "renders/PPT-BringingUpBaby/pagina-018.jpg",
+          "sha256": "4782996513558cac971a0612a19466dd84b613455017c42413fcdc5fa0d91a07"
+        },
+        {
+          "arquivo": "renders/PPT-BringingUpBaby/pagina-019.jpg",
+          "sha256": "4db76acdc700a32c7a728f9306dffa930e77a725b7807dc0052101b2c0339c22"
+        },
+        {
+          "arquivo": "renders/PPT-BringingUpBaby/pagina-020.jpg",
+          "sha256": "ae3a49ca057f81869d392615df657abc062279e2cde9c2e56bf278ab172afaa8"
+        },
+        {
+          "arquivo": "renders/PPT-BringingUpBaby/pagina-021.jpg",
+          "sha256": "e2e16f57e5b0643f1f0855643b4ca2be54a966dfbe6e568e772782cb2d6f7b4c"
+        },
+        {
+          "arquivo": "renders/PPT-BringingUpBaby/pagina-022.jpg",
+          "sha256": "3095c16cb5c7cb683e29b42c8bf1bd2dee0857af4ae060425a6e90e892dfc160"
+        },
+        {
+          "arquivo": "renders/PPT-BringingUpBaby/pagina-023.jpg",
+          "sha256": "b1bbfff0a077b8a0a866c61bac41a7d62a61d98d1512bbdf185596b6642289c3"
+        },
+        {
+          "arquivo": "renders/PPT-BringingUpBaby/pagina-024.jpg",
+          "sha256": "cc4595d561448ae8d6ff6c5c288c79cb00a3ce92d8698356b96872d5333800e8"
+        },
+        {
+          "arquivo": "renders/PPT-BringingUpBaby/pagina-025.jpg",
+          "sha256": "b80226fb8bb96f63d1136d5689e11325b23f27679d5399e79e3f97aaf6833882"
+        },
+        {
+          "arquivo": "renders/PPT-BringingUpBaby/pagina-026.jpg",
+          "sha256": "873a9cc02822ad005baf2835cc2b2d4f3dd29d457c89cac9901e9788a0dc9674"
+        },
+        {
+          "arquivo": "renders/PPT-BringingUpBaby/pagina-027.jpg",
+          "sha256": "83b87773ee3393047e74b4fbda9f0df30b20de0bacf5255c126a39df42eeb0fa"
+        },
+        {
+          "arquivo": "renders/PPT-BringingUpBaby/pagina-028.jpg",
+          "sha256": "74843920d51ca8737f60a17fbd9e26b8774f2a38b585773063b3c0ff448e6016"
+        },
+        {
+          "arquivo": "renders/PPT-BringingUpBaby/pagina-029.jpg",
+          "sha256": "fa7194e34fb2e69ac4ad60f48a80284deca49eac94a746cf5e1ef9746523af46"
+        },
+        {
+          "arquivo": "renders/PPT-BringingUpBaby/pagina-030.jpg",
+          "sha256": "055a399ba85236596ba61978eaf2a6ddb144bc8b14172e10717fbbc9d3b9b56e"
+        },
+        {
+          "arquivo": "renders/PPT-BringingUpBaby/pagina-031.jpg",
+          "sha256": "7ae9fb99564d7dcc25ea7169f3fc662fad680eafafd959f2c8ee23872db10b0c"
+        },
+        {
+          "arquivo": "renders/PPT-BringingUpBaby/pagina-032.jpg",
+          "sha256": "51e0af9d08c842a5f2e600166b31a7e2d7c8d56ec8793a9e909d4c7744582925"
+        },
+        {
+          "arquivo": "renders/PPT-BringingUpBaby/pagina-033.jpg",
+          "sha256": "71f6999b2d5e310492a8ce59b37d7ac41c290eaae79f0aff105252f9e5dc97bb"
+        },
+        {
+          "arquivo": "renders/PPT-BringingUpBaby/pagina-034.jpg",
+          "sha256": "cd5ba47e519f8eafe8e8534f91878d371a2951c6b1750b0016af2929917f13e2"
+        },
+        {
+          "arquivo": "renders/PPT-BringingUpBaby/pagina-035.jpg",
+          "sha256": "62170d2305930d2912392e9f4748c0e7c39036ed8b7f8551abd2a13d93ebc5ac"
+        },
+        {
+          "arquivo": "renders/PPT-BringingUpBaby/pagina-036.jpg",
+          "sha256": "0d2d411a1585d3f4bceff66206dbd2fafd4560939f3af0c64d2fd37e29dab7d8"
+        },
+        {
+          "arquivo": "renders/PPT-BringingUpBaby/pagina-037.jpg",
+          "sha256": "3ea24d16095a0ddeb5eeae10d86a73cae04be5f5bf4980150b222bfaf3419433"
+        },
+        {
+          "arquivo": "renders/PPT-BringingUpBaby/pagina-038.jpg",
+          "sha256": "af1fcf7ddb25a25620f6dac576408e7720360fce02fcd2168c470555e1f9d48d"
+        },
+        {
+          "arquivo": "renders/PPT-BringingUpBaby/pagina-039.jpg",
+          "sha256": "f00db64eb0945a3ef3c345d56eb2148d727dfdf71b50db959dbcf42950611cd5"
+        },
+        {
+          "arquivo": "renders/PPT-BringingUpBaby/pagina-040.jpg",
+          "sha256": "a66f1226a0e80eeb42604f49ab6f67ea75dc8984b97c4a74ad7b4a4d88a5954b"
+        },
+        {
+          "arquivo": "renders/PPT-BringingUpBaby/pagina-041.jpg",
+          "sha256": "9cc91fc0f61e47f3275f82299ddfa707457c6a64a8fd3f30f0dbb6f5f4968fc0"
+        },
+        {
+          "arquivo": "renders/PPT-BringingUpBaby/pagina-042.jpg",
+          "sha256": "a087c1c7f899da551262da2a84caaf3e968ccff763977869e20d574ab84b54c1"
+        },
+        {
+          "arquivo": "renders/PPT-BringingUpBaby/pagina-043.jpg",
+          "sha256": "61ee20113820a7602ff8608191c12555ddbe5f4233cf3900627b324d06c5f971"
+        },
+        {
+          "arquivo": "renders/PPT-BringingUpBaby/pagina-044.jpg",
+          "sha256": "3bdd0a2acbc3ac06c52f485718984cf52733ce96fd42aef3540f96d1a8512fcd"
+        },
+        {
+          "arquivo": "renders/PPT-BringingUpBaby/pagina-045.jpg",
+          "sha256": "5a7a9a30e91d00fddccf986fa7a1e1f6798bbcc8e38a8b8aaec91670eab5f51e"
+        },
+        {
+          "arquivo": "renders/PPT-BringingUpBaby/pagina-046.jpg",
+          "sha256": "637d2f20aedcd018aed74371b59674b0a79fbedeb63fc192e74a7946c7bd3234"
+        },
+        {
+          "arquivo": "renders/PPT-BringingUpBaby/pagina-047.jpg",
+          "sha256": "cf9db518b6c88311eceb5b7046b98ff96aa72229d5f9a30336d3bdd0dd74f33c"
+        },
+        {
+          "arquivo": "renders/PPT-BringingUpBaby/pagina-048.jpg",
+          "sha256": "4be784e99b7e6e5a997bd3085120b684cf1d7ca2c0e0a5398de27bb0328a4931"
+        },
+        {
+          "arquivo": "renders/PPT-BringingUpBaby/pagina-049.jpg",
+          "sha256": "fe0f5a24c7c95e798805635b150e1fb0f350d2ace2551581719f5727d11d36a5"
+        },
+        {
+          "arquivo": "renders/PPT-BringingUpBaby/pagina-050.jpg",
+          "sha256": "93c4df20c737ec42e6e3f5c90f21fe59279b0d8267b1390ade3c4587c434f094"
+        },
+        {
+          "arquivo": "renders/PPT-BringingUpBaby/pagina-051.jpg",
+          "sha256": "a5d3fa00b542ca7b393a01c469738824762cd2c20a18947ef6d296c570df4815"
+        },
+        {
+          "arquivo": "renders/PPT-BringingUpBaby/pagina-052.jpg",
+          "sha256": "7f5b75d48dc3c95d854627b15684e96f698c0e0f370cfe558064347124bb5ed5"
+        },
+        {
+          "arquivo": "renders/PPT-BringingUpBaby/pagina-053.jpg",
+          "sha256": "963bbaede7f64777b612363ee163db185bd06b9d01b723318f2de9b85492f645"
+        },
+        {
+          "arquivo": "renders/PPT-BringingUpBaby/pagina-054.jpg",
+          "sha256": "85926e97ad0352e839a9ee86cb95f3a9b8db77eb847cded30b3d16f22ca0ffbe"
+        },
+        {
+          "arquivo": "renders/PPT-BringingUpBaby/pagina-055.jpg",
+          "sha256": "3bb4952804afb563ccf1568afcbcc7436b679ef28d927370252d442e787d5eaf"
+        },
+        {
+          "arquivo": "renders/PPT-BringingUpBaby/pagina-056.jpg",
+          "sha256": "f6405207b47058ed1b12ecc32bbbbfcff054c8972e616029abcf27b3b34b1b5e"
+        },
+        {
+          "arquivo": "renders/PPT-BringingUpBaby/pagina-057.jpg",
+          "sha256": "1238910693b5edc60fd4516602d8a058dad1dd297d9c7eee1ab6e13d348d87aa"
+        },
+        {
+          "arquivo": "renders/PPT-BringingUpBaby/pagina-058.jpg",
+          "sha256": "88161fe9f7368055df91dbb5f850b0f1381c5864ec16f5a958777fa61ee6a859"
+        },
+        {
+          "arquivo": "renders/PPT-BringingUpBaby/pagina-059.jpg",
+          "sha256": "cdb07b06fde5eb0737c75721dd8771fa3804808357122b597b9112ddb39129ea"
+        },
+        {
+          "arquivo": "renders/PPT-BringingUpBaby/pagina-060.jpg",
+          "sha256": "7d8c4d0877d8e2cebf20e3153d1a642662936e9cfb6af018bc4367ddfebff08a"
+        },
+        {
+          "arquivo": "renders/PPT-BringingUpBaby/pagina-061.jpg",
+          "sha256": "d08a28238402d40d7594e4b5537e57c6e0c6bca4ab4e04014d126fe9e348e88f"
+        },
+        {
+          "arquivo": "renders/PPT-BringingUpBaby/pagina-062.jpg",
+          "sha256": "e45f8bc1e1653f0427773ffcff158a800f5f36042d9d0d254fbd632f966518bd"
+        },
+        {
+          "arquivo": "renders/PPT-BringingUpBaby/pagina-063.jpg",
+          "sha256": "dde7d60ae04a72e2ecd49caccd1cd3a8a91e3877d01f9fd42db831d2668b203c"
+        },
+        {
+          "arquivo": "renders/PPT-BringingUpBaby/pagina-064.jpg",
+          "sha256": "a67b8b83a9b1b6422bf3a722f0f0e1fcea620dd5cc8ea8a5b0455eaff3de296c"
+        },
+        {
+          "arquivo": "renders/PPT-BringingUpBaby/pagina-065.jpg",
+          "sha256": "34f5f4f1e98eab7f831291e096428916163045456e867e9994200d3a0efbbef3"
+        },
+        {
+          "arquivo": "renders/PPT-BringingUpBaby/pagina-066.jpg",
+          "sha256": "f713ba642c2ac07464cccf4eafade8618a5bc1df8ae2dc106bc987431dcd7147"
+        },
+        {
+          "arquivo": "renders/PPT-BringingUpBaby/pagina-067.jpg",
+          "sha256": "bf85790b2be1b3e42d4515e6bb5579b031aa7b8d0ed09ab7c05a356ea91c8cc9"
+        },
+        {
+          "arquivo": "renders/PPT-BringingUpBaby/pagina-068.jpg",
+          "sha256": "8e93d0f7790ad506d8019f1c925ffb365dcaaddcbd885ca5e5b7431f64ffb487"
+        },
+        {
+          "arquivo": "renders/PPT-BringingUpBaby/pagina-069.jpg",
+          "sha256": "1bdd5cf9757a0b9c09a558cc6c7f5ea6788e5920e37ed219cd9128ab1d55eb6a"
+        },
+        {
+          "arquivo": "renders/PPT-BringingUpBaby/pagina-070.jpg",
+          "sha256": "b37e35dbf3efb330350984964821c1432bd30234852e673afd2fb34aec52e459"
+        },
+        {
+          "arquivo": "renders/PPT-BringingUpBaby/pagina-071.jpg",
+          "sha256": "114d7bf0ed68abc7e6d84c700193665251dee9e808e403e10ef9b8e77c578bd3"
+        },
+        {
+          "arquivo": "renders/PPT-BringingUpBaby/pagina-072.jpg",
+          "sha256": "6432ca9453a75e2fa2576657c677087a93ed6f4fa5992e7ccf08bff33aa1ae68"
+        },
+        {
+          "arquivo": "renders/PPT-BringingUpBaby/pagina-073.jpg",
+          "sha256": "2462664f8f6ce796cb74cfc171f7c1714f519bd976e731dc399947f5caa80a6e"
+        },
+        {
+          "arquivo": "renders/PPT-BringingUpBaby/pagina-074.jpg",
+          "sha256": "04e8777fb6ecb881404bcf75a04137fee37e0169ace12f6316e92dff70925143"
+        },
+        {
+          "arquivo": "renders/PPT-BringingUpBaby/pagina-075.jpg",
+          "sha256": "6fc780a8d8db095a57f73f4ac23859d15238c4a5b57d27300d23ab3ae359124d"
+        },
+        {
+          "arquivo": "renders/PPT-BringingUpBaby/pagina-076.jpg",
+          "sha256": "9e2a0ddf7bf937ac3d1f99ed6971eb775e0157a63af8a806492ac5d3bb41a10e"
+        },
+        {
+          "arquivo": "renders/PPT-BringingUpBaby/pagina-077.jpg",
+          "sha256": "88c26fa087f586204ce794e217b2c57b8b0cae55b4741cf35319c1fa81c47811"
+        },
+        {
+          "arquivo": "renders/PPT-BringingUpBaby/pagina-078.jpg",
+          "sha256": "c5e5c4bfbd8b4367dd8334552a8d7372f53c3fc482859f83c8bd275deb768a2b"
+        },
+        {
+          "arquivo": "renders/PPT-BringingUpBaby/pagina-079.jpg",
+          "sha256": "381e197acc3602293a16846a3b5ac1d3ef2c6c8a4a003034cb096c8ba14cf508"
+        },
+        {
+          "arquivo": "renders/PPT-BringingUpBaby/pagina-080.jpg",
+          "sha256": "4b7d3b62a817ce704f1d83473324389339cb0d0aa99f70b436f234e78423f2ab"
+        },
+        {
+          "arquivo": "renders/PPT-BringingUpBaby/pagina-081.jpg",
+          "sha256": "7ffc05140642224a2b7b7775ee75ad854084680fac6f855fad02683e61d2f1cf"
+        },
+        {
+          "arquivo": "renders/PPT-BringingUpBaby/pagina-082.jpg",
+          "sha256": "58873339072302c2199e71a7e5abf09e88bb0cfe0587b127d50c499cd7cfbb00"
+        },
+        {
+          "arquivo": "renders/PPT-BringingUpBaby/pagina-083.jpg",
+          "sha256": "fe8d1bb8a71f964ebb769c386e202f25f8c2e7cf8e11cbeb496d94e95f2c8aae"
+        },
+        {
+          "arquivo": "renders/PPT-BringingUpBaby/pagina-084.jpg",
+          "sha256": "b7ce30a6b9d17b766293b2f1bccef04453a53261c19d5e92339e5015814b7ca6"
+        },
+        {
+          "arquivo": "renders/PPT-BringingUpBaby/pagina-085.jpg",
+          "sha256": "560c047fb7fc7536afc03816553320c44287d5b5cc8060bf32513d3e6af0cc16"
+        },
+        {
+          "arquivo": "renders/PPT-BringingUpBaby/pagina-086.jpg",
+          "sha256": "45c6afe0951096bb24a1b5a243851a3807ea6de2102fd437bd8d31e964bba5a6"
+        },
+        {
+          "arquivo": "renders/PPT-BringingUpBaby/pagina-087.jpg",
+          "sha256": "929ed04a3ba1bf6c4b167acb5713e95372e2e5816ed1949760d7b9ebdd7adc3f"
+        },
+        {
+          "arquivo": "renders/PPT-BringingUpBaby/pagina-088.jpg",
+          "sha256": "8e7f6c5712d139b888850f8a936a36f9151f303affa43c44683534baaea56ad3"
+        },
+        {
+          "arquivo": "renders/PPT-BringingUpBaby/pagina-089.jpg",
+          "sha256": "29ec10ea672a4fd8427abb7dfe1a35d56be6cd321842eeede8739edefc99baa6"
+        },
+        {
+          "arquivo": "renders/PPT-BringingUpBaby/pagina-090.jpg",
+          "sha256": "36a5971cb1f842d85e8dd39ec9bb41e207ba04632c831315032cf57f208cedb8"
+        },
+        {
+          "arquivo": "renders/PPT-BringingUpBaby/pagina-091.jpg",
+          "sha256": "feb6cd8f16dc1d83f407bb358bbbf0982efd65b75d7067c197cfd8c6c3a9edb2"
+        },
+        {
+          "arquivo": "renders/PPT-BringingUpBaby/pagina-092.jpg",
+          "sha256": "da7478b7ee227a49c9fead07652c6032fe10067ef5e95f55c88940f4f31de595"
+        },
+        {
+          "arquivo": "renders/PPT-BringingUpBaby/pagina-093.jpg",
+          "sha256": "1da44b92039478d463f847d41a398c6c2a071893f3537579130ba7eacd108971"
+        },
+        {
+          "arquivo": "renders/PPT-BringingUpBaby/pagina-094.jpg",
+          "sha256": "68911ad358c2d0d60811fc186d013e0c0cd005c2e3d321031ba4ba040814a3e0"
+        },
+        {
+          "arquivo": "renders/PPT-BringingUpBaby/pagina-095.jpg",
+          "sha256": "9954e9f06f489117903c19118a531f0f66e4a1e5776fb98efe7926768e895e07"
+        },
+        {
+          "arquivo": "renders/PPT-BringingUpBaby/pagina-096.jpg",
+          "sha256": "da0a6703a9dc65cf3dc8f40669bad411ee7abc7bc2a3800a8ca5641bc53ae4c0"
+        },
+        {
+          "arquivo": "renders/PPT-BringingUpBaby/pagina-097.jpg",
+          "sha256": "e094b4b2556c26d121cbdef9635848f3a163d9cc338e7f469529f0eab2d53b34"
+        },
+        {
+          "arquivo": "renders/PPT-BringingUpBaby/pagina-098.jpg",
+          "sha256": "4ee427b5469b1cda6d8901863d70a98a6b0504e1a773b71364e5dd705de43e66"
+        },
+        {
+          "arquivo": "renders/PPT-BringingUpBaby/pagina-099.jpg",
+          "sha256": "dc7bb7fdbd9bb05497edc2ed08a0bf46b58fdf15e618d923b549182f9e447ce1"
+        },
+        {
+          "arquivo": "renders/PPT-BringingUpBaby/pagina-100.jpg",
+          "sha256": "0eb125dc7acc908494e1b573bae7bb999ead96f1814d58ae99d92ea6d1e9bb4d"
+        },
+        {
+          "arquivo": "renders/PPT-BringingUpBaby/pagina-101.jpg",
+          "sha256": "3b641a0dfcf7fd5fc8ef6efb0a745cf3f765b089a72632d2fe96e90e7b7d4cc0"
+        },
+        {
+          "arquivo": "renders/PPT-BringingUpBaby/pagina-102.jpg",
+          "sha256": "a7046c30e98427b200a8c64b80f9a94f3b8dc457f203a65b3fb2f8c1e232ac5e"
+        },
+        {
+          "arquivo": "renders/PPT-BringingUpBaby/pagina-103.jpg",
+          "sha256": "630a06e3de33893b09fbea0a0c942718c771fc11678afbd34bd384d935725a39"
+        },
+        {
+          "arquivo": "renders/PPT-BringingUpBaby/oculto-nativo-098.jpg",
+          "sha256": "eef390176bf1a67bbca9af141d5e100c7690a8aeffaed49fa7a826aeb270711e",
+          "slide_nativo": 98,
+          "oculto": true
+        }
+      ]
+    },
+    {
+      "id": "PPT-TradDietsforHealthChildren-PartI",
+      "renders_examinados": [
+        {
+          "arquivo": "renders/PPT-TradDietsforHealthChildren-PartI/pagina-01.jpg",
+          "sha256": "4abb5c2e55e33c389da04bbf99bf13a11e837c58ae2ab63256e33afeeea0e001"
+        },
+        {
+          "arquivo": "renders/PPT-TradDietsforHealthChildren-PartI/pagina-02.jpg",
+          "sha256": "023f21c1721ba8df27202ca2bd773f251adfe45e150df3248b35e0728d272468"
+        },
+        {
+          "arquivo": "renders/PPT-TradDietsforHealthChildren-PartI/pagina-03.jpg",
+          "sha256": "d1d0315f6d4f372fdfee3cde3736c3f7f0300045b93b0bbd87b32f2091d86191"
+        },
+        {
+          "arquivo": "renders/PPT-TradDietsforHealthChildren-PartI/pagina-04.jpg",
+          "sha256": "c6e3eec657b5b56c86e5e8fb377652e318b8f86565eb74c41204c7e10bd5c5c8"
+        },
+        {
+          "arquivo": "renders/PPT-TradDietsforHealthChildren-PartI/pagina-05.jpg",
+          "sha256": "c08803020a4af464a82bb557cb8347e800b2a5981489da92dcca00110b4aa8fc"
+        },
+        {
+          "arquivo": "renders/PPT-TradDietsforHealthChildren-PartI/pagina-06.jpg",
+          "sha256": "ef68babc40f005751ccbd68ace70f92f98cbb7e0fa646862ec7ad0d7ca9696f3"
+        },
+        {
+          "arquivo": "renders/PPT-TradDietsforHealthChildren-PartI/pagina-07.jpg",
+          "sha256": "69724b99f8dcb48cb2de55aaaaed8223f004464819264ffcaaf3a99d48341a15"
+        },
+        {
+          "arquivo": "renders/PPT-TradDietsforHealthChildren-PartI/pagina-08.jpg",
+          "sha256": "54b58c1c54e70465e13fe10087607083bc729a5f0125b331891091de59047439"
+        },
+        {
+          "arquivo": "renders/PPT-TradDietsforHealthChildren-PartI/pagina-09.jpg",
+          "sha256": "3e59bf71e3b27234622ad1dbd0c9b7d202d7d07993acc4a62899daabaf17fe5e"
+        },
+        {
+          "arquivo": "renders/PPT-TradDietsforHealthChildren-PartI/pagina-10.jpg",
+          "sha256": "88c4f8b47909187455ca62ee46676c7aa67591eaa235262a168b7a3dc5fb4cb0"
+        },
+        {
+          "arquivo": "renders/PPT-TradDietsforHealthChildren-PartI/pagina-11.jpg",
+          "sha256": "dc6bf44b5fcbfdadf6b38da800d09d1459c5582b4d63970d2889182e7875e8c2"
+        },
+        {
+          "arquivo": "renders/PPT-TradDietsforHealthChildren-PartI/pagina-12.jpg",
+          "sha256": "2096d12f76f1ef8ecda068a8481181866c68e98a50cc86846b0ef8cbe2a08ec6"
+        },
+        {
+          "arquivo": "renders/PPT-TradDietsforHealthChildren-PartI/pagina-13.jpg",
+          "sha256": "2db9ef753b267a7aed726535adf1063b82b54af80ad344efcb1c929ba88366f9"
+        },
+        {
+          "arquivo": "renders/PPT-TradDietsforHealthChildren-PartI/pagina-14.jpg",
+          "sha256": "2411acb924dff68c34239b0a2a8300c359def192400a4190416188bfd410872e"
+        },
+        {
+          "arquivo": "renders/PPT-TradDietsforHealthChildren-PartI/pagina-15.jpg",
+          "sha256": "f6474261a2eebad1cc638753048729044de575c4ac27a7b447e9b11389aea2fa"
+        },
+        {
+          "arquivo": "renders/PPT-TradDietsforHealthChildren-PartI/pagina-16.jpg",
+          "sha256": "3983292acb9cde18129f0d771b514485ff7f3a2f3ed332e1d500adfd62ba1268"
+        },
+        {
+          "arquivo": "renders/PPT-TradDietsforHealthChildren-PartI/pagina-17.jpg",
+          "sha256": "89f934aa7759b0b09a50ccdfbbbeca727e12dfd0840623de2586485f361be42e"
+        },
+        {
+          "arquivo": "renders/PPT-TradDietsforHealthChildren-PartI/pagina-18.jpg",
+          "sha256": "540408f7cd6c19ef769cbffa496d6c4832cebbd536a24a1d821fb2b583191169"
+        },
+        {
+          "arquivo": "renders/PPT-TradDietsforHealthChildren-PartI/pagina-19.jpg",
+          "sha256": "f5baa354bed1b1b8111ae9a709b37e0bb673ac648e6f69b2a5baf344bf89e1e2"
+        },
+        {
+          "arquivo": "renders/PPT-TradDietsforHealthChildren-PartI/pagina-20.jpg",
+          "sha256": "55d3d1d29beac8b598854d3dccb461d9691c6d9833e8dbcdde633b328cfcaa7d"
+        },
+        {
+          "arquivo": "renders/PPT-TradDietsforHealthChildren-PartI/pagina-21.jpg",
+          "sha256": "384ec8f8c7018adf818f8996bc3d1929bb5e47e59b3db7c10df530ef3600b2f7"
+        },
+        {
+          "arquivo": "renders/PPT-TradDietsforHealthChildren-PartI/pagina-22.jpg",
+          "sha256": "3c3ac8a4487f96721e4c66900505acb5d00a24a855cd1057d532e221431b085f"
+        },
+        {
+          "arquivo": "renders/PPT-TradDietsforHealthChildren-PartI/pagina-23.jpg",
+          "sha256": "40e2608ee6379b17a6feaf102f42ec565083dd4e3c04f50548052363d4c99263"
+        },
+        {
+          "arquivo": "renders/PPT-TradDietsforHealthChildren-PartI/pagina-24.jpg",
+          "sha256": "883c9bc4a16083aeb4568d6a89e286684995c54a5e5583909d67ce6716bcf183"
+        },
+        {
+          "arquivo": "renders/PPT-TradDietsforHealthChildren-PartI/pagina-25.jpg",
+          "sha256": "94434064c8a470b70125c9fa3b49c9bbd3412f1031d82963f7d09ecf8f33ab4f"
+        },
+        {
+          "arquivo": "renders/PPT-TradDietsforHealthChildren-PartI/pagina-26.jpg",
+          "sha256": "799502ced4f4b69dfa37c9ab4ce09c7680bb8c4bcfd18c4fd059dedc24f753be"
+        },
+        {
+          "arquivo": "renders/PPT-TradDietsforHealthChildren-PartI/pagina-27.jpg",
+          "sha256": "7ae249b3d134a0cb59054353ea84608792e412f3da8de98c2fe604ba04d10f05"
+        },
+        {
+          "arquivo": "renders/PPT-TradDietsforHealthChildren-PartI/pagina-28.jpg",
+          "sha256": "742fdbcc90fecdef8a4eb2ef1ba5d23a7ab0f7e9c3aebb0e40502e071367a7b5"
+        },
+        {
+          "arquivo": "renders/PPT-TradDietsforHealthChildren-PartI/pagina-29.jpg",
+          "sha256": "65df96be92430a53a2a3d6175f5ca3ab69a00e9d5b92aa3f1e98584f1abbdb44"
+        },
+        {
+          "arquivo": "renders/PPT-TradDietsforHealthChildren-PartI/pagina-30.jpg",
+          "sha256": "3d36ddc6814de5395d0a4ceb9927dcf7e20c94c04b255c7f6bd87776eb9556c5"
+        },
+        {
+          "arquivo": "renders/PPT-TradDietsforHealthChildren-PartI/pagina-31.jpg",
+          "sha256": "4a37999f5cdc4a68680bd8937e0b314a5603de80dd2bad3b7bf571d30e804ea0"
+        },
+        {
+          "arquivo": "renders/PPT-TradDietsforHealthChildren-PartI/pagina-32.jpg",
+          "sha256": "6980f5e0fbe9e160e4c58a260a2585e4155a61de41548032c312e6436db20041"
+        },
+        {
+          "arquivo": "renders/PPT-TradDietsforHealthChildren-PartI/pagina-33.jpg",
+          "sha256": "bb0e584e8ceaedfb76d0cb4fe52d0c94a1b67579c58179c9a2553f90c3cadb3f"
+        },
+        {
+          "arquivo": "renders/PPT-TradDietsforHealthChildren-PartI/pagina-34.jpg",
+          "sha256": "23b90cdd7c47c10725a72870cec3caaf41c83df7ac8c3843ecf5fd623e24d2c9"
+        },
+        {
+          "arquivo": "renders/PPT-TradDietsforHealthChildren-PartI/pagina-35.jpg",
+          "sha256": "973b11dad1b0aaa9afccde1cf7fa0d6eed9f3c2d25abae0ae2270bccaa361b14"
+        },
+        {
+          "arquivo": "renders/PPT-TradDietsforHealthChildren-PartI/pagina-36.jpg",
+          "sha256": "986eb5dd4c538e666c154f3c05f8b972ea60a7082137544fdab44524f2bdee00"
+        },
+        {
+          "arquivo": "renders/PPT-TradDietsforHealthChildren-PartI/pagina-37.jpg",
+          "sha256": "620833b74c6405cf5d65cabfc5809864a38d6b4809b7c3884758fd2a7b3b9267"
+        },
+        {
+          "arquivo": "renders/PPT-TradDietsforHealthChildren-PartI/pagina-38.jpg",
+          "sha256": "cc7d4cdebfa43244b67be2d66ccc20f004910a4bb81810cd9079bad767d5167e"
+        },
+        {
+          "arquivo": "renders/PPT-TradDietsforHealthChildren-PartI/pagina-39.jpg",
+          "sha256": "d9b6e5369841638ef95955e247caefcb186c7e1027408e266bb51c5026f193c9"
+        },
+        {
+          "arquivo": "renders/PPT-TradDietsforHealthChildren-PartI/pagina-40.jpg",
+          "sha256": "7a310da341b792873c0f3a9912e09ea12ca0576bffd825dbf497d59f0fa06974"
+        },
+        {
+          "arquivo": "renders/PPT-TradDietsforHealthChildren-PartI/pagina-41.jpg",
+          "sha256": "586819ed7d460589b778cdde84d87910e647cd1eac741f7c0c3720e382b0a4b3"
+        },
+        {
+          "arquivo": "renders/PPT-TradDietsforHealthChildren-PartI/pagina-42.jpg",
+          "sha256": "8ebf894ea473468335c9390715fc42ec48f8b0a533d082fbcf359a03fd58721a"
+        },
+        {
+          "arquivo": "renders/PPT-TradDietsforHealthChildren-PartI/pagina-43.jpg",
+          "sha256": "5dca2ed34ef4e5b3b1e78949d19be4a6eea26ddf7d6261181a22b721225f88f9"
+        },
+        {
+          "arquivo": "renders/PPT-TradDietsforHealthChildren-PartI/pagina-44.jpg",
+          "sha256": "4d3d3187f1446bfd12fe3cf31d0b9c2377cfa6602c93d4623e3a24068f0def64"
+        },
+        {
+          "arquivo": "renders/PPT-TradDietsforHealthChildren-PartI/pagina-45.jpg",
+          "sha256": "928e97692ae9fd6c782abd342012fe5ec1adcf72ff0113c0a6c93f149e26f12e"
+        },
+        {
+          "arquivo": "renders/PPT-TradDietsforHealthChildren-PartI/pagina-46.jpg",
+          "sha256": "26589a681fc41dee8e0e45522bd040177c2f0ab4b264edfc0247f035da48173a"
+        },
+        {
+          "arquivo": "renders/PPT-TradDietsforHealthChildren-PartI/pagina-47.jpg",
+          "sha256": "42a05af37b5e112dbe0e1c022b73b0a8cbe582fdee6c4f05a43bb319462c43c6"
+        },
+        {
+          "arquivo": "renders/PPT-TradDietsforHealthChildren-PartI/pagina-48.jpg",
+          "sha256": "31c6be9857d34d961d78103e5f663f1f2d43a35d47d677109bd28967c49a5ede"
+        },
+        {
+          "arquivo": "renders/PPT-TradDietsforHealthChildren-PartI/pagina-49.jpg",
+          "sha256": "59eb050bcd7fdf9620db9d2977d081e89304ebe45c7995b82a9d6b71079ead77"
+        },
+        {
+          "arquivo": "renders/PPT-TradDietsforHealthChildren-PartI/pagina-50.jpg",
+          "sha256": "deeea0fa4df7616e7bf806e69a2a3711bbc6fd3a664e462e9a09177bece8acfc"
+        },
+        {
+          "arquivo": "renders/PPT-TradDietsforHealthChildren-PartI/pagina-51.jpg",
+          "sha256": "c522b97669f6cddb14bf2f6f2e54567bcef9ab7326a65c88a7b2c34ada0c401e"
+        },
+        {
+          "arquivo": "renders/PPT-TradDietsforHealthChildren-PartI/pagina-52.jpg",
+          "sha256": "1c779f5e09b258fe62418db85307c2a2cc3da540f9b6beab1cea00b7a7077774"
+        },
+        {
+          "arquivo": "renders/PPT-TradDietsforHealthChildren-PartI/pagina-53.jpg",
+          "sha256": "424588379219abfc41d245794eafbbac24f0b0a472ca197ecbf47eaea1de6c11"
+        },
+        {
+          "arquivo": "renders/PPT-TradDietsforHealthChildren-PartI/pagina-54.jpg",
+          "sha256": "111a1576ba314d5eef4b99421c8a9a44050cb56a5dd26ab99023555f988070b6"
+        },
+        {
+          "arquivo": "renders/PPT-TradDietsforHealthChildren-PartI/pagina-55.jpg",
+          "sha256": "80aa269c0c3bd7029838fb8263abbf0c77889bd3afabcbaa25cce5bd5ff60d2b"
+        },
+        {
+          "arquivo": "renders/PPT-TradDietsforHealthChildren-PartI/pagina-56.jpg",
+          "sha256": "200a45426b3633023a82daec87f44b234fc33d3f2bdaae0a038a6bb488baf529"
+        },
+        {
+          "arquivo": "renders/PPT-TradDietsforHealthChildren-PartI/pagina-57.jpg",
+          "sha256": "8ba1c7674d5c29aafb0517439aa05d52895d66409adf0f31cf872f7783f590c3"
+        },
+        {
+          "arquivo": "renders/PPT-TradDietsforHealthChildren-PartI/pagina-58.jpg",
+          "sha256": "e01b891479835265f9a7348c1eee6f6f20ba564b00dcb9be3fec4d8b34232b17"
+        },
+        {
+          "arquivo": "renders/PPT-TradDietsforHealthChildren-PartI/pagina-59.jpg",
+          "sha256": "35ca78d1fb72442e3a4b2b88a6ad8f1402caef972c8c8af3ee870f19a4406034"
+        },
+        {
+          "arquivo": "renders/PPT-TradDietsforHealthChildren-PartI/pagina-60.jpg",
+          "sha256": "5f077144088debcd32d247ff2c83e2f3094793286196bf312f4d15ee7746d683"
+        },
+        {
+          "arquivo": "renders/PPT-TradDietsforHealthChildren-PartI/pagina-61.jpg",
+          "sha256": "dd07f530fadcfbf52ad35e2fc7d3b5742e9d26f9e71f2730d8f57322ea2f7d54"
+        },
+        {
+          "arquivo": "renders/PPT-TradDietsforHealthChildren-PartI/pagina-62.jpg",
+          "sha256": "6e04d28495a48a11006e6680ad447d5eb9957a72ea6278707539d3a0e76d1154"
+        },
+        {
+          "arquivo": "renders/PPT-TradDietsforHealthChildren-PartI/pagina-63.jpg",
+          "sha256": "0a10141471e924a77842ac338a718a7b30ffb007909ef6343010909a63150b3d"
+        },
+        {
+          "arquivo": "renders/PPT-TradDietsforHealthChildren-PartI/pagina-64.jpg",
+          "sha256": "f0f44c596fbe676c23908a83181449c76b1b5d248836907a63097c157d5a3051"
+        },
+        {
+          "arquivo": "renders/PPT-TradDietsforHealthChildren-PartI/pagina-65.jpg",
+          "sha256": "2ea9398594aead0619d85117fbd52584a5f4f0ce0cdd48c6c0e6b7aede48a785"
+        },
+        {
+          "arquivo": "renders/PPT-TradDietsforHealthChildren-PartI/pagina-66.jpg",
+          "sha256": "6064a7eaf0172a2f6d2821092cdde4d79a6f5d7df621e59c877017df17486559"
+        },
+        {
+          "arquivo": "renders/PPT-TradDietsforHealthChildren-PartI/pagina-67.jpg",
+          "sha256": "d65bc2c919be10c90d66d5c393d74efe7fe7d5a50f19240cae6ed74daabc5bc0"
+        },
+        {
+          "arquivo": "renders/PPT-TradDietsforHealthChildren-PartI/pagina-68.jpg",
+          "sha256": "2f02ce666fd9e9c494a975354f593864aba79d43d2480f65e9822ceaacce46af"
+        },
+        {
+          "arquivo": "renders/PPT-TradDietsforHealthChildren-PartI/pagina-69.jpg",
+          "sha256": "9fc9d08995f60d7a8d7d292a9fbdd4725409849c69f15975b8f432a9033a5f9a"
+        },
+        {
+          "arquivo": "renders/PPT-TradDietsforHealthChildren-PartI/pagina-70.jpg",
+          "sha256": "cd9bb4fe94b742f4437e4b5d33285778dc4deacea9ef5412ef33fc657c14e371"
+        },
+        {
+          "arquivo": "renders/PPT-TradDietsforHealthChildren-PartI/pagina-71.jpg",
+          "sha256": "0c4a3b849bd11fea5c8855a2ae300553b77ccec3891be0014e1422343a523458"
+        },
+        {
+          "arquivo": "renders/PPT-TradDietsforHealthChildren-PartI/pagina-72.jpg",
+          "sha256": "6ec93aed2517b8c5e2742d8fae82c39ce2ca7b999cfd6c4f4fdbee53e3030fb3"
+        },
+        {
+          "arquivo": "renders/PPT-TradDietsforHealthChildren-PartI/pagina-73.jpg",
+          "sha256": "d40b1284b69041ae776c5bf07125cba8c5e4b82ddd4a2ee2b7a486a8b382fd73"
+        },
+        {
+          "arquivo": "renders/PPT-TradDietsforHealthChildren-PartI/pagina-74.jpg",
+          "sha256": "58b5eb6e0072850480d7dc508089e5ecabf6ac9a2ccb278b518a36f655804492"
+        }
+      ]
+    },
+    {
+      "id": "PPT-TradDietsforHealthChildren-PartIII",
+      "renders_examinados": [
+        {
+          "arquivo": "renders/PPT-TradDietsforHealthChildren-PartIII/pagina-01.jpg",
+          "sha256": "218dc7f111f26d5b9b47dbf9e9561e05c312a061f3fd62f839714ac0fae87820"
+        },
+        {
+          "arquivo": "renders/PPT-TradDietsforHealthChildren-PartIII/pagina-02.jpg",
+          "sha256": "9b2c636dc04de5e515c9adb7bd2f9e4c788c5e4a076339e2830b5af8b15f9a8b"
+        },
+        {
+          "arquivo": "renders/PPT-TradDietsforHealthChildren-PartIII/pagina-03.jpg",
+          "sha256": "5f7b51164c8bc594a52244fb714e5b6ce83a6631f9fbfc3d365fe8cc57821023"
+        },
+        {
+          "arquivo": "renders/PPT-TradDietsforHealthChildren-PartIII/pagina-04.jpg",
+          "sha256": "f2c4af6ac6c521a21a5abf759932971adecedcd901ca06c6519c0f0d71215052"
+        },
+        {
+          "arquivo": "renders/PPT-TradDietsforHealthChildren-PartIII/pagina-05.jpg",
+          "sha256": "f68077ee47dbe9233bcde6d006800302327c6285b689b7e5787d1445227b14eb"
+        },
+        {
+          "arquivo": "renders/PPT-TradDietsforHealthChildren-PartIII/pagina-06.jpg",
+          "sha256": "2574a1a2972c54d8702bebef6390deb992141aebcbb6023212c92423abcc7d7b"
+        },
+        {
+          "arquivo": "renders/PPT-TradDietsforHealthChildren-PartIII/pagina-07.jpg",
+          "sha256": "918c28e1945829aa6707b425555b063401c9034a34ffbb54e28a4192e82f9e7f"
+        },
+        {
+          "arquivo": "renders/PPT-TradDietsforHealthChildren-PartIII/pagina-08.jpg",
+          "sha256": "0893d2c1396e150a22f88d7050cee89cd95b6de4382d020f168018ef035a76ec"
+        },
+        {
+          "arquivo": "renders/PPT-TradDietsforHealthChildren-PartIII/pagina-09.jpg",
+          "sha256": "c53b28501f101c8952759042fd46d64599bf5dfeaff38e0ee9d397329c193d8d"
+        },
+        {
+          "arquivo": "renders/PPT-TradDietsforHealthChildren-PartIII/pagina-10.jpg",
+          "sha256": "5e48227e398090c6ccd81ab2663cf521bf57f2689c5616c31f847b8d40cc9a0d"
+        },
+        {
+          "arquivo": "renders/PPT-TradDietsforHealthChildren-PartIII/pagina-11.jpg",
+          "sha256": "e037c30abc964d6df476aa9cd326afebe600a12e419b50adea240edd74b0136a"
+        },
+        {
+          "arquivo": "renders/PPT-TradDietsforHealthChildren-PartIII/pagina-12.jpg",
+          "sha256": "034b6023c497c7a9cbb7b8d2317b27bbdf6d38b94e4b2aa2b14b6a11e9191462"
+        },
+        {
+          "arquivo": "renders/PPT-TradDietsforHealthChildren-PartIII/pagina-13.jpg",
+          "sha256": "0c9f5a7d162a2c6a0e4f2720d1eb6383f69c7f36b89a13f851cd09a6eeecb5ad"
+        },
+        {
+          "arquivo": "renders/PPT-TradDietsforHealthChildren-PartIII/pagina-14.jpg",
+          "sha256": "7951dbebd47e30499ba00d9f6dbd78726939c7d9e8c815c3a45914fb64f77121"
+        },
+        {
+          "arquivo": "renders/PPT-TradDietsforHealthChildren-PartIII/pagina-15.jpg",
+          "sha256": "3a5ebec8bd743822665af5c3c3a43d8581e6177c1fd5ddc12f494d7abd303ff2"
+        },
+        {
+          "arquivo": "renders/PPT-TradDietsforHealthChildren-PartIII/pagina-16.jpg",
+          "sha256": "1b670d2ee6a731ad46ff8e1f7e33f352977422111295fe05b4ec0a2725d88802"
+        },
+        {
+          "arquivo": "renders/PPT-TradDietsforHealthChildren-PartIII/pagina-17.jpg",
+          "sha256": "e23d07e68c64b2f3b9f87d61e0cd738253d4accf9c0ae7fdbe98b171ba94d74b"
+        },
+        {
+          "arquivo": "renders/PPT-TradDietsforHealthChildren-PartIII/pagina-18.jpg",
+          "sha256": "ecc97562a045131542fd1cb73f33f08992eabcd7d0e629c29fca9fce467097e2"
+        },
+        {
+          "arquivo": "renders/PPT-TradDietsforHealthChildren-PartIII/pagina-19.jpg",
+          "sha256": "e99b521236428c0866b33999c0c0a2b2be8b280b314425ad6742e07fc6c6c8c3"
+        },
+        {
+          "arquivo": "renders/PPT-TradDietsforHealthChildren-PartIII/pagina-20.jpg",
+          "sha256": "595670e1222fc99da765af78f2250576dc0f020f1638462d399d3b8743ae139e"
+        },
+        {
+          "arquivo": "renders/PPT-TradDietsforHealthChildren-PartIII/pagina-21.jpg",
+          "sha256": "f2849dd4b950defc04b41ebf88c1841ec80c5f4eb3056c385a17bd6094f43cb1"
+        },
+        {
+          "arquivo": "renders/PPT-TradDietsforHealthChildren-PartIII/pagina-22.jpg",
+          "sha256": "e6743032ec5c82eea079eb400d6c4fa22fdcd70589726225541128358bd05f7d"
+        },
+        {
+          "arquivo": "renders/PPT-TradDietsforHealthChildren-PartIII/pagina-23.jpg",
+          "sha256": "4e0879236847b64acfa5c24413598b317e14f7c7bcb51ded3001deb2ccebf571"
+        },
+        {
+          "arquivo": "renders/PPT-TradDietsforHealthChildren-PartIII/pagina-24.jpg",
+          "sha256": "4fc9d4ecb816c79915dd6d76312a2bead8c9cf4e03a1744603f44468554a370b"
+        },
+        {
+          "arquivo": "renders/PPT-TradDietsforHealthChildren-PartIII/pagina-25.jpg",
+          "sha256": "7bfa70d7be3561f691c96622188f4955103443579fd97947ac367054f06a4953"
+        },
+        {
+          "arquivo": "renders/PPT-TradDietsforHealthChildren-PartIII/pagina-26.jpg",
+          "sha256": "3aa63ffdffca650f39132190e8182b89de2df6c7d7ab40dbb1d041898438f7da"
+        },
+        {
+          "arquivo": "renders/PPT-TradDietsforHealthChildren-PartIII/pagina-27.jpg",
+          "sha256": "7752cfa61474a3a82258b70c4ae49d3974a6d3a052fa9f54d0c88a427ecedb45"
+        },
+        {
+          "arquivo": "renders/PPT-TradDietsforHealthChildren-PartIII/pagina-28.jpg",
+          "sha256": "9bac5404fd7220cfc431d9f461c7f4260ea163a409b881999bb7bfc90c063fab"
+        },
+        {
+          "arquivo": "renders/PPT-TradDietsforHealthChildren-PartIII/pagina-29.jpg",
+          "sha256": "c77b9685b72cf2a6e3d8969e85ae871ffcc5e49a01b6309833a2db573a511576"
+        },
+        {
+          "arquivo": "renders/PPT-TradDietsforHealthChildren-PartIII/pagina-30.jpg",
+          "sha256": "2839db498dd27b2ec694b865dbf8bdb5fba1efc54906003cfb4b74150f01d1ff"
+        },
+        {
+          "arquivo": "renders/PPT-TradDietsforHealthChildren-PartIII/pagina-31.jpg",
+          "sha256": "c00cac8703e33b74afa20e2fca1266d14908821d950f3b0e64030d058e9db08d"
+        },
+        {
+          "arquivo": "renders/PPT-TradDietsforHealthChildren-PartIII/pagina-32.jpg",
+          "sha256": "ec0436cc47d59b8ccbaa50dda9391c9d9d7b146f94692a0588c4140f7f793529"
+        },
+        {
+          "arquivo": "renders/PPT-TradDietsforHealthChildren-PartIII/pagina-33.jpg",
+          "sha256": "1492860c4f7f01ad62e4d2ac063390285d0149de45f05cd4f635ff15cf6837dc"
+        },
+        {
+          "arquivo": "renders/PPT-TradDietsforHealthChildren-PartIII/pagina-34.jpg",
+          "sha256": "07d2ce94ee78d7db659520b2568b98058991f60038a27f6514ff5bd7b7f1d023"
+        },
+        {
+          "arquivo": "renders/PPT-TradDietsforHealthChildren-PartIII/pagina-35.jpg",
+          "sha256": "241cc123696d24b3c00a9cd922c2b089fc02a497d744536404f681d81c7a53b2"
+        },
+        {
+          "arquivo": "renders/PPT-TradDietsforHealthChildren-PartIII/pagina-36.jpg",
+          "sha256": "c0612c2637868fc86cb2fc0b1a96d2f92af986ec9021b6d46fb9569a4081f4b1"
+        },
+        {
+          "arquivo": "renders/PPT-TradDietsforHealthChildren-PartIII/pagina-37.jpg",
+          "sha256": "73a0008b47668132c58919f05ffdd417e394e522d84995dcbb5ed4f15badf3ae"
+        },
+        {
+          "arquivo": "renders/PPT-TradDietsforHealthChildren-PartIII/pagina-38.jpg",
+          "sha256": "07fcc5f88eab5321fe5edd2f0fb169c1b567ad1c6bf5a342dd4d03dccfb6a7f0"
+        },
+        {
+          "arquivo": "renders/PPT-TradDietsforHealthChildren-PartIII/pagina-39.jpg",
+          "sha256": "fd5691744782e63503e8f480c5e32e67aa3bc60db782a735b9f0e2c89817fc58"
+        },
+        {
+          "arquivo": "renders/PPT-TradDietsforHealthChildren-PartIII/pagina-40.jpg",
+          "sha256": "f0dc706f216cf914cf227c6fa8be71422726a562a8ef8ab866693642a53ddcc1"
+        },
+        {
+          "arquivo": "renders/PPT-TradDietsforHealthChildren-PartIII/pagina-41.jpg",
+          "sha256": "20d94024bf6275d8ea86f8e26d099ec0305e5a4054bcae1d98c705285dc19269"
+        },
+        {
+          "arquivo": "renders/PPT-TradDietsforHealthChildren-PartIII/pagina-42.jpg",
+          "sha256": "5e44b88de20e022e554d857ec001d31ebba2aee320d9fa151a8b7a82fe3893f4"
+        },
+        {
+          "arquivo": "renders/PPT-TradDietsforHealthChildren-PartIII/pagina-43.jpg",
+          "sha256": "e8df86f330d513215237ca627a8edead5fa7cbce3a6c209646d2abcb19dfa1ae"
+        },
+        {
+          "arquivo": "renders/PPT-TradDietsforHealthChildren-PartIII/pagina-44.jpg",
+          "sha256": "036de67e72f95c705ae4701c44f0ce591e9c240d51a82548b8ec1dd35048e8cf"
+        },
+        {
+          "arquivo": "renders/PPT-TradDietsforHealthChildren-PartIII/pagina-45.jpg",
+          "sha256": "a7924c9e4504506cb4ff694a3cb4c3d6a1d7875843e8a0a598aedfd46c3d5f00"
+        },
+        {
+          "arquivo": "renders/PPT-TradDietsforHealthChildren-PartIII/pagina-46.jpg",
+          "sha256": "488ddea20f0f75c21a3a27083208ebe5786db6e5f7564093772de0de74a519ea"
+        },
+        {
+          "arquivo": "renders/PPT-TradDietsforHealthChildren-PartIII/pagina-47.jpg",
+          "sha256": "be91a383e076a721c555b628e09ca3663399c41fca281af04d801a33fa3fa368"
+        },
+        {
+          "arquivo": "renders/PPT-TradDietsforHealthChildren-PartIII/pagina-48.jpg",
+          "sha256": "e6e85b156e36f51ca210ba9cf68eba165486099cf6a51ee9a7e31259ec587c08"
+        },
+        {
+          "arquivo": "renders/PPT-TradDietsforHealthChildren-PartIII/pagina-49.jpg",
+          "sha256": "c32fe47e8859503d24a0350add93a7253044bd5e2742b81f839bba5f3fca44a6"
+        },
+        {
+          "arquivo": "renders/PPT-TradDietsforHealthChildren-PartIII/pagina-50.jpg",
+          "sha256": "be18fa7198ce4cdb1d2ece3f836f5477dc68cb254059a652d9a3ecf9a48252e0"
+        },
+        {
+          "arquivo": "renders/PPT-TradDietsforHealthChildren-PartIII/pagina-51.jpg",
+          "sha256": "274b7d009245234524f0df07bbb8c2f009ec84f6993d0a8f408d396b018952e0"
+        },
+        {
+          "arquivo": "renders/PPT-TradDietsforHealthChildren-PartIII/pagina-52.jpg",
+          "sha256": "e3dd98dc1fd5faf964bd93d2dd588c035e781eb45714b537b2fd53912962447b"
+        },
+        {
+          "arquivo": "renders/PPT-TradDietsforHealthChildren-PartIII/pagina-53.jpg",
+          "sha256": "0a5060266ef7b8236286dc3d29e5a85f197bbd68850b7faccef80bedd72d9a7d"
+        },
+        {
+          "arquivo": "renders/PPT-TradDietsforHealthChildren-PartIII/pagina-54.jpg",
+          "sha256": "f7af1f1086b4968e912e7e5def6258959285f782e8ee022f52f5cec2edcae075"
+        },
+        {
+          "arquivo": "renders/PPT-TradDietsforHealthChildren-PartIII/pagina-55.jpg",
+          "sha256": "6b2729c69ef49310ae64b70a269e7b74ee86e3d46bac80c46b325761925ff51b"
+        },
+        {
+          "arquivo": "renders/PPT-TradDietsforHealthChildren-PartIII/pagina-56.jpg",
+          "sha256": "9a353b30129bc4a4f84cc27169b8bcf6ea44f819afd220e83a63fe8a50f563c9"
+        },
+        {
+          "arquivo": "renders/PPT-TradDietsforHealthChildren-PartIII/pagina-57.jpg",
+          "sha256": "6799f1a0b54bbb52d09e3f2c4173a55ed40bb0fb3b5f845838a492ee76224d12"
+        },
+        {
+          "arquivo": "renders/PPT-TradDietsforHealthChildren-PartIII/pagina-58.jpg",
+          "sha256": "8c36be6ce7f8d9fe4d617fc47eaa91749a8ca0adec7d54b09f770e056abd6b53"
+        },
+        {
+          "arquivo": "renders/PPT-TradDietsforHealthChildren-PartIII/pagina-59.jpg",
+          "sha256": "d4eec71ea3d4b9e2057ec6421e0be0a145b4d39a7b2fa1943fdeab5070ee121e"
+        },
+        {
+          "arquivo": "renders/PPT-TradDietsforHealthChildren-PartIII/pagina-60.jpg",
+          "sha256": "895ebf2acd58486e00916b1f9803d9bce8fd649c7a247818b0b06fe01cf8b86b"
+        },
+        {
+          "arquivo": "renders/PPT-TradDietsforHealthChildren-PartIII/pagina-61.jpg",
+          "sha256": "8343806527d75f13f3f3972d5c5290f231a55a98d52f7bde895805e676c2dcf1"
+        },
+        {
+          "arquivo": "renders/PPT-TradDietsforHealthChildren-PartIII/pagina-62.jpg",
+          "sha256": "cb94d778999b9fbea90b58ec23e5618c6d5285c1d1414aff6468c3945bdc79be"
+        },
+        {
+          "arquivo": "renders/PPT-TradDietsforHealthChildren-PartIII/pagina-63.jpg",
+          "sha256": "99017d31d41c400fabd20d05b6aab23af850d5deb2cb248eeeca708fa35075e9"
+        },
+        {
+          "arquivo": "renders/PPT-TradDietsforHealthChildren-PartIII/pagina-64.jpg",
+          "sha256": "4820f6c13820efa38a8288d81a08492d28502ed2fef5d443c4ade3b8f01bd77c"
+        },
+        {
+          "arquivo": "renders/PPT-TradDietsforHealthChildren-PartIII/pagina-65.jpg",
+          "sha256": "f3d0b73ee777587ef2d8c2165afbab8a9315b9dc8727978627d5ae10f0600b61"
+        },
+        {
+          "arquivo": "renders/PPT-TradDietsforHealthChildren-PartIII/pagina-66.jpg",
+          "sha256": "59ba5b2d9d7a9424c2023adc079b129986ac6db849430d52dff5534aa035ed4b"
+        },
+        {
+          "arquivo": "renders/PPT-TradDietsforHealthChildren-PartIII/pagina-67.jpg",
+          "sha256": "dd5bf94d3427f97abde3ef6871bec66d0bcde6f684015d731dc7d41b7b8640ce"
+        },
+        {
+          "arquivo": "renders/PPT-TradDietsforHealthChildren-PartIII/pagina-68.jpg",
+          "sha256": "70d4288f6450dcce70fa9b6acdb7779a0eb52c4c764ff242552e98ef5cf91f7d"
+        },
+        {
+          "arquivo": "renders/PPT-TradDietsforHealthChildren-PartIII/pagina-69.jpg",
+          "sha256": "0b942964e60ac80c398cc1282bc43ad9083d2008e162629e5c508e647dab1ca1"
+        },
+        {
+          "arquivo": "renders/PPT-TradDietsforHealthChildren-PartIII/pagina-70.jpg",
+          "sha256": "cefaedd061656daf9d5ddf212a48a83a15f9126b70d311d246220d021e1e1642"
+        },
+        {
+          "arquivo": "renders/PPT-TradDietsforHealthChildren-PartIII/pagina-71.jpg",
+          "sha256": "67f263c16715dce0b9a62f478e7e620a124fe59999bfe9cedecb338e11850d13"
+        },
+        {
+          "arquivo": "renders/PPT-TradDietsforHealthChildren-PartIII/pagina-72.jpg",
+          "sha256": "6c7ff213b975b2e9165016f961d593038067b143394fa68238b5a955bf64c681"
+        },
+        {
+          "arquivo": "renders/PPT-TradDietsforHealthChildren-PartIII/pagina-73.jpg",
+          "sha256": "2c842dd541475c8b6770f75f32f2e074aec9c5c88981bdc7d802b5148386cde7"
+        },
+        {
+          "arquivo": "renders/PPT-TradDietsforHealthChildren-PartIII/pagina-74.jpg",
+          "sha256": "b2248dacc526b1ed3914020de76e3f7d21b94e1f1317a53e173808f19b41014e"
+        },
+        {
+          "arquivo": "renders/PPT-TradDietsforHealthChildren-PartIII/pagina-75.jpg",
+          "sha256": "a652a10b85437f2bf9125b7958943e5131edf78a79f69d31f3398bd2c80b4f72"
+        },
+        {
+          "arquivo": "renders/PPT-TradDietsforHealthChildren-PartIII/pagina-76.jpg",
+          "sha256": "4af7737e14d0e1b7bf36166fa9825218fa225059a2bf482f582185dffa5152e0"
+        },
+        {
+          "arquivo": "renders/PPT-TradDietsforHealthChildren-PartIII/pagina-77.jpg",
+          "sha256": "2e4dcb515d1c62554ae0a129ef601df7dca537d74fd835f9ed29b5936addba21"
+        },
+        {
+          "arquivo": "renders/PPT-TradDietsforHealthChildren-PartIII/pagina-78.jpg",
+          "sha256": "ffd801833b36f331624f7a21c64aa4cc19238132c809941d585c3c9b34cd1b5d"
+        },
+        {
+          "arquivo": "renders/PPT-TradDietsforHealthChildren-PartIII/pagina-79.jpg",
+          "sha256": "94bd5c4c845bb08a148ab40f63375f1c09d19882b90fbeb5421ffbfb2ae2a35f"
+        },
+        {
+          "arquivo": "renders/PPT-TradDietsforHealthChildren-PartIII/pagina-80.jpg",
+          "sha256": "a0a9c675d0be89dcf8027e677e2af4538029129ce18b501b6685aba1968e1035"
+        },
+        {
+          "arquivo": "renders/PPT-TradDietsforHealthChildren-PartIII/pagina-81.jpg",
+          "sha256": "c9d16357406e254c4698dbe38bce2ef79ba2797c2aa7b5635d3267708fcf71c6"
+        },
+        {
+          "arquivo": "renders/PPT-TradDietsforHealthChildren-PartIII/pagina-82.jpg",
+          "sha256": "111aa02173210830babb195389a504bf1ad6aabc712aded9517655f67153b63a"
+        },
+        {
+          "arquivo": "renders/PPT-TradDietsforHealthChildren-PartIII/pagina-83.jpg",
+          "sha256": "9a5f1814a0a051b39290b7555ed44ee4a3298e35e9b2c597b04193cf840e5ba4"
+        },
+        {
+          "arquivo": "renders/PPT-TradDietsforHealthChildren-PartIII/pagina-84.jpg",
+          "sha256": "ccb4f216c3d394885d5139e42bdceb68a6ab0d5075166a044a2866f47bddd624"
+        },
+        {
+          "arquivo": "renders/PPT-TradDietsforHealthChildren-PartIII/pagina-85.jpg",
+          "sha256": "01dcd654bd085138bf11b545697b18590ee721b004809138137add0215d77b6a"
+        },
+        {
+          "arquivo": "renders/PPT-TradDietsforHealthChildren-PartIII/pagina-86.jpg",
+          "sha256": "7dde7671997cb041de9f82e45bc2b77cdecfc180bfe076f5d8bd188c72722d78"
+        },
+        {
+          "arquivo": "renders/PPT-TradDietsforHealthChildren-PartIII/pagina-87.jpg",
+          "sha256": "930ff2c9659245f16d45f30594bf27e54e5be02995773cdcc425f99c9a1e01c4"
+        },
+        {
+          "arquivo": "renders/PPT-TradDietsforHealthChildren-PartIII/pagina-88.jpg",
+          "sha256": "2af2566e6674a3e1aa5d2b1d946c6e03075e0d9a6bdd4b825e723c08e6699a8a"
+        },
+        {
+          "arquivo": "renders/PPT-TradDietsforHealthChildren-PartIII/pagina-89.jpg",
+          "sha256": "5c48dfcd7544436551fb162eae026d38e45e4a1db18c6a43212bceeb60f3489b"
+        },
+        {
+          "arquivo": "renders/PPT-TradDietsforHealthChildren-PartIII/pagina-90.jpg",
+          "sha256": "8aaad1120ac0b061bd3a102bcc4cb0acf25f4ed02066dad8ee09d13342fc15c4"
+        },
+        {
+          "arquivo": "renders/PPT-TradDietsforHealthChildren-PartIII/pagina-91.jpg",
+          "sha256": "de59883b53eb06213e96e2c87cf048b8e6334a4a44b5e218d07c2c09fa469076"
+        },
+        {
+          "arquivo": "renders/PPT-TradDietsforHealthChildren-PartIII/pagina-92.jpg",
+          "sha256": "b59078966b65bb6ff4bcf75d2422081f007c5b305811716f1f82c00a2a51ca43"
+        },
+        {
+          "arquivo": "renders/PPT-TradDietsforHealthChildren-PartIII/pagina-93.jpg",
+          "sha256": "3a42f93e4f6ee42af3c81dfc2c71b66438b93131892eac078b32d1a9dcbab423"
+        }
+      ]
+    },
+    {
+      "id": "PPT-TradDietsforHealthChildren-PartII",
+      "renders_examinados": [
+        {
+          "arquivo": "renders/PPT-TradDietsforHealthChildren-PartII/pagina-1.jpg",
+          "sha256": "8108447d05ad81538d88658403db9efc00fe0c8fd3fe9635901500e27c6bb630"
+        },
+        {
+          "arquivo": "renders/PPT-TradDietsforHealthChildren-PartII/pagina-2.jpg",
+          "sha256": "6b305d16744274364af797953455b694d9cf367db48bb9e7381a436e5c0e2314"
+        },
+        {
+          "arquivo": "renders/PPT-TradDietsforHealthChildren-PartII/pagina-3.jpg",
+          "sha256": "4e35cf00cf947f09554e6baf04364dd7850f41c3da9a656ce868a8db47e1ce05"
+        },
+        {
+          "arquivo": "renders/PPT-TradDietsforHealthChildren-PartII/pagina-4.jpg",
+          "sha256": "5f7792dd89e99e8f90d62fe20767b1b9c840f59b2b520dfa9a1047866b8ef2bb"
+        },
+        {
+          "arquivo": "renders/PPT-TradDietsforHealthChildren-PartII/pagina-5.jpg",
+          "sha256": "e7aa0b7060c139ab22ecb76161fe524613f940e342990c43d40489b7476cca19"
+        },
+        {
+          "arquivo": "renders/PPT-TradDietsforHealthChildren-PartII/pagina-6.jpg",
+          "sha256": "4bf14d3cd7f0c5d292ef78ff98c68f5def29a48005e65f3ac35484010be6b501"
+        }
+      ]
+    }
+  ],
+  "A049_table_proof": {
+    "data": "2026-12-08",
+    "item": "A049",
+    "objeto": "Table 1. Possible effects of soy infant formula on autistic behaviors, by sex",
+    "page_url": "https://www.westonaprice.org/health-topics/childrens-health/soy-infant-formula-autism/",
+    "page_html_sha256": "5de3f9b66eb86c641865737ca41e804dbf71f8b6ec83394daac774006e6abaf6",
+    "localizador": "HTML físico linha437; primeiro img data-lazy-src e repetição noscript; não o GIF transparente",
+    "image_url": "https://www.westonaprice.org/wp-content/uploads/Fall2016BehaviorFig-1024x727.jpg",
+    "image_sha256": "b101d3abcb0cc69947f8c0f85568624973862604bde36d93a0ebdfd8aa238a85",
+    "bytes": 131233,
+    "dimensoes_pixels": [
+      1024,
+      727
+    ],
+    "leitura_visual": "Agente C examinou a imagem inteira em view_image, incluindo título, cabeçalho,10linhas,nota e fonte; sem corte/OCR como substituto",
+    "prova_visual_referencia": "functions.exec view_image imediatamente após aquisição (imagem completa exibida, sem ID de saída textual)",
+    "colunas": [
+      "BEHAVIORAL SYMPTOMS",
+      "MALES",
+      "FEMALES"
+    ],
+    "rows": [
+      {
+        "ordem": 1,
+        "instrumento": "ABC",
+        "sintoma_em_palavras_proprias": "Irritabilidade, incluindo humor deprimido, exigências imediatas, bater pés/objetos/portas e explosões de raiva",
+        "masculino_marcado_X": true,
+        "feminino_marcado_X": false,
+        "celula_sem_X": "Célula vazia é ausência de marca nesta tabela, não prova de ausência de efeito"
+      },
+      {
+        "ordem": 2,
+        "instrumento": "ABC",
+        "sintoma_em_palavras_proprias": "Chorar por pequenos machucados",
+        "masculino_marcado_X": true,
+        "feminino_marcado_X": true,
+        "celula_sem_X": "Célula vazia é ausência de marca nesta tabela, não prova de ausência de efeito"
+      },
+      {
+        "ordem": 3,
+        "instrumento": "ABC",
+        "sintoma_em_palavras_proprias": "Letargia: isolamento, preferência por ficar só e ausência de tentativa de comunicação",
+        "masculino_marcado_X": false,
+        "feminino_marcado_X": true,
+        "celula_sem_X": "Célula vazia é ausência de marca nesta tabela, não prova de ausência de efeito"
+      },
+      {
+        "ordem": 4,
+        "instrumento": "ABC",
+        "sintoma_em_palavras_proprias": "Fala inadequada",
+        "masculino_marcado_X": false,
+        "feminino_marcado_X": true,
+        "celula_sem_X": "Célula vazia é ausência de marca nesta tabela, não prova de ausência de efeito"
+      },
+      {
+        "ordem": 5,
+        "instrumento": "ADI-R",
+        "sintoma_em_palavras_proprias": "Total de comportamentos restritos, repetitivos e estereotipados",
+        "masculino_marcado_X": true,
+        "feminino_marcado_X": false,
+        "celula_sem_X": "Célula vazia é ausência de marca nesta tabela, não prova de ausência de efeito"
+      },
+      {
+        "ordem": 6,
+        "instrumento": "ADI-R",
+        "sintoma_em_palavras_proprias": "Hipersensibilidade a estímulos sensoriais",
+        "masculino_marcado_X": true,
+        "feminino_marcado_X": false,
+        "celula_sem_X": "Célula vazia é ausência de marca nesta tabela, não prova de ausência de efeito"
+      },
+      {
+        "ordem": 7,
+        "instrumento": "ADI-R",
+        "sintoma_em_palavras_proprias": "Comunicação",
+        "masculino_marcado_X": true,
+        "feminino_marcado_X": true,
+        "celula_sem_X": "Célula vazia é ausência de marca nesta tabela, não prova de ausência de efeito"
+      },
+      {
+        "ordem": 8,
+        "instrumento": "ADOS",
+        "sintoma_em_palavras_proprias": "Comunicação em crianças sem fluência verbal: vocalização dirigida a outros, apontar, solicitar e responder à atenção conjunta",
+        "masculino_marcado_X": true,
+        "feminino_marcado_X": false,
+        "celula_sem_X": "Célula vazia é ausência de marca nesta tabela, não prova de ausência de efeito"
+      },
+      {
+        "ordem": 9,
+        "instrumento": "ADOS",
+        "sintoma_em_palavras_proprias": "Iniciativas sociais em crianças sem fluência verbal",
+        "masculino_marcado_X": true,
+        "feminino_marcado_X": false,
+        "celula_sem_X": "Célula vazia é ausência de marca nesta tabela, não prova de ausência de efeito"
+      },
+      {
+        "ordem": 10,
+        "instrumento": "ADOS",
+        "sintoma_em_palavras_proprias": "Comunicação verbal/não verbal em crianças verbalmente fluentes: oferecer informação e gestos informais",
+        "masculino_marcado_X": false,
+        "feminino_marcado_X": true,
+        "celula_sem_X": "Célula vazia é ausência de marca nesta tabela, não prova de ausência de efeito"
+      }
+    ],
+    "unidades_e_medidas": "Tabela categórica: X ou célula vazia por sexo. Nenhum N, idade, dose, unidade nutricional, valor de escala, estimativa de efeito, IC ou p numérico impresso. ABC, ADI-R e ADOS são agrupamentos/instrumentos, não unidades de caldo.",
+    "nota_estatistica_em_palavras_proprias": "X marca associação que foi fortemente significativa OU próxima da significância; algumas análises receberam correção para múltiplas comparações, outras não. A tabela não discrimina quais células são limítrofes ou corrigidas.",
+    "fonte_impressa": "Adapted from Westmark CJ, Soy infant formula may be associated with autistic behaviors, Autism Open Access 2013;3:20727.",
+    "nota_fonte": "20727 preservado como impresso; referência20 no TXT da página também usa20727. Não foi conferido o estudo original por esta imagem.",
+    "decisao": "Associação em análise de comportamentos/soja, não causalidade demonstrada, ensaio de caldo ou composição nutricional. Nenhum número/marca transferido para caldo.",
+    "privacidade": "Sem nomes de crianças/pacientes ou contatos na transcrição derivada"
+  },
+  "existing_20_HTML_proof_remissions": {
+    "escopo": "20 URLs exatas do índice A053; sem releitura",
+    "validacao": "Hashes físicos e faixas/provas conferidos, leitor anterior agente, não humano",
+    "items": [
+      {
+        "url": "https://www.westonaprice.org/health-topics/cod-liver-oil/update-on-fermented-cod-liver-oil/",
+        "origem_indice": [
+          {
+            "item_id": "A053",
+            "page_url": "https://www.westonaprice.org/health-topics/cod-liver-oil/",
+            "html_sha256": "a6fdaec8f0a25473686685d7d6bc8d2817cb16587a4d0402ee260dc7e899891d",
+            "html_line": 417,
+            "attribute": "href",
+            "selector": ".entry-content a[href=\"https://www.westonaprice.org/health-topics/cod-liver-oil/update-on-fermented-cod-liver-oil/\"]"
+          }
+        ],
+        "leitura_nova": false,
+        "limite": "Somente remissão/validação física; destinos e anexos das páginas não herdam leitura",
+        "prova_tipo": "A124 íntegra existente conferida",
+        "id": "E054",
+        "linha_ledger": 55,
+        "ledger_sha256": "6bfc4932a8f12c43f244a7236931d702c4af661500e1fd1b44a620716c28ccc8",
+        "prova_sha256": "731753e812cf5e333c326bbc1cfe812b24f300aaff320482cb7a164c6d4ee0da",
+        "prova_arquivo_hash_localizado": true,
+        "html_sha256": "ec8ae02e8e81059b227d1407e67f4c5791978709e297b0d702b2301d2586fa97",
+        "txt_sha256": "24d211c65b8b719334ba23ca95b567bc2cd4055fb9dceba34224ae37a3989958",
+        "faixas": [
+          [
+            1,
+            104
+          ]
+        ],
+        "leitura_existente_validada": true
+      },
+      {
+        "url": "https://www.westonaprice.org/health-topics/cod-liver-oil/vitak-test-results/",
+        "origem_indice": [
+          {
+            "item_id": "A053",
+            "page_url": "https://www.westonaprice.org/health-topics/cod-liver-oil/",
+            "html_sha256": "a6fdaec8f0a25473686685d7d6bc8d2817cb16587a4d0402ee260dc7e899891d",
+            "html_line": 418,
+            "attribute": "href",
+            "selector": ".entry-content a[href=\"https://www.westonaprice.org/health-topics/cod-liver-oil/vitak-test-results/\"]"
+          }
+        ],
+        "leitura_nova": false,
+        "limite": "Somente remissão/validação física; destinos e anexos das páginas não herdam leitura",
+        "prova_tipo": "A173 íntegra existente conferida",
+        "id": "A060",
+        "linha_ledger": 61,
+        "ledger_sha256": "88fe894dfbe97fd9a268cea9fb5b5b8b3734b7fac565feb4cbaba010aaead0a9",
+        "prova_sha256": "7d5fb2e6d8e366c2accd5e455a282dadaac4e9eca818bf851b7e6de11dd626b1",
+        "html_sha256": "6843b8ede2e3e59d3cac4cc830d05ac99224b574fc64d1ea11a9b162fe95de68",
+        "txt_sha256": "77edd1c14bec2270d59fc9b7e494eb1189ee94a71f07417d57d2b984ca8f77fb",
+        "faixas": [
+          [
+            1,
+            8
+          ]
+        ],
+        "leitura_existente_validada": true
+      },
+      {
+        "url": "https://www.westonaprice.org/health-topics/cod-liver-oil/ube-test-results/",
+        "origem_indice": [
+          {
+            "item_id": "A053",
+            "page_url": "https://www.westonaprice.org/health-topics/cod-liver-oil/",
+            "html_sha256": "a6fdaec8f0a25473686685d7d6bc8d2817cb16587a4d0402ee260dc7e899891d",
+            "html_line": 419,
+            "attribute": "href",
+            "selector": ".entry-content a[href=\"https://www.westonaprice.org/health-topics/cod-liver-oil/ube-test-results/\"]"
+          }
+        ],
+        "leitura_nova": false,
+        "limite": "Somente remissão/validação física; destinos e anexos das páginas não herdam leitura",
+        "prova_tipo": "A173 íntegra existente conferida",
+        "id": "A059",
+        "linha_ledger": 60,
+        "ledger_sha256": "88fe894dfbe97fd9a268cea9fb5b5b8b3734b7fac565feb4cbaba010aaead0a9",
+        "prova_sha256": "ed6cf59f06802eba7b15c5599ebc6ef675c27ed8d157d9362000f9ac4a8696bd",
+        "html_sha256": "40dc81b31389c42ba75f85260dd4ea4d62819046c4405c1597a9be118495968f",
+        "txt_sha256": "2478ee9c29c501e6e8d2fa7daa013384f9c92b3ae4865c1e16984b81118ede62",
+        "faixas": [
+          [
+            1,
+            43
+          ]
+        ],
+        "leitura_existente_validada": true
+      },
+      {
+        "url": "https://www.westonaprice.org/health-topics/cod-liver-oil/cod-liver-oil-basics-and-recommendations/",
+        "origem_indice": [
+          {
+            "item_id": "A053",
+            "page_url": "https://www.westonaprice.org/health-topics/cod-liver-oil/",
+            "html_sha256": "a6fdaec8f0a25473686685d7d6bc8d2817cb16587a4d0402ee260dc7e899891d",
+            "html_line": 420,
+            "attribute": "href",
+            "selector": ".entry-content a[href=\"https://www.westonaprice.org/health-topics/cod-liver-oil/cod-liver-oil-basics-and-recommendations/\"]"
+          }
+        ],
+        "leitura_nova": false,
+        "limite": "Somente remissão/validação física; destinos e anexos das páginas não herdam leitura",
+        "prova_tipo": "A124 íntegra existente conferida",
+        "id": "S018",
+        "linha_ledger": 115,
+        "ledger_sha256": "6bfc4932a8f12c43f244a7236931d702c4af661500e1fd1b44a620716c28ccc8",
+        "prova_sha256": "dcd8232e6fd7e7bcb11f2417096fd1dfd8404968882e935ccf4eca3d8df654b1",
+        "prova_arquivo_hash_localizado": true,
+        "html_sha256": "cc0d8d9dcbe5b1b9e468c2fa386c48394f28f23c867a7a1d1ca75002ca5dfbd1",
+        "txt_sha256": "5442b2bcddf5882fd286f40d2a6537b15da81f70540c87c50a3c8db704a54e75",
+        "faixas": [
+          [
+            1,
+            104
+          ]
+        ],
+        "leitura_existente_validada": true
+      },
+      {
+        "url": "https://www.westonaprice.org/health-topics/cod-liver-oil/fermented-cod-liver-oil-concerns/",
+        "origem_indice": [
+          {
+            "item_id": "A053",
+            "page_url": "https://www.westonaprice.org/health-topics/cod-liver-oil/",
+            "html_sha256": "a6fdaec8f0a25473686685d7d6bc8d2817cb16587a4d0402ee260dc7e899891d",
+            "html_line": 421,
+            "attribute": "href",
+            "selector": ".entry-content a[href=\"https://www.westonaprice.org/health-topics/cod-liver-oil/fermented-cod-liver-oil-concerns/\"]"
+          }
+        ],
+        "leitura_nova": false,
+        "limite": "Somente remissão/validação física; destinos e anexos das páginas não herdam leitura",
+        "prova_tipo": "A173 íntegra existente conferida",
+        "id": "A057",
+        "linha_ledger": 58,
+        "ledger_sha256": "88fe894dfbe97fd9a268cea9fb5b5b8b3734b7fac565feb4cbaba010aaead0a9",
+        "prova_sha256": "ed6cf59f06802eba7b15c5599ebc6ef675c27ed8d157d9362000f9ac4a8696bd",
+        "html_sha256": "ad871cf9a128b9d5de75d0b18723942eaadf5433a170fbabf3fc2f11830b3fb0",
+        "txt_sha256": "89f2af6c50f9eb12030691ac820cee46f3181534a041396aaba94fdbe4de2fc1",
+        "faixas": [
+          [
+            1,
+            8
+          ]
+        ],
+        "leitura_existente_validada": true
+      },
+      {
+        "url": "https://www.westonaprice.org/health-topics/cod-liver-oil/december-2008-update-on-cod-liver-oil/",
+        "origem_indice": [
+          {
+            "item_id": "A053",
+            "page_url": "https://www.westonaprice.org/health-topics/cod-liver-oil/",
+            "html_sha256": "a6fdaec8f0a25473686685d7d6bc8d2817cb16587a4d0402ee260dc7e899891d",
+            "html_line": 422,
+            "attribute": "href",
+            "selector": ".entry-content a[href=\"https://www.westonaprice.org/health-topics/cod-liver-oil/december-2008-update-on-cod-liver-oil/\"]"
+          }
+        ],
+        "leitura_nova": false,
+        "limite": "Somente remissão/validação física; destinos e anexos das páginas não herdam leitura",
+        "prova_tipo": "A173 íntegra existente conferida",
+        "id": "A056",
+        "linha_ledger": 57,
+        "ledger_sha256": "88fe894dfbe97fd9a268cea9fb5b5b8b3734b7fac565feb4cbaba010aaead0a9",
+        "prova_sha256": "ed6cf59f06802eba7b15c5599ebc6ef675c27ed8d157d9362000f9ac4a8696bd",
+        "html_sha256": "9e388cfbc8ab3a5ad9321bc320a9c0caf735f26afdeb4fb48065388e953ebda7",
+        "txt_sha256": "1a7d6bc9ffe3ddef8b955c3ca1de9671359ca0cb3d8c562572809d49bc7b962d",
+        "faixas": [
+          [
+            1,
+            29
+          ]
+        ],
+        "leitura_existente_validada": true
+      },
+      {
+        "url": "https://www.westonaprice.org/health-topics/cod-liver-oil/december-2008-update-2-on-cod-liver-oil/",
+        "origem_indice": [
+          {
+            "item_id": "A053",
+            "page_url": "https://www.westonaprice.org/health-topics/cod-liver-oil/",
+            "html_sha256": "a6fdaec8f0a25473686685d7d6bc8d2817cb16587a4d0402ee260dc7e899891d",
+            "html_line": 423,
+            "attribute": "href",
+            "selector": ".entry-content a[href=\"https://www.westonaprice.org/health-topics/cod-liver-oil/december-2008-update-2-on-cod-liver-oil/\"]"
+          }
+        ],
+        "leitura_nova": false,
+        "limite": "Somente remissão/validação física; destinos e anexos das páginas não herdam leitura",
+        "prova_tipo": "A124 íntegra existente conferida",
+        "id": "E048",
+        "linha_ledger": 49,
+        "ledger_sha256": "6bfc4932a8f12c43f244a7236931d702c4af661500e1fd1b44a620716c28ccc8",
+        "prova_sha256": "50abf1b4ac03098251546a13d3b415e71ca15b4cf2dc93404c10ef58383a0ee0",
+        "prova_arquivo_hash_localizado": true,
+        "html_sha256": "9219118803296dc22d8da3017e060b56fe3ca5528f9f8c490f1b748fd1e3357d",
+        "txt_sha256": "7a99f2b53b8c3d677754c1f1b3d2af058d43118e89f6b3a9a158c39ffc509c49",
+        "faixas": [
+          [
+            1,
+            40
+          ]
+        ],
+        "leitura_existente_validada": true
+      },
+      {
+        "url": "https://www.westonaprice.org/health-topics/cod-liver-oil/fermented-fish-foods/",
+        "origem_indice": [
+          {
+            "item_id": "A053",
+            "page_url": "https://www.westonaprice.org/health-topics/cod-liver-oil/",
+            "html_sha256": "a6fdaec8f0a25473686685d7d6bc8d2817cb16587a4d0402ee260dc7e899891d",
+            "html_line": 424,
+            "attribute": "href",
+            "selector": ".entry-content a[href=\"https://www.westonaprice.org/health-topics/cod-liver-oil/fermented-fish-foods/\"]"
+          }
+        ],
+        "leitura_nova": false,
+        "limite": "Somente remissão/validação física; destinos e anexos das páginas não herdam leitura",
+        "prova_tipo": "A124 íntegra existente conferida",
+        "id": "E049",
+        "linha_ledger": 50,
+        "ledger_sha256": "6bfc4932a8f12c43f244a7236931d702c4af661500e1fd1b44a620716c28ccc8",
+        "prova_sha256": "731753e812cf5e333c326bbc1cfe812b24f300aaff320482cb7a164c6d4ee0da",
+        "prova_arquivo_hash_localizado": true,
+        "html_sha256": "03c7789db6528c8af0f7c7addf430da0c771ac1e0ac12d5f1d91070bbde59fa0",
+        "txt_sha256": "747e70d37925993b0a53fed2674817c16c20b811c16a7dbb883ea9d22cf491e5",
+        "faixas": [
+          [
+            1,
+            87
+          ]
+        ],
+        "leitura_existente_validada": true
+      },
+      {
+        "url": "https://www.westonaprice.org/health-topics/cod-liver-oil/report-cod-liver-oil/",
+        "origem_indice": [
+          {
+            "item_id": "A053",
+            "page_url": "https://www.westonaprice.org/health-topics/cod-liver-oil/",
+            "html_sha256": "a6fdaec8f0a25473686685d7d6bc8d2817cb16587a4d0402ee260dc7e899891d",
+            "html_line": 425,
+            "attribute": "href",
+            "selector": ".entry-content a[href=\"https://www.westonaprice.org/health-topics/cod-liver-oil/report-cod-liver-oil/\"]"
+          }
+        ],
+        "leitura_nova": false,
+        "limite": "Somente remissão/validação física; destinos e anexos das páginas não herdam leitura",
+        "prova_tipo": "A124 íntegra existente conferida",
+        "id": "E052",
+        "linha_ledger": 53,
+        "ledger_sha256": "6bfc4932a8f12c43f244a7236931d702c4af661500e1fd1b44a620716c28ccc8",
+        "prova_sha256": "731753e812cf5e333c326bbc1cfe812b24f300aaff320482cb7a164c6d4ee0da",
+        "prova_arquivo_hash_localizado": true,
+        "html_sha256": "cf0e219950453e53577b464ac9f29e2b860d71369a07dfcdd0aad5e15e667095",
+        "txt_sha256": "57f391accd8faa12514a55eb9be9d924a389be1f7b8fd916f66bf83c34981353",
+        "faixas": [
+          [
+            1,
+            71
+          ]
+        ],
+        "leitura_existente_validada": true
+      },
+      {
+        "url": "https://www.westonaprice.org/health-topics/cod-liver-oil/constant-controversy/",
+        "origem_indice": [
+          {
+            "item_id": "A053",
+            "page_url": "https://www.westonaprice.org/health-topics/cod-liver-oil/",
+            "html_sha256": "a6fdaec8f0a25473686685d7d6bc8d2817cb16587a4d0402ee260dc7e899891d",
+            "html_line": 426,
+            "attribute": "href",
+            "selector": ".entry-content a[href=\"https://www.westonaprice.org/health-topics/cod-liver-oil/constant-controversy/\"]"
+          }
+        ],
+        "leitura_nova": false,
+        "limite": "Somente remissão/validação física; destinos e anexos das páginas não herdam leitura",
+        "prova_tipo": "Lote positivo3 íntegra existente conferida",
+        "id": 17795,
+        "linha_ledger": 25,
+        "ledger_sha256": "69c7b6c9f4665418ddafc56716cfe1394a776bcafb9d613c571b2f7a3954d38b",
+        "prova_sha256": "69c7b6c9f4665418ddafc56716cfe1394a776bcafb9d613c571b2f7a3954d38b",
+        "html_sha256": "3f075cea7e21acc377ddd63f81015ef52941cfd3ea53f9ad6c2b40e3e277924b",
+        "txt_sha256": "85fcbcab3058041d3b8e5df1c6d937b452d9cd512535ed3922ff2b0c29d2d73a",
+        "faixas": [
+          [
+            1,
+            35
+          ],
+          [
+            36,
+            70
+          ],
+          [
+            71,
+            114
+          ]
+        ],
+        "status_anterior": "corpo_txt_integral_lido",
+        "leitura_existente_validada": true
+      },
+      {
+        "url": "https://www.westonaprice.org/health-topics/cod-liver-oil/vitamin-d-in-cod-liver-oil/",
+        "origem_indice": [
+          {
+            "item_id": "A053",
+            "page_url": "https://www.westonaprice.org/health-topics/cod-liver-oil/",
+            "html_sha256": "a6fdaec8f0a25473686685d7d6bc8d2817cb16587a4d0402ee260dc7e899891d",
+            "html_line": 427,
+            "attribute": "href",
+            "selector": ".entry-content a[href=\"https://www.westonaprice.org/health-topics/cod-liver-oil/vitamin-d-in-cod-liver-oil/\"]"
+          }
+        ],
+        "leitura_nova": false,
+        "limite": "Somente remissão/validação física; destinos e anexos das páginas não herdam leitura",
+        "prova_tipo": "A173 íntegra existente conferida",
+        "id": "A061",
+        "linha_ledger": 62,
+        "ledger_sha256": "88fe894dfbe97fd9a268cea9fb5b5b8b3734b7fac565feb4cbaba010aaead0a9",
+        "prova_sha256": "7d5fb2e6d8e366c2accd5e455a282dadaac4e9eca818bf851b7e6de11dd626b1",
+        "html_sha256": "79e301615e055c406c614b9ddb687ce0cb253ce76c4a2b094016d95e66c47999",
+        "txt_sha256": "bdf94308238c77c73d0b465a07388def67a3d583c829f3f04314f5906fd29274",
+        "faixas": [
+          [
+            1,
+            97
+          ]
+        ],
+        "leitura_existente_validada": true
+      },
+      {
+        "url": "https://www.westonaprice.org/health-topics/cod-liver-oil/questions-and-answers-about-fermented-cod-liver-oil-fclo/",
+        "origem_indice": [
+          {
+            "item_id": "A053",
+            "page_url": "https://www.westonaprice.org/health-topics/cod-liver-oil/",
+            "html_sha256": "a6fdaec8f0a25473686685d7d6bc8d2817cb16587a4d0402ee260dc7e899891d",
+            "html_line": 428,
+            "attribute": "href",
+            "selector": ".entry-content a[href=\"https://www.westonaprice.org/health-topics/cod-liver-oil/questions-and-answers-about-fermented-cod-liver-oil-fclo/\"]"
+          }
+        ],
+        "leitura_nova": false,
+        "limite": "Somente remissão/validação física; destinos e anexos das páginas não herdam leitura",
+        "prova_tipo": "Lote positivo3 íntegra existente conferida",
+        "id": 16951,
+        "linha_ledger": 26,
+        "ledger_sha256": "69c7b6c9f4665418ddafc56716cfe1394a776bcafb9d613c571b2f7a3954d38b",
+        "prova_sha256": "69c7b6c9f4665418ddafc56716cfe1394a776bcafb9d613c571b2f7a3954d38b",
+        "html_sha256": "022b9adeca1b8d62587e82c1adb1fd332d26613caee8e6c8bb6958d24c684fb4",
+        "txt_sha256": "482f1c34d3effe0f48f5e1e3da305a96deff77117aced5d38c2e08b832b0073a",
+        "faixas": [
+          [
+            1,
+            47
+          ],
+          [
+            48,
+            106
+          ]
+        ],
+        "status_anterior": "corpo_txt_integral_lido",
+        "leitura_existente_validada": true
+      },
+      {
+        "url": "https://www.westonaprice.org/health-topics/cod-liver-oil/hook-line-and-thinker-adding-context-to-kaayla-daniels-report-on-fermented-cod-liver-oil/",
+        "origem_indice": [
+          {
+            "item_id": "A053",
+            "page_url": "https://www.westonaprice.org/health-topics/cod-liver-oil/",
+            "html_sha256": "a6fdaec8f0a25473686685d7d6bc8d2817cb16587a4d0402ee260dc7e899891d",
+            "html_line": 429,
+            "attribute": "href",
+            "selector": ".entry-content a[href=\"https://www.westonaprice.org/health-topics/cod-liver-oil/hook-line-and-thinker-adding-context-to-kaayla-daniels-report-on-fermented-cod-liver-oil/\"]"
+          }
+        ],
+        "leitura_nova": false,
+        "limite": "Somente remissão/validação física; destinos e anexos das páginas não herdam leitura",
+        "prova_tipo": "A124 íntegra existente conferida",
+        "id": "E050",
+        "linha_ledger": 51,
+        "ledger_sha256": "6bfc4932a8f12c43f244a7236931d702c4af661500e1fd1b44a620716c28ccc8",
+        "prova_sha256": "50abf1b4ac03098251546a13d3b415e71ca15b4cf2dc93404c10ef58383a0ee0",
+        "prova_arquivo_hash_localizado": true,
+        "html_sha256": "8cf650afb0d2febf0c6f0096c3a52ccbdc443217fb642be7aa8f8b421755dd58",
+        "txt_sha256": "eac8ca31a6a7292b9ed0763dae2d780e63be0f52a066d9e667f1d7fb0ebf5ce0",
+        "faixas": [
+          [
+            1,
+            143
+          ]
+        ],
+        "leitura_existente_validada": true
+      },
+      {
+        "url": "https://www.westonaprice.org/health-topics/cod-liver-oil/cod-liver-oil-setting-the-record-straight/",
+        "origem_indice": [
+          {
+            "item_id": "A053",
+            "page_url": "https://www.westonaprice.org/health-topics/cod-liver-oil/",
+            "html_sha256": "a6fdaec8f0a25473686685d7d6bc8d2817cb16587a4d0402ee260dc7e899891d",
+            "html_line": 430,
+            "attribute": "href",
+            "selector": ".entry-content a[href=\"https://www.westonaprice.org/health-topics/cod-liver-oil/cod-liver-oil-setting-the-record-straight/\"]"
+          }
+        ],
+        "leitura_nova": false,
+        "limite": "Somente remissão/validação física; destinos e anexos das páginas não herdam leitura",
+        "prova_tipo": "A173 íntegra existente conferida",
+        "id": "A055",
+        "linha_ledger": 56,
+        "ledger_sha256": "88fe894dfbe97fd9a268cea9fb5b5b8b3734b7fac565feb4cbaba010aaead0a9",
+        "prova_sha256": "ed6cf59f06802eba7b15c5599ebc6ef675c27ed8d157d9362000f9ac4a8696bd",
+        "html_sha256": "d42e3012c48fde7dba3469752e86da7ffce33cf114f6c0b1e2372f0ad5740730",
+        "txt_sha256": "89235e445f0e32c176aebb36a222b5172f22a303ffdb847d4efa50ef66a729ea",
+        "faixas": [
+          [
+            1,
+            44
+          ]
+        ],
+        "leitura_existente_validada": true
+      },
+      {
+        "url": "https://www.westonaprice.org/health-topics/cod-liver-oil/the-cod-liver-oil-debate/",
+        "origem_indice": [
+          {
+            "item_id": "A053",
+            "page_url": "https://www.westonaprice.org/health-topics/cod-liver-oil/",
+            "html_sha256": "a6fdaec8f0a25473686685d7d6bc8d2817cb16587a4d0402ee260dc7e899891d",
+            "html_line": 431,
+            "attribute": "href",
+            "selector": ".entry-content a[href=\"https://www.westonaprice.org/health-topics/cod-liver-oil/the-cod-liver-oil-debate/\"]"
+          }
+        ],
+        "leitura_nova": false,
+        "limite": "Somente remissão/validação física; destinos e anexos das páginas não herdam leitura",
+        "prova_tipo": "A124 íntegra existente conferida",
+        "id": "E053",
+        "linha_ledger": 54,
+        "ledger_sha256": "6bfc4932a8f12c43f244a7236931d702c4af661500e1fd1b44a620716c28ccc8",
+        "prova_sha256": "731753e812cf5e333c326bbc1cfe812b24f300aaff320482cb7a164c6d4ee0da",
+        "prova_arquivo_hash_localizado": true,
+        "html_sha256": "cbaab19f12315d9a568647175f32b56bbd421f73cb143d47a8afa1c58ef38098",
+        "txt_sha256": "30eab8e41f7a810ce210fae28c69eedf2dc0f577b270b3d8845af28888394f37",
+        "faixas": [
+          [
+            1,
+            127
+          ]
+        ],
+        "leitura_existente_validada": true
+      },
+      {
+        "url": "https://www.westonaprice.org/health-topics/cod-liver-oil/a-response-to-dr-joe-mercola-on-cod-liver-oil/",
+        "origem_indice": [
+          {
+            "item_id": "A053",
+            "page_url": "https://www.westonaprice.org/health-topics/cod-liver-oil/",
+            "html_sha256": "a6fdaec8f0a25473686685d7d6bc8d2817cb16587a4d0402ee260dc7e899891d",
+            "html_line": 432,
+            "attribute": "href",
+            "selector": ".entry-content a[href=\"https://www.westonaprice.org/health-topics/cod-liver-oil/a-response-to-dr-joe-mercola-on-cod-liver-oil/\"]"
+          }
+        ],
+        "leitura_nova": false,
+        "limite": "Somente remissão/validação física; destinos e anexos das páginas não herdam leitura",
+        "prova_tipo": "A124 íntegra existente conferida",
+        "id": "E047",
+        "linha_ledger": 48,
+        "ledger_sha256": "6bfc4932a8f12c43f244a7236931d702c4af661500e1fd1b44a620716c28ccc8",
+        "prova_sha256": "50abf1b4ac03098251546a13d3b415e71ca15b4cf2dc93404c10ef58383a0ee0",
+        "prova_arquivo_hash_localizado": true,
+        "html_sha256": "f6b162eefa34c654fa9fbee67499a02bd8c56060bd0d3990547fd8ffb2a4256f",
+        "txt_sha256": "1021298e50fa4fd015db8e785be1ad94638d1d0135a4d714585e381342e662d7",
+        "faixas": [
+          [
+            1,
+            203
+          ]
+        ],
+        "leitura_existente_validada": true
+      },
+      {
+        "url": "https://www.westonaprice.org/health-topics/cod-liver-oil/update-on-cod-liver-oil-manufacture/",
+        "origem_indice": [
+          {
+            "item_id": "A053",
+            "page_url": "https://www.westonaprice.org/health-topics/cod-liver-oil/",
+            "html_sha256": "a6fdaec8f0a25473686685d7d6bc8d2817cb16587a4d0402ee260dc7e899891d",
+            "html_line": 433,
+            "attribute": "href",
+            "selector": ".entry-content a[href=\"https://www.westonaprice.org/health-topics/cod-liver-oil/update-on-cod-liver-oil-manufacture/\"]"
+          }
+        ],
+        "leitura_nova": false,
+        "limite": "Somente remissão/validação física; destinos e anexos das páginas não herdam leitura",
+        "prova_tipo": "Lote positivo3 íntegra existente conferida",
+        "id": 3389,
+        "linha_ledger": 27,
+        "ledger_sha256": "69c7b6c9f4665418ddafc56716cfe1394a776bcafb9d613c571b2f7a3954d38b",
+        "prova_sha256": "69c7b6c9f4665418ddafc56716cfe1394a776bcafb9d613c571b2f7a3954d38b",
+        "html_sha256": "f326f8ea748b41c4382c4c0993847525cbe1299711bd4db9b8a4cb06af797bc8",
+        "txt_sha256": "3cddff07520da279de6d6a62489e0e02be85dfcdc7a0264375f3eedd7312004f",
+        "faixas": [
+          [
+            1,
+            23
+          ],
+          [
+            24,
+            43
+          ],
+          [
+            44,
+            64
+          ],
+          [
+            65,
+            83
+          ]
+        ],
+        "status_anterior": "corpo_txt_integral_lido",
+        "leitura_existente_validada": true
+      },
+      {
+        "url": "https://www.westonaprice.org/health-topics/cod-liver-oil/kings-american-dispensatory-on-cod-liver-oil/",
+        "origem_indice": [
+          {
+            "item_id": "A053",
+            "page_url": "https://www.westonaprice.org/health-topics/cod-liver-oil/",
+            "html_sha256": "a6fdaec8f0a25473686685d7d6bc8d2817cb16587a4d0402ee260dc7e899891d",
+            "html_line": 434,
+            "attribute": "href",
+            "selector": ".entry-content a[href=\"https://www.westonaprice.org/health-topics/cod-liver-oil/kings-american-dispensatory-on-cod-liver-oil/\"]"
+          }
+        ],
+        "leitura_nova": false,
+        "limite": "Somente remissão/validação física; destinos e anexos das páginas não herdam leitura",
+        "prova_tipo": "A124 íntegra existente conferida",
+        "id": "E051",
+        "linha_ledger": 52,
+        "ledger_sha256": "6bfc4932a8f12c43f244a7236931d702c4af661500e1fd1b44a620716c28ccc8",
+        "prova_sha256": "50abf1b4ac03098251546a13d3b415e71ca15b4cf2dc93404c10ef58383a0ee0",
+        "prova_arquivo_hash_localizado": true,
+        "html_sha256": "4edb14e1776bce38a3d2269fc24ea9bc0f525729df30941d921b95196dd98b99",
+        "txt_sha256": "6bc6509d9d9c1fe0a16acd4954c97dbbf5d1785f12c9dbab5d9583e0e4ba11c5",
+        "faixas": [
+          [
+            1,
+            43
+          ]
+        ],
+        "leitura_existente_validada": true
+      },
+      {
+        "url": "https://www.westonaprice.org/health-topics/cod-liver-oil/cod-liver-oil-manufacturing/",
+        "origem_indice": [
+          {
+            "item_id": "A053",
+            "page_url": "https://www.westonaprice.org/health-topics/cod-liver-oil/",
+            "html_sha256": "a6fdaec8f0a25473686685d7d6bc8d2817cb16587a4d0402ee260dc7e899891d",
+            "html_line": 435,
+            "attribute": "href",
+            "selector": ".entry-content a[href=\"https://www.westonaprice.org/health-topics/cod-liver-oil/cod-liver-oil-manufacturing/\"]"
+          }
+        ],
+        "leitura_nova": false,
+        "limite": "Somente remissão/validação física; destinos e anexos das páginas não herdam leitura",
+        "prova_tipo": "A173 íntegra existente conferida",
+        "id": "A054",
+        "linha_ledger": 55,
+        "ledger_sha256": "88fe894dfbe97fd9a268cea9fb5b5b8b3734b7fac565feb4cbaba010aaead0a9",
+        "prova_sha256": "ed6cf59f06802eba7b15c5599ebc6ef675c27ed8d157d9362000f9ac4a8696bd",
+        "html_sha256": "9fa4906a292f1b9ffe66ddd811272df1ba744761d6c7c12ad85e2e933e68069a",
+        "txt_sha256": "96251a15cdddcb76478d26fd63f42746540c24bc25113610f4d645fe0b869233",
+        "faixas": [
+          [
+            1,
+            79
+          ]
+        ],
+        "leitura_existente_validada": true
+      },
+      {
+        "url": "https://www.westonaprice.org/health-topics/cod-liver-oil/the-yin-and-yang-of-cod-liver-oil/",
+        "origem_indice": [
+          {
+            "item_id": "A053",
+            "page_url": "https://www.westonaprice.org/health-topics/cod-liver-oil/",
+            "html_sha256": "a6fdaec8f0a25473686685d7d6bc8d2817cb16587a4d0402ee260dc7e899891d",
+            "html_line": 436,
+            "attribute": "href",
+            "selector": ".entry-content a[href=\"https://www.westonaprice.org/health-topics/cod-liver-oil/the-yin-and-yang-of-cod-liver-oil/\"]"
+          }
+        ],
+        "leitura_nova": false,
+        "limite": "Somente remissão/validação física; destinos e anexos das páginas não herdam leitura",
+        "prova_tipo": "A173 íntegra existente conferida",
+        "id": "A058",
+        "linha_ledger": 59,
+        "ledger_sha256": "88fe894dfbe97fd9a268cea9fb5b5b8b3734b7fac565feb4cbaba010aaead0a9",
+        "prova_sha256": "ed6cf59f06802eba7b15c5599ebc6ef675c27ed8d157d9362000f9ac4a8696bd",
+        "html_sha256": "993e5a6b46c029aabe586a904070805eed7048d761ac3e664481532fc6a72455",
+        "txt_sha256": "896f1375b99b7263c525d0bb3543f00294cfd2eb4a5574749af38ccda125ebd1",
+        "faixas": [
+          [
+            1,
+            44
+          ]
+        ],
+        "leitura_existente_validada": true
+      }
+    ]
+  },
+  "external_destinations": [
+    {
+      "id": "PDF-BringingUpBaby",
+      "urls_textuais_detectadas": [
+        "http://www.healthsentinel.com/joomla/images/stories/graphs/us-deaths-1900-1965",
+        "www.westonaprice.org/mentalemotional-health/meat-organs-bones-and-skin"
+      ],
+      "relacoes_externas_nao_abertas": [],
+      "limite": "Listagem automática de localizadores após leitura integral; referências bibliográficas e capas não tornam os destinos lidos. Caminhos de mídia externos podem estar quebrados e não foram resolvidos."
+    },
+    {
+      "id": "PDF-HealthyPregnancy",
+      "urls_textuais_detectadas": [],
+      "relacoes_externas_nao_abertas": [],
+      "limite": "Listagem automática de localizadores após leitura integral; referências bibliográficas e capas não tornam os destinos lidos. Caminhos de mídia externos podem estar quebrados e não foram resolvidos."
+    },
+    {
+      "id": "PPT-BringingUpBaby",
+      "urls_textuais_detectadas": [
+        "http://www.healthsentinel.com/joomla/images/stories/graphs/us-deaths-1900-1965",
+        "www.westonaprice.org/mentalemotional-health/meat-organs-bones-and-skin"
+      ],
+      "relacoes_externas_nao_abertas": [],
+      "limite": "Listagem automática de localizadores após leitura integral; referências bibliográficas e capas não tornam os destinos lidos. Caminhos de mídia externos podem estar quebrados e não foram resolvidos."
+    },
+    {
+      "id": "PPT-TradDietsforHealthChildren-PartI",
+      "urls_textuais_detectadas": [],
+      "relacoes_externas_nao_abertas": [
+        {
+          "parte_relacao": "ppt/slides/_rels/slide35.xml.rels",
+          "destino": "http://en.wikipedia.org/wiki/Image:John_Harvey_Kellogg_-_aged_about_29_-_Project_Gutenberg_eText_19924.jpg",
+          "tipo": "hyperlink",
+          "aberto": false
+        },
+        {
+          "parte_relacao": "ppt/slides/_rels/slide35.xml.rels",
+          "destino": "http://en.wikipedia.org/wiki/Image:Graham.JPG",
+          "tipo": "hyperlink",
+          "aberto": false
+        },
+        {
+          "parte_relacao": "ppt/slides/_rels/slide69.xml.rels",
+          "destino": "http://en.wikipedia.org/wiki/File:Oysters_p1040741.jpg",
+          "tipo": "hyperlink",
+          "aberto": false
+        },
+        {
+          "parte_relacao": "ppt/slides/_rels/slide69.xml.rels",
+          "destino": "http://en.wikipedia.org/wiki/File:Cocktail_1_bg_060702.jpg",
+          "tipo": "hyperlink",
+          "aberto": false
+        },
+        {
+          "parte_relacao": "ppt/slides/_rels/slide69.xml.rels",
+          "destino": "http://en.wikipedia.org/wiki/File:Rheinische_Muscheln.jpg",
+          "tipo": "hyperlink",
+          "aberto": false
+        },
+        {
+          "parte_relacao": "ppt/slides/_rels/slide69.xml.rels",
+          "destino": "http://www.reef.crc.org.au/research/fishing_fisheries/statusfisheries/images/Roger%20Swainston/MudCrabScylla_serrata.jpg",
+          "tipo": "hyperlink",
+          "aberto": false
+        }
+      ],
+      "limite": "Listagem automática de localizadores após leitura integral; referências bibliográficas e capas não tornam os destinos lidos. Caminhos de mídia externos podem estar quebrados e não foram resolvidos."
+    },
+    {
+      "id": "PPT-TradDietsforHealthChildren-PartIII",
+      "urls_textuais_detectadas": [
+        "www.newtrendspublishing.com,",
+        "www.price-pottenger.org",
+        "www.westonaprice.org/faq/320-faq-"
+      ],
+      "relacoes_externas_nao_abertas": [
+        {
+          "parte_relacao": "ppt/slides/_rels/slide59.xml.rels",
+          "destino": "http://en.wikipedia.org/wiki/File:Various_grains.jpg",
+          "tipo": "hyperlink",
+          "aberto": false
+        }
+      ],
+      "limite": "Listagem automática de localizadores após leitura integral; referências bibliográficas e capas não tornam os destinos lidos. Caminhos de mídia externos podem estar quebrados e não foram resolvidos."
+    },
+    {
+      "id": "PPT-TradDietsforHealthChildren-PartII",
+      "urls_textuais_detectadas": [],
+      "relacoes_externas_nao_abertas": [],
+      "limite": "Listagem automática de localizadores após leitura integral; referências bibliográficas e capas não tornam os destinos lidos. Caminhos de mídia externos podem estar quebrados e não foram resolvidos."
+    }
+  ],
+  "external_destination_addendum": {
+    "escopo": "Adendo da listagem automática: localizadores observados em imagens, linhas quebradas e referências a obras/mídia. Nenhum destino aberto. Não substitui versão congelada anterior.",
+    "items": [
+      {
+        "origem": "PPT Parte III 58",
+        "localizador_literal_reunido": "www.westonaprice.org/faq/320-faq-homemade-baby-formula.html",
+        "tipo": "URL dividida em duas linhas no slide; reunida por conferência visual, sem normalizar destino"
+      },
+      {
+        "origem": "PPT Parte III 49",
+        "localizador_literal": "realmilk.com",
+        "tipo": "domínio impresso sem www; cita também apresentação de leite cru e respostas a FDA/William Marler/Journal of Infectious Diseases, sem URL específica"
+      },
+      {
+        "origem": "PPT Parte III 57",
+        "localizador_literal": "westonaprice.org",
+        "tipo": "domínio impresso associado à seção/folheto Soy Alert; sem rota exata no slide"
+      },
+      {
+        "origem": "PDF/PPT Baby 29",
+        "localizador_literal": "www.FoodFitnessandFamilyBlog.com",
+        "tipo": "URL impressa em imagem de lista de alimentos BLW, sem caminho específico"
+      },
+      {
+        "origem": "PDF gestação 92–93; PPT Parte III 90–91",
+        "localizador_literal": "newtrendspublishing.com",
+        "tipo": "domínio editorial em texto/imagem; não equivale a ler oito livros nem DVDs anunciados"
+      },
+      {
+        "origem": "PDF gestação 94",
+        "localizador_literal": "PPNF.ORG",
+        "tipo": "domínio impresso no slide de Nutrition and Physical Degeneration"
+      },
+      {
+        "origem": "PPT Parte III 92",
+        "localizador_literal": "www.price-pottenger.org",
+        "tipo": "domínio impresso; obra citada/capa lida, livro não lido"
+      },
+      {
+        "origem": "PDF/PPT Baby 32",
+        "tipo": "retângulo preto em slide; nenhuma escuta de eventual mídia; sem relação externa resolvida na conversão"
+      },
+      {
+        "origem": "Parte III 34 e demais referências",
+        "tipo": "Gut and Psychology Syndrome; Nutrition and Physical Degeneration; demais estudos e obras citados textualmente ficam como referências secundárias. Ler a referência no slide não declara leitura do destino."
+      }
+    ],
+    "pdf_annotations": [
+      {
+        "objeto": "BringingUpBaby.pdf",
+        "sha256": "22fcf748d910d5d8fdb855240ed16c210dd78e2fff6d84e7afb12c066c098194",
+        "comando": "pdfinfo -url original.pdf",
+        "exit_code": 0,
+        "resultado": "Page  Type          URL\n",
+        "stderr": ""
+      },
+      {
+        "objeto": "HealthyPregnancy.pdf",
+        "sha256": "338038cc8077c4820f6205f09036e3189e6d817f6a5a78cbbb62f54e817f26c9",
+        "comando": "pdfinfo -url original.pdf",
+        "exit_code": 0,
+        "resultado": "Page  Type          URL\n",
+        "stderr": ""
+      }
+    ],
+    "focal_proofs": [
+      {
+        "arquivo": "renders/PPT-TradDietsforHealthChildren-PartII/focal-2.png",
+        "sha256": "179cc5adc5c76e783be0c166fb6fb443dd4acee2b5a5df693871428661f06321",
+        "alcance": "Rótulo inteiro da página 2 ampliado"
+      },
+      {
+        "arquivo": "derivados/todos-slides/BringingUpBaby.pdf",
+        "sha256": "e2b427cf9a84bb59d5e49d5b8b957b2c0e150f03e4ccb02e53c4f721b1070d14",
+        "alcance": "Exportação com ocultos, 104 páginas; somente oculto 98 demandou nova imagem, demais conferidos na exportação visível"
+      }
+    ]
+  }
+}

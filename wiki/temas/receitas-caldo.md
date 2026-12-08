@@ -278,3 +278,7 @@ As [descrições culinárias das28 resenhas finais WAPF](aplicacoes-wapf-resenha
 O [caderno dos podcasts WAPF, lote1](receitas-wapf-podcast-lote1.md) registra caldo de Alison Kay (24h), pho de frango de Sophia Nguyen Eng (1frango/12quartságua/1h30) e usos em sopas, molhos e arroz. As fórmulas parciais mantêm medidas ausentes e versões de menos amido como propostas próprias não testadas.
 
 O [caldo de Mary Bryant Shrader](receitas-wapf-podcast-lote3.md) aproveita carcaças de frango, pés opcionais e aparas de vegetais, com água para cobrir e seis horas de cocção suave. A fonte distingue três carcaças sem pés de uma com pés, sem proporção fixa de pés/água ou rendimento. O caderno preserva as palavras da fonte e tem revisão independente de medidas/limites.
+
+## Ganso com cebola, cenoura, aipo e tomilho
+
+A [ficha completa do caldo de ganso](receita-wapf-goose-stock.md) usa carcaça/pescoço da ave, água para encher a panela semlitros definidos,½cup de vinagre,2cebolas,2cenouras descascadas,2pedaços de aipo, ramos de tomilho e1colher de chá de pimenta verde. A fonte manda cozinhar tampado em fervura suave por4–24h, coar e refrigerar. Peso da ave, temperatura e rendimento não são informados. Cenoura/cebola permanecem originais; proposta de reduzir cenoura é nossa, não testada ou quantificada como keto.

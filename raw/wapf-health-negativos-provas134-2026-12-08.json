@@ -1,0 +1,555 @@
+{
+  "date": "2026-12-08",
+  "requested_urls": 134,
+  "previous_cut": 133,
+  "new_exact_url": "https://www.westonaprice.org/health-topics/uncooking-that-goose-kosher-salami-and-ham-from-italy/",
+  "not134_independent_complete_articles": true,
+  "scope": "SelectednegativehealthURLswithtextualproofs,index/landing/alias/mainlimitsretained;notwholewebsite",
+  "rows": [
+    {
+      "requested_url": "https://www.westonaprice.org/health-topics/11-principles-overview/",
+      "source_proof": "raw/wapf-health-negativos-50-2026-11-25.tsv"
+    },
+    {
+      "requested_url": "https://www.westonaprice.org/health-topics/2015-wise-traditions-conference-annual-guided-farm-visit/",
+      "source_proof": "raw/wapf-health-negativos-50-2026-11-25.tsv"
+    },
+    {
+      "requested_url": "https://www.westonaprice.org/health-topics/2025-dietary-guidelines/",
+      "source_proof": "raw/wapf-health-negativos-50-2026-11-25.tsv"
+    },
+    {
+      "requested_url": "https://www.westonaprice.org/health-topics/5g-negative-health-effects/",
+      "source_proof": "raw/wapf-health-negativos-50-2026-11-25.tsv"
+    },
+    {
+      "requested_url": "https://www.westonaprice.org/health-topics/a-look-at-tattoos-and-toxicity/",
+      "source_proof": "raw/wapf-health-negativos-50-2026-11-25.tsv"
+    },
+    {
+      "requested_url": "https://www.westonaprice.org/health-topics/a-mothers-journey/",
+      "source_proof": "raw/wapf-health-negativos-50-2026-11-25.tsv"
+    },
+    {
+      "requested_url": "https://www.westonaprice.org/health-topics/a-real-medicine-for-postpartum-depression/",
+      "source_proof": "raw/wapf-health-negativos-50-2026-11-25.tsv"
+    },
+    {
+      "requested_url": "https://www.westonaprice.org/health-topics/abattoir-challenge-canada/",
+      "source_proof": "raw/wapf-health-negativos-50-2026-11-25.tsv"
+    },
+    {
+      "requested_url": "https://www.westonaprice.org/health-topics/abcs-of-nutrition/",
+      "source_proof": "raw/wapf-health-negativos-50-2026-11-25.tsv"
+    },
+    {
+      "requested_url": "https://www.westonaprice.org/health-topics/abcs-of-nutrition/bitters-revival-forgotten-flavor/",
+      "source_proof": "raw/wapf-health-negativos-50-2026-11-25.tsv"
+    },
+    {
+      "requested_url": "https://www.westonaprice.org/health-topics/abcs-of-nutrition/complexity-and-food/",
+      "source_proof": "raw/wapf-health-negativos-50-2026-11-25.tsv"
+    },
+    {
+      "requested_url": "https://www.westonaprice.org/health-topics/abcs-of-nutrition/folic-acid-glyphosate/",
+      "source_proof": "raw/wapf-health-negativos-50-2026-11-25.tsv"
+    },
+    {
+      "requested_url": "https://www.westonaprice.org/health-topics/abcs-of-nutrition/guide-to-superfoods/",
+      "source_proof": "raw/wapf-health-negativos-50-2026-11-25.tsv"
+    },
+    {
+      "requested_url": "https://www.westonaprice.org/health-topics/abcs-of-nutrition/health-benefits-of-ketones-and-the-ketogenic-diet/",
+      "source_proof": "raw/wapf-health-negativos-50-2026-11-25.tsv"
+    },
+    {
+      "requested_url": "https://www.westonaprice.org/health-topics/abcs-of-nutrition/health-topics/",
+      "source_proof": "raw/wapf-health-negativos-50-2026-11-25.tsv"
+    },
+    {
+      "requested_url": "https://www.westonaprice.org/health-topics/abcs-of-nutrition/healthy-traditional-diets/",
+      "source_proof": "raw/wapf-health-negativos-50-2026-11-25.tsv"
+    },
+    {
+      "requested_url": "https://www.westonaprice.org/health-topics/abcs-of-nutrition/herbal-bitters-as-crucial-as-salt-in-the-modern-kitchen/",
+      "source_proof": "raw/wapf-health-negativos-50-2026-11-25.tsv"
+    },
+    {
+      "requested_url": "https://www.westonaprice.org/health-topics/abcs-of-nutrition/interview-lindsea-willon/",
+      "source_proof": "raw/wapf-health-negativos-50-2026-11-25.tsv"
+    },
+    {
+      "requested_url": "https://www.westonaprice.org/health-topics/abcs-of-nutrition/myths-truths-about-nutrition/",
+      "source_proof": "raw/wapf-health-negativos-50-2026-11-25.tsv"
+    },
+    {
+      "requested_url": "https://www.westonaprice.org/health-topics/abcs-of-nutrition/nutritional-adjuncts-to-the-fat-soluble-vitamins/",
+      "source_proof": "raw/wapf-health-negativos-50-2026-11-25.tsv"
+    },
+    {
+      "requested_url": "https://www.westonaprice.org/health-topics/abcs-of-nutrition/oiling-of-america/",
+      "source_proof": "raw/wapf-health-negativos-50-2026-11-25.tsv"
+    },
+    {
+      "requested_url": "https://www.westonaprice.org/health-topics/abcs-of-nutrition/protein-building-blocks-of-the-body/",
+      "source_proof": "raw/wapf-health-negativos-50-2026-11-25.tsv"
+    },
+    {
+      "requested_url": "https://www.westonaprice.org/health-topics/abcs-of-nutrition/real-milk/",
+      "source_proof": "raw/wapf-health-negativos-50-2026-11-25.tsv"
+    },
+    {
+      "requested_url": "https://www.westonaprice.org/health-topics/abcs-of-nutrition/red-meat-food-love-hate/",
+      "source_proof": "raw/wapf-health-negativos-50-2026-11-25.tsv"
+    },
+    {
+      "requested_url": "https://www.westonaprice.org/health-topics/abcs-of-nutrition/sacred-foods-and-other-aphrodisiacs/",
+      "source_proof": "raw/wapf-health-negativos-50-2026-11-25.tsv"
+    },
+    {
+      "requested_url": "https://www.westonaprice.org/health-topics/abcs-of-nutrition/salt-and-our-health/",
+      "source_proof": "raw/wapf-health-negativos-50-2026-11-25.tsv"
+    },
+    {
+      "requested_url": "https://www.westonaprice.org/health-topics/abcs-of-nutrition/salt-intake-u-s/",
+      "source_proof": "raw/wapf-health-negativos-50-2026-11-25.tsv"
+    },
+    {
+      "requested_url": "https://www.westonaprice.org/health-topics/abcs-of-nutrition/saturated-fat-body-good/",
+      "source_proof": "raw/wapf-health-negativos-50-2026-11-25.tsv"
+    },
+    {
+      "requested_url": "https://www.westonaprice.org/health-topics/abcs-of-nutrition/sulfur-deficiency/",
+      "source_proof": "raw/wapf-health-negativos-50-2026-11-25.tsv"
+    },
+    {
+      "requested_url": "https://www.westonaprice.org/health-topics/abcs-of-nutrition/the-china-study-myth/",
+      "source_proof": "raw/wapf-health-negativos-50-2026-11-25.tsv"
+    },
+    {
+      "requested_url": "https://www.westonaprice.org/health-topics/abcs-of-nutrition/the-dietary-wisdom-of-the-crowd/",
+      "source_proof": "raw/wapf-health-negativos-50-2026-11-25.tsv"
+    },
+    {
+      "requested_url": "https://www.westonaprice.org/health-topics/abcs-of-nutrition/the-salt-of-the-earth/",
+      "source_proof": "raw/wapf-health-negativos-50-2026-11-25.tsv"
+    },
+    {
+      "requested_url": "https://www.westonaprice.org/health-topics/abcs-of-nutrition/update-on-vitamins-a-and-d/",
+      "source_proof": "raw/wapf-health-negativos-50-2026-11-25.tsv"
+    },
+    {
+      "requested_url": "https://www.westonaprice.org/health-topics/abcs-of-nutrition/vegetarianism-what-the-science-tells-us/",
+      "source_proof": "raw/wapf-health-negativos-50-2026-11-25.tsv"
+    },
+    {
+      "requested_url": "https://www.westonaprice.org/health-topics/abcs-of-nutrition/vitamin-a-knavery/",
+      "source_proof": "raw/wapf-health-negativos-50-2026-11-25.tsv"
+    },
+    {
+      "requested_url": "https://www.westonaprice.org/health-topics/abcs-of-nutrition/vitamin-a-saga/",
+      "source_proof": "raw/wapf-health-negativos-50-2026-11-25.tsv"
+    },
+    {
+      "requested_url": "https://www.westonaprice.org/health-topics/abcs-of-nutrition/vitamin-a-the-scarlet-nutrient/",
+      "source_proof": "raw/wapf-health-negativos-50-2026-11-25.tsv"
+    },
+    {
+      "requested_url": "https://www.westonaprice.org/health-topics/abcs-of-nutrition/vitamin-a-vagary/",
+      "source_proof": "raw/wapf-health-negativos-50-2026-11-25.tsv"
+    },
+    {
+      "requested_url": "https://www.westonaprice.org/health-topics/abcs-of-nutrition/whats-wrong-with-politically-correct-nutrition/",
+      "source_proof": "raw/wapf-health-negativos-50-2026-11-25.tsv"
+    },
+    {
+      "requested_url": "https://www.westonaprice.org/health-topics/abcs-of-nutrition/why-we-need-carbs/",
+      "source_proof": "raw/wapf-health-negativos-50-2026-11-25.tsv"
+    },
+    {
+      "requested_url": "https://www.westonaprice.org/health-topics/acne-and-gut-health/",
+      "source_proof": "raw/wapf-health-negativos-50-2026-11-25.tsv"
+    },
+    {
+      "requested_url": "https://www.westonaprice.org/health-topics/adrenal-fatigue-tests-required-not-always/",
+      "source_proof": "raw/wapf-health-negativos-50-2026-11-25.tsv"
+    },
+    {
+      "requested_url": "https://www.westonaprice.org/health-topics/advice-for-livestock-producers/",
+      "source_proof": "raw/wapf-health-negativos-50-2026-11-25.tsv"
+    },
+    {
+      "requested_url": "https://www.westonaprice.org/health-topics/after-heart-attack/",
+      "source_proof": "raw/wapf-health-negativos-50-2026-11-25.tsv"
+    },
+    {
+      "requested_url": "https://www.westonaprice.org/health-topics/after-raw-breast-milk-whats-best/",
+      "source_proof": "raw/wapf-health-negativos-50-2026-11-25.tsv"
+    },
+    {
+      "requested_url": "https://www.westonaprice.org/health-topics/alexander-techniques-for-better-posture/",
+      "source_proof": "raw/wapf-health-negativos-50-2026-11-25.tsv"
+    },
+    {
+      "requested_url": "https://www.westonaprice.org/health-topics/alumina-in-homeopathy/",
+      "source_proof": "raw/wapf-health-negativos-50-2026-11-25.tsv"
+    },
+    {
+      "requested_url": "https://www.westonaprice.org/health-topics/aluminum-neurotoxicity/",
+      "source_proof": "raw/wapf-health-negativos-50-2026-11-25.tsv"
+    },
+    {
+      "requested_url": "https://www.westonaprice.org/health-topics/americanizing-global-agriculture-norman-borlaug-green-revolution/",
+      "source_proof": "raw/wapf-health-negativos-50-2026-11-25.tsv"
+    },
+    {
+      "requested_url": "https://www.westonaprice.org/health-topics/ancient-dietary-wisdom-tomorrows-children-japanese-translation/",
+      "source_proof": "raw/wapf-health-negativos-50-2026-11-25.tsv"
+    },
+    {
+      "requested_url": "https://www.westonaprice.org/health-topics/ancient-dietary-wisdom-tomorrows-children-russian-translation/",
+      "source_proof": "raw/wapf-health-negativos-50-100-2026-11-25.tsv"
+    },
+    {
+      "requested_url": "https://www.westonaprice.org/health-topics/ancient-dietary-wisdom-tomorrows-children/",
+      "source_proof": "raw/wapf-health-negativos-50-100-2026-11-25.tsv"
+    },
+    {
+      "requested_url": "https://www.westonaprice.org/health-topics/anthropogenic-apocalypse-fear-malthusianism-and-famine/",
+      "source_proof": "raw/wapf-health-negativos-50-100-2026-11-25.tsv"
+    },
+    {
+      "requested_url": "https://www.westonaprice.org/health-topics/antibiotics-pave-the-way-to-chronic-illness-homeopathy-restores-health/",
+      "source_proof": "raw/wapf-health-negativos-50-100-2026-11-25.tsv"
+    },
+    {
+      "requested_url": "https://www.westonaprice.org/health-topics/ants-and-urinary-tract-infections/",
+      "source_proof": "raw/wapf-health-negativos-50-100-2026-11-25.tsv"
+    },
+    {
+      "requested_url": "https://www.westonaprice.org/health-topics/are-anti-nutrients-harmful/",
+      "source_proof": "raw/wapf-health-negativos-50-100-2026-11-25.tsv"
+    },
+    {
+      "requested_url": "https://www.westonaprice.org/health-topics/ask-the-doctor/",
+      "source_proof": "raw/wapf-health-negativos-50-100-2026-11-25.tsv"
+    },
+    {
+      "requested_url": "https://www.westonaprice.org/health-topics/ask-the-doctor/acne/",
+      "source_proof": "raw/wapf-health-negativos-50-100-2026-11-25.tsv"
+    },
+    {
+      "requested_url": "https://www.westonaprice.org/health-topics/ask-the-doctor/age-spots/",
+      "source_proof": "raw/wapf-health-negativos-50-100-2026-11-25.tsv"
+    },
+    {
+      "requested_url": "https://www.westonaprice.org/health-topics/ask-the-doctor/blood-pressure-high/",
+      "source_proof": "raw/wapf-health-negativos-50-100-2026-11-25.tsv"
+    },
+    {
+      "requested_url": "https://www.westonaprice.org/health-topics/ask-the-doctor/chronic-fatigue-syndrome/",
+      "source_proof": "raw/wapf-health-negativos-50-100-2026-11-25.tsv"
+    },
+    {
+      "requested_url": "https://www.westonaprice.org/health-topics/ask-the-doctor/chronic-obstructive-pulmonary-disease-copd/",
+      "source_proof": "raw/wapf-health-negativos-50-100-2026-11-25.tsv"
+    },
+    {
+      "requested_url": "https://www.westonaprice.org/health-topics/ask-the-doctor/constipation/",
+      "source_proof": "raw/wapf-health-negativos-50-100-2026-11-25.tsv"
+    },
+    {
+      "requested_url": "https://www.westonaprice.org/health-topics/ask-the-doctor/dry-skin/",
+      "source_proof": "raw/wapf-health-negativos-50-100-2026-11-25.tsv"
+    },
+    {
+      "requested_url": "https://www.westonaprice.org/health-topics/ask-the-doctor/gall-stones/",
+      "source_proof": "raw/wapf-health-negativos-50-100-2026-11-25.tsv"
+    },
+    {
+      "requested_url": "https://www.westonaprice.org/health-topics/ask-the-doctor/gastro-esophageal-reflux-disease-gerd/",
+      "source_proof": "raw/wapf-health-negativos-50-100-2026-11-25.tsv"
+    },
+    {
+      "requested_url": "https://www.westonaprice.org/health-topics/ask-the-doctor/herpes/",
+      "source_proof": "raw/wapf-health-negativos-50-100-2026-11-25.tsv"
+    },
+    {
+      "requested_url": "https://www.westonaprice.org/health-topics/ask-the-doctor/hypothyroidism/",
+      "source_proof": "raw/wapf-health-negativos-50-100-2026-11-25.tsv"
+    },
+    {
+      "requested_url": "https://www.westonaprice.org/health-topics/ask-the-doctor/iscador-treatment-for-cancer/",
+      "source_proof": "raw/wapf-health-negativos-50-100-2026-11-25.tsv"
+    },
+    {
+      "requested_url": "https://www.westonaprice.org/health-topics/ask-the-doctor/losing-weight/",
+      "source_proof": "raw/wapf-health-negativos-50-100-2026-11-25.tsv"
+    },
+    {
+      "requested_url": "https://www.westonaprice.org/health-topics/ask-the-doctor/low-dose-naltrexone-ldn-therapy-for-leukemia/",
+      "source_proof": "raw/wapf-health-negativos-50-100-2026-11-25.tsv"
+    },
+    {
+      "requested_url": "https://www.westonaprice.org/health-topics/ask-the-doctor/painful-joints/",
+      "source_proof": "raw/wapf-health-negativos-50-100-2026-11-25.tsv"
+    },
+    {
+      "requested_url": "https://www.westonaprice.org/health-topics/ask-the-doctor/poison-ivy/",
+      "source_proof": "raw/wapf-health-negativos-50-100-2026-11-25.tsv"
+    },
+    {
+      "requested_url": "https://www.westonaprice.org/health-topics/ask-the-doctor/polycystic-ovarian-syndrome-pcos/",
+      "source_proof": "raw/wapf-health-negativos-50-100-2026-11-25.tsv"
+    },
+    {
+      "requested_url": "https://www.westonaprice.org/health-topics/ask-the-doctor/skin-cancer/",
+      "source_proof": "raw/wapf-health-negativos-50-100-2026-11-25.tsv"
+    },
+    {
+      "requested_url": "https://www.westonaprice.org/health-topics/ask-the-doctor/steroid-drugs/",
+      "source_proof": "raw/wapf-health-negativos-50-100-2026-11-25.tsv"
+    },
+    {
+      "requested_url": "https://www.westonaprice.org/health-topics/ask-the-doctor/sunburn/",
+      "source_proof": "raw/wapf-health-negativos-50-100-2026-11-25.tsv"
+    },
+    {
+      "requested_url": "https://www.westonaprice.org/health-topics/ask-the-doctor/support-for-the-liver/",
+      "source_proof": "raw/wapf-health-negativos-50-100-2026-11-25.tsv"
+    },
+    {
+      "requested_url": "https://www.westonaprice.org/health-topics/bad-boy-naughty-girl-homeopathic-approaches-to-behavioral-problems/",
+      "source_proof": "raw/wapf-health-negativos-50-100-2026-11-25.tsv"
+    },
+    {
+      "requested_url": "https://www.westonaprice.org/health-topics/batwa-pygmies-of-uganda-health-challenges/",
+      "source_proof": "raw/wapf-health-negativos-50-100-2026-11-25.tsv"
+    },
+    {
+      "requested_url": "https://www.westonaprice.org/health-topics/bayer-glyphosate-lawsuit/",
+      "source_proof": "raw/wapf-health-negativos-50-100-2026-11-25.tsv"
+    },
+    {
+      "requested_url": "https://www.westonaprice.org/health-topics/belladonna-for-illness/",
+      "source_proof": "raw/wapf-health-negativos-50-100-2026-11-25.tsv"
+    },
+    {
+      "requested_url": "https://www.westonaprice.org/health-topics/benefits-of-eating-butter/",
+      "source_proof": "raw/wapf-health-negativos-50-100-2026-11-25.tsv"
+    },
+    {
+      "requested_url": "https://www.westonaprice.org/health-topics/bequerels-on-the-brain/",
+      "source_proof": "raw/wapf-health-negativos-50-100-2026-11-25.tsv"
+    },
+    {
+      "requested_url": "https://www.westonaprice.org/health-topics/beware-modified-food-starch-especially-the-modified-part/",
+      "source_proof": "raw/wapf-health-negativos-50-100-2026-11-25.tsv"
+    },
+    {
+      "requested_url": "https://www.westonaprice.org/health-topics/big-gender-means-business-behind-the-euphemisms-a-dark-agenda/",
+      "source_proof": "raw/wapf-health-negativos-50-100-2026-11-25.tsv"
+    },
+    {
+      "requested_url": "https://www.westonaprice.org/health-topics/biofuels-unholy-marriage-big-ag-and-energy/",
+      "source_proof": "raw/wapf-health-negativos-50-100-2026-11-25.tsv"
+    },
+    {
+      "requested_url": "https://www.westonaprice.org/health-topics/blood-pressure-herbal-medicine/",
+      "source_proof": "raw/wapf-health-negativos-50-100-2026-11-25.tsv"
+    },
+    {
+      "requested_url": "https://www.westonaprice.org/health-topics/blood-pressure-improvement/",
+      "source_proof": "raw/wapf-health-negativos-50-100-2026-11-25.tsv"
+    },
+    {
+      "requested_url": "https://www.westonaprice.org/health-topics/boost-glp-1-naturally/",
+      "source_proof": "raw/wapf-health-negativos-50-100-2026-11-25.tsv"
+    },
+    {
+      "requested_url": "https://www.westonaprice.org/health-topics/boys-health/",
+      "source_proof": "raw/wapf-health-negativos-50-100-2026-11-25.tsv"
+    },
+    {
+      "requested_url": "https://www.westonaprice.org/health-topics/brunhilde-the-blue-haired-belle-of-the-ball/",
+      "source_proof": "raw/wapf-health-negativos-50-100-2026-11-25.tsv"
+    },
+    {
+      "requested_url": "https://www.westonaprice.org/health-topics/budte-nezni-na-sve-obiloviny-ony-budou-nezne-k-vam/",
+      "source_proof": "raw/wapf-health-negativos-50-100-2026-11-25.tsv"
+    },
+    {
+      "requested_url": "https://www.westonaprice.org/health-topics/can-i-take-vitamin-a-while-breastfeeding/",
+      "source_proof": "raw/wapf-health-negativos-50-100-2026-11-25.tsv"
+    },
+    {
+      "requested_url": "https://www.westonaprice.org/health-topics/causes-heart-attacks-dutch-translation/",
+      "source_proof": "raw/wapf-health-negativos-50-100-2026-11-25.tsv"
+    },
+    {
+      "requested_url": "https://www.westonaprice.org/health-topics/caustic-commentary-fall-2018/",
+      "source_proof": "raw/wapf-health-negativos-50-100-2026-11-25.tsv"
+    },
+    {
+      "requested_url": "https://www.westonaprice.org/health-topics/caustic-commentary-fall-2020/",
+      "source_proof": "raw/wapf-health-negativos-50-100-2026-11-25.tsv"
+    },
+    {
+      "requested_url": "https://www.westonaprice.org/health-topics/caustic-commentary-fall-2022/",
+      "source_proof": "raw/wapf-health-negativos-50-100-2026-11-25.tsv"
+    },
+    {
+      "requested_url": "https://www.westonaprice.org/health-topics/caustic-commentary-fall-2023/",
+      "source_proof": "raw/wapf-health-negativos-50-100-2026-11-25.tsv"
+    },
+    {
+      "requested_url": "https://www.westonaprice.org/health-topics/caustic-commentary-fall-2024/",
+      "source_proof": "raw/wapf-health-negativos-50-100-2026-11-25.tsv"
+    },
+    {
+      "requested_url": "https://www.westonaprice.org/health-topics/food-features/making-stock-on-the-farm/",
+      "source_proof": "raw/wapf-stock-farm-negativo-2026-11-26.json"
+    },
+    {
+      "requested_url": "https://www.westonaprice.org/health-topics/dentistry/teeth-and-bone-hardness-in-diagnosis-and-prevention-of-premature-aging/",
+      "source_proof": "raw/wapf-health-sinais12-2026-11-26.json"
+    },
+    {
+      "requested_url": "https://www.westonaprice.org/health-topics/environmental-toxins/folic-acid-glyphosate/",
+      "source_proof": "raw/wapf-health-sinais12-2026-11-26.json"
+    },
+    {
+      "requested_url": "https://www.westonaprice.org/health-topics/fermented-dairy-vitamin-k/",
+      "source_proof": "raw/wapf-health-sinais12-2026-11-26.json"
+    },
+    {
+      "requested_url": "https://www.westonaprice.org/health-topics/food-features/be-kind-to-your-grains-and-your-grains-will-be-kind-to-you/",
+      "source_proof": "raw/wapf-health-sinais12-2026-11-26.json"
+    },
+    {
+      "requested_url": "https://www.westonaprice.org/health-topics/food-features/lacto-fermentation/",
+      "source_proof": "raw/wapf-health-sinais12-2026-11-26.json"
+    },
+    {
+      "requested_url": "https://www.westonaprice.org/health-topics/in-defense-of-vitamin-k2-mk-4-dr-prices-activator-x/",
+      "source_proof": "raw/wapf-health-sinais12-2026-11-26.json"
+    },
+    {
+      "requested_url": "https://www.westonaprice.org/health-topics/is-vitamin-k-shot-necessary-for-newborns/",
+      "source_proof": "raw/wapf-health-sinais12-2026-11-26.json"
+    },
+    {
+      "requested_url": "https://www.westonaprice.org/health-topics/know-your-fats/the-great-con-ola/",
+      "source_proof": "raw/wapf-health-sinais12-2026-11-26.json"
+    },
+    {
+      "requested_url": "https://www.westonaprice.org/health-topics/know-your-fats/why-butter-is-better/",
+      "source_proof": "raw/wapf-health-sinais12-2026-11-26.json"
+    },
+    {
+      "requested_url": "https://www.westonaprice.org/health-topics/notes-from-yesteryear/germ-theory-versus-terrain-the-wrong-side-won-the-day/",
+      "source_proof": "raw/wapf-health-sinais12-2026-11-26.json"
+    },
+    {
+      "requested_url": "https://www.westonaprice.org/health-topics/soy-alert/efsa-rejects-soy-health-claims-for-bone-health-and-menopause/",
+      "source_proof": "raw/wapf-health-sinais12-2026-11-26.json"
+    },
+    {
+      "requested_url": "https://www.westonaprice.org/health-topics/vitamin-k2-mk-4-dr-prices-activator-x-and-its-transformational-potential/",
+      "source_proof": "raw/wapf-health-sinais12-2026-11-26.json"
+    },
+    {
+      "requested_url": "https://www.westonaprice.org/health-topics/caustic-commentary/",
+      "source_proof": "raw/wapf-health-main17-2026-11-26.json"
+    },
+    {
+      "requested_url": "https://www.westonaprice.org/health-topics/dentistry/",
+      "source_proof": "raw/wapf-health-main17-2026-11-26.json"
+    },
+    {
+      "requested_url": "https://www.westonaprice.org/health-topics/dietary-guidelines-from-the-usda/",
+      "source_proof": "raw/wapf-health-main17-2026-11-26.json"
+    },
+    {
+      "requested_url": "https://www.westonaprice.org/health-topics/dietary-guidelines-hebrew-translation/",
+      "source_proof": "raw/wapf-health-main17-2026-11-26.json"
+    },
+    {
+      "requested_url": "https://www.westonaprice.org/health-topics/environmental-toxins/",
+      "source_proof": "raw/wapf-health-main17-2026-11-26.json"
+    },
+    {
+      "requested_url": "https://www.westonaprice.org/health-topics/faq/",
+      "source_proof": "raw/wapf-health-main17-2026-11-26.json"
+    },
+    {
+      "requested_url": "https://www.westonaprice.org/health-topics/farm-ranch/",
+      "source_proof": "raw/wapf-health-main17-2026-11-26.json"
+    },
+    {
+      "requested_url": "https://www.westonaprice.org/health-topics/food-features/",
+      "source_proof": "raw/wapf-health-main17-2026-11-26.json"
+    },
+    {
+      "requested_url": "https://www.westonaprice.org/health-topics/health-issues/",
+      "source_proof": "raw/wapf-health-main17-2026-11-26.json"
+    },
+    {
+      "requested_url": "https://www.westonaprice.org/health-topics/in-his-footsteps/",
+      "source_proof": "raw/wapf-health-main17-2026-11-26.json"
+    },
+    {
+      "requested_url": "https://www.westonaprice.org/health-topics/mens-health/",
+      "source_proof": "raw/wapf-health-main17-2026-11-26.json"
+    },
+    {
+      "requested_url": "https://www.westonaprice.org/health-topics/modern-diseases/",
+      "source_proof": "raw/wapf-health-main17-2026-11-26.json"
+    },
+    {
+      "requested_url": "https://www.westonaprice.org/health-topics/notes-from-yesteryear/",
+      "source_proof": "raw/wapf-health-main17-2026-11-26.json"
+    },
+    {
+      "requested_url": "https://www.westonaprice.org/health-topics/nutrition-greats/",
+      "source_proof": "raw/wapf-health-main17-2026-11-26.json"
+    },
+    {
+      "requested_url": "https://www.westonaprice.org/health-topics/the-oiling-of-america-by-sally-fallon-morell/",
+      "source_proof": "raw/wapf-health-main17-2026-11-26.json"
+    },
+    {
+      "requested_url": "https://www.westonaprice.org/health-topics/vegetarianism-and-plant-foods/",
+      "source_proof": "raw/wapf-health-main17-2026-11-26.json"
+    },
+    {
+      "requested_url": "https://www.westonaprice.org/health-topics/womens-health/",
+      "source_proof": "raw/wapf-health-main17-2026-11-26.json"
+    },
+    {
+      "requested_url": "https://www.westonaprice.org/health-topics/caustic-commentary-healthy-baby-issue/",
+      "source_proof": "raw/wapf-health-sem-hits3-2026-11-26.json"
+    },
+    {
+      "requested_url": "https://www.westonaprice.org/health-topics/caustic-commentary-spring-2002-dutch-translation/",
+      "source_proof": "raw/wapf-health-sem-hits3-2026-11-26.json"
+    },
+    {
+      "requested_url": "https://www.westonaprice.org/health-topics/caustic-commentary-spring-2021/",
+      "source_proof": "raw/wapf-health-sem-hits3-2026-11-26.json"
+    },
+    {
+      "requested_url": "https://www.westonaprice.org/health-topics/uncooking-that-goose-kosher-salami-and-ham-from-italy/",
+      "source_proof": "raw/wapf-goose-stock-2026-12-08.json"
+    }
+  ],
+  "source_proof_sha256": {
+    "raw/wapf-goose-stock-2026-12-08.json": "48d10e11778f5ea0eacbee3086f05ff9f425630d005fe7a5db11bcc323caeccf",
+    "raw/wapf-health-main17-2026-11-26.json": "9200304dfeafcae0b55b185de08bad515b73786e75eb8d379319d711467a8352",
+    "raw/wapf-health-negativos-50-100-2026-11-25.tsv": "179111f25c38851ee61718eaf7228b47c4d1c81b107f2a1cd7a09c727b636c23",
+    "raw/wapf-health-negativos-50-2026-11-25.tsv": "cd274b30ff2bc71b12e6b1e8277f577882f3ec6201c170e358b59ea59716fedf",
+    "raw/wapf-health-sem-hits3-2026-11-26.json": "648df7a4d8c8f3eee83e47feb8d6557c3d67f69162aa10e53312585104f4ff76",
+    "raw/wapf-health-sinais12-2026-11-26.json": "fba0ac8f693a60810f4a4b2098119f95d1655955668c81cc7fe560b32741fae8",
+    "raw/wapf-stock-farm-negativo-2026-11-26.json": "a547a7f6141bedbabae6323c9525427c13332f04469617444864deaa526023a0"
+  }
+}

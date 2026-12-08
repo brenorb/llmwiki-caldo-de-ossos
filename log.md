@@ -1290,3 +1290,7 @@ Publicados [41 comentários integrais](wiki/fontes/wapf-health-comentarios-c41.m
 ## [2026-12-08] revisão |União exata dos125 comentários selecionados
 
 A [conciliação125](raw/wapf-health-comentarios125-conciliacao-2026-12-08.json) compara filaoriginal com42A+42B+41C porURL/ID/SHA/faixas, semfaltas/extras. Textos físicos e cobertura integral conferidos; verificação não cria leitura nova. Seleção nãoequivale a todos os6.933comentários ou a125casos/receitas independentes.
+
+## [2026-12-08] ingestão |Caldo de ganso:ficha e rendimentos distintos
+
+Lidas [22linhas do artigo](wiki/fontes/wapf-goose-stock.md),5.871caracteres, dois hashes e identidade6307conferidos. [Ficha](wiki/temas/receita-wapf-goose-stock.md) mantém½cupvinagre, vegetais/aromáticos e4–24h, água/rendimento não padronizados. Gordura/pele têm rendimentos próprios; salame estragado e vocabulário goose/duck foram mantidos. URL adicional disjunta das133negativas publicadas:134emescopos declarados; integrante daC123, sem dupla contagem futura.

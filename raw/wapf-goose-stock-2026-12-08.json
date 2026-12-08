@@ -1,0 +1,45 @@
+{
+  "date": "2026-12-08",
+  "requested_url": "https://www.westonaprice.org/health-topics/uncooking-that-goose-kosher-salami-and-ham-from-italy/",
+  "final_url": "https://www.westonaprice.org/health-topics/uncooking-that-goose-kosher-salami-and-ham-from-italy/",
+  "title": "Uncooking That Goose: Kosher Salami and “Ham” from Italy",
+  "author_displayed": "Weston A Price Foundation",
+  "displayed_date": "January 14, 2004",
+  "catalog_id": 6307,
+  "wpids_from_html": [
+    "6307"
+  ],
+  "shortlinks_from_html": [
+    "https://www.westonaprice.org/?p=6307"
+  ],
+  "canonicals_from_html": [
+    "https://www.westonaprice.org/health-topics/uncooking-that-goose-kosher-salami-and-ham-from-italy/"
+  ],
+  "html_sha256": "d64d27dd1717a4b60cbbc8f2f2e9c0531b7e5acab17a50675e3fa1e682f1fd12",
+  "text_sha256": "0febcfd5386b01ec52eb861b05354d947d3f027c370911eec24c483310d5d22d",
+  "lines": 22,
+  "characters": 5871,
+  "read_ranges_inclusive": [
+    [
+      1,
+      22
+    ]
+  ],
+  "proof_kind": "root_agent_semantic_reading",
+  "source_acquisition_index": 861,
+  "health_index": 1324,
+  "also_in_C_adjudication_index": 269,
+  "same_url_must_not_be_added_again_when_C123_is_published": true,
+  "separate_objects": {
+    "other_measured_outputs": "Onequartofrenderedfat,handfulofcracklings,18inchsalamiarenotbrothvolumeormassassay.",
+    "internal_species_wording": "Title/listgoose;somebutcheringstepssayduck.Preserved,noindependentduckrecipeinvented.",
+    "historical_failure": "PrefatorySummer2000followupsayssalamispoiledandwasdiscarded;pageheaderdate2004keptdistinct.",
+    "footer": "CurrentTXTcreditline21endstruncated;notwholehistoricalmagazineread."
+  },
+  "limits": [
+    "All22availableTXTlinesread;notbooks,images,comments,mediaorhistoricalissue.",
+    "Noassay/macros/GAGcollagentypesorpercentages;water/yieldunspecified.",
+    "Othercuringproceduresarenotvalidatedbygoodtaste;notturnedintoadultbrothprotocol.",
+    "Petfeedingasideisnotpartofthehumancookingnotebook."
+  ]
+}

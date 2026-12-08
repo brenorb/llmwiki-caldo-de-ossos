@@ -356,3 +356,6 @@
 - [Missô, sopa de coelho, aveia/vegetais e fígado:41 fichas documentais](wiki/temas/receitas-wapf-comentarios-c41.md)
 
 - [WAPF:conciliação dos125 comentários selecionados, porURL/ID/versão](raw/wapf-health-comentarios125-conciliacao-2026-12-08.json)
+
+- [WAPF:ganso — caldo4–24h, rendimentos separados e salame descartado](wiki/fontes/wapf-goose-stock.md)
+- [Ficha de caldo de ganso, gordura fundida e pele crocante](wiki/temas/receita-wapf-goose-stock.md)

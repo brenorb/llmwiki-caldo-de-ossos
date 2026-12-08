@@ -1,0 +1,1772 @@
+{
+  "date": "2026-12-08",
+  "scope": "B42–83selectedcommentsfromfixed125queue,notallarticlecomments",
+  "comment_count": 42,
+  "comment_characters": 37565,
+  "comment_lines": 132,
+  "ancestor_occurrences": 23,
+  "distinct_ancestor_identity_hashes": 22,
+  "unique_physical_txt_files_rehashed": 61,
+  "private_manifest_sha256": "842c1e6b95ae1d2f95ff4c421e94b95b44c01f18ea1b2885baf88d50e09c538a",
+  "private_ledger_sha256": "dd915091c0a0b873081fa02b5667207d72b1143d3c1b8d5a5a6894b1b1c86344",
+  "proof_kind": "delegated_agent_semantic_reading_remission",
+  "prior_reading_preserved_not_new_reading_by_hash_scan": true,
+  "root_review": {
+    "full_own_synthesis_and42row_table_read": true,
+    "all42comment_and_available_ancestor_hashes_ranges_checked": true,
+    "original_focals_plus_ancestors_read": [
+      47,
+      55,
+      73,
+      75
+    ],
+    "second_full_reading_of42_by_root": false
+  },
+  "rows": [
+    {
+      "partition": "B",
+      "position": 42,
+      "object_kind": "reader_comment",
+      "comment_id": "comment-1473510",
+      "author_displayed": "Gigi says",
+      "date_displayed": "October 9, 2023 at 12:10 pm",
+      "article_url": "https://www.westonaprice.org/health-topics/faq-miscellaneous/",
+      "comment_url": "https://www.westonaprice.org/health-topics/faq-miscellaneous/#comment-1473510",
+      "classification": "Suplemento sem receita",
+      "own_summary": "Sugestão terapêutica de colostro em comparação com colágeno, sem fórmula ou dose culinária; opinião da leitora.",
+      "text_sha256": "591b4da8d9cacda3cadf250bb768119d45682e603f88e919a72c91801a894e4e",
+      "saved_text_lines": 1,
+      "saved_text_chars": 1091,
+      "read_ranges_inclusive": [
+        [
+          1,
+          1
+        ]
+      ],
+      "whole_comment_and_available_ancestors_read_by_agent": true,
+      "new_semantic_reread_on_2026_12_08": false,
+      "proof_method": "Prior delegated agent reading remitted after exact physical SHA-256 and full inclusive range verification on 2026-12-08.",
+      "prior_semantic_reading_completed_at_utc": "2026-11-26T21:03:04.435400+00:00",
+      "available_ancestors": [
+        {
+          "comment_id": "comment-640692",
+          "author_displayed": "Pure Energy says",
+          "date_displayed": "October 23, 2020 at 7:43 pm",
+          "url": "https://www.westonaprice.org/health-topics/faq-miscellaneous/#comment-640692",
+          "text_sha256": "71334a46714881d55151d553b5bc6823d7ab6f323a3edd3cb88cfd152c1e7d3c",
+          "read_ranges_inclusive": [
+            [
+              1,
+              5
+            ]
+          ]
+        }
+      ],
+      "scope_limit": "This saved comment and available ancestors only; not all comments, article body, images, linked material or comment pagination."
+    },
+    {
+      "partition": "B",
+      "position": 43,
+      "object_kind": "reader_comment",
+      "comment_id": "comment-4794",
+      "author_displayed": "Hannah says",
+      "date_displayed": "March 21, 2016 at 5:45 pm",
+      "article_url": "https://www.westonaprice.org/health-topics/farm-ranch/animal-pharm/",
+      "comment_url": "https://www.westonaprice.org/health-topics/farm-ranch/animal-pharm/#comment-4794",
+      "classification": "Gelatina alimentar sem receita",
+      "own_summary": "Leitora diz evitar produtos bovinos, incluindo gelatina bovina; sem receita ou demonstração de risco específico.",
+      "text_sha256": "fc8578aba4a572c01963527c0f4b37c8baec3af89a8540585ea90e292dfac199",
+      "saved_text_lines": 1,
+      "saved_text_chars": 89,
+      "read_ranges_inclusive": [
+        [
+          1,
+          1
+        ]
+      ],
+      "whole_comment_and_available_ancestors_read_by_agent": true,
+      "new_semantic_reread_on_2026_12_08": false,
+      "proof_method": "Prior delegated agent reading remitted after exact physical SHA-256 and full inclusive range verification on 2026-12-08.",
+      "prior_semantic_reading_completed_at_utc": "2026-11-26T21:03:04.436597+00:00",
+      "available_ancestors": [],
+      "scope_limit": "This saved comment and available ancestors only; not all comments, article body, images, linked material or comment pagination."
+    },
+    {
+      "partition": "B",
+      "position": 44,
+      "object_kind": "reader_comment",
+      "comment_id": "comment-8679",
+      "author_displayed": "Brian Wehlburg InsideOutside Management says",
+      "date_displayed": "January 26, 2017 at 11:48 pm",
+      "article_url": "https://www.westonaprice.org/health-topics/farm-ranch/livestock-can-save-us/",
+      "comment_url": "https://www.westonaprice.org/health-topics/farm-ranch/livestock-can-save-us/#comment-8679",
+      "classification": "Ruído: pecuária",
+      "own_summary": "Grazing stock designa animais de pastoreio em discussão de solos e metano; não caldo.",
+      "text_sha256": "b7af76085f66a714e7a5f1cd0a55e7b11d026396986f831040eca19f4a97a5ac",
+      "saved_text_lines": 14,
+      "saved_text_chars": 2050,
+      "read_ranges_inclusive": [
+        [
+          1,
+          14
+        ]
+      ],
+      "whole_comment_and_available_ancestors_read_by_agent": true,
+      "new_semantic_reread_on_2026_12_08": false,
+      "proof_method": "Prior delegated agent reading remitted after exact physical SHA-256 and full inclusive range verification on 2026-12-08.",
+      "prior_semantic_reading_completed_at_utc": "2026-11-26T21:03:04.437821+00:00",
+      "available_ancestors": [
+        {
+          "comment_id": "comment-8677",
+          "author_displayed": "Eliza says",
+          "date_displayed": "January 26, 2017 at 2:01 am",
+          "url": "https://www.westonaprice.org/health-topics/farm-ranch/livestock-can-save-us/#comment-8677",
+          "text_sha256": "dbfcd623a33f57784541aecd25425da6e16617456bb3746d77821670ba4f3cf4",
+          "read_ranges_inclusive": [
+            [
+              1,
+              1
+            ]
+          ]
+        }
+      ],
+      "scope_limit": "This saved comment and available ancestors only; not all comments, article body, images, linked material or comment pagination."
+    },
+    {
+      "partition": "B",
+      "position": 45,
+      "object_kind": "reader_comment",
+      "comment_id": "comment-519474",
+      "author_displayed": "Arnold Juelfs says",
+      "date_displayed": "April 19, 2020 at 6:56 pm",
+      "article_url": "https://www.westonaprice.org/health-topics/farm-ranch/meat-grass-fed-animals-expensive/",
+      "comment_url": "https://www.westonaprice.org/health-topics/farm-ranch/meat-grass-fed-animals-expensive/#comment-519474",
+      "classification": "Ruído: finanças",
+      "own_summary": "Stock market significa mercado de ações em crítica econômica; não caldo.",
+      "text_sha256": "35d32faf26855c4832ebad7efae7d9f486869aaaa3c9ab55e7f4c174b5db4e96",
+      "saved_text_lines": 2,
+      "saved_text_chars": 512,
+      "read_ranges_inclusive": [
+        [
+          1,
+          2
+        ]
+      ],
+      "whole_comment_and_available_ancestors_read_by_agent": true,
+      "new_semantic_reread_on_2026_12_08": false,
+      "proof_method": "Prior delegated agent reading remitted after exact physical SHA-256 and full inclusive range verification on 2026-12-08.",
+      "prior_semantic_reading_completed_at_utc": "2026-11-26T21:03:04.438893+00:00",
+      "available_ancestors": [],
+      "scope_limit": "This saved comment and available ancestors only; not all comments, article body, images, linked material or comment pagination."
+    },
+    {
+      "partition": "B",
+      "position": 46,
+      "object_kind": "reader_comment",
+      "comment_id": "comment-1757045",
+      "author_displayed": "Pamela A Schoenfeld says",
+      "date_displayed": "August 4, 2025 at 1:41 pm",
+      "article_url": "https://www.westonaprice.org/health-topics/fixing-your-fertility-the-answer-could-be-vitamin-a/",
+      "comment_url": "https://www.westonaprice.org/health-topics/fixing-your-fertility-the-answer-could-be-vitamin-a/#comment-1757045",
+      "classification": "Ruído: fisiologia",
+      "own_summary": "Metaplasia epitelial em citação de estudo reprodutivo; não queratina alimentar ou cabelo.",
+      "text_sha256": "d2cc4e98c7942441a895262916193d49224f1c4563509e522c4044de03e15079",
+      "saved_text_lines": 1,
+      "saved_text_chars": 274,
+      "read_ranges_inclusive": [
+        [
+          1,
+          1
+        ]
+      ],
+      "whole_comment_and_available_ancestors_read_by_agent": true,
+      "new_semantic_reread_on_2026_12_08": false,
+      "proof_method": "Prior delegated agent reading remitted after exact physical SHA-256 and full inclusive range verification on 2026-12-08.",
+      "prior_semantic_reading_completed_at_utc": "2026-11-26T21:03:04.439878+00:00",
+      "available_ancestors": [],
+      "scope_limit": "This saved comment and available ancestors only; not all comments, article body, images, linked material or comment pagination."
+    },
+    {
+      "partition": "B",
+      "position": 47,
+      "object_kind": "reader_comment",
+      "comment_id": "comment-4960",
+      "author_displayed": "Kim says",
+      "date_displayed": "November 11, 2015 at 12:44 am",
+      "article_url": "https://www.westonaprice.org/health-topics/food-features/crab-a-high-vitamin-food-of-the-sea/",
+      "comment_url": "https://www.westonaprice.org/health-topics/food-features/crab-a-high-vitamin-food-of-the-sea/#comment-4960",
+      "classification": "Caldo: fórmula incompleta",
+      "own_summary": "Carapaças e pedaços de caranguejo guardados para crab shell stock; sem quantidades, água, método, duração, temperatura, rendimento ou conservação.",
+      "text_sha256": "4e9ff9333e30667c0380a5b204e158f8eeee01f7c766a40f7915031e04fb9038",
+      "saved_text_lines": 3,
+      "saved_text_chars": 603,
+      "read_ranges_inclusive": [
+        [
+          1,
+          3
+        ]
+      ],
+      "whole_comment_and_available_ancestors_read_by_agent": true,
+      "new_semantic_reread_on_2026_12_08": false,
+      "proof_method": "Prior delegated agent reading remitted after exact physical SHA-256 and full inclusive range verification on 2026-12-08.",
+      "prior_semantic_reading_completed_at_utc": "2026-11-26T21:03:04.440886+00:00",
+      "available_ancestors": [],
+      "scope_limit": "This saved comment and available ancestors only; not all comments, article body, images, linked material or comment pagination."
+    },
+    {
+      "partition": "B",
+      "position": 48,
+      "object_kind": "reader_comment",
+      "comment_id": "comment-107696",
+      "author_displayed": "anne says",
+      "date_displayed": "February 14, 2018 at 5:55 pm",
+      "article_url": "https://www.westonaprice.org/health-topics/food-features/how-does-pork-prepared-in-various-ways-affect-the-blood/",
+      "comment_url": "https://www.westonaprice.org/health-topics/food-features/how-does-pork-prepared-in-various-ways-affect-the-blood/#comment-107696",
+      "classification": "Caldo: pergunta",
+      "own_summary": "Pergunta sobre caldo suíno, pele, cartilagem e marinada depois da cocção; sem resultado, fórmula ou parâmetros.",
+      "text_sha256": "5c0379d6ac3fda557dd7d95ef5ba9f9e6bfe51cf953c682dcfa47375d65c615d",
+      "saved_text_lines": 1,
+      "saved_text_chars": 245,
+      "read_ranges_inclusive": [
+        [
+          1,
+          1
+        ]
+      ],
+      "whole_comment_and_available_ancestors_read_by_agent": true,
+      "new_semantic_reread_on_2026_12_08": false,
+      "proof_method": "Prior delegated agent reading remitted after exact physical SHA-256 and full inclusive range verification on 2026-12-08.",
+      "prior_semantic_reading_completed_at_utc": "2026-11-26T21:03:43.725702+00:00",
+      "available_ancestors": [],
+      "scope_limit": "This saved comment and available ancestors only; not all comments, article body, images, linked material or comment pagination."
+    },
+    {
+      "partition": "B",
+      "position": 49,
+      "object_kind": "reader_comment",
+      "comment_id": "comment-108037",
+      "author_displayed": "Maureen Diaz says",
+      "date_displayed": "February 16, 2018 at 8:31 am",
+      "article_url": "https://www.westonaprice.org/health-topics/food-features/how-does-pork-prepared-in-various-ways-affect-the-blood/",
+      "comment_url": "https://www.westonaprice.org/health-topics/food-features/how-does-pork-prepared-in-various-ways-affect-the-blood/#comment-108037",
+      "classification": "Caldo: opinião com incerteza",
+      "own_summary": "Resposta favorável ao caldo e à banha reconhece desconhecer teste específico; marinada ácida é discutida sem quantidade, pH, tempo ou temperatura.",
+      "text_sha256": "3c89593496355a813fa9743a206e403117837c77ad9518ebd618a4fba70cad10",
+      "saved_text_lines": 1,
+      "saved_text_chars": 329,
+      "read_ranges_inclusive": [
+        [
+          1,
+          1
+        ]
+      ],
+      "whole_comment_and_available_ancestors_read_by_agent": true,
+      "new_semantic_reread_on_2026_12_08": false,
+      "proof_method": "Prior delegated agent reading remitted after exact physical SHA-256 and full inclusive range verification on 2026-12-08.",
+      "prior_semantic_reading_completed_at_utc": "2026-11-26T21:03:43.727114+00:00",
+      "available_ancestors": [
+        {
+          "comment_id": "comment-107696",
+          "author_displayed": "anne says",
+          "date_displayed": "February 14, 2018 at 5:55 pm",
+          "url": "https://www.westonaprice.org/health-topics/food-features/how-does-pork-prepared-in-various-ways-affect-the-blood/#comment-107696",
+          "text_sha256": "5c0379d6ac3fda557dd7d95ef5ba9f9e6bfe51cf953c682dcfa47375d65c615d",
+          "read_ranges_inclusive": [
+            [
+              1,
+              1
+            ]
+          ]
+        }
+      ],
+      "scope_limit": "This saved comment and available ancestors only; not all comments, article body, images, linked material or comment pagination."
+    },
+    {
+      "partition": "B",
+      "position": 50,
+      "object_kind": "reader_comment",
+      "comment_id": "comment-949774",
+      "author_displayed": "Lee says",
+      "date_displayed": "December 7, 2021 at 4:13 pm",
+      "article_url": "https://www.westonaprice.org/health-topics/food-features/how-does-pork-prepared-in-various-ways-affect-the-blood/",
+      "comment_url": "https://www.westonaprice.org/health-topics/food-features/how-does-pork-prepared-in-various-ways-affect-the-blood/#comment-949774",
+      "classification": "Caldo: relato indireto",
+      "own_summary": "Atribui a aulas GAPS a marinada prévia de ossos, partes carnudas, pele e cartilagem suínos para meat stock; meio, medidas e tempos ausentes.",
+      "text_sha256": "8ee914eb6c49f20bb38e6441fca7cb45df8e64d061fa49f7c6ac6851dc21c784",
+      "saved_text_lines": 1,
+      "saved_text_chars": 178,
+      "read_ranges_inclusive": [
+        [
+          1,
+          1
+        ]
+      ],
+      "whole_comment_and_available_ancestors_read_by_agent": true,
+      "new_semantic_reread_on_2026_12_08": false,
+      "proof_method": "Prior delegated agent reading remitted after exact physical SHA-256 and full inclusive range verification on 2026-12-08.",
+      "prior_semantic_reading_completed_at_utc": "2026-11-26T21:03:43.727921+00:00",
+      "available_ancestors": [
+        {
+          "comment_id": "comment-107696",
+          "author_displayed": "anne says",
+          "date_displayed": "February 14, 2018 at 5:55 pm",
+          "url": "https://www.westonaprice.org/health-topics/food-features/how-does-pork-prepared-in-various-ways-affect-the-blood/#comment-107696",
+          "text_sha256": "5c0379d6ac3fda557dd7d95ef5ba9f9e6bfe51cf953c682dcfa47375d65c615d",
+          "read_ranges_inclusive": [
+            [
+              1,
+              1
+            ]
+          ]
+        }
+      ],
+      "scope_limit": "This saved comment and available ancestors only; not all comments, article body, images, linked material or comment pagination."
+    },
+    {
+      "partition": "B",
+      "position": 51,
+      "object_kind": "reader_comment",
+      "comment_id": "comment-5024",
+      "author_displayed": "Katherine says",
+      "date_displayed": "January 6, 2016 at 4:34 pm",
+      "article_url": "https://www.westonaprice.org/health-topics/food-features/my-pots-and-pans/",
+      "comment_url": "https://www.westonaprice.org/health-topics/food-features/my-pots-and-pans/#comment-5024",
+      "classification": "Caldo: relato de método",
+      "own_summary": "Relata caldo saboroso e gelificado em panela elétrica de pressão e pergunta sobre aprovação. Faltam ingredientes, pressão/programa, duração, alívio, rendimento e conservação.",
+      "text_sha256": "e82ac47947a3d2d9272c226d08f25f59acfc273b8e9ff4539d4de05e9fcc8cee",
+      "saved_text_lines": 1,
+      "saved_text_chars": 190,
+      "read_ranges_inclusive": [
+        [
+          1,
+          1
+        ]
+      ],
+      "whole_comment_and_available_ancestors_read_by_agent": true,
+      "new_semantic_reread_on_2026_12_08": false,
+      "proof_method": "Prior delegated agent reading remitted after exact physical SHA-256 and full inclusive range verification on 2026-12-08.",
+      "prior_semantic_reading_completed_at_utc": "2026-11-26T21:03:43.728795+00:00",
+      "available_ancestors": [],
+      "scope_limit": "This saved comment and available ancestors only; not all comments, article body, images, linked material or comment pagination."
+    },
+    {
+      "partition": "B",
+      "position": 52,
+      "object_kind": "reader_comment",
+      "comment_id": "comment-1302012",
+      "author_displayed": "Robert says",
+      "date_displayed": "November 19, 2022 at 8:32 pm",
+      "article_url": "https://www.westonaprice.org/health-topics/food-features/nightshades/",
+      "comment_url": "https://www.westonaprice.org/health-topics/food-features/nightshades/#comment-1302012",
+      "classification": "Sopa genérica",
+      "own_summary": "Soup mix aparece numa lista de exclusões dietárias; caldo ou gelatina não são ingredientes explicitados. Anedota não prova efeito do caldo.",
+      "text_sha256": "14c652176380bc9ea3396b2e78c128898292f6ad27c300350af31d62523093dc",
+      "saved_text_lines": 1,
+      "saved_text_chars": 964,
+      "read_ranges_inclusive": [
+        [
+          1,
+          1
+        ]
+      ],
+      "whole_comment_and_available_ancestors_read_by_agent": true,
+      "new_semantic_reread_on_2026_12_08": false,
+      "proof_method": "Prior delegated agent reading remitted after exact physical SHA-256 and full inclusive range verification on 2026-12-08.",
+      "prior_semantic_reading_completed_at_utc": "2026-11-26T21:03:43.729609+00:00",
+      "available_ancestors": [
+        {
+          "comment_id": "comment-4909",
+          "author_displayed": "Margaret says",
+          "date_displayed": "March 24, 2016 at 2:01 pm",
+          "url": "https://www.westonaprice.org/health-topics/food-features/nightshades/#comment-4909",
+          "text_sha256": "22b6369703848655422c6352693fd535c86865039637ca4549b9996a894a7a0c",
+          "read_ranges_inclusive": [
+            [
+              1,
+              1
+            ]
+          ]
+        },
+        {
+          "comment_id": "comment-4872",
+          "author_displayed": "Preston Glover says",
+          "date_displayed": "August 31, 2014 at 5:01 am",
+          "url": "https://www.westonaprice.org/health-topics/food-features/nightshades/#comment-4872",
+          "text_sha256": "5f9892b4f23459c724c5c2c92c2f6d4b2758f59426d8742144163ded92da3620",
+          "read_ranges_inclusive": [
+            [
+              1,
+              1
+            ]
+          ]
+        }
+      ],
+      "scope_limit": "This saved comment and available ancestors only; not all comments, article body, images, linked material or comment pagination."
+    },
+    {
+      "partition": "B",
+      "position": 53,
+      "object_kind": "reader_comment",
+      "comment_id": "comment-4897",
+      "author_displayed": "SK Glen says",
+      "date_displayed": "December 31, 2015 at 3:21 pm",
+      "article_url": "https://www.westonaprice.org/health-topics/food-features/nightshades/",
+      "comment_url": "https://www.westonaprice.org/health-topics/food-features/nightshades/#comment-4897",
+      "classification": "Caldo: plano de dieta",
+      "own_summary": "Planeja bone broth junto de vegetais, carne e gorduras por algumas semanas; não relata resultado nem fornece receita. Duração de dieta não é cocção.",
+      "text_sha256": "a8dbc26e2e304b2ba25a3345ad33fb9f3befb3d8394d71ee84f1859f7087c9d3",
+      "saved_text_lines": 2,
+      "saved_text_chars": 1360,
+      "read_ranges_inclusive": [
+        [
+          1,
+          2
+        ]
+      ],
+      "whole_comment_and_available_ancestors_read_by_agent": true,
+      "new_semantic_reread_on_2026_12_08": false,
+      "proof_method": "Prior delegated agent reading remitted after exact physical SHA-256 and full inclusive range verification on 2026-12-08.",
+      "prior_semantic_reading_completed_at_utc": "2026-11-26T21:03:43.730685+00:00",
+      "available_ancestors": [],
+      "scope_limit": "This saved comment and available ancestors only; not all comments, article body, images, linked material or comment pagination."
+    },
+    {
+      "partition": "B",
+      "position": 54,
+      "object_kind": "reader_comment",
+      "comment_id": "comment-321681",
+      "author_displayed": "kingron says",
+      "date_displayed": "June 25, 2019 at 5:42 am",
+      "article_url": "https://www.westonaprice.org/health-topics/food-features/put-lard-back-in-your-larder/",
+      "comment_url": "https://www.westonaprice.org/health-topics/food-features/put-lard-back-in-your-larder/#comment-321681",
+      "classification": "Tecido de aspecto gelatinoso",
+      "own_summary": "Descreve GriebenSchmalz como tecido residual de aspecto gelatinoso na gordura derretida, removível por coagem; sem medidas, tempos ou prova de gelatina adicionada.",
+      "text_sha256": "921838154a5bcfe32c650f9dd5f773902e8a99e4dfba0fb73f621571295e02ed",
+      "saved_text_lines": 3,
+      "saved_text_chars": 217,
+      "read_ranges_inclusive": [
+        [
+          1,
+          3
+        ]
+      ],
+      "whole_comment_and_available_ancestors_read_by_agent": true,
+      "new_semantic_reread_on_2026_12_08": false,
+      "proof_method": "Prior delegated agent reading remitted after exact physical SHA-256 and full inclusive range verification on 2026-12-08.",
+      "prior_semantic_reading_completed_at_utc": "2026-11-26T21:03:43.731529+00:00",
+      "available_ancestors": [
+        {
+          "comment_id": "comment-97721",
+          "author_displayed": "DrJim says",
+          "date_displayed": "December 30, 2017 at 6:57 pm",
+          "url": "https://www.westonaprice.org/health-topics/food-features/put-lard-back-in-your-larder/#comment-97721",
+          "text_sha256": "f60865ad6d64361c5f5921e16fb71a7eef1e898d18e9794c99192d2f6d5e34b0",
+          "read_ranges_inclusive": [
+            [
+              1,
+              2
+            ]
+          ]
+        }
+      ],
+      "scope_limit": "This saved comment and available ancestors only; not all comments, article body, images, linked material or comment pagination."
+    },
+    {
+      "partition": "B",
+      "position": 55,
+      "object_kind": "reader_comment",
+      "comment_id": "comment-98911",
+      "author_displayed": "DrJim says",
+      "date_displayed": "January 5, 2018 at 1:11 pm",
+      "article_url": "https://www.westonaprice.org/health-topics/food-features/the-holiday-berry/",
+      "comment_url": "https://www.westonaprice.org/health-topics/food-features/the-holiday-berry/#comment-98911",
+      "classification": "Gelatina: opção no sorvete",
+      "own_summary": "Leitor sugere gelatina, rum com especiarias ou glicerina em pequena quantidade para sorvete de cranberry de rendimento nominal 2 quarts. Ficha completa e lacunas abaixo.",
+      "text_sha256": "0800b5a43aa8083ba0a763565cd70cc17ca6f7945538238305d49768739bd7dc",
+      "saved_text_lines": 3,
+      "saved_text_chars": 373,
+      "read_ranges_inclusive": [
+        [
+          1,
+          3
+        ]
+      ],
+      "whole_comment_and_available_ancestors_read_by_agent": true,
+      "new_semantic_reread_on_2026_12_08": false,
+      "proof_method": "Prior delegated agent reading remitted after exact physical SHA-256 and full inclusive range verification on 2026-12-08.",
+      "prior_semantic_reading_completed_at_utc": "2026-11-26T21:03:43.732307+00:00",
+      "available_ancestors": [
+        {
+          "comment_id": "comment-98910",
+          "author_displayed": "DrJim says",
+          "date_displayed": "January 5, 2018 at 1:05 pm",
+          "url": "https://www.westonaprice.org/health-topics/food-features/the-holiday-berry/#comment-98910",
+          "text_sha256": "7a609018b193590cd010bfce103a953e51c4eac102067f5ade15fcd1bccddeb3",
+          "read_ranges_inclusive": [
+            [
+              1,
+              4
+            ]
+          ]
+        }
+      ],
+      "scope_limit": "This saved comment and available ancestors only; not all comments, article body, images, linked material or comment pagination."
+    },
+    {
+      "partition": "B",
+      "position": 56,
+      "object_kind": "reader_comment",
+      "comment_id": "comment-898",
+      "author_displayed": "Elena Novak says",
+      "date_displayed": "April 11, 2010 at 4:35 am",
+      "article_url": "https://www.westonaprice.org/health-topics/gut-and-psychology-syndrome-gaps/",
+      "comment_url": "https://www.westonaprice.org/health-topics/gut-and-psychology-syndrome-gaps/#comment-898",
+      "classification": "Caldo: alegação terapêutica",
+      "own_summary": "Recomenda bone broths junto a vários alimentos e exercício, sem fórmula ou dose. O demolho de pelo menos 12 horas citado pertence aos grãos, não ao caldo.",
+      "text_sha256": "512e4c789ed893f4ed0b568440b540954c7b4bb7b35410fea4d93cbe7b283017",
+      "saved_text_lines": 2,
+      "saved_text_chars": 945,
+      "read_ranges_inclusive": [
+        [
+          1,
+          2
+        ]
+      ],
+      "whole_comment_and_available_ancestors_read_by_agent": true,
+      "new_semantic_reread_on_2026_12_08": false,
+      "proof_method": "Prior delegated agent reading remitted after exact physical SHA-256 and full inclusive range verification on 2026-12-08.",
+      "prior_semantic_reading_completed_at_utc": "2026-11-26T21:04:08.503038+00:00",
+      "available_ancestors": [],
+      "scope_limit": "This saved comment and available ancestors only; not all comments, article body, images, linked material or comment pagination."
+    },
+    {
+      "partition": "B",
+      "position": 57,
+      "object_kind": "reader_comment",
+      "comment_id": "comment-153977",
+      "author_displayed": "Ruth Haberkorn says",
+      "date_displayed": "June 6, 2018 at 10:35 am",
+      "article_url": "https://www.westonaprice.org/health-topics/gut-and-psychology-syndrome-gaps/",
+      "comment_url": "https://www.westonaprice.org/health-topics/gut-and-psychology-syndrome-gaps/#comment-153977",
+      "classification": "Caldo: perguntas de uso",
+      "own_summary": "Pergunta sobre sopa/caldo no trabalho e frango, ossos bovinos e pés de frango, sem preparo ou medidas. Pergunta não demonstra benefício.",
+      "text_sha256": "55843402009c730ee8913f53fca57a9cc88c60f88838809adbb0428bcf6a73f0",
+      "saved_text_lines": 2,
+      "saved_text_chars": 1383,
+      "read_ranges_inclusive": [
+        [
+          1,
+          2
+        ]
+      ],
+      "whole_comment_and_available_ancestors_read_by_agent": true,
+      "new_semantic_reread_on_2026_12_08": false,
+      "proof_method": "Prior delegated agent reading remitted after exact physical SHA-256 and full inclusive range verification on 2026-12-08.",
+      "prior_semantic_reading_completed_at_utc": "2026-11-26T21:04:08.505957+00:00",
+      "available_ancestors": [],
+      "scope_limit": "This saved comment and available ancestors only; not all comments, article body, images, linked material or comment pagination."
+    },
+    {
+      "partition": "B",
+      "position": 58,
+      "object_kind": "reader_comment",
+      "comment_id": "comment-58745",
+      "author_displayed": "Ikram Usmani says",
+      "date_displayed": "July 31, 2017 at 2:09 pm",
+      "article_url": "https://www.westonaprice.org/health-topics/health-issues/the-true-story-of-cipro/",
+      "comment_url": "https://www.westonaprice.org/health-topics/health-issues/the-true-story-of-cipro/#comment-58745",
+      "classification": "Ruído: lesão fisiológica",
+      "own_summary": "Lesão de tendão relatada após antibiótico; não tecido usado como alimento nem receita.",
+      "text_sha256": "9a6e223a7e1baba665470239bae177b9d75db3a8e16153ef8c9f193438ff9b8d",
+      "saved_text_lines": 1,
+      "saved_text_chars": 1048,
+      "read_ranges_inclusive": [
+        [
+          1,
+          1
+        ]
+      ],
+      "whole_comment_and_available_ancestors_read_by_agent": true,
+      "new_semantic_reread_on_2026_12_08": false,
+      "proof_method": "Prior delegated agent reading remitted after exact physical SHA-256 and full inclusive range verification on 2026-12-08.",
+      "prior_semantic_reading_completed_at_utc": "2026-11-26T21:04:08.512506+00:00",
+      "available_ancestors": [],
+      "scope_limit": "This saved comment and available ancestors only; not all comments, article body, images, linked material or comment pagination."
+    },
+    {
+      "partition": "B",
+      "position": 59,
+      "object_kind": "reader_comment",
+      "comment_id": "comment-500875",
+      "author_displayed": "Anita Dennison says",
+      "date_displayed": "February 20, 2020 at 1:05 am",
+      "article_url": "https://www.westonaprice.org/health-topics/health-issues/the-true-story-of-cipro/",
+      "comment_url": "https://www.westonaprice.org/health-topics/health-issues/the-true-story-of-cipro/#comment-500875",
+      "classification": "Pigmentação cutânea sem caldo",
+      "own_summary": "Relato pessoal de lesões e mudança de cor da pele com intervenção homeopática; não cabelo, caldo ou estudo controlado.",
+      "text_sha256": "7713c51c1cf7c06340a0b7c076fc65d3a49a9507c7160982a0778e627ed3ca6a",
+      "saved_text_lines": 12,
+      "saved_text_chars": 7175,
+      "read_ranges_inclusive": [
+        [
+          1,
+          12
+        ]
+      ],
+      "whole_comment_and_available_ancestors_read_by_agent": true,
+      "new_semantic_reread_on_2026_12_08": false,
+      "proof_method": "Prior delegated agent reading remitted after exact physical SHA-256 and full inclusive range verification on 2026-12-08.",
+      "prior_semantic_reading_completed_at_utc": "2026-11-26T21:04:08.520893+00:00",
+      "available_ancestors": [],
+      "scope_limit": "This saved comment and available ancestors only; not all comments, article body, images, linked material or comment pagination."
+    },
+    {
+      "partition": "B",
+      "position": 60,
+      "object_kind": "reader_comment",
+      "comment_id": "comment-1629573",
+      "author_displayed": "Angelika says",
+      "date_displayed": "September 15, 2024 at 3:50 pm",
+      "article_url": "https://www.westonaprice.org/health-topics/health-issues/the-true-story-of-cipro/",
+      "comment_url": "https://www.westonaprice.org/health-topics/health-issues/the-true-story-of-cipro/#comment-1629573",
+      "classification": "Ruído: lesão fisiológica",
+      "own_summary": "Relato de lesões tendíneas/ósseas e estado clínico após antibiótico; sem ingrediente alimentar alvo.",
+      "text_sha256": "5a898cbab69f68fa8b3467d662a776930e6e8e3bac8fbce18eac11931b634aa4",
+      "saved_text_lines": 1,
+      "saved_text_chars": 1024,
+      "read_ranges_inclusive": [
+        [
+          1,
+          1
+        ]
+      ],
+      "whole_comment_and_available_ancestors_read_by_agent": true,
+      "new_semantic_reread_on_2026_12_08": false,
+      "proof_method": "Prior delegated agent reading remitted after exact physical SHA-256 and full inclusive range verification on 2026-12-08.",
+      "prior_semantic_reading_completed_at_utc": "2026-11-26T21:04:08.526690+00:00",
+      "available_ancestors": [],
+      "scope_limit": "This saved comment and available ancestors only; not all comments, article body, images, linked material or comment pagination."
+    },
+    {
+      "partition": "B",
+      "position": 61,
+      "object_kind": "reader_comment",
+      "comment_id": "comment-96300",
+      "author_displayed": "Dr. Jim says",
+      "date_displayed": "December 24, 2017 at 10:51 am",
+      "article_url": "https://www.westonaprice.org/health-topics/health-issues/trends-in-home-prepared-diets-for-pets/",
+      "comment_url": "https://www.westonaprice.org/health-topics/health-issues/trends-in-home-prepared-diets-for-pets/#comment-96300",
+      "classification": "Fora da ficha adulta: pets",
+      "own_summary": "Caldo gelatinoso em alimentação canina, sem fórmula ou medidas; opinião pessoal, sem prova causal.",
+      "text_sha256": "be43c1c3763ea53936987d0dbb66258300d9674139d59dc8ac9226043b2723c7",
+      "saved_text_lines": 1,
+      "saved_text_chars": 240,
+      "read_ranges_inclusive": [
+        [
+          1,
+          1
+        ]
+      ],
+      "whole_comment_and_available_ancestors_read_by_agent": true,
+      "new_semantic_reread_on_2026_12_08": false,
+      "proof_method": "Prior delegated agent reading remitted after exact physical SHA-256 and full inclusive range verification on 2026-12-08.",
+      "prior_semantic_reading_completed_at_utc": "2026-11-26T21:07:42.240797+00:00",
+      "available_ancestors": [
+        {
+          "comment_id": "comment-5270",
+          "author_displayed": "Janine says",
+          "date_displayed": "July 22, 2015 at 5:10 pm",
+          "url": "https://www.westonaprice.org/health-topics/health-issues/trends-in-home-prepared-diets-for-pets/#comment-5270",
+          "text_sha256": "7235926fec9e219c12fb072c099a3eb8aa181ce66ca45fcddaa369d206564187",
+          "read_ranges_inclusive": [
+            [
+              1,
+              1
+            ]
+          ]
+        }
+      ],
+      "scope_limit": "This saved comment and available ancestors only; not all comments, article body, images, linked material or comment pagination."
+    },
+    {
+      "partition": "B",
+      "position": 62,
+      "object_kind": "reader_comment",
+      "comment_id": "comment-96301",
+      "author_displayed": "Dr. Jim says",
+      "date_displayed": "December 24, 2017 at 10:52 am",
+      "article_url": "https://www.westonaprice.org/health-topics/health-issues/trends-in-home-prepared-diets-for-pets/",
+      "comment_url": "https://www.westonaprice.org/health-topics/health-issues/trends-in-home-prepared-diets-for-pets/#comment-96301",
+      "classification": "Fora da ficha adulta: pets; duplicado",
+      "own_summary": "Texto de mesmo SHA que o comentário 61, mas ID, horário e ancestralidade distintos; sem nova fórmula.",
+      "text_sha256": "be43c1c3763ea53936987d0dbb66258300d9674139d59dc8ac9226043b2723c7",
+      "saved_text_lines": 1,
+      "saved_text_chars": 240,
+      "read_ranges_inclusive": [
+        [
+          1,
+          1
+        ]
+      ],
+      "whole_comment_and_available_ancestors_read_by_agent": true,
+      "new_semantic_reread_on_2026_12_08": false,
+      "proof_method": "Prior delegated agent reading remitted after exact physical SHA-256 and full inclusive range verification on 2026-12-08.",
+      "prior_semantic_reading_completed_at_utc": "2026-11-26T21:07:42.242873+00:00",
+      "available_ancestors": [],
+      "scope_limit": "This saved comment and available ancestors only; not all comments, article body, images, linked material or comment pagination."
+    },
+    {
+      "partition": "B",
+      "position": 63,
+      "object_kind": "reader_comment",
+      "comment_id": "comment-1570",
+      "author_displayed": "Marta says",
+      "date_displayed": "December 13, 2015 at 9:22 pm",
+      "article_url": "https://www.westonaprice.org/health-topics/homeopathic-treatment-for-influenza/",
+      "comment_url": "https://www.westonaprice.org/health-topics/homeopathic-treatment-for-influenza/#comment-1570",
+      "classification": "Ruído: estoque de remédios",
+      "own_summary": "Stocks significa disponibilidade comercial de remédios; sem ingrediente culinário alvo.",
+      "text_sha256": "68afe224f47d2d8e95df45775136434e11d0af6f6b018313fec06661b15f48ab",
+      "saved_text_lines": 1,
+      "saved_text_chars": 572,
+      "read_ranges_inclusive": [
+        [
+          1,
+          1
+        ]
+      ],
+      "whole_comment_and_available_ancestors_read_by_agent": true,
+      "new_semantic_reread_on_2026_12_08": false,
+      "proof_method": "Prior delegated agent reading remitted after exact physical SHA-256 and full inclusive range verification on 2026-12-08.",
+      "prior_semantic_reading_completed_at_utc": "2026-11-26T21:07:42.244354+00:00",
+      "available_ancestors": [],
+      "scope_limit": "This saved comment and available ancestors only; not all comments, article body, images, linked material or comment pagination."
+    },
+    {
+      "partition": "B",
+      "position": 64,
+      "object_kind": "reader_comment",
+      "comment_id": "comment-465394",
+      "author_displayed": "Maureen Diaz says",
+      "date_displayed": "November 26, 2019 at 11:26 am",
+      "article_url": "https://www.westonaprice.org/health-topics/homeoprophylaxis-in-india/",
+      "comment_url": "https://www.westonaprice.org/health-topics/homeoprophylaxis-in-india/#comment-465394",
+      "classification": "Fora da ficha adulta: infantil",
+      "own_summary": "Recomendação de caldo em contexto terapêutico infantil, sem receita; não validada nem apresentada como orientação.",
+      "text_sha256": "ab927f64a2b060ff0bc7af12cb958515f699ff9c77449961521abf85068a7cd0",
+      "saved_text_lines": 1,
+      "saved_text_chars": 797,
+      "read_ranges_inclusive": [
+        [
+          1,
+          1
+        ]
+      ],
+      "whole_comment_and_available_ancestors_read_by_agent": true,
+      "new_semantic_reread_on_2026_12_08": false,
+      "proof_method": "Prior delegated agent reading remitted after exact physical SHA-256 and full inclusive range verification on 2026-12-08.",
+      "prior_semantic_reading_completed_at_utc": "2026-11-26T21:07:42.245752+00:00",
+      "available_ancestors": [
+        {
+          "comment_id": "comment-464008",
+          "author_displayed": "June says",
+          "date_displayed": "November 22, 2019 at 8:12 am",
+          "url": "https://www.westonaprice.org/health-topics/homeoprophylaxis-in-india/#comment-464008",
+          "text_sha256": "e91681bdc406a34b7189fb8ff221fa0113a2113ec8b1f660db38dfba34625f7f",
+          "read_ranges_inclusive": [
+            [
+              1,
+              1
+            ]
+          ]
+        }
+      ],
+      "scope_limit": "This saved comment and available ancestors only; not all comments, article body, images, linked material or comment pagination."
+    },
+    {
+      "partition": "B",
+      "position": 65,
+      "object_kind": "reader_comment",
+      "comment_id": "comment-624580",
+      "author_displayed": "Norman says",
+      "date_displayed": "September 19, 2020 at 9:30 pm",
+      "article_url": "https://www.westonaprice.org/health-topics/how-to-cook-liver-for-liver-haters-and-win-them-over/",
+      "comment_url": "https://www.westonaprice.org/health-topics/how-to-cook-liver-for-liver-haters-and-win-them-over/#comment-624580",
+      "classification": "Pergunta sobre aspic",
+      "own_summary": "Leitor pergunta se a cobertura do patê é aspic/gelatina. A pergunta não confirma ingrediente; imagem não inspecionada nesta etapa.",
+      "text_sha256": "b966ad9d051ed39ca96b196a607de7b75734f337124ea08b71e9525eea7498fd",
+      "saved_text_lines": 1,
+      "saved_text_chars": 130,
+      "read_ranges_inclusive": [
+        [
+          1,
+          1
+        ]
+      ],
+      "whole_comment_and_available_ancestors_read_by_agent": true,
+      "new_semantic_reread_on_2026_12_08": false,
+      "proof_method": "Prior delegated agent reading remitted after exact physical SHA-256 and full inclusive range verification on 2026-12-08.",
+      "prior_semantic_reading_completed_at_utc": "2026-11-26T21:07:42.247143+00:00",
+      "available_ancestors": [],
+      "scope_limit": "This saved comment and available ancestors only; not all comments, article body, images, linked material or comment pagination."
+    },
+    {
+      "partition": "B",
+      "position": 66,
+      "object_kind": "reader_comment",
+      "comment_id": "comment-1785667",
+      "author_displayed": "Tim Boyd says",
+      "date_displayed": "January 21, 2026 at 11:17 am",
+      "article_url": "https://www.westonaprice.org/health-topics/infants-and-children-faqs/",
+      "comment_url": "https://www.westonaprice.org/health-topics/infants-and-children-faqs/#comment-1785667",
+      "classification": "Fora da ficha adulta: fórmula infantil",
+      "own_summary": "Resposta incerta sobre retirada de gelatina de fórmula em contexto de reação relatada; sem fórmula completa ou prova causal.",
+      "text_sha256": "d8aa4571fddcf36aa30521ecf1d3cc7bb0c6e0491632c10f30d34770543781a4",
+      "saved_text_lines": 1,
+      "saved_text_chars": 83,
+      "read_ranges_inclusive": [
+        [
+          1,
+          1
+        ]
+      ],
+      "whole_comment_and_available_ancestors_read_by_agent": true,
+      "new_semantic_reread_on_2026_12_08": false,
+      "proof_method": "Prior delegated agent reading remitted after exact physical SHA-256 and full inclusive range verification on 2026-12-08.",
+      "prior_semantic_reading_completed_at_utc": "2026-11-26T21:07:54.097635+00:00",
+      "available_ancestors": [
+        {
+          "comment_id": "comment-1785410",
+          "author_displayed": "Jackie says",
+          "date_displayed": "January 19, 2026 at 10:44 pm",
+          "url": "https://www.westonaprice.org/health-topics/infants-and-children-faqs/#comment-1785410",
+          "text_sha256": "2d08145e0a93e44d8562668327bbc1df8442709f7092d6420e8f234181bf02e5",
+          "read_ranges_inclusive": [
+            [
+              1,
+              1
+            ]
+          ]
+        }
+      ],
+      "scope_limit": "This saved comment and available ancestors only; not all comments, article body, images, linked material or comment pagination."
+    },
+    {
+      "partition": "B",
+      "position": 67,
+      "object_kind": "reader_comment",
+      "comment_id": "comment-1803634",
+      "author_displayed": "Stephanie says",
+      "date_displayed": "June 9, 2026 at 11:09 am",
+      "article_url": "https://www.westonaprice.org/health-topics/infants-and-children-faqs/",
+      "comment_url": "https://www.westonaprice.org/health-topics/infants-and-children-faqs/#comment-1803634",
+      "classification": "Fora da ficha adulta: relato infantil adverso",
+      "own_summary": "Relato de piora de sintomas após vários alimentos, incluindo pequena quantidade qualitativa de tutano, meat stock e bone broth; sem controle, medida padronizada ou preparo.",
+      "text_sha256": "b4826a01bfaccfbb021ef645078a11369565d2b0e942b54f9297022c91a271cf",
+      "saved_text_lines": 1,
+      "saved_text_chars": 1132,
+      "read_ranges_inclusive": [
+        [
+          1,
+          1
+        ]
+      ],
+      "whole_comment_and_available_ancestors_read_by_agent": true,
+      "new_semantic_reread_on_2026_12_08": false,
+      "proof_method": "Prior delegated agent reading remitted after exact physical SHA-256 and full inclusive range verification on 2026-12-08.",
+      "prior_semantic_reading_completed_at_utc": "2026-11-26T21:07:54.100304+00:00",
+      "available_ancestors": [],
+      "scope_limit": "This saved comment and available ancestors only; not all comments, article body, images, linked material or comment pagination."
+    },
+    {
+      "partition": "B",
+      "position": 68,
+      "object_kind": "reader_comment",
+      "comment_id": "comment-842334",
+      "author_displayed": "Ava says",
+      "date_displayed": "September 20, 2021 at 5:02 pm",
+      "article_url": "https://www.westonaprice.org/health-topics/interview-with-david-martin-its-gene-therapy-not-a-vaccine/",
+      "comment_url": "https://www.westonaprice.org/health-topics/interview-with-david-martin-its-gene-therapy-not-a-vaccine/#comment-842334",
+      "classification": "Ruído: sobrenome",
+      "own_summary": "Stock é sobrenome de pessoa em comentário sobre vacinas; não caldo.",
+      "text_sha256": "8f016d50aad5babbb75fa2be8ffba4636170ebded90dda7be8cea846f0e140a4",
+      "saved_text_lines": 15,
+      "saved_text_chars": 3899,
+      "read_ranges_inclusive": [
+        [
+          1,
+          15
+        ]
+      ],
+      "whole_comment_and_available_ancestors_read_by_agent": true,
+      "new_semantic_reread_on_2026_12_08": false,
+      "proof_method": "Prior delegated agent reading remitted after exact physical SHA-256 and full inclusive range verification on 2026-12-08.",
+      "prior_semantic_reading_completed_at_utc": "2026-11-26T21:07:54.102172+00:00",
+      "available_ancestors": [],
+      "scope_limit": "This saved comment and available ancestors only; not all comments, article body, images, linked material or comment pagination."
+    },
+    {
+      "partition": "B",
+      "position": 69,
+      "object_kind": "reader_comment",
+      "comment_id": "comment-1408605",
+      "author_displayed": "MonstersInc says",
+      "date_displayed": "May 19, 2023 at 7:39 pm",
+      "article_url": "https://www.westonaprice.org/health-topics/know-your-fats/fatty-acid-analysis-of-grass-fed-and-grain-fed-beef-tallow/",
+      "comment_url": "https://www.westonaprice.org/health-topics/know-your-fats/fatty-acid-analysis-of-grass-fed-and-grain-fed-beef-tallow/#comment-1408605",
+      "classification": "Sem ingrediente alvo",
+      "own_summary": "Comentário e ancestrais sobre médicos e alimentação bovina, sem caldo, gelatina, tutano ou receita.",
+      "text_sha256": "f027c3183fc03814f04312248c9ee7a7f63cd7f17b324b6804f1709f0114f5dc",
+      "saved_text_lines": 1,
+      "saved_text_chars": 203,
+      "read_ranges_inclusive": [
+        [
+          1,
+          1
+        ]
+      ],
+      "whole_comment_and_available_ancestors_read_by_agent": true,
+      "new_semantic_reread_on_2026_12_08": false,
+      "proof_method": "Prior delegated agent reading remitted after exact physical SHA-256 and full inclusive range verification on 2026-12-08.",
+      "prior_semantic_reading_completed_at_utc": "2026-11-26T21:08:08.666004+00:00",
+      "available_ancestors": [
+        {
+          "comment_id": "comment-868836",
+          "author_displayed": "Annie says",
+          "date_displayed": "October 10, 2021 at 11:22 pm",
+          "url": "https://www.westonaprice.org/health-topics/know-your-fats/fatty-acid-analysis-of-grass-fed-and-grain-fed-beef-tallow/#comment-868836",
+          "text_sha256": "e0069848c071f7948b44c3017802333d768d2db3ad72f949a98ae5e759af2f8e",
+          "read_ranges_inclusive": [
+            [
+              1,
+              1
+            ]
+          ]
+        },
+        {
+          "comment_id": "comment-825463",
+          "author_displayed": "Heather says",
+          "date_displayed": "September 2, 2021 at 9:32 pm",
+          "url": "https://www.westonaprice.org/health-topics/know-your-fats/fatty-acid-analysis-of-grass-fed-and-grain-fed-beef-tallow/#comment-825463",
+          "text_sha256": "7181822b74e166847e742e99ead328c2c97ccfbfdb01dd022e07f965ac0fea15",
+          "read_ranges_inclusive": [
+            [
+              1,
+              1
+            ]
+          ]
+        }
+      ],
+      "scope_limit": "This saved comment and available ancestors only; not all comments, article body, images, linked material or comment pagination."
+    },
+    {
+      "partition": "B",
+      "position": 70,
+      "object_kind": "reader_comment",
+      "comment_id": "comment-96193",
+      "author_displayed": "Dr. Jim says",
+      "date_displayed": "December 23, 2017 at 10:01 pm",
+      "article_url": "https://www.westonaprice.org/health-topics/know-your-fats/fatty-acid-requirements-for-women/",
+      "comment_url": "https://www.westonaprice.org/health-topics/know-your-fats/fatty-acid-requirements-for-women/#comment-96193",
+      "classification": "Gelatina: alegação sem fórmula",
+      "own_summary": "Recomenda gelatina com gorduras saturadas para digestão; opinião sem quantidade, forma ou método, não análise de caldo.",
+      "text_sha256": "b68a48b903b587dd44eeede0a90dedd40fd2bf2bd1f972a9468edd6ae6e32451",
+      "saved_text_lines": 3,
+      "saved_text_chars": 594,
+      "read_ranges_inclusive": [
+        [
+          1,
+          3
+        ]
+      ],
+      "whole_comment_and_available_ancestors_read_by_agent": true,
+      "new_semantic_reread_on_2026_12_08": false,
+      "proof_method": "Prior delegated agent reading remitted after exact physical SHA-256 and full inclusive range verification on 2026-12-08.",
+      "prior_semantic_reading_completed_at_utc": "2026-11-26T21:08:08.667511+00:00",
+      "available_ancestors": [
+        {
+          "comment_id": "comment-5483",
+          "author_displayed": "Julie Franklin says",
+          "date_displayed": "December 13, 2015 at 7:17 pm",
+          "url": "https://www.westonaprice.org/health-topics/know-your-fats/fatty-acid-requirements-for-women/#comment-5483",
+          "text_sha256": "bb2ca4e7d73759a3c31e04b8447a19023b63c54ca47d3b275784bb41e3955d43",
+          "read_ranges_inclusive": [
+            [
+              1,
+              1
+            ]
+          ]
+        }
+      ],
+      "scope_limit": "This saved comment and available ancestors only; not all comments, article body, images, linked material or comment pagination."
+    },
+    {
+      "partition": "B",
+      "position": 71,
+      "object_kind": "reader_comment",
+      "comment_id": "comment-5397",
+      "author_displayed": "John Lucich says",
+      "date_displayed": "July 23, 2013 at 7:34 am",
+      "article_url": "https://www.westonaprice.org/health-topics/know-your-fats/in-the-land-of-oz-the-latest-attack-on-coconut-oil/",
+      "comment_url": "https://www.westonaprice.org/health-topics/know-your-fats/in-the-land-of-oz-the-latest-attack-on-coconut-oil/#comment-5397",
+      "classification": "Caldo: bem-estar relatado",
+      "own_summary": "Associa dieta com óleo de coco e bone broth a bem-estar após evento clínico; intervenção múltipla, sem dose, fórmula ou efeito isolado demonstrado.",
+      "text_sha256": "fb1a0d6f6fcd090bab6dfc392f9ae7b600e0e59b3852194472b6a4c74d3841d3",
+      "saved_text_lines": 2,
+      "saved_text_chars": 660,
+      "read_ranges_inclusive": [
+        [
+          1,
+          2
+        ]
+      ],
+      "whole_comment_and_available_ancestors_read_by_agent": true,
+      "new_semantic_reread_on_2026_12_08": false,
+      "proof_method": "Prior delegated agent reading remitted after exact physical SHA-256 and full inclusive range verification on 2026-12-08.",
+      "prior_semantic_reading_completed_at_utc": "2026-11-26T21:08:08.668753+00:00",
+      "available_ancestors": [],
+      "scope_limit": "This saved comment and available ancestors only; not all comments, article body, images, linked material or comment pagination."
+    },
+    {
+      "partition": "B",
+      "position": 72,
+      "object_kind": "reader_comment",
+      "comment_id": "comment-5492",
+      "author_displayed": "Justine says",
+      "date_displayed": "September 16, 2016 at 9:45 am",
+      "article_url": "https://www.westonaprice.org/health-topics/know-your-fats/saturated-fats-and-the-kidneys/",
+      "comment_url": "https://www.westonaprice.org/health-topics/know-your-fats/saturated-fats-and-the-kidneys/#comment-5492",
+      "classification": "Caldo: relato gestacional",
+      "own_summary": "Atribui melhora de sintomas ao caldo; descreve origem como basicamente um frango inteiro, sem peso, água, cocção, temperatura ou rendimento. Não demonstra segurança ou eficácia.",
+      "text_sha256": "00b2a89741ba27be651ca4ac1a6ff48d7db8199b57bec230ed008cd4d6efae7c",
+      "saved_text_lines": 1,
+      "saved_text_chars": 699,
+      "read_ranges_inclusive": [
+        [
+          1,
+          1
+        ]
+      ],
+      "whole_comment_and_available_ancestors_read_by_agent": true,
+      "new_semantic_reread_on_2026_12_08": false,
+      "proof_method": "Prior delegated agent reading remitted after exact physical SHA-256 and full inclusive range verification on 2026-12-08.",
+      "prior_semantic_reading_completed_at_utc": "2026-11-26T21:08:08.670172+00:00",
+      "available_ancestors": [],
+      "scope_limit": "This saved comment and available ancestors only; not all comments, article body, images, linked material or comment pagination."
+    },
+    {
+      "partition": "B",
+      "position": 73,
+      "object_kind": "reader_comment",
+      "comment_id": "comment-509526",
+      "author_displayed": "Nina says",
+      "date_displayed": "March 24, 2020 at 12:06 am",
+      "article_url": "https://www.westonaprice.org/health-topics/know-your-fats/the-great-con-ola/",
+      "comment_url": "https://www.westonaprice.org/health-topics/know-your-fats/the-great-con-ola/#comment-509526",
+      "classification": "Pigmentação capilar sem caldo",
+      "own_summary": "Associa duas tablespoons de canola a fios brancos e relata retorno ao loiro em 1–3 dias ao parar, com incerteza sobre reflexos. Anedota sem teste de pigmento ou relação com caldo.",
+      "text_sha256": "f448f426492f038d76586d89643274a28936e1de8485484faf8d8a60a2a9f92b",
+      "saved_text_lines": 2,
+      "saved_text_chars": 1998,
+      "read_ranges_inclusive": [
+        [
+          1,
+          2
+        ]
+      ],
+      "whole_comment_and_available_ancestors_read_by_agent": true,
+      "new_semantic_reread_on_2026_12_08": false,
+      "proof_method": "Prior delegated agent reading remitted after exact physical SHA-256 and full inclusive range verification on 2026-12-08.",
+      "prior_semantic_reading_completed_at_utc": "2026-11-26T21:08:08.671697+00:00",
+      "available_ancestors": [
+        {
+          "comment_id": "comment-378443",
+          "author_displayed": "Annie says",
+          "date_displayed": "August 31, 2019 at 4:10 am",
+          "url": "https://www.westonaprice.org/health-topics/know-your-fats/the-great-con-ola/#comment-378443",
+          "text_sha256": "f0804460c7c1c925c6fa7a8dafb180af7b4d594ae492f3a88edb57f19a68c558",
+          "read_ranges_inclusive": [
+            [
+              1,
+              1
+            ]
+          ]
+        }
+      ],
+      "scope_limit": "This saved comment and available ancestors only; not all comments, article body, images, linked material or comment pagination."
+    },
+    {
+      "partition": "B",
+      "position": 74,
+      "object_kind": "reader_comment",
+      "comment_id": "comment-1071666",
+      "author_displayed": "Jennifer says",
+      "date_displayed": "April 9, 2022 at 11:54 am",
+      "article_url": "https://www.westonaprice.org/health-topics/making-it-practical/milk-it-does-a-body-good/",
+      "comment_url": "https://www.westonaprice.org/health-topics/making-it-practical/milk-it-does-a-body-good/#comment-1071666",
+      "classification": "Caldo: pergunta sobre reação",
+      "own_summary": "Pergunta sobre reações a bone broth em discussão de histamina; sem dose, fórmula, análise de histamina ou causalidade comprovada.",
+      "text_sha256": "3e34f515171b5779770fe09c3fb13cfbccf5b595108cb41b9474ec2af93dd2b1",
+      "saved_text_lines": 1,
+      "saved_text_chars": 419,
+      "read_ranges_inclusive": [
+        [
+          1,
+          1
+        ]
+      ],
+      "whole_comment_and_available_ancestors_read_by_agent": true,
+      "new_semantic_reread_on_2026_12_08": false,
+      "proof_method": "Prior delegated agent reading remitted after exact physical SHA-256 and full inclusive range verification on 2026-12-08.",
+      "prior_semantic_reading_completed_at_utc": "2026-11-26T21:08:21.472284+00:00",
+      "available_ancestors": [],
+      "scope_limit": "This saved comment and available ancestors only; not all comments, article body, images, linked material or comment pagination."
+    },
+    {
+      "partition": "B",
+      "position": 75,
+      "object_kind": "reader_comment",
+      "comment_id": "comment-1205882",
+      "author_displayed": "Holli says",
+      "date_displayed": "July 15, 2022 at 7:08 am",
+      "article_url": "https://www.westonaprice.org/health-topics/making-it-practical/milk-it-does-a-body-good/",
+      "comment_url": "https://www.westonaprice.org/health-topics/making-it-practical/milk-it-does-a-body-good/#comment-1205882",
+      "classification": "Caldo/colágeno: relato adverso",
+      "own_summary": "Relata dor e inflamação intestinal associadas a caldo e colágeno bovinos; sem teste confirmatório, dose ou fórmula. Não universalizar.",
+      "text_sha256": "27ce546eb5391b87ad5cd1091891c87405c75b350b52ad8559281b4421fb3613",
+      "saved_text_lines": 1,
+      "saved_text_chars": 303,
+      "read_ranges_inclusive": [
+        [
+          1,
+          1
+        ]
+      ],
+      "whole_comment_and_available_ancestors_read_by_agent": true,
+      "new_semantic_reread_on_2026_12_08": false,
+      "proof_method": "Prior delegated agent reading remitted after exact physical SHA-256 and full inclusive range verification on 2026-12-08.",
+      "prior_semantic_reading_completed_at_utc": "2026-11-26T21:08:21.475019+00:00",
+      "available_ancestors": [
+        {
+          "comment_id": "comment-1071666",
+          "author_displayed": "Jennifer says",
+          "date_displayed": "April 9, 2022 at 11:54 am",
+          "url": "https://www.westonaprice.org/health-topics/making-it-practical/milk-it-does-a-body-good/#comment-1071666",
+          "text_sha256": "3e34f515171b5779770fe09c3fb13cfbccf5b595108cb41b9474ec2af93dd2b1",
+          "read_ranges_inclusive": [
+            [
+              1,
+              1
+            ]
+          ]
+        }
+      ],
+      "scope_limit": "This saved comment and available ancestors only; not all comments, article body, images, linked material or comment pagination."
+    },
+    {
+      "partition": "B",
+      "position": 76,
+      "object_kind": "reader_comment",
+      "comment_id": "comment-801472",
+      "author_displayed": "Val says",
+      "date_displayed": "August 3, 2021 at 12:54 pm",
+      "article_url": "https://www.westonaprice.org/health-topics/making-it-practical/taking-the-fear-out-of-eating-fat/",
+      "comment_url": "https://www.westonaprice.org/health-topics/making-it-practical/taking-the-fear-out-of-eating-fat/#comment-801472",
+      "classification": "Caldo: bem-estar relatado",
+      "own_summary": "Relata energia após sopa de bone broth e aveia demolhada numa janela de dois dias. Sem receita; aveia não é identificada como ingrediente da sopa; não isola causalidade.",
+      "text_sha256": "799b2373a6786a309c4a73e8bcd624350983cbd9905d803d87633062bd5899cc",
+      "saved_text_lines": 1,
+      "saved_text_chars": 526,
+      "read_ranges_inclusive": [
+        [
+          1,
+          1
+        ]
+      ],
+      "whole_comment_and_available_ancestors_read_by_agent": true,
+      "new_semantic_reread_on_2026_12_08": false,
+      "proof_method": "Prior delegated agent reading remitted after exact physical SHA-256 and full inclusive range verification on 2026-12-08.",
+      "prior_semantic_reading_completed_at_utc": "2026-11-26T21:08:21.476923+00:00",
+      "available_ancestors": [
+        {
+          "comment_id": "comment-5595",
+          "author_displayed": "Lori Knight says",
+          "date_displayed": "December 3, 2014 at 7:57 am",
+          "url": "https://www.westonaprice.org/health-topics/making-it-practical/taking-the-fear-out-of-eating-fat/#comment-5595",
+          "text_sha256": "6b69898aa568d1c819591b38576007379255f41b95d87a90e39d69ef33bb798d",
+          "read_ranges_inclusive": [
+            [
+              1,
+              1
+            ]
+          ]
+        }
+      ],
+      "scope_limit": "This saved comment and available ancestors only; not all comments, article body, images, linked material or comment pagination."
+    },
+    {
+      "partition": "B",
+      "position": 77,
+      "object_kind": "reader_comment",
+      "comment_id": "comment-4075",
+      "author_displayed": "Martirunion.Wordpress.Com says",
+      "date_displayed": "August 30, 2014 at 2:12 am",
+      "article_url": "https://www.westonaprice.org/health-topics/metals-and-the-mind/",
+      "comment_url": "https://www.westonaprice.org/health-topics/metals-and-the-mind/#comment-4075",
+      "classification": "Ruído: produção endógena",
+      "own_summary": "Texto fragmentário sobre pele e produção corporal de colágeno; sem colágeno alimentar, caldo ou fórmula identificada.",
+      "text_sha256": "0dd3d6587f810e142f4767143fb847b146fd62d5bb05e4dcd602a4df6f25454d",
+      "saved_text_lines": 24,
+      "saved_text_chars": 1746,
+      "read_ranges_inclusive": [
+        [
+          1,
+          24
+        ]
+      ],
+      "whole_comment_and_available_ancestors_read_by_agent": true,
+      "new_semantic_reread_on_2026_12_08": false,
+      "proof_method": "Prior delegated agent reading remitted after exact physical SHA-256 and full inclusive range verification on 2026-12-08.",
+      "prior_semantic_reading_completed_at_utc": "2026-11-26T21:08:21.479106+00:00",
+      "available_ancestors": [],
+      "scope_limit": "This saved comment and available ancestors only; not all comments, article body, images, linked material or comment pagination."
+    },
+    {
+      "partition": "B",
+      "position": 78,
+      "object_kind": "reader_comment",
+      "comment_id": "comment-67052",
+      "author_displayed": "Charles Gale says",
+      "date_displayed": "September 3, 2017 at 4:39 pm",
+      "article_url": "https://www.westonaprice.org/health-topics/modern-diseases/cholesterol-sulfate-deficiency-coronary-heart-disease/",
+      "comment_url": "https://www.westonaprice.org/health-topics/modern-diseases/cholesterol-sulfate-deficiency-coronary-heart-disease/#comment-67052",
+      "classification": "Caldo: hipótese e perguntas",
+      "own_summary": "Menciona bone broth e alho numa hipótese metabólica e pede testes/suplementos; sem fórmula, composição medida ou ensaio.",
+      "text_sha256": "9da0f68157ac520a97bb22d38b4a30af9cdbdf375216b05568043b7c994662f8",
+      "saved_text_lines": 13,
+      "saved_text_chars": 1247,
+      "read_ranges_inclusive": [
+        [
+          1,
+          13
+        ]
+      ],
+      "whole_comment_and_available_ancestors_read_by_agent": true,
+      "new_semantic_reread_on_2026_12_08": false,
+      "proof_method": "Prior delegated agent reading remitted after exact physical SHA-256 and full inclusive range verification on 2026-12-08.",
+      "prior_semantic_reading_completed_at_utc": "2026-11-26T21:08:21.481190+00:00",
+      "available_ancestors": [],
+      "scope_limit": "This saved comment and available ancestors only; not all comments, article body, images, linked material or comment pagination."
+    },
+    {
+      "partition": "B",
+      "position": 79,
+      "object_kind": "reader_comment",
+      "comment_id": "comment-5692",
+      "author_displayed": "Margaret says",
+      "date_displayed": "June 27, 2015 at 2:56 pm",
+      "article_url": "https://www.westonaprice.org/health-topics/modern-diseases/the-great-iodine-debate/",
+      "comment_url": "https://www.westonaprice.org/health-topics/modern-diseases/the-great-iodine-debate/#comment-5692",
+      "classification": "Fora da ficha culinária: tratamento",
+      "own_summary": "Discussão e ancestrais sobre boro e tratamento, sem caldo ou gelatina alimentar; orientações clínicas não adotadas.",
+      "text_sha256": "0d8fa768be2ebbc9adba820c68294da82795544ab404cdf370e189d69c82e02d",
+      "saved_text_lines": 1,
+      "saved_text_chars": 128,
+      "read_ranges_inclusive": [
+        [
+          1,
+          1
+        ]
+      ],
+      "whole_comment_and_available_ancestors_read_by_agent": true,
+      "new_semantic_reread_on_2026_12_08": false,
+      "proof_method": "Prior delegated agent reading remitted after exact physical SHA-256 and full inclusive range verification on 2026-12-08.",
+      "prior_semantic_reading_completed_at_utc": "2026-11-26T21:08:35.912809+00:00",
+      "available_ancestors": [
+        {
+          "comment_id": "comment-5690",
+          "author_displayed": "rich says",
+          "date_displayed": "June 1, 2015 at 12:51 am",
+          "url": "https://www.westonaprice.org/health-topics/modern-diseases/the-great-iodine-debate/#comment-5690",
+          "text_sha256": "9c5621c0213dc73ccc19099c2e1ec7561d45bddd89150f67b7eef74d93ef3d8f",
+          "read_ranges_inclusive": [
+            [
+              1,
+              2
+            ]
+          ]
+        },
+        {
+          "comment_id": "comment-5686",
+          "author_displayed": "Phil says",
+          "date_displayed": "January 28, 2015 at 10:56 pm",
+          "url": "https://www.westonaprice.org/health-topics/modern-diseases/the-great-iodine-debate/#comment-5686",
+          "text_sha256": "561c866de5dfdf3b16120410c2d2aa7283ab9724164feebc0787242e441604ee",
+          "read_ranges_inclusive": [
+            [
+              1,
+              3
+            ]
+          ]
+        },
+        {
+          "comment_id": "comment-5680",
+          "author_displayed": "Jerry Segers says",
+          "date_displayed": "August 31, 2014 at 11:50 am",
+          "url": "https://www.westonaprice.org/health-topics/modern-diseases/the-great-iodine-debate/#comment-5680",
+          "text_sha256": "355b221dcfca93fac662f842c27f6a033494b84445aba49bda96185db33f7504",
+          "read_ranges_inclusive": [
+            [
+              1,
+              11
+            ]
+          ]
+        },
+        {
+          "comment_id": "comment-5679",
+          "author_displayed": "debbie says",
+          "date_displayed": "July 20, 2014 at 5:55 pm",
+          "url": "https://www.westonaprice.org/health-topics/modern-diseases/the-great-iodine-debate/#comment-5679",
+          "text_sha256": "878dfcf3e47c1da2a5de51d5758d2c3afb50cb3fd9fffdff6cff8692482adba1",
+          "read_ranges_inclusive": [
+            [
+              1,
+              1
+            ]
+          ]
+        }
+      ],
+      "scope_limit": "This saved comment and available ancestors only; not all comments, article body, images, linked material or comment pagination."
+    },
+    {
+      "partition": "B",
+      "position": 80,
+      "object_kind": "reader_comment",
+      "comment_id": "comment-1772959",
+      "author_displayed": "A.M777 says",
+      "date_displayed": "November 9, 2025 at 5:47 am",
+      "article_url": "https://www.westonaprice.org/health-topics/modern-diseases/the-great-iodine-debate/",
+      "comment_url": "https://www.westonaprice.org/health-topics/modern-diseases/the-great-iodine-debate/#comment-1772959",
+      "classification": "Caldo vegetal: menção",
+      "own_summary": "Kombu/dashi em miso, marinadas e ramen; wakame em sopas. Sem ingrediente animal, quantidades, método, tempo, temperatura ou rendimento explicitados; iodo não foi medido por caldo.",
+      "text_sha256": "d6736a5fbdddd1ac493301a24eb108480b702b974ab45c1d833c893bd1c6b153",
+      "saved_text_lines": 1,
+      "saved_text_chars": 637,
+      "read_ranges_inclusive": [
+        [
+          1,
+          1
+        ]
+      ],
+      "whole_comment_and_available_ancestors_read_by_agent": true,
+      "new_semantic_reread_on_2026_12_08": false,
+      "proof_method": "Prior delegated agent reading remitted after exact physical SHA-256 and full inclusive range verification on 2026-12-08.",
+      "prior_semantic_reading_completed_at_utc": "2026-11-26T21:08:35.915161+00:00",
+      "available_ancestors": [
+        {
+          "comment_id": "comment-1655936",
+          "author_displayed": "Casting Out Nines says",
+          "date_displayed": "November 20, 2024 at 5:53 pm",
+          "url": "https://www.westonaprice.org/health-topics/modern-diseases/the-great-iodine-debate/#comment-1655936",
+          "text_sha256": "71a5c9adaae688898b11f38b0f107ab44431618b4b9fe32d20882dd8f09c3911",
+          "read_ranges_inclusive": [
+            [
+              1,
+              5
+            ]
+          ]
+        }
+      ],
+      "scope_limit": "This saved comment and available ancestors only; not all comments, article body, images, linked material or comment pagination."
+    },
+    {
+      "partition": "B",
+      "position": 81,
+      "object_kind": "reader_comment",
+      "comment_id": "comment-5917",
+      "author_displayed": "LHay says",
+      "date_displayed": "October 6, 2014 at 5:37 am",
+      "article_url": "https://www.westonaprice.org/health-topics/modern-diseases/type-3-diabetes-metabolic-causes-of-alzheimers-disease/",
+      "comment_url": "https://www.westonaprice.org/health-topics/modern-diseases/type-3-diabetes-metabolic-causes-of-alzheimers-disease/#comment-5917",
+      "classification": "Caldo: uso relatado",
+      "own_summary": "Cuidadora relata oferecer bone broth, sem quantidade ou preparo e sem efeito comprovado; pergunta nutricional não é análise do caldo.",
+      "text_sha256": "059bf15418738913c38c53160775c726c6e6d6715edde1948e2a1e58e963f716",
+      "saved_text_lines": 4,
+      "saved_text_chars": 925,
+      "read_ranges_inclusive": [
+        [
+          1,
+          4
+        ]
+      ],
+      "whole_comment_and_available_ancestors_read_by_agent": true,
+      "new_semantic_reread_on_2026_12_08": false,
+      "proof_method": "Prior delegated agent reading remitted after exact physical SHA-256 and full inclusive range verification on 2026-12-08.",
+      "prior_semantic_reading_completed_at_utc": "2026-11-26T21:08:35.917328+00:00",
+      "available_ancestors": [],
+      "scope_limit": "This saved comment and available ancestors only; not all comments, article body, images, linked material or comment pagination."
+    },
+    {
+      "partition": "B",
+      "position": 82,
+      "object_kind": "reader_comment",
+      "comment_id": "comment-8628",
+      "author_displayed": "Dee says",
+      "date_displayed": "January 19, 2015 at 1:00 am",
+      "article_url": "https://www.westonaprice.org/health-topics/modern-foods/msg-in-infant-formula/",
+      "comment_url": "https://www.westonaprice.org/health-topics/modern-foods/msg-in-infant-formula/#comment-8628",
+      "classification": "Fora da ficha adulta: fórmula infantil",
+      "own_summary": "Pergunta sobre segurança de gelatina/ácido glutâmico em fórmula infantil, sem dose, fórmula ou estudo.",
+      "text_sha256": "9e044c396e8c5715f65b7ff0b9ef43b97e6a048b9509e27b0da7bf3ce04ec034",
+      "saved_text_lines": 1,
+      "saved_text_chars": 189,
+      "read_ranges_inclusive": [
+        [
+          1,
+          1
+        ]
+      ],
+      "whole_comment_and_available_ancestors_read_by_agent": true,
+      "new_semantic_reread_on_2026_12_08": false,
+      "proof_method": "Prior delegated agent reading remitted after exact physical SHA-256 and full inclusive range verification on 2026-12-08.",
+      "prior_semantic_reading_completed_at_utc": "2026-11-26T21:08:35.919036+00:00",
+      "available_ancestors": [],
+      "scope_limit": "This saved comment and available ancestors only; not all comments, article body, images, linked material or comment pagination."
+    },
+    {
+      "partition": "B",
+      "position": 83,
+      "object_kind": "reader_comment",
+      "comment_id": "comment-8629",
+      "author_displayed": "Tim Boyd says",
+      "date_displayed": "January 19, 2015 at 12:19 pm",
+      "article_url": "https://www.westonaprice.org/health-topics/modern-foods/msg-in-infant-formula/",
+      "comment_url": "https://www.westonaprice.org/health-topics/modern-foods/msg-in-infant-formula/#comment-8629",
+      "classification": "Fora da ficha adulta: resposta infantil",
+      "own_summary": "Resposta distingue glutamine in broth de MSG processado; a pergunta usa glutamic acid. Termos preservados, sem harmonizar a bioquímica ou validar segurança; sem fórmula ou análise quantitativa.",
+      "text_sha256": "0fa1419cb51d7c3870a0a690d4b88850d17cbe483ea1608f6e28ac35b766bcba",
+      "saved_text_lines": 1,
+      "saved_text_chars": 148,
+      "read_ranges_inclusive": [
+        [
+          1,
+          1
+        ]
+      ],
+      "whole_comment_and_available_ancestors_read_by_agent": true,
+      "new_semantic_reread_on_2026_12_08": false,
+      "proof_method": "Prior delegated agent reading remitted after exact physical SHA-256 and full inclusive range verification on 2026-12-08.",
+      "prior_semantic_reading_completed_at_utc": "2026-11-26T21:08:35.920606+00:00",
+      "available_ancestors": [
+        {
+          "comment_id": "comment-8628",
+          "author_displayed": "Dee says",
+          "date_displayed": "January 19, 2015 at 1:00 am",
+          "url": "https://www.westonaprice.org/health-topics/modern-foods/msg-in-infant-formula/#comment-8628",
+          "text_sha256": "9e044c396e8c5715f65b7ff0b9ef43b97e6a048b9509e27b0da7bf3ce04ec034",
+          "read_ranges_inclusive": [
+            [
+              1,
+              1
+            ]
+          ]
+        }
+      ],
+      "scope_limit": "This saved comment and available ancestors only; not all comments, article body, images, linked material or comment pagination."
+    }
+  ],
+  "ancestors_unique": [
+    {
+      "comment_id": "comment-640692",
+      "author_displayed": "Pure Energy says",
+      "date_displayed": "October 23, 2020 at 7:43 pm",
+      "url": "https://www.westonaprice.org/health-topics/faq-miscellaneous/#comment-640692",
+      "text_sha256": "71334a46714881d55151d553b5bc6823d7ab6f323a3edd3cb88cfd152c1e7d3c",
+      "read_ranges_inclusive": [
+        [
+          1,
+          5
+        ]
+      ]
+    },
+    {
+      "comment_id": "comment-8677",
+      "author_displayed": "Eliza says",
+      "date_displayed": "January 26, 2017 at 2:01 am",
+      "url": "https://www.westonaprice.org/health-topics/farm-ranch/livestock-can-save-us/#comment-8677",
+      "text_sha256": "dbfcd623a33f57784541aecd25425da6e16617456bb3746d77821670ba4f3cf4",
+      "read_ranges_inclusive": [
+        [
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "comment_id": "comment-107696",
+      "author_displayed": "anne says",
+      "date_displayed": "February 14, 2018 at 5:55 pm",
+      "url": "https://www.westonaprice.org/health-topics/food-features/how-does-pork-prepared-in-various-ways-affect-the-blood/#comment-107696",
+      "text_sha256": "5c0379d6ac3fda557dd7d95ef5ba9f9e6bfe51cf953c682dcfa47375d65c615d",
+      "read_ranges_inclusive": [
+        [
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "comment_id": "comment-4909",
+      "author_displayed": "Margaret says",
+      "date_displayed": "March 24, 2016 at 2:01 pm",
+      "url": "https://www.westonaprice.org/health-topics/food-features/nightshades/#comment-4909",
+      "text_sha256": "22b6369703848655422c6352693fd535c86865039637ca4549b9996a894a7a0c",
+      "read_ranges_inclusive": [
+        [
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "comment_id": "comment-4872",
+      "author_displayed": "Preston Glover says",
+      "date_displayed": "August 31, 2014 at 5:01 am",
+      "url": "https://www.westonaprice.org/health-topics/food-features/nightshades/#comment-4872",
+      "text_sha256": "5f9892b4f23459c724c5c2c92c2f6d4b2758f59426d8742144163ded92da3620",
+      "read_ranges_inclusive": [
+        [
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "comment_id": "comment-97721",
+      "author_displayed": "DrJim says",
+      "date_displayed": "December 30, 2017 at 6:57 pm",
+      "url": "https://www.westonaprice.org/health-topics/food-features/put-lard-back-in-your-larder/#comment-97721",
+      "text_sha256": "f60865ad6d64361c5f5921e16fb71a7eef1e898d18e9794c99192d2f6d5e34b0",
+      "read_ranges_inclusive": [
+        [
+          1,
+          2
+        ]
+      ]
+    },
+    {
+      "comment_id": "comment-98910",
+      "author_displayed": "DrJim says",
+      "date_displayed": "January 5, 2018 at 1:05 pm",
+      "url": "https://www.westonaprice.org/health-topics/food-features/the-holiday-berry/#comment-98910",
+      "text_sha256": "7a609018b193590cd010bfce103a953e51c4eac102067f5ade15fcd1bccddeb3",
+      "read_ranges_inclusive": [
+        [
+          1,
+          4
+        ]
+      ]
+    },
+    {
+      "comment_id": "comment-5270",
+      "author_displayed": "Janine says",
+      "date_displayed": "July 22, 2015 at 5:10 pm",
+      "url": "https://www.westonaprice.org/health-topics/health-issues/trends-in-home-prepared-diets-for-pets/#comment-5270",
+      "text_sha256": "7235926fec9e219c12fb072c099a3eb8aa181ce66ca45fcddaa369d206564187",
+      "read_ranges_inclusive": [
+        [
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "comment_id": "comment-464008",
+      "author_displayed": "June says",
+      "date_displayed": "November 22, 2019 at 8:12 am",
+      "url": "https://www.westonaprice.org/health-topics/homeoprophylaxis-in-india/#comment-464008",
+      "text_sha256": "e91681bdc406a34b7189fb8ff221fa0113a2113ec8b1f660db38dfba34625f7f",
+      "read_ranges_inclusive": [
+        [
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "comment_id": "comment-1785410",
+      "author_displayed": "Jackie says",
+      "date_displayed": "January 19, 2026 at 10:44 pm",
+      "url": "https://www.westonaprice.org/health-topics/infants-and-children-faqs/#comment-1785410",
+      "text_sha256": "2d08145e0a93e44d8562668327bbc1df8442709f7092d6420e8f234181bf02e5",
+      "read_ranges_inclusive": [
+        [
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "comment_id": "comment-868836",
+      "author_displayed": "Annie says",
+      "date_displayed": "October 10, 2021 at 11:22 pm",
+      "url": "https://www.westonaprice.org/health-topics/know-your-fats/fatty-acid-analysis-of-grass-fed-and-grain-fed-beef-tallow/#comment-868836",
+      "text_sha256": "e0069848c071f7948b44c3017802333d768d2db3ad72f949a98ae5e759af2f8e",
+      "read_ranges_inclusive": [
+        [
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "comment_id": "comment-825463",
+      "author_displayed": "Heather says",
+      "date_displayed": "September 2, 2021 at 9:32 pm",
+      "url": "https://www.westonaprice.org/health-topics/know-your-fats/fatty-acid-analysis-of-grass-fed-and-grain-fed-beef-tallow/#comment-825463",
+      "text_sha256": "7181822b74e166847e742e99ead328c2c97ccfbfdb01dd022e07f965ac0fea15",
+      "read_ranges_inclusive": [
+        [
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "comment_id": "comment-5483",
+      "author_displayed": "Julie Franklin says",
+      "date_displayed": "December 13, 2015 at 7:17 pm",
+      "url": "https://www.westonaprice.org/health-topics/know-your-fats/fatty-acid-requirements-for-women/#comment-5483",
+      "text_sha256": "bb2ca4e7d73759a3c31e04b8447a19023b63c54ca47d3b275784bb41e3955d43",
+      "read_ranges_inclusive": [
+        [
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "comment_id": "comment-378443",
+      "author_displayed": "Annie says",
+      "date_displayed": "August 31, 2019 at 4:10 am",
+      "url": "https://www.westonaprice.org/health-topics/know-your-fats/the-great-con-ola/#comment-378443",
+      "text_sha256": "f0804460c7c1c925c6fa7a8dafb180af7b4d594ae492f3a88edb57f19a68c558",
+      "read_ranges_inclusive": [
+        [
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "comment_id": "comment-1071666",
+      "author_displayed": "Jennifer says",
+      "date_displayed": "April 9, 2022 at 11:54 am",
+      "url": "https://www.westonaprice.org/health-topics/making-it-practical/milk-it-does-a-body-good/#comment-1071666",
+      "text_sha256": "3e34f515171b5779770fe09c3fb13cfbccf5b595108cb41b9474ec2af93dd2b1",
+      "read_ranges_inclusive": [
+        [
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "comment_id": "comment-5595",
+      "author_displayed": "Lori Knight says",
+      "date_displayed": "December 3, 2014 at 7:57 am",
+      "url": "https://www.westonaprice.org/health-topics/making-it-practical/taking-the-fear-out-of-eating-fat/#comment-5595",
+      "text_sha256": "6b69898aa568d1c819591b38576007379255f41b95d87a90e39d69ef33bb798d",
+      "read_ranges_inclusive": [
+        [
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "comment_id": "comment-5690",
+      "author_displayed": "rich says",
+      "date_displayed": "June 1, 2015 at 12:51 am",
+      "url": "https://www.westonaprice.org/health-topics/modern-diseases/the-great-iodine-debate/#comment-5690",
+      "text_sha256": "9c5621c0213dc73ccc19099c2e1ec7561d45bddd89150f67b7eef74d93ef3d8f",
+      "read_ranges_inclusive": [
+        [
+          1,
+          2
+        ]
+      ]
+    },
+    {
+      "comment_id": "comment-5686",
+      "author_displayed": "Phil says",
+      "date_displayed": "January 28, 2015 at 10:56 pm",
+      "url": "https://www.westonaprice.org/health-topics/modern-diseases/the-great-iodine-debate/#comment-5686",
+      "text_sha256": "561c866de5dfdf3b16120410c2d2aa7283ab9724164feebc0787242e441604ee",
+      "read_ranges_inclusive": [
+        [
+          1,
+          3
+        ]
+      ]
+    },
+    {
+      "comment_id": "comment-5680",
+      "author_displayed": "Jerry Segers says",
+      "date_displayed": "August 31, 2014 at 11:50 am",
+      "url": "https://www.westonaprice.org/health-topics/modern-diseases/the-great-iodine-debate/#comment-5680",
+      "text_sha256": "355b221dcfca93fac662f842c27f6a033494b84445aba49bda96185db33f7504",
+      "read_ranges_inclusive": [
+        [
+          1,
+          11
+        ]
+      ]
+    },
+    {
+      "comment_id": "comment-5679",
+      "author_displayed": "debbie says",
+      "date_displayed": "July 20, 2014 at 5:55 pm",
+      "url": "https://www.westonaprice.org/health-topics/modern-diseases/the-great-iodine-debate/#comment-5679",
+      "text_sha256": "878dfcf3e47c1da2a5de51d5758d2c3afb50cb3fd9fffdff6cff8692482adba1",
+      "read_ranges_inclusive": [
+        [
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "comment_id": "comment-1655936",
+      "author_displayed": "Casting Out Nines says",
+      "date_displayed": "November 20, 2024 at 5:53 pm",
+      "url": "https://www.westonaprice.org/health-topics/modern-diseases/the-great-iodine-debate/#comment-1655936",
+      "text_sha256": "71a5c9adaae688898b11f38b0f107ab44431618b4b9fe32d20882dd8f09c3911",
+      "read_ranges_inclusive": [
+        [
+          1,
+          5
+        ]
+      ]
+    },
+    {
+      "comment_id": "comment-8628",
+      "author_displayed": "Dee says",
+      "date_displayed": "January 19, 2015 at 1:00 am",
+      "url": "https://www.westonaprice.org/health-topics/modern-foods/msg-in-infant-formula/#comment-8628",
+      "text_sha256": "9e044c396e8c5715f65b7ff0b9ef43b97e6a048b9509e27b0da7bf3ce04ec034",
+      "read_ranges_inclusive": [
+        [
+          1,
+          1
+        ]
+      ]
+    }
+  ],
+  "limits": [
+    "Noarticlebody,otherreplies,pagination,images,links,studiesreadbyassociation.",
+    "Sourcepositions61/62havesameTXThashbutdifferentIDs/times/parentage;notindependentrecipesorpeopleinferred.",
+    "Sorbet/icecreamformulalacksgelatindoseandotherparameters;notcompleteortestedlowcarbrecipe.",
+    "Adverseandfavorablecommentsarenotcausalclinicalevidence;haircolorcommenthasnobroth."
+  ]
+}

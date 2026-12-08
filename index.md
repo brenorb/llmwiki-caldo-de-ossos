@@ -348,3 +348,6 @@
 
 - [Wise Traditions253:íntegra lida, métodos econômicos e limites das alegações](wiki/fontes/wapf-audio-en253-leitura.md)
 - [Monica Ford:frango, peixe/limão/coco, misturas de ossos e slow cooker](wiki/temas/receitas-wapf-audio-en253.md)
+
+- [WAPF:42 comentários B — sorvete, relatos favoráveis/adversos e cabelo sem caldo](wiki/fontes/wapf-health-comentarios-b42.md)
+- [Sorvete decranberry:formulação do leitor, gelatina opcional e adaptação proposta](wiki/temas/receitas-wapf-comentarios-b42.md)

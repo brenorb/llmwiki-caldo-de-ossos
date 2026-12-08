@@ -274,3 +274,7 @@ O [cheesecake da conferência WAPF 2009](receitas-wapf-conferencia-2009.md#8--wa
 
 
 As [fichas de potted head e meat jelly do lote8](receitas-wapf-medidas-health8.md) preservam as unidades históricas e ausências das fontes. As [descrições romenas de piftie/toba](receitas-wapf-medidas-health7b.md) não dão as medidas do lote de teste desta wiki; fontes e adaptação permanecem separadas.
+
+## Sorvete decranberry de um leitor daWAPF
+
+O [cadernoB42](receitas-wapf-comentarios-b42.md#sorvete-de-cranberry-gelatina-é-opcional) preserva compota com2sacos decranberry sempeso,2maçãs, passas,½lata deconcentrado laranja-abacaxi semvolume, especiarias e1cup deágua. O leitor mistura a compota a creme/leite de coco/iogurte/sour cream para2quarts nominais; gelatina, rum com especiarias ou glicerina são alternativas sem dose. Não é receita completa ou keto: faltam proporções, dose/hidratação de gelatina e congelamento. A possibilidade editorial de retirar parte dosingredientes açucarados está identificada como não testada, sem completar a formulação original.

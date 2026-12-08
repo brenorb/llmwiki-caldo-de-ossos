@@ -1278,3 +1278,7 @@ Incorporados [42 comentários integrais](wiki/fontes/wapf-health-comentarios-a42
 ## [2026-12-08] ingestão |EN253:454linhas integrais e métodos de aproveitamento
 
 Concluída [íntegra deMonica Ford](wiki/fontes/wapf-audio-en253-leitura.md),37.448 caracteres/quatro hashes. O [caderno](wiki/temas/receitas-wapf-audio-en253.md) preserva ossos/aparas/cebola, misturas, slow cooker, peixe/limão/coco, molho e noodles, sem completar medidas ou rendimento. Convites, preços e receitas prometidas não são atuais/completos por inferência; “detox” e efeitos digestivos foram classificados como alegações. Base426 atualizada por novo delta para53GUIDs/56versões; snapshots anteriores preservados.
+
+## [2026-12-08] ingestão |42 comentários B:sorvete com gelatina e relatos distintos
+
+Incorporados [42 registros integrais remetidos](wiki/fontes/wapf-health-comentarios-b42.md),22ancestrais distintos, hashes/faixas conferidos. [Caderno42](wiki/temas/receitas-wapf-comentarios-b42.md) conserva sorvete decranberry2quarts e todas asvariantes/ausências; gelatina é alternativa semdose, saco12ozeditorial não foiimportado. Proposta nossa de menoscarboidratos rotulada não testada. Mantidos relatos favoráveis/adversos e cor capilar semcaldo, sem inferir efeito causal; revisor leuquatrofocais.

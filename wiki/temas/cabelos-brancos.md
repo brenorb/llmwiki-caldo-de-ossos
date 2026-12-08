@@ -57,3 +57,7 @@ A referência136 de *High Lysine Diet* (WAPF) é um [experimento de lisina em pa
 ## Menção histórica adicional
 
 O texto de Meyer M. Silverman, originalmente de1971 e reimpresso pela WAPF, associa alimentos processados a sinais de envelhecimento precoce e menciona cabelos grisalhos como hipótese dietética. Não apresenta intervenção de repigmentação, ensaio com caldo ou efeito de B9 isolada. Essa menção permanece como opinião histórica, sem alterar a avaliação clínica acima. [Identidade, edição e limites da leitura](../fontes/wapf-health-sinais12.md).
+
+## Anedota de cor dos fios sem caldo
+
+O comentárioB73 daWAPF descreve percepção de fios brancos ao usar canola e retorno ao loiro após parar, em1–3dias, com dúvida expressa sobre reflexos. Não relata caldo ou mede pigmento/raiz; é percepção subjetiva, sem comparação ou documentação de repigmentação. Não acrescenta evidência de efeito deB9/K/cobre ou caldo. [Fonte, ancestral e íntegra documentados](../fontes/wapf-health-comentarios-b42.md).

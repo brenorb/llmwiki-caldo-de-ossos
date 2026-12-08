@@ -1,13 +1,13 @@
 # Wise Traditions — conciliação de leituras de426 GUIDs
 
-O universo é a seleção fixa **237EN +189ES**, dentro dos RSS608EN/189ES. Há **435 versões ASR integrais** locais:426 originais, seis Ultra, duas V3chunk32 e uma execução isolada nova deEN181. A montagem corrigida de181 é derivação separada, sem nova passagem ASR integral. [Tabela atual de todas as435 versões](../../raw/wapf-audio-versoes435-en20b-2026-12-08.tsv) · [Provas e estados por versão](../../raw/wapf-audio-leituras-conciliacao426-2026-11-26.json).
+O universo é a seleção fixa **237EN +189ES**, dentro dos RSS608EN/189ES. Há **435 versões ASR integrais** locais:426 originais, seis Ultra, duas V3chunk32 e uma execução isolada nova deEN181. A montagem corrigida de181 é derivação separada, sem nova passagem ASR integral. [Tabela atual de todas as435 versões](../../raw/wapf-audio-versoes435-en20c-2026-12-08.tsv) · [Provas e estados por versão](../../raw/wapf-audio-leituras-conciliacao426-2026-11-26.json).
 
-| Controle | Base conciliada26/11 | Após181 e11novos,26/11 | Estado08/12,após lote20B |
+| Controle | Base conciliada26/11 | Após181 e11novos,26/11 | Estado08/12,após lote20c |
 |---|---:|---:|---:|
-| GUIDs com alguma versão integral e prova exata |39 (29EN/10ES)|51 (41EN/10ES)|**87 (77EN/10ES)**|
-| Versões ASR com prova exata de íntegra |42|54|**90**|
-| GUIDs sem declaração/prova integral localizada nesta base |387|375|**339**|
-| Versões sem prova exata integral localizada |393|381|**345**|
+| GUIDs com alguma versão integral e prova exata |39 (29EN/10ES)|51 (41EN/10ES)|**107 (97EN/10ES)**|
+| Versões ASR com prova exata de íntegra |42|54|**110**|
+| GUIDs sem declaração/prova integral localizada nesta base |387|375|**319**|
+| Versões sem prova exata integral localizada |393|381|**325**|
 
 Os [11 novos](wapf-audio-leitura11.md) somam4.171 linhas/402.467 caracteres; o revisor leu [181 integral](wapf-audio-en-181-leitura.md),332 linhas. Os12 GUIDs são distintos entre si e das39 provas anteriores. Nenhuma versão foi somada como episódio extra; o catálogo antigo permanece congelado e a atualização acrescenta deltas identificados porGUID/SHA. O revisor leu o parecer de conciliação completo e reconferiu todas as435 versões físicas e os entregáveis congelados; isso não é releitura de todas elas.
 
@@ -38,3 +38,7 @@ A [íntegra EN245](wapf-audio-en245-leitura.md),484 linhas/37.076 caracteres, ac
 O [lote10B](wapf-audio-en10b-leituras.md) acrescenta10GUIDs/10versões após4738linhas/432.333caracteres lidos por subagente,40originais reconferidos e revisão principal de derivações/focais. [Delta67GUIDs/70versões](../../raw/wapf-audio-leituras-delta-en10b-2026-12-08.json), sem novaASR/escuta.
 
 O [lote20B](wapf-audio-en20b-leituras.md) acrescenta20GUIDs/20versões,7279linhas/684.868caracteres completos por subagente;80originais/faixas conferidos pelo principal, com revisão das derivações e focais. [Delta87GUIDs/90versões](../../raw/wapf-audio-leituras-delta-en20b-2026-12-08.json), sem novaASR/escuta. Snapshot anterior reconciliado porGUID/SHA ao estado corrente.
+
+O [lote20c](wapf-audio-en20c-leituras.md) acrescenta20GUIDs/20versões após6902linhas/698.845caracteres completos por subagente: **107GUIDs/110versões na base435**. O principal conferiu80hashes/faixas e leu derivados/focais. [Prova e delta](../../raw/wapf-audio-en20c-leituras-2026-12-08.json). Feijão com orelhaOUjarrete continua preparo incompleto, sem48h ou113porções atribuídos à panela.
+
+O [reparo posterior EN189/193](wapf-audio-reparo-en189193.md) usa`fscript --text --raw --local --model parakeet-ultra` nos doisMP3s inteiros, retornos0,17/17 e11/11blocos;566linhas/55.454caracteres novos lidos pelo agente. São **duas versões adicionais fora da base435**,112versões documentadas se incluídas, **zeroGUIDs novos**. V3 e provas históricas preservados; sem garantia de fidelidade, escuta integral ou intervalos de chunks inventados.

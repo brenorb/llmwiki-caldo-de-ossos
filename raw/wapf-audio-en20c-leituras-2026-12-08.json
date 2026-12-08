@@ -1,0 +1,1738 @@
+{
+  "data": "2026-12-08",
+  "scope": "20 existing original_v3 ASR saved texts; exact full reading by delegated agent, no new transcription in this batch",
+  "items": [
+    {
+      "guid": "c34df6cf2bf741d8b3269c951b9be10b",
+      "episode": 204,
+      "language_observed": "en",
+      "version": "original_v3",
+      "title": "204: What is farming really like?",
+      "author_organization": "Weston A. Price Foundation",
+      "guest_identification": "Paul Grieve",
+      "guest_name_observed_asr": "Paul Grieve/Greave",
+      "guest_identification_basis": "fala do ASR; grafia pública conciliada com descrição do RSS salvo",
+      "host_identification": "Hilda Labrada Gore",
+      "page_url": "https://wisetraditions.libsyn.com/204-what-is-farming-really-like",
+      "requested_url_sha256": "413dc3c5906c5552a41c7ff1e23aee6253b8c061d588e7e382a4f8ef5d5f80f6",
+      "media_url": "https://traffic.libsyn.com/secure/wisetraditions/What_is_farming_really_like.mp3?dest-id=323969",
+      "publication_date_rss": "Mon, 09 Sep 2019 10:00:00 +0000",
+      "metadata_rss_sha256": "118fb169332e6115aa14646f48607f6e629190bc125a78809b0c5dbec967fb1d",
+      "rss_position": 405,
+      "rss_duration": "31:45",
+      "rss_length_bytes": 32087566,
+      "verified_status_historical": "verified",
+      "verified_duration_seconds": 1904.475941,
+      "verified_first_timestamp": "00:00:00",
+      "verified_last_timestamp": "00:31:41",
+      "txt_sha256": "d0ee45192d0ce063d68e16383d7de33bb55107f243c613573f738862bb5b2d42",
+      "mp3_sha256": "671ff7179d40d1df48c8ee93d9f001fa20c9b45a3aadd7a3cf84f4cf6e764c82",
+      "processing_log_sha256": "12d5df0384a4cb4b2f5cb840f68b1544c3440bc09ce7f0f9a25bb317dbbb6503",
+      "verified_json_sha256": "58afc5c056bfb1f56a34ecf5554851bf44b882ebe2532a987c02d5d3a73cbf22",
+      "txt_lines": 412,
+      "txt_chars": 40507,
+      "txt_bytes": 40507,
+      "prior_table_exact_reading_proof": false,
+      "read_by": "delegated_agent_semantic_reading",
+      "whole_saved_original_v3_txt_read": true,
+      "read_coverage_inclusive": [
+        1,
+        412
+      ],
+      "actual_read_chunks_inclusive": [
+        [
+          1,
+          140
+        ],
+        [
+          141,
+          280
+        ],
+        [
+          281,
+          412
+        ]
+      ],
+      "first_saved_timestamp": "00:00:00",
+      "last_saved_timestamp": "00:31:41",
+      "reading_completed_utc": "2026-12-08T19:55:45.061956+00:00",
+      "audio_listened": false,
+      "new_asr_performed": false,
+      "same_guid_other_versions_in_before_table": [],
+      "identity_counting_limit": "versão adicional de GUID existente não é GUID novo; localizadores não são fontes extras",
+      "prior_excerpt_limit": null,
+      "proof_ledger_file": "ledger-leitura.jsonl",
+      "proof_ledger_line": 1,
+      "proof_ledger_sha256": "719510037595983b09c5da3f7a437172b8a26780d624dcd972b1666c4a38d467",
+      "fixed_catalog_file": "catalogo-fixo.jsonl",
+      "fixed_catalog_line": 1,
+      "fixed_catalog_sha256": "91a37a8463b95d763b9dcdd4f8af164bd700fe8af39fffb6afdddca8b8e5bc20",
+      "before_version_table_sha256": "a826d7dfe551b74d5b9663d60c7af6498d2f8ab882d5946ed40b99522d8f5ac6",
+      "processing_command_status": "não preservado no log histórico; não reconstruído",
+      "processing_announced_chunk_counts": [
+        17
+      ],
+      "processing_completed_chunk_counts": [
+        17
+      ],
+      "quality_note": "Erros, repetições, nomes e regressões possíveis no ASR; sem validação por áudio.",
+      "limitations": "Leitura de todo TXT disponível não comprova fidelidade, áudio completo, estudos primários ou leitura de destinos remetidos."
+    },
+    {
+      "guid": "a1dd0e33692a472797edff86b4ff7d81",
+      "episode": 203,
+      "language_observed": "en",
+      "version": "original_v3",
+      "title": "203: Balanced weight and mind",
+      "author_organization": "Weston A. Price Foundation",
+      "guest_identification": "Sally Fallon Morell",
+      "guest_name_observed_asr": "Sally Fallon Morell",
+      "guest_identification_basis": "fala do ASR; grafia pública conciliada com descrição do RSS salvo",
+      "host_identification": "Hilda Labrada Gore",
+      "page_url": "https://wisetraditions.libsyn.com/203-balanced-weight-and-mind",
+      "requested_url_sha256": "96897d533821ddcc343b1f137943f25bda50fb4ff6b2122d7ca85f8732cb7323",
+      "media_url": "https://traffic.libsyn.com/secure/wisetraditions/Balanced_weight_and_mind.mp3?dest-id=323969",
+      "publication_date_rss": "Mon, 02 Sep 2019 10:00:00 +0000",
+      "metadata_rss_sha256": "118fb169332e6115aa14646f48607f6e629190bc125a78809b0c5dbec967fb1d",
+      "rss_position": 406,
+      "rss_duration": "27:17",
+      "rss_length_bytes": 25358822,
+      "verified_status_historical": "verified",
+      "verified_duration_seconds": 1636.221066,
+      "verified_first_timestamp": "00:00:00",
+      "verified_last_timestamp": "00:27:13",
+      "txt_sha256": "c44a0a10e702af80dbe748c94d0f05433b780c67741baa38fea232ca613d49ed",
+      "mp3_sha256": "e108e7271dfec118e9faf06ae8c840b2b0b02fe453a47b555263cbb8ed614fe3",
+      "processing_log_sha256": "43a653e0dddc16574adeda8d8a86cac877815c36a722c2fb8d070e05cda015d9",
+      "verified_json_sha256": "08a6691c065fc107215b7ee5062ad71984a81900f560f948e0f75ef430f55408",
+      "txt_lines": 349,
+      "txt_chars": 30704,
+      "txt_bytes": 30704,
+      "prior_table_exact_reading_proof": false,
+      "read_by": "delegated_agent_semantic_reading",
+      "whole_saved_original_v3_txt_read": true,
+      "read_coverage_inclusive": [
+        1,
+        349
+      ],
+      "actual_read_chunks_inclusive": [
+        [
+          1,
+          120
+        ],
+        [
+          121,
+          240
+        ],
+        [
+          241,
+          349
+        ]
+      ],
+      "first_saved_timestamp": "00:00:00",
+      "last_saved_timestamp": "00:27:13",
+      "reading_completed_utc": "2026-12-08T19:56:13.676548+00:00",
+      "audio_listened": false,
+      "new_asr_performed": false,
+      "same_guid_other_versions_in_before_table": [],
+      "identity_counting_limit": "versão adicional de GUID existente não é GUID novo; localizadores não são fontes extras",
+      "prior_excerpt_limit": null,
+      "proof_ledger_file": "ledger-leitura.jsonl",
+      "proof_ledger_line": 2,
+      "proof_ledger_sha256": "719510037595983b09c5da3f7a437172b8a26780d624dcd972b1666c4a38d467",
+      "fixed_catalog_file": "catalogo-fixo.jsonl",
+      "fixed_catalog_line": 2,
+      "fixed_catalog_sha256": "91a37a8463b95d763b9dcdd4f8af164bd700fe8af39fffb6afdddca8b8e5bc20",
+      "before_version_table_sha256": "a826d7dfe551b74d5b9663d60c7af6498d2f8ab882d5946ed40b99522d8f5ac6",
+      "processing_command_status": "não preservado no log histórico; não reconstruído",
+      "processing_announced_chunk_counts": [
+        14
+      ],
+      "processing_completed_chunk_counts": [
+        14
+      ],
+      "quality_note": "Erros, repetições, nomes e regressões possíveis no ASR; sem validação por áudio.",
+      "limitations": "Leitura de todo TXT disponível não comprova fidelidade, áudio completo, estudos primários ou leitura de destinos remetidos."
+    },
+    {
+      "guid": "2908ca1234ba4593b8f56f3f7dc3ef19",
+      "episode": 202,
+      "language_observed": "en",
+      "version": "original_v3",
+      "title": "202: What you don't know about ferments",
+      "author_organization": "Weston A. Price Foundation",
+      "guest_identification": "Monica Ford; Elaina Luther",
+      "guest_name_observed_asr": "Monica Ford; Elaina/Elena/Alana Luther",
+      "guest_identification_basis": "fala do ASR; grafia pública conciliada com descrição do RSS salvo",
+      "host_identification": "Hilda Labrada Gore",
+      "page_url": "https://wisetraditions.libsyn.com/202-what-you-dont-know-about-ferments",
+      "requested_url_sha256": "9507b3970f221e6d096ebe43cf4a668071df51384d85e3c67a87ba12824f55a5",
+      "media_url": "https://traffic.libsyn.com/secure/wisetraditions/202_What_you_dont_know_about_ferments_.mp3?dest-id=323969",
+      "publication_date_rss": "Mon, 26 Aug 2019 10:00:00 +0000",
+      "metadata_rss_sha256": "118fb169332e6115aa14646f48607f6e629190bc125a78809b0c5dbec967fb1d",
+      "rss_position": 407,
+      "rss_duration": "41:02",
+      "rss_length_bytes": 54298082,
+      "verified_status_historical": "verified",
+      "verified_duration_seconds": 2461.377755,
+      "verified_first_timestamp": "00:00:00",
+      "verified_last_timestamp": "00:40:57",
+      "txt_sha256": "e51ef50704ede2e44d988267f49985803ab8789c5a2b9a99c2a8f5b5329db2a0",
+      "mp3_sha256": "73eb7ee0295fb8b30767e0863432bb3ae243d5f7248a3c7dd8263178bf25d6dd",
+      "processing_log_sha256": "eab325c0caec450779a70c25557342511250224682b389abc30687efed28ce97",
+      "verified_json_sha256": "b3c267008490b23efdedb354f4a579c5f95af76a00e0241224aab914ed143882",
+      "txt_lines": 486,
+      "txt_chars": 42184,
+      "txt_bytes": 42184,
+      "prior_table_exact_reading_proof": false,
+      "read_by": "delegated_agent_semantic_reading",
+      "whole_saved_original_v3_txt_read": true,
+      "read_coverage_inclusive": [
+        1,
+        486
+      ],
+      "actual_read_chunks_inclusive": [
+        [
+          1,
+          125
+        ],
+        [
+          126,
+          250
+        ],
+        [
+          251,
+          375
+        ],
+        [
+          376,
+          486
+        ]
+      ],
+      "first_saved_timestamp": "00:00:00",
+      "last_saved_timestamp": "00:40:57",
+      "reading_completed_utc": "2026-12-08T19:56:56.411413+00:00",
+      "audio_listened": false,
+      "new_asr_performed": false,
+      "same_guid_other_versions_in_before_table": [],
+      "identity_counting_limit": "versão adicional de GUID existente não é GUID novo; localizadores não são fontes extras",
+      "prior_excerpt_limit": null,
+      "proof_ledger_file": "ledger-leitura.jsonl",
+      "proof_ledger_line": 3,
+      "proof_ledger_sha256": "719510037595983b09c5da3f7a437172b8a26780d624dcd972b1666c4a38d467",
+      "fixed_catalog_file": "catalogo-fixo.jsonl",
+      "fixed_catalog_line": 3,
+      "fixed_catalog_sha256": "91a37a8463b95d763b9dcdd4f8af164bd700fe8af39fffb6afdddca8b8e5bc20",
+      "before_version_table_sha256": "a826d7dfe551b74d5b9663d60c7af6498d2f8ab882d5946ed40b99522d8f5ac6",
+      "processing_command_status": "não preservado no log histórico; não reconstruído",
+      "processing_announced_chunk_counts": [
+        21
+      ],
+      "processing_completed_chunk_counts": [
+        21
+      ],
+      "quality_note": "Saltos 15:02→15:44 e19:05→19:36; anúncio fragmentado não completado.",
+      "limitations": "Leitura de todo TXT disponível não comprova fidelidade, áudio completo, estudos primários ou leitura de destinos remetidos."
+    },
+    {
+      "guid": "5a8b8d04917b4b06a1bd835350d7add1",
+      "episode": 201,
+      "language_observed": "en",
+      "version": "original_v3",
+      "title": "201: Anxiety, allergies, & food sensitivities",
+      "author_organization": "Weston A. Price Foundation",
+      "guest_identification": "Jo Whitton",
+      "guest_name_observed_asr": "Jo/Joe Whitten/Whitton/Win",
+      "guest_identification_basis": "fala do ASR; grafia pública conciliada com descrição do RSS salvo",
+      "host_identification": "Hilda Labrada Gore",
+      "page_url": "https://wisetraditions.libsyn.com/201-anxiety-allergies-food-sensitivities",
+      "requested_url_sha256": "0a89641f9c364fad6a6a33a5e59d71a1b5f5faf455c6efc2f0e8175276191c1c",
+      "media_url": "https://traffic.libsyn.com/secure/wisetraditions/Anxiety_allergies__food_sensitivities.mp3?dest-id=323969",
+      "publication_date_rss": "Mon, 19 Aug 2019 10:00:00 +0000",
+      "metadata_rss_sha256": "118fb169332e6115aa14646f48607f6e629190bc125a78809b0c5dbec967fb1d",
+      "rss_position": 408,
+      "rss_duration": "32:45",
+      "rss_length_bytes": 31236558,
+      "verified_status_historical": "verified",
+      "verified_duration_seconds": 1964.555034,
+      "verified_first_timestamp": "00:00:00",
+      "verified_last_timestamp": "00:32:41",
+      "txt_sha256": "46ec30de59adea23b2e803ad577e8f42a1950274e5dfe65148179d169bd41cb6",
+      "mp3_sha256": "94f7de05d13ec8fb7ffef973835baa8b539f8e7a7934a1b02a4581550f4066af",
+      "processing_log_sha256": "1b3baee2cb9252f3c9366d188d6c2b6ce335c0cd92a5d0cb5dd82e70504bc755",
+      "verified_json_sha256": "8e7a37904a821b8b4cc5dc53f0b53ec75b40108177e99e1e90d020c9fe1d3c99",
+      "txt_lines": 322,
+      "txt_chars": 35066,
+      "txt_bytes": 35066,
+      "prior_table_exact_reading_proof": false,
+      "read_by": "delegated_agent_semantic_reading",
+      "whole_saved_original_v3_txt_read": true,
+      "read_coverage_inclusive": [
+        1,
+        322
+      ],
+      "actual_read_chunks_inclusive": [
+        [
+          1,
+          110
+        ],
+        [
+          111,
+          220
+        ],
+        [
+          221,
+          322
+        ]
+      ],
+      "first_saved_timestamp": "00:00:00",
+      "last_saved_timestamp": "00:32:41",
+      "reading_completed_utc": "2026-12-08T19:57:22.639726+00:00",
+      "audio_listened": false,
+      "new_asr_performed": false,
+      "same_guid_other_versions_in_before_table": [],
+      "identity_counting_limit": "versão adicional de GUID existente não é GUID novo; localizadores não são fontes extras",
+      "prior_excerpt_limit": null,
+      "proof_ledger_file": "ledger-leitura.jsonl",
+      "proof_ledger_line": 4,
+      "proof_ledger_sha256": "719510037595983b09c5da3f7a437172b8a26780d624dcd972b1666c4a38d467",
+      "fixed_catalog_file": "catalogo-fixo.jsonl",
+      "fixed_catalog_line": 4,
+      "fixed_catalog_sha256": "91a37a8463b95d763b9dcdd4f8af164bd700fe8af39fffb6afdddca8b8e5bc20",
+      "before_version_table_sha256": "a826d7dfe551b74d5b9663d60c7af6498d2f8ab882d5946ed40b99522d8f5ac6",
+      "processing_command_status": "não preservado no log histórico; não reconstruído",
+      "processing_announced_chunk_counts": [
+        17
+      ],
+      "processing_completed_chunk_counts": [
+        17
+      ],
+      "quality_note": "Erros, repetições, nomes e regressões possíveis no ASR; sem validação por áudio.",
+      "limitations": "Leitura de todo TXT disponível não comprova fidelidade, áudio completo, estudos primários ou leitura de destinos remetidos."
+    },
+    {
+      "guid": "91443583d3bc4a70a19b1d1ef82a5b9c",
+      "episode": 199,
+      "language_observed": "en",
+      "version": "original_v3",
+      "title": "199: Harmonious living",
+      "author_organization": "Weston A. Price Foundation",
+      "guest_identification": "Geraldine McGuire",
+      "guest_name_observed_asr": "Geraldine McGuire",
+      "guest_identification_basis": "fala do ASR; grafia pública conciliada com descrição do RSS salvo",
+      "host_identification": "Hilda Labrada Gore",
+      "page_url": "https://wisetraditions.libsyn.com/199-harmonious-living",
+      "requested_url_sha256": "5ef4d63f35e3317fc90bcec45a18e729d170e352791dbd05697a254ea56ee0bf",
+      "media_url": "https://traffic.libsyn.com/secure/wisetraditions/Harmonious_living.mp3?dest-id=323969",
+      "publication_date_rss": "Mon, 05 Aug 2019 10:00:00 +0000",
+      "metadata_rss_sha256": "118fb169332e6115aa14646f48607f6e629190bc125a78809b0c5dbec967fb1d",
+      "rss_position": 410,
+      "rss_duration": "32:22",
+      "rss_length_bytes": 31439586,
+      "verified_status_historical": "verified",
+      "verified_duration_seconds": 1941.29254,
+      "verified_first_timestamp": "00:00:00",
+      "verified_last_timestamp": "00:32:18",
+      "txt_sha256": "325084272a0c7a40195024c36c92e52a6e81956a9653127a51a0ce6fbb10d11b",
+      "mp3_sha256": "b1f9b23dcb5b5385f14fe772b912a708f89643ea69f5b1e54804255ea2a0a767",
+      "processing_log_sha256": "8bfa1fd09af6fa16b26af2fed0130d865346bea3276b8095f07ec3c3606071e3",
+      "verified_json_sha256": "6f19abe48c7fa94b178576ab7a7b9e9dac533199225fbaedfe2f72a96b8eec22",
+      "txt_lines": 310,
+      "txt_chars": 33634,
+      "txt_bytes": 33634,
+      "prior_table_exact_reading_proof": false,
+      "read_by": "delegated_agent_semantic_reading",
+      "whole_saved_original_v3_txt_read": true,
+      "read_coverage_inclusive": [
+        1,
+        310
+      ],
+      "actual_read_chunks_inclusive": [
+        [
+          1,
+          105
+        ],
+        [
+          106,
+          210
+        ],
+        [
+          211,
+          310
+        ]
+      ],
+      "first_saved_timestamp": "00:00:00",
+      "last_saved_timestamp": "00:32:18",
+      "reading_completed_utc": "2026-12-08T19:57:47.847937+00:00",
+      "audio_listened": false,
+      "new_asr_performed": false,
+      "same_guid_other_versions_in_before_table": [],
+      "identity_counting_limit": "versão adicional de GUID existente não é GUID novo; localizadores não são fontes extras",
+      "prior_excerpt_limit": null,
+      "proof_ledger_file": "ledger-leitura.jsonl",
+      "proof_ledger_line": 5,
+      "proof_ledger_sha256": "719510037595983b09c5da3f7a437172b8a26780d624dcd972b1666c4a38d467",
+      "fixed_catalog_file": "catalogo-fixo.jsonl",
+      "fixed_catalog_line": 5,
+      "fixed_catalog_sha256": "91a37a8463b95d763b9dcdd4f8af164bd700fe8af39fffb6afdddca8b8e5bc20",
+      "before_version_table_sha256": "a826d7dfe551b74d5b9663d60c7af6498d2f8ab882d5946ed40b99522d8f5ac6",
+      "processing_command_status": "não preservado no log histórico; não reconstruído",
+      "processing_announced_chunk_counts": [
+        17
+      ],
+      "processing_completed_chunk_counts": [
+        17
+      ],
+      "quality_note": "Erros, repetições, nomes e regressões possíveis no ASR; sem validação por áudio.",
+      "limitations": "Leitura de todo TXT disponível não comprova fidelidade, áudio completo, estudos primários ou leitura de destinos remetidos."
+    },
+    {
+      "guid": "9c953f9652b84766b01d9437444f6030",
+      "episode": 198,
+      "language_observed": "en",
+      "version": "original_v3",
+      "title": "198: The buzz on bees & honey",
+      "author_organization": "Weston A. Price Foundation",
+      "guest_identification": "Leo Sharashkin",
+      "guest_name_observed_asr": "Leo Sharashkin/Sheroshkin/Sherashkin",
+      "guest_identification_basis": "fala do ASR; grafia pública conciliada com descrição do RSS salvo",
+      "host_identification": "Hilda Labrada Gore",
+      "page_url": "https://wisetraditions.libsyn.com/198-the-buzz-on-bees-honey",
+      "requested_url_sha256": "1528d1f6de9529dbbb11e17291b016a5e28f50a3858d3ea38f9dde2b249a0adc",
+      "media_url": "https://traffic.libsyn.com/secure/wisetraditions/198_The_buzz_on_bees__honey.mp3?dest-id=323969",
+      "publication_date_rss": "Mon, 29 Jul 2019 10:00:00 +0000",
+      "metadata_rss_sha256": "118fb169332e6115aa14646f48607f6e629190bc125a78809b0c5dbec967fb1d",
+      "rss_position": 411,
+      "rss_duration": "32:25",
+      "rss_length_bytes": 32653515,
+      "verified_status_historical": "verified",
+      "verified_duration_seconds": 1943.954694,
+      "verified_first_timestamp": "00:00:00",
+      "verified_last_timestamp": "00:32:19",
+      "txt_sha256": "2e2c4a60e52d77994b53eb74f3980da14c53ffb4a444aa4975375836326865bc",
+      "mp3_sha256": "9e4762ca166abd7aa36470dfc580db70990c502f9693bdb69acdda63511b6092",
+      "processing_log_sha256": "480711b8a50a64467efd58d607c4b3f8d6556321ecc92279a8013e31a526981e",
+      "verified_json_sha256": "26e1fb728f74965e4caddae9ef2b25a719cf9860c91e5107a8939d477ce2c082",
+      "txt_lines": 286,
+      "txt_chars": 31583,
+      "txt_bytes": 31583,
+      "prior_table_exact_reading_proof": false,
+      "read_by": "delegated_agent_semantic_reading",
+      "whole_saved_original_v3_txt_read": true,
+      "read_coverage_inclusive": [
+        1,
+        286
+      ],
+      "actual_read_chunks_inclusive": [
+        [
+          1,
+          100
+        ],
+        [
+          101,
+          200
+        ],
+        [
+          201,
+          286
+        ]
+      ],
+      "first_saved_timestamp": "00:00:00",
+      "last_saved_timestamp": "00:32:19",
+      "reading_completed_utc": "2026-12-08T19:58:13.020826+00:00",
+      "audio_listened": false,
+      "new_asr_performed": false,
+      "same_guid_other_versions_in_before_table": [],
+      "identity_counting_limit": "versão adicional de GUID existente não é GUID novo; localizadores não são fontes extras",
+      "prior_excerpt_limit": null,
+      "proof_ledger_file": "ledger-leitura.jsonl",
+      "proof_ledger_line": 6,
+      "proof_ledger_sha256": "719510037595983b09c5da3f7a437172b8a26780d624dcd972b1666c4a38d467",
+      "fixed_catalog_file": "catalogo-fixo.jsonl",
+      "fixed_catalog_line": 6,
+      "fixed_catalog_sha256": "91a37a8463b95d763b9dcdd4f8af164bd700fe8af39fffb6afdddca8b8e5bc20",
+      "before_version_table_sha256": "a826d7dfe551b74d5b9663d60c7af6498d2f8ab882d5946ed40b99522d8f5ac6",
+      "processing_command_status": "não preservado no log histórico; não reconstruído",
+      "processing_announced_chunk_counts": [
+        17
+      ],
+      "processing_completed_chunk_counts": [
+        17
+      ],
+      "quality_note": "Salto17:17→17:41; segunda inserção começa sem cabeçalho completo.",
+      "limitations": "Leitura de todo TXT disponível não comprova fidelidade, áudio completo, estudos primários ou leitura de destinos remetidos."
+    },
+    {
+      "guid": "ae7c579a25ab43a59e902d59517a0f60",
+      "episode": 197,
+      "language_observed": "en",
+      "version": "original_v3",
+      "title": "197: School lunch makeover",
+      "author_organization": "Weston A. Price Foundation",
+      "guest_identification": "Hilary Boynton",
+      "guest_name_observed_asr": "Hilary/Hillary Boynton",
+      "guest_identification_basis": "fala do ASR; grafia pública conciliada com descrição do RSS salvo",
+      "host_identification": "Hilda Labrada Gore",
+      "page_url": "https://wisetraditions.libsyn.com/197-school-lunch-makeover",
+      "requested_url_sha256": "a5f763c4f3e6135ac4815de857ed57f82b9864ab1df34d65cf39bf0570160fb1",
+      "media_url": "https://traffic.libsyn.com/secure/wisetraditions/School_lunch_makeover.mp3?dest-id=323969",
+      "publication_date_rss": "Mon, 22 Jul 2019 10:00:00 +0000",
+      "metadata_rss_sha256": "118fb169332e6115aa14646f48607f6e629190bc125a78809b0c5dbec967fb1d",
+      "rss_position": 412,
+      "rss_duration": "28:41",
+      "rss_length_bytes": 28766747,
+      "verified_status_historical": "verified",
+      "verified_duration_seconds": 1719.951769,
+      "verified_first_timestamp": "00:00:00",
+      "verified_last_timestamp": "00:28:37",
+      "txt_sha256": "66c826f5d28a9495db1cca88bcf6c3ebdf9c532be8553facd5d06d1ffb7d816c",
+      "mp3_sha256": "bc3ffdcb87dff6b935b80e9c01b33262ff17f957f07759ba706bba4310bb21f5",
+      "processing_log_sha256": "d65f5f83a42250695008ca6bdf753466d0dc2824678c813c26a6c4fef8f8ef95",
+      "verified_json_sha256": "64817f747921c2cd019cb481ca8b15a3663b3c779f5d1a0b296e0ddb2d72f1a5",
+      "txt_lines": 288,
+      "txt_chars": 32877,
+      "txt_bytes": 32877,
+      "prior_table_exact_reading_proof": false,
+      "read_by": "delegated_agent_semantic_reading",
+      "whole_saved_original_v3_txt_read": true,
+      "read_coverage_inclusive": [
+        1,
+        288
+      ],
+      "actual_read_chunks_inclusive": [
+        [
+          1,
+          100
+        ],
+        [
+          101,
+          200
+        ],
+        [
+          201,
+          288
+        ]
+      ],
+      "first_saved_timestamp": "00:00:00",
+      "last_saved_timestamp": "00:28:37",
+      "reading_completed_utc": "2026-12-08T19:58:47.636849+00:00",
+      "audio_listened": false,
+      "new_asr_performed": false,
+      "same_guid_other_versions_in_before_table": [],
+      "identity_counting_limit": "versão adicional de GUID existente não é GUID novo; localizadores não são fontes extras",
+      "prior_excerpt_limit": null,
+      "proof_ledger_file": "ledger-leitura.jsonl",
+      "proof_ledger_line": 7,
+      "proof_ledger_sha256": "719510037595983b09c5da3f7a437172b8a26780d624dcd972b1666c4a38d467",
+      "fixed_catalog_file": "catalogo-fixo.jsonl",
+      "fixed_catalog_line": 7,
+      "fixed_catalog_sha256": "91a37a8463b95d763b9dcdd4f8af164bd700fe8af39fffb6afdddca8b8e5bc20",
+      "before_version_table_sha256": "a826d7dfe551b74d5b9663d60c7af6498d2f8ab882d5946ed40b99522d8f5ac6",
+      "processing_command_status": "não preservado no log histórico; não reconstruído",
+      "processing_announced_chunk_counts": [
+        15
+      ],
+      "processing_completed_chunk_counts": [
+        15
+      ],
+      "quality_note": "Erros, repetições, nomes e regressões possíveis no ASR; sem validação por áudio.",
+      "limitations": "Leitura de todo TXT disponível não comprova fidelidade, áudio completo, estudos primários ou leitura de destinos remetidos."
+    },
+    {
+      "guid": "365b19f8cfd64015a008b2ee817abb24",
+      "episode": 196,
+      "language_observed": "en",
+      "version": "original_v3",
+      "title": "196: Hold hands with the earth",
+      "author_organization": "Weston A. Price Foundation",
+      "guest_identification": "John Arbuckle",
+      "guest_name_observed_asr": "John Arbuckle",
+      "guest_identification_basis": "fala do ASR; grafia pública conciliada com descrição do RSS salvo",
+      "host_identification": "Hilda Labrada Gore",
+      "page_url": "https://wisetraditions.libsyn.com/196-hold-hands-with-the-earth",
+      "requested_url_sha256": "5bc5b29a200c15dbab190114f25a69927e45bcdae96a6e20496f657cb60c0afd",
+      "media_url": "https://traffic.libsyn.com/secure/wisetraditions/Hold_hands_with_the_earth.mp3?dest-id=323969",
+      "publication_date_rss": "Mon, 15 Jul 2019 10:00:00 +0000",
+      "metadata_rss_sha256": "118fb169332e6115aa14646f48607f6e629190bc125a78809b0c5dbec967fb1d",
+      "rss_position": 413,
+      "rss_duration": "36:39",
+      "rss_length_bytes": 38840924,
+      "verified_status_historical": "verified",
+      "verified_duration_seconds": 2198.619796,
+      "verified_first_timestamp": "00:00:00",
+      "verified_last_timestamp": "00:36:30",
+      "txt_sha256": "b2ebb8311f503bb1cc4eaaa4b356c0abc4c1539fad520b3859fd639b33b78e55",
+      "mp3_sha256": "bd4bac86507e80f0fc49a002394154d3a4386a43651a8e19e376521f97636036",
+      "processing_log_sha256": "f284878e8ccf0ac99f4b5b662af9a3eaf30f069d337adb2fca4e65f268c89014",
+      "verified_json_sha256": "0b4ded702435c9aa18ca34984c17e5e160a54a2f50731cb1057fa044ae70329c",
+      "txt_lines": 333,
+      "txt_chars": 36950,
+      "txt_bytes": 36950,
+      "prior_table_exact_reading_proof": false,
+      "read_by": "delegated_agent_semantic_reading",
+      "whole_saved_original_v3_txt_read": true,
+      "read_coverage_inclusive": [
+        1,
+        333
+      ],
+      "actual_read_chunks_inclusive": [
+        [
+          1,
+          110
+        ],
+        [
+          111,
+          220
+        ],
+        [
+          221,
+          333
+        ]
+      ],
+      "first_saved_timestamp": "00:00:00",
+      "last_saved_timestamp": "00:36:30",
+      "reading_completed_utc": "2026-12-08T19:59:11.720813+00:00",
+      "audio_listened": false,
+      "new_asr_performed": false,
+      "same_guid_other_versions_in_before_table": [],
+      "identity_counting_limit": "versão adicional de GUID existente não é GUID novo; localizadores não são fontes extras",
+      "prior_excerpt_limit": null,
+      "proof_ledger_file": "ledger-leitura.jsonl",
+      "proof_ledger_line": 8,
+      "proof_ledger_sha256": "719510037595983b09c5da3f7a437172b8a26780d624dcd972b1666c4a38d467",
+      "fixed_catalog_file": "catalogo-fixo.jsonl",
+      "fixed_catalog_line": 8,
+      "fixed_catalog_sha256": "91a37a8463b95d763b9dcdd4f8af164bd700fe8af39fffb6afdddca8b8e5bc20",
+      "before_version_table_sha256": "a826d7dfe551b74d5b9663d60c7af6498d2f8ab882d5946ed40b99522d8f5ac6",
+      "processing_command_status": "não preservado no log histórico; não reconstruído",
+      "processing_announced_chunk_counts": [
+        19,
+        19
+      ],
+      "processing_completed_chunk_counts": [
+        19
+      ],
+      "quality_note": "Log histórico com tentativa de19 blocos interrompida após18, seguida de reinício com19 concluídos. Não comprova atribuição semântica nem integridade de áudio.",
+      "limitations": "Leitura de todo TXT disponível não comprova fidelidade, áudio completo, estudos primários ou leitura de destinos remetidos."
+    },
+    {
+      "guid": "533f512c2ae146deab4152272a71d19b",
+      "episode": 195,
+      "language_observed": "en",
+      "version": "original_v3",
+      "title": "195: Feet first",
+      "author_organization": "Weston A. Price Foundation",
+      "guest_identification": "Steven Sashen",
+      "guest_name_observed_asr": "Steven Sashen/Sassan/Sashion",
+      "guest_identification_basis": "fala do ASR; grafia pública conciliada com descrição do RSS salvo",
+      "host_identification": "Hilda Labrada Gore",
+      "page_url": "https://wisetraditions.libsyn.com/195-feet-first",
+      "requested_url_sha256": "157ad8b9efec6af958a54bb1966d8fd6f350b7fa0f1cd1e6c6ae5ccbd2c84c95",
+      "media_url": "https://traffic.libsyn.com/secure/wisetraditions/Feet_first.mp3?dest-id=323969",
+      "publication_date_rss": "Mon, 08 Jul 2019 10:00:00 +0000",
+      "metadata_rss_sha256": "118fb169332e6115aa14646f48607f6e629190bc125a78809b0c5dbec967fb1d",
+      "rss_position": 414,
+      "rss_duration": "31:51",
+      "rss_length_bytes": 31772497,
+      "verified_status_historical": "verified",
+      "verified_duration_seconds": 1910.618526,
+      "verified_first_timestamp": "00:00:00",
+      "verified_last_timestamp": "00:31:44",
+      "txt_sha256": "7c0ecd027f914bc999fe315355eef91ab0dda69cad62fa21062bb1bf5518135a",
+      "mp3_sha256": "a2d4db0aa9c0e87f052780c8295c32223e09c691403e5c681ffa54cf3f733d09",
+      "processing_log_sha256": "7fb4812e5d24a174bcf4c2db780aa71eda009cd4544138718c02cbbbe398c01d",
+      "verified_json_sha256": "c97fc4872def1dbcf5d6bca0f7b0ca9a2c6df51a7231ea1b0f17c3b8b0776f8e",
+      "txt_lines": 377,
+      "txt_chars": 40253,
+      "txt_bytes": 40253,
+      "prior_table_exact_reading_proof": false,
+      "read_by": "delegated_agent_semantic_reading",
+      "whole_saved_original_v3_txt_read": true,
+      "read_coverage_inclusive": [
+        1,
+        377
+      ],
+      "actual_read_chunks_inclusive": [
+        [
+          1,
+          125
+        ],
+        [
+          126,
+          250
+        ],
+        [
+          251,
+          377
+        ]
+      ],
+      "first_saved_timestamp": "00:00:00",
+      "last_saved_timestamp": "00:31:44",
+      "reading_completed_utc": "2026-12-08T19:59:41.499707+00:00",
+      "audio_listened": false,
+      "new_asr_performed": false,
+      "same_guid_other_versions_in_before_table": [],
+      "identity_counting_limit": "versão adicional de GUID existente não é GUID novo; localizadores não são fontes extras",
+      "prior_excerpt_limit": null,
+      "proof_ledger_file": "ledger-leitura.jsonl",
+      "proof_ledger_line": 9,
+      "proof_ledger_sha256": "719510037595983b09c5da3f7a437172b8a26780d624dcd972b1666c4a38d467",
+      "fixed_catalog_file": "catalogo-fixo.jsonl",
+      "fixed_catalog_line": 9,
+      "fixed_catalog_sha256": "91a37a8463b95d763b9dcdd4f8af164bd700fe8af39fffb6afdddca8b8e5bc20",
+      "before_version_table_sha256": "a826d7dfe551b74d5b9663d60c7af6498d2f8ab882d5946ed40b99522d8f5ac6",
+      "processing_command_status": "não preservado no log histórico; não reconstruído",
+      "processing_announced_chunk_counts": [
+        17
+      ],
+      "processing_completed_chunk_counts": [
+        17
+      ],
+      "quality_note": "Erros, repetições, nomes e regressões possíveis no ASR; sem validação por áudio.",
+      "limitations": "Leitura de todo TXT disponível não comprova fidelidade, áudio completo, estudos primários ou leitura de destinos remetidos."
+    },
+    {
+      "guid": "2f7552d0444c401f8abb7f60cb485580",
+      "episode": 194,
+      "language_observed": "en",
+      "version": "original_v3",
+      "title": "194: Thyroid help",
+      "author_organization": "Weston A. Price Foundation",
+      "guest_identification": "Ronda L. Nelson",
+      "guest_name_observed_asr": "Rhonda Nelson",
+      "guest_identification_basis": "fala do ASR; grafia pública conciliada com descrição do RSS salvo",
+      "host_identification": "Hilda Labrada Gore",
+      "page_url": "https://wisetraditions.libsyn.com/194-thyroid-help",
+      "requested_url_sha256": "f500e124b7d2470d7f04339bbe49c56849392bac647ed97c55c963b39932094e",
+      "media_url": "https://traffic.libsyn.com/secure/wisetraditions/Thyroid_help.mp3?dest-id=323969",
+      "publication_date_rss": "Mon, 01 Jul 2019 10:00:00 +0000",
+      "metadata_rss_sha256": "118fb169332e6115aa14646f48607f6e629190bc125a78809b0c5dbec967fb1d",
+      "rss_position": 415,
+      "rss_duration": "36:27",
+      "rss_length_bytes": 40342939,
+      "verified_status_historical": "verified",
+      "verified_duration_seconds": 2186.101134,
+      "verified_first_timestamp": "00:00:00",
+      "verified_last_timestamp": "00:36:23",
+      "txt_sha256": "fd249d12a3117b1613fe40e0e1738b62aacf96459c74a5c04a4c5833a9f7eb8e",
+      "mp3_sha256": "e9b9d79f30f8b8e9d4106582052e926ab906317786cb273da4d7218c05e3a002",
+      "processing_log_sha256": "e2de2352017838c1ae4cd21c0b3398db32499baf8ed69ca4c8cece293c86ba12",
+      "verified_json_sha256": "c6a864c5ae38fa2e6d428c40eac0a80d42a8897a9f5612a8b83b2486991e603f",
+      "txt_lines": 425,
+      "txt_chars": 38622,
+      "txt_bytes": 38622,
+      "prior_table_exact_reading_proof": false,
+      "read_by": "delegated_agent_semantic_reading",
+      "whole_saved_original_v3_txt_read": true,
+      "read_coverage_inclusive": [
+        1,
+        425
+      ],
+      "actual_read_chunks_inclusive": [
+        [
+          1,
+          145
+        ],
+        [
+          146,
+          285
+        ],
+        [
+          286,
+          425
+        ]
+      ],
+      "first_saved_timestamp": "00:00:00",
+      "last_saved_timestamp": "00:36:23",
+      "reading_completed_utc": "2026-12-08T20:00:12.607817+00:00",
+      "audio_listened": false,
+      "new_asr_performed": false,
+      "same_guid_other_versions_in_before_table": [],
+      "identity_counting_limit": "versão adicional de GUID existente não é GUID novo; localizadores não são fontes extras",
+      "prior_excerpt_limit": null,
+      "proof_ledger_file": "ledger-leitura.jsonl",
+      "proof_ledger_line": 10,
+      "proof_ledger_sha256": "719510037595983b09c5da3f7a437172b8a26780d624dcd972b1666c4a38d467",
+      "fixed_catalog_file": "catalogo-fixo.jsonl",
+      "fixed_catalog_line": 10,
+      "fixed_catalog_sha256": "91a37a8463b95d763b9dcdd4f8af164bd700fe8af39fffb6afdddca8b8e5bc20",
+      "before_version_table_sha256": "a826d7dfe551b74d5b9663d60c7af6498d2f8ab882d5946ed40b99522d8f5ac6",
+      "processing_command_status": "não preservado no log histórico; não reconstruído",
+      "processing_announced_chunk_counts": [
+        19
+      ],
+      "processing_completed_chunk_counts": [
+        19
+      ],
+      "quality_note": "Erros, repetições, nomes e regressões possíveis no ASR; sem validação por áudio.",
+      "limitations": "Leitura de todo TXT disponível não comprova fidelidade, áudio completo, estudos primários ou leitura de destinos remetidos."
+    },
+    {
+      "guid": "bb5e189b6b2846048284e3c4637431be",
+      "episode": 193,
+      "language_observed": "en",
+      "version": "original_v3",
+      "title": "193: RFK Jr. speaks out",
+      "author_organization": "Weston A. Price Foundation",
+      "guest_identification": "Robert F. Kennedy Jr.",
+      "guest_name_observed_asr": "Robert F. Kennedy Jr.",
+      "guest_identification_basis": "fala do ASR; grafia pública conciliada com descrição do RSS salvo",
+      "host_identification": "Sally Fallon Morell (entrevista); Hilda Labrada Gore (introdução/intervalo/final)",
+      "page_url": "https://wisetraditions.libsyn.com/193-rfk-jr-speaks-out",
+      "requested_url_sha256": "75d57517c4d3185a5a2fb6e29da5bc2eda49044adf0a7bd6a1be66efd1d0b891",
+      "media_url": "https://traffic.libsyn.com/secure/wisetraditions/RFK_Jr_speaks_out.mp3?dest-id=323969",
+      "publication_date_rss": "Mon, 24 Jun 2019 10:00:00 +0000",
+      "metadata_rss_sha256": "118fb169332e6115aa14646f48607f6e629190bc125a78809b0c5dbec967fb1d",
+      "rss_position": 416,
+      "rss_duration": "20:55",
+      "rss_length_bytes": 21322120,
+      "verified_status_historical": "verified",
+      "verified_duration_seconds": 1254.387551,
+      "verified_first_timestamp": "00:00:00",
+      "verified_last_timestamp": "00:20:51",
+      "txt_sha256": "6a3396ed828ce2c53a564f5965c010d974223a23f80c32bb4a0dec64951fdadb",
+      "mp3_sha256": "35b92c2305cfb13aa8eebd0447d93a9bac7c37b36489c537d592aac29521b0a0",
+      "processing_log_sha256": "2bdec621e9594b955087ed98c7b9432b68c5b175dd13a974a72f3e4cec5b0b28",
+      "verified_json_sha256": "baacbe36369912dc501ee341bccaed583157061cae34bff7a5f277ec17be009b",
+      "txt_lines": 212,
+      "txt_chars": 18594,
+      "txt_bytes": 18594,
+      "prior_table_exact_reading_proof": false,
+      "read_by": "delegated_agent_semantic_reading",
+      "whole_saved_original_v3_txt_read": true,
+      "read_coverage_inclusive": [
+        1,
+        212
+      ],
+      "actual_read_chunks_inclusive": [
+        [
+          1,
+          106
+        ],
+        [
+          107,
+          212
+        ]
+      ],
+      "first_saved_timestamp": "00:00:00",
+      "last_saved_timestamp": "00:20:51",
+      "reading_completed_utc": "2026-12-08T20:00:34.732880+00:00",
+      "audio_listened": false,
+      "new_asr_performed": false,
+      "same_guid_other_versions_in_before_table": [],
+      "identity_counting_limit": "versão adicional de GUID existente não é GUID novo; localizadores não são fontes extras",
+      "prior_excerpt_limit": null,
+      "proof_ledger_file": "ledger-leitura.jsonl",
+      "proof_ledger_line": 11,
+      "proof_ledger_sha256": "719510037595983b09c5da3f7a437172b8a26780d624dcd972b1666c4a38d467",
+      "fixed_catalog_file": "catalogo-fixo.jsonl",
+      "fixed_catalog_line": 11,
+      "fixed_catalog_sha256": "91a37a8463b95d763b9dcdd4f8af164bd700fe8af39fffb6afdddca8b8e5bc20",
+      "before_version_table_sha256": "a826d7dfe551b74d5b9663d60c7af6498d2f8ab882d5946ed40b99522d8f5ac6",
+      "processing_command_status": "não preservado no log histórico; não reconstruído",
+      "processing_announced_chunk_counts": [
+        11
+      ],
+      "processing_completed_chunk_counts": [
+        11
+      ],
+      "quality_note": "ASR severamente fragmentado em L147–158/L169–179, com nomes/números desconexos e saltos14:29→14:40 e14:55→15:10; não reconstruído.",
+      "limitations": "Leitura de todo TXT disponível não comprova fidelidade, áudio completo, estudos primários ou leitura de destinos remetidos."
+    },
+    {
+      "guid": "db3011b745d9451bbe3c072f1d299b24",
+      "episode": 192,
+      "language_observed": "en",
+      "version": "original_v3",
+      "title": "192: Cancer: what next?",
+      "author_organization": "Weston A. Price Foundation",
+      "guest_identification": "Nasha Winters",
+      "guest_name_observed_asr": "Nasha Winters",
+      "guest_identification_basis": "fala do ASR; grafia pública conciliada com descrição do RSS salvo",
+      "host_identification": "Hilda Labrada Gore",
+      "page_url": "https://wisetraditions.libsyn.com/192-cancer-what-next",
+      "requested_url_sha256": "6d4fea67d1a56ee424f70318c707419933ff82778ea322cecc831d2a142aa8cb",
+      "media_url": "https://traffic.libsyn.com/secure/wisetraditions/Cancer_what_next.mp3?dest-id=323969",
+      "publication_date_rss": "Mon, 17 Jun 2019 10:00:00 +0000",
+      "metadata_rss_sha256": "118fb169332e6115aa14646f48607f6e629190bc125a78809b0c5dbec967fb1d",
+      "rss_position": 417,
+      "rss_duration": "38:33",
+      "rss_length_bytes": 38280193,
+      "verified_status_historical": "verified",
+      "verified_duration_seconds": 2312.014898,
+      "verified_first_timestamp": "00:00:00",
+      "verified_last_timestamp": "00:38:28",
+      "txt_sha256": "00249b3b96da83700400910984e98c5c8f906f22cb0f50de61f2192fc7ab3f44",
+      "mp3_sha256": "013b40f93f53c0680fe2fc4e30af8cab8f82162a41c9ff3cf92c9d0b3bc9fe4e",
+      "processing_log_sha256": "f497d3a8c82e9b21494e11e575b6134b2d3b1c895fbe20d90b754ec76e615141",
+      "verified_json_sha256": "d2abd28ef34f91a910d423bb173c931caf1bb49df12ccb3d425d3e076445700f",
+      "txt_lines": 421,
+      "txt_chars": 42863,
+      "txt_bytes": 42863,
+      "prior_table_exact_reading_proof": false,
+      "read_by": "delegated_agent_semantic_reading",
+      "whole_saved_original_v3_txt_read": true,
+      "read_coverage_inclusive": [
+        1,
+        421
+      ],
+      "actual_read_chunks_inclusive": [
+        [
+          1,
+          140
+        ],
+        [
+          141,
+          280
+        ],
+        [
+          281,
+          421
+        ]
+      ],
+      "first_saved_timestamp": "00:00:00",
+      "last_saved_timestamp": "00:38:28",
+      "reading_completed_utc": "2026-12-08T20:01:08.327251+00:00",
+      "audio_listened": false,
+      "new_asr_performed": false,
+      "same_guid_other_versions_in_before_table": [],
+      "identity_counting_limit": "versão adicional de GUID existente não é GUID novo; localizadores não são fontes extras",
+      "prior_excerpt_limit": null,
+      "proof_ledger_file": "ledger-leitura.jsonl",
+      "proof_ledger_line": 12,
+      "proof_ledger_sha256": "719510037595983b09c5da3f7a437172b8a26780d624dcd972b1666c4a38d467",
+      "fixed_catalog_file": "catalogo-fixo.jsonl",
+      "fixed_catalog_line": 12,
+      "fixed_catalog_sha256": "91a37a8463b95d763b9dcdd4f8af164bd700fe8af39fffb6afdddca8b8e5bc20",
+      "before_version_table_sha256": "a826d7dfe551b74d5b9663d60c7af6498d2f8ab882d5946ed40b99522d8f5ac6",
+      "processing_command_status": "não preservado no log histórico; não reconstruído",
+      "processing_announced_chunk_counts": [
+        20
+      ],
+      "processing_completed_chunk_counts": [
+        20
+      ],
+      "quality_note": "L110 não preserva eventual percentual antes de patients; não preenchido.",
+      "limitations": "Leitura de todo TXT disponível não comprova fidelidade, áudio completo, estudos primários ou leitura de destinos remetidos."
+    },
+    {
+      "guid": "db36387c25d847ce836205a287bca6dc",
+      "episode": 191,
+      "language_observed": "en",
+      "version": "original_v3",
+      "title": "191: Cancer: how did we get here?",
+      "author_organization": "Weston A. Price Foundation",
+      "guest_identification": "Nasha Winters",
+      "guest_name_observed_asr": "Nasha Winters",
+      "guest_identification_basis": "fala do ASR; grafia pública conciliada com descrição do RSS salvo",
+      "host_identification": "Hilda Labrada Gore",
+      "page_url": "https://wisetraditions.libsyn.com/191-cancer-how-did-we-get-here",
+      "requested_url_sha256": "c2cea49e6b0dec1a9d5dad58a1c5e5c4ec36e5cca0ff3af90e52c12fd9e743e9",
+      "media_url": "https://traffic.libsyn.com/secure/wisetraditions/Cancer_how_did_we_get_here.mp3?dest-id=323969",
+      "publication_date_rss": "Mon, 10 Jun 2019 10:00:00 +0000",
+      "metadata_rss_sha256": "118fb169332e6115aa14646f48607f6e629190bc125a78809b0c5dbec967fb1d",
+      "rss_position": 418,
+      "rss_duration": "35:21",
+      "rss_length_bytes": 36146146,
+      "verified_status_historical": "verified",
+      "verified_duration_seconds": 2120.865079,
+      "verified_first_timestamp": "00:00:00",
+      "verified_last_timestamp": "00:35:15",
+      "txt_sha256": "c7d20fec11b2de8b62bacdda2d5dd93b7e45fb17995ca040a2ff289d96711d6e",
+      "mp3_sha256": "fb6820c5beff972d47dd3572e3fd1f458d26ca847d0cccf5f18354c9af4cfc1f",
+      "processing_log_sha256": "98259aded1471b2bf6b4ca0b5da79185d06718bbadee3aef309fbd6cdd2b49a7",
+      "verified_json_sha256": "eadc3ce93ae6b99baf9853ebc71b726feaea3d2848c5d1a96022d9bf186b9301",
+      "txt_lines": 328,
+      "txt_chars": 36205,
+      "txt_bytes": 36205,
+      "prior_table_exact_reading_proof": false,
+      "read_by": "delegated_agent_semantic_reading",
+      "whole_saved_original_v3_txt_read": true,
+      "read_coverage_inclusive": [
+        1,
+        328
+      ],
+      "actual_read_chunks_inclusive": [
+        [
+          1,
+          110
+        ],
+        [
+          111,
+          220
+        ],
+        [
+          221,
+          328
+        ]
+      ],
+      "first_saved_timestamp": "00:00:00",
+      "last_saved_timestamp": "00:35:15",
+      "reading_completed_utc": "2026-12-08T20:01:33.596960+00:00",
+      "audio_listened": false,
+      "new_asr_performed": false,
+      "same_guid_other_versions_in_before_table": [],
+      "identity_counting_limit": "versão adicional de GUID existente não é GUID novo; localizadores não são fontes extras",
+      "prior_excerpt_limit": null,
+      "proof_ledger_file": "ledger-leitura.jsonl",
+      "proof_ledger_line": 13,
+      "proof_ledger_sha256": "719510037595983b09c5da3f7a437172b8a26780d624dcd972b1666c4a38d467",
+      "fixed_catalog_file": "catalogo-fixo.jsonl",
+      "fixed_catalog_line": 13,
+      "fixed_catalog_sha256": "91a37a8463b95d763b9dcdd4f8af164bd700fe8af39fffb6afdddca8b8e5bc20",
+      "before_version_table_sha256": "a826d7dfe551b74d5b9663d60c7af6498d2f8ab882d5946ed40b99522d8f5ac6",
+      "processing_command_status": "não preservado no log histórico; não reconstruído",
+      "processing_announced_chunk_counts": [
+        18
+      ],
+      "processing_completed_chunk_counts": [
+        18
+      ],
+      "quality_note": "Erros, repetições, nomes e regressões possíveis no ASR; sem validação por áudio.",
+      "limitations": "Leitura de todo TXT disponível não comprova fidelidade, áudio completo, estudos primários ou leitura de destinos remetidos."
+    },
+    {
+      "guid": "777625ea03f147ee9356bd16ad34b2b9",
+      "episode": 190,
+      "language_observed": "en",
+      "version": "original_v3",
+      "title": "190: Bucking the system",
+      "author_organization": "Weston A. Price Foundation",
+      "guest_identification": "Sally Fallon Morell",
+      "guest_name_observed_asr": "Sally Fallon Morell",
+      "guest_identification_basis": "fala do ASR; grafia pública conciliada com descrição do RSS salvo",
+      "host_identification": "Hilda Labrada Gore",
+      "page_url": "https://wisetraditions.libsyn.com/190-bucking-the-system",
+      "requested_url_sha256": "20df442e84fa3afb6d859c1555dd4d6a7829ee9cce0c12c3c14d09b1c9ad63d6",
+      "media_url": "https://traffic.libsyn.com/secure/wisetraditions/190_Bucking_the_system.mp3?dest-id=323969",
+      "publication_date_rss": "Mon, 03 Jun 2019 10:00:00 +0000",
+      "metadata_rss_sha256": "118fb169332e6115aa14646f48607f6e629190bc125a78809b0c5dbec967fb1d",
+      "rss_position": 419,
+      "rss_duration": "31:29",
+      "rss_length_bytes": 29209093,
+      "verified_status_historical": "verified",
+      "verified_duration_seconds": 1888.49161,
+      "verified_first_timestamp": "00:00:00",
+      "verified_last_timestamp": "00:31:22",
+      "txt_sha256": "1134637303c0f64f20426401c0b5fab45ae2df635b3c78f1f5d06e09220b85f8",
+      "mp3_sha256": "09809a88eba7972e135533a8178ac8a138fb2f71a4c1649cb466e901f0c8db6b",
+      "processing_log_sha256": "b722656fd43f6985589c692c5c5b43942dce6608158a95049c3f5ab468d49e75",
+      "verified_json_sha256": "ae3f7602182acdd4eabde19025f95535679956008745740178bb9c528f0bb055",
+      "txt_lines": 390,
+      "txt_chars": 34004,
+      "txt_bytes": 34004,
+      "prior_table_exact_reading_proof": false,
+      "read_by": "delegated_agent_semantic_reading",
+      "whole_saved_original_v3_txt_read": true,
+      "read_coverage_inclusive": [
+        1,
+        390
+      ],
+      "actual_read_chunks_inclusive": [
+        [
+          1,
+          130
+        ],
+        [
+          131,
+          260
+        ],
+        [
+          261,
+          390
+        ]
+      ],
+      "first_saved_timestamp": "00:00:00",
+      "last_saved_timestamp": "00:31:22",
+      "reading_completed_utc": "2026-12-08T20:02:10.159674+00:00",
+      "audio_listened": false,
+      "new_asr_performed": false,
+      "same_guid_other_versions_in_before_table": [],
+      "identity_counting_limit": "versão adicional de GUID existente não é GUID novo; localizadores não são fontes extras",
+      "prior_excerpt_limit": null,
+      "proof_ledger_file": "ledger-leitura.jsonl",
+      "proof_ledger_line": 14,
+      "proof_ledger_sha256": "719510037595983b09c5da3f7a437172b8a26780d624dcd972b1666c4a38d467",
+      "fixed_catalog_file": "catalogo-fixo.jsonl",
+      "fixed_catalog_line": 14,
+      "fixed_catalog_sha256": "91a37a8463b95d763b9dcdd4f8af164bd700fe8af39fffb6afdddca8b8e5bc20",
+      "before_version_table_sha256": "a826d7dfe551b74d5b9663d60c7af6498d2f8ab882d5946ed40b99522d8f5ac6",
+      "processing_command_status": "não preservado no log histórico; não reconstruído",
+      "processing_announced_chunk_counts": [
+        16
+      ],
+      "processing_completed_chunk_counts": [
+        16
+      ],
+      "quality_note": "Saltos16:03→16:16→16:31 e17:07→17:31; não preencher.",
+      "limitations": "Leitura de todo TXT disponível não comprova fidelidade, áudio completo, estudos primários ou leitura de destinos remetidos."
+    },
+    {
+      "guid": "d0ebe37eef1d49a3a181baf556018d15",
+      "episode": 189,
+      "language_observed": "en",
+      "version": "original_v3",
+      "title": "189: Secrets of the Biggest Little Farm",
+      "author_organization": "Weston A. Price Foundation",
+      "guest_identification": "John Chester",
+      "guest_name_observed_asr": "John Chester",
+      "guest_identification_basis": "fala do ASR; grafia pública conciliada com descrição do RSS salvo",
+      "host_identification": "Hilda Labrada Gore",
+      "page_url": "https://wisetraditions.libsyn.com/189-secrets-of-the-biggest-little-farm",
+      "requested_url_sha256": "ae87de10b0605597cfec8a29f89a1987a57033deb96f6cfa9579d07c42f3e2b5",
+      "media_url": "https://traffic.libsyn.com/secure/wisetraditions/Secrets_of_the_biggest_little_farm.mp3?dest-id=323969",
+      "publication_date_rss": "Mon, 27 May 2019 10:00:00 +0000",
+      "metadata_rss_sha256": "118fb169332e6115aa14646f48607f6e629190bc125a78809b0c5dbec967fb1d",
+      "rss_position": 420,
+      "rss_duration": "32:39",
+      "rss_length_bytes": 32212097,
+      "verified_status_historical": "verified",
+      "verified_duration_seconds": 1958.639093,
+      "verified_first_timestamp": "00:00:00",
+      "verified_last_timestamp": "00:32:34",
+      "txt_sha256": "6943bfffdccdb1bfd5bdd170ecc42091a964b3212b19299de85861882446a0d3",
+      "mp3_sha256": "6c94106c07bb33d38c2d00a8f61e57f5af1c304fbedf6325bd4f5faf3a47b3f1",
+      "processing_log_sha256": "56b44785c752ffa05a61e7842c25164675956a20ca63dc92a32c7672b9bc93b1",
+      "verified_json_sha256": "721a708769fc571b8a26caf5291ac76e68ced48b8c8f42251c92fbd1042e73ad",
+      "txt_lines": 290,
+      "txt_chars": 31262,
+      "txt_bytes": 31262,
+      "prior_table_exact_reading_proof": false,
+      "read_by": "delegated_agent_semantic_reading",
+      "whole_saved_original_v3_txt_read": true,
+      "read_coverage_inclusive": [
+        1,
+        290
+      ],
+      "actual_read_chunks_inclusive": [
+        [
+          1,
+          100
+        ],
+        [
+          101,
+          200
+        ],
+        [
+          201,
+          290
+        ]
+      ],
+      "first_saved_timestamp": "00:00:00",
+      "last_saved_timestamp": "00:32:34",
+      "reading_completed_utc": "2026-12-08T20:02:38.680057+00:00",
+      "audio_listened": false,
+      "new_asr_performed": false,
+      "same_guid_other_versions_in_before_table": [],
+      "identity_counting_limit": "versão adicional de GUID existente não é GUID novo; localizadores não são fontes extras",
+      "prior_excerpt_limit": null,
+      "proof_ledger_file": "ledger-leitura.jsonl",
+      "proof_ledger_line": 15,
+      "proof_ledger_sha256": "719510037595983b09c5da3f7a437172b8a26780d624dcd972b1666c4a38d467",
+      "fixed_catalog_file": "catalogo-fixo.jsonl",
+      "fixed_catalog_line": 15,
+      "fixed_catalog_sha256": "91a37a8463b95d763b9dcdd4f8af164bd700fe8af39fffb6afdddca8b8e5bc20",
+      "before_version_table_sha256": "a826d7dfe551b74d5b9663d60c7af6498d2f8ab882d5946ed40b99522d8f5ac6",
+      "processing_command_status": "não preservado no log histórico; não reconstruído",
+      "processing_announced_chunk_counts": [
+        17
+      ],
+      "processing_completed_chunk_counts": [
+        17
+      ],
+      "quality_note": "Grandes lacunas de marcação: L15/01:52→L16/03:56, L154/17:39→L155/18:08, L157/18:24→L158/19:40, L195/24:35→L196/25:06; anúncio cortado, sem conclusão importada.",
+      "limitations": "Leitura de todo TXT disponível não comprova fidelidade, áudio completo, estudos primários ou leitura de destinos remetidos."
+    },
+    {
+      "guid": "1fbf493f15b84d05a6f5e7bacbc9191c",
+      "episode": 188,
+      "language_observed": "en",
+      "version": "original_v3",
+      "title": "188: Primal posture",
+      "author_organization": "Weston A. Price Foundation",
+      "guest_identification": "Esther Gokhale",
+      "guest_name_observed_asr": "Esther Gokley",
+      "guest_identification_basis": "fala do ASR; grafia pública conciliada com descrição do RSS salvo",
+      "host_identification": "Hilda Labrada Gore",
+      "page_url": "https://wisetraditions.libsyn.com/188-primal-posture",
+      "requested_url_sha256": "dcc5dd2e48573dc15f19a452eae91b8f030ea0f7d1b32341217d006d7261583b",
+      "media_url": "https://traffic.libsyn.com/secure/wisetraditions/Primal_posture.mp3?dest-id=323969",
+      "publication_date_rss": "Mon, 20 May 2019 10:00:00 +0000",
+      "metadata_rss_sha256": "118fb169332e6115aa14646f48607f6e629190bc125a78809b0c5dbec967fb1d",
+      "rss_position": 421,
+      "rss_duration": "36:07",
+      "rss_length_bytes": 34490292,
+      "verified_status_historical": "verified",
+      "verified_duration_seconds": 2166.929388,
+      "verified_first_timestamp": "00:00:00",
+      "verified_last_timestamp": "00:35:58",
+      "txt_sha256": "d0dd6e09abd69832202ba7b5e18d8bafa7972eb17331934b079770dce6d94c55",
+      "mp3_sha256": "4bf6e9cfe3fb5cdbac5b5e979713c1beb9dff5a294a17795a7f64fbdd4d5f792",
+      "processing_log_sha256": "2fb7aa62f62074131ac8f24b44e57066d193ad5abc748a83929ef0db71e6dc1a",
+      "verified_json_sha256": "8601304ae6d035c8f7a0b3cb8e2d635523bffedee517a509af06598c03a6a207",
+      "txt_lines": 353,
+      "txt_chars": 36034,
+      "txt_bytes": 36034,
+      "prior_table_exact_reading_proof": false,
+      "read_by": "delegated_agent_semantic_reading",
+      "whole_saved_original_v3_txt_read": true,
+      "read_coverage_inclusive": [
+        1,
+        353
+      ],
+      "actual_read_chunks_inclusive": [
+        [
+          1,
+          120
+        ],
+        [
+          121,
+          240
+        ],
+        [
+          241,
+          353
+        ]
+      ],
+      "first_saved_timestamp": "00:00:00",
+      "last_saved_timestamp": "00:35:58",
+      "reading_completed_utc": "2026-12-08T20:06:05.968032+00:00",
+      "audio_listened": false,
+      "new_asr_performed": false,
+      "same_guid_other_versions_in_before_table": [],
+      "identity_counting_limit": "versão adicional de GUID existente não é GUID novo; localizadores não são fontes extras",
+      "prior_excerpt_limit": null,
+      "proof_ledger_file": "ledger-leitura.jsonl",
+      "proof_ledger_line": 16,
+      "proof_ledger_sha256": "719510037595983b09c5da3f7a437172b8a26780d624dcd972b1666c4a38d467",
+      "fixed_catalog_file": "catalogo-fixo.jsonl",
+      "fixed_catalog_line": 16,
+      "fixed_catalog_sha256": "91a37a8463b95d763b9dcdd4f8af164bd700fe8af39fffb6afdddca8b8e5bc20",
+      "before_version_table_sha256": "a826d7dfe551b74d5b9663d60c7af6498d2f8ab882d5946ed40b99522d8f5ac6",
+      "processing_command_status": "não preservado no log histórico; não reconstruído",
+      "processing_announced_chunk_counts": [
+        19
+      ],
+      "processing_completed_chunk_counts": [
+        19
+      ],
+      "quality_note": "Primeira saída de L241–353 truncada foi invalidada e reaberta integralmente antes do registro.",
+      "limitations": "Leitura de todo TXT disponível não comprova fidelidade, áudio completo, estudos primários ou leitura de destinos remetidos."
+    },
+    {
+      "guid": "0fef901a5fdf4c749a227c156ceaf246",
+      "episode": 187,
+      "language_observed": "en",
+      "version": "original_v3",
+      "title": "187: Home birth: a safe & beautiful option",
+      "author_organization": "Weston A. Price Foundation",
+      "guest_identification": "Katelyn Fusco",
+      "guest_name_observed_asr": "Caitlin/Caitlyn Fusco",
+      "guest_identification_basis": "fala do ASR; grafia pública conciliada com descrição do RSS salvo",
+      "host_identification": "Hilda Labrada Gore",
+      "page_url": "https://wisetraditions.libsyn.com/187-home-birth-a-safe-beautiful-option",
+      "requested_url_sha256": "45d00f0ded30a8811d11b5f1d14b1a42486109993148009ca53f5e5efabbdfd3",
+      "media_url": "https://traffic.libsyn.com/secure/wisetraditions/Home_birth_a_safe_and_beautiful_option.mp3?dest-id=323969",
+      "publication_date_rss": "Mon, 13 May 2019 10:00:00 +0000",
+      "metadata_rss_sha256": "118fb169332e6115aa14646f48607f6e629190bc125a78809b0c5dbec967fb1d",
+      "rss_position": 422,
+      "rss_duration": "29:47",
+      "rss_length_bytes": 28771544,
+      "verified_status_historical": "verified",
+      "verified_duration_seconds": 1786.603311,
+      "verified_first_timestamp": "00:00:00",
+      "verified_last_timestamp": "00:29:38",
+      "txt_sha256": "4b8c0d18be94c4102c93be0bd0e0982e9a2ecbe58af31274f9a86e43122232e3",
+      "mp3_sha256": "31d906eb55b1270087f2118045b8fb2b3a24b04df63faef277cd55b3829aed3d",
+      "processing_log_sha256": "03013b15fcab01bce63f059e19a7019b14a7f8043dc01476dfe6acf4d1aafcb7",
+      "verified_json_sha256": "db1608a2852ca4f6c8251197b8d09ecfbae3c1a0d331927bedc4f7e4c667da9b",
+      "txt_lines": 342,
+      "txt_chars": 31814,
+      "txt_bytes": 31814,
+      "prior_table_exact_reading_proof": false,
+      "read_by": "delegated_agent_semantic_reading",
+      "whole_saved_original_v3_txt_read": true,
+      "read_coverage_inclusive": [
+        1,
+        342
+      ],
+      "actual_read_chunks_inclusive": [
+        [
+          1,
+          115
+        ],
+        [
+          116,
+          230
+        ],
+        [
+          231,
+          342
+        ]
+      ],
+      "first_saved_timestamp": "00:00:00",
+      "last_saved_timestamp": "00:29:38",
+      "reading_completed_utc": "2026-12-08T20:06:23.946313+00:00",
+      "audio_listened": false,
+      "new_asr_performed": false,
+      "same_guid_other_versions_in_before_table": [],
+      "identity_counting_limit": "versão adicional de GUID existente não é GUID novo; localizadores não são fontes extras",
+      "prior_excerpt_limit": null,
+      "proof_ledger_file": "ledger-leitura.jsonl",
+      "proof_ledger_line": 17,
+      "proof_ledger_sha256": "719510037595983b09c5da3f7a437172b8a26780d624dcd972b1666c4a38d467",
+      "fixed_catalog_file": "catalogo-fixo.jsonl",
+      "fixed_catalog_line": 17,
+      "fixed_catalog_sha256": "91a37a8463b95d763b9dcdd4f8af164bd700fe8af39fffb6afdddca8b8e5bc20",
+      "before_version_table_sha256": "a826d7dfe551b74d5b9663d60c7af6498d2f8ab882d5946ed40b99522d8f5ac6",
+      "processing_command_status": "não preservado no log histórico; não reconstruído",
+      "processing_announced_chunk_counts": [
+        16
+      ],
+      "processing_completed_chunk_counts": [
+        16
+      ],
+      "quality_note": "Erros, repetições, nomes e regressões possíveis no ASR; sem validação por áudio.",
+      "limitations": "Leitura de todo TXT disponível não comprova fidelidade, áudio completo, estudos primários ou leitura de destinos remetidos."
+    },
+    {
+      "guid": "1070ba42838a421ab57c5416edeaec87",
+      "episode": 186,
+      "language_observed": "en",
+      "version": "original_v3",
+      "title": "186: The problem with fluoride",
+      "author_organization": "Weston A. Price Foundation",
+      "guest_identification": "Griffin Cole",
+      "guest_name_observed_asr": "Griffin Cole",
+      "guest_identification_basis": "fala do ASR; grafia pública conciliada com descrição do RSS salvo",
+      "host_identification": "Hilda Labrada Gore",
+      "page_url": "https://wisetraditions.libsyn.com/186-the-problem-with-fluoride",
+      "requested_url_sha256": "138e54050c9bc96a235fff575f0425e77eb84debcedd50e90648d2eb4de86b2a",
+      "media_url": "https://traffic.libsyn.com/secure/wisetraditions/The_problem_with_fluoride.mp3?dest-id=323969",
+      "publication_date_rss": "Mon, 06 May 2019 10:00:00 +0000",
+      "metadata_rss_sha256": "118fb169332e6115aa14646f48607f6e629190bc125a78809b0c5dbec967fb1d",
+      "rss_position": 423,
+      "rss_duration": "27:28",
+      "rss_length_bytes": 27103511,
+      "verified_status_historical": "verified",
+      "verified_duration_seconds": 1647.233379,
+      "verified_first_timestamp": "00:00:00",
+      "verified_last_timestamp": "00:27:19",
+      "txt_sha256": "519f117415f628879ea2697555a2f5c78b43b6252c2c762f5deeecefe94bbb31",
+      "mp3_sha256": "4f1d296beaca7d615e4b42a50a99b626aa4ccfc98627c526f018950ca61dae0c",
+      "processing_log_sha256": "5a6fea7f099f89a0868bf8616d2ca61990966de66fb185bd27bcfb7f28493876",
+      "verified_json_sha256": "2d0f341dc2e63619c0378203ebe1b4d1883c27482d02c7a922a5c80d42e818ba",
+      "txt_lines": 390,
+      "txt_chars": 33902,
+      "txt_bytes": 33902,
+      "prior_table_exact_reading_proof": false,
+      "read_by": "delegated_agent_semantic_reading",
+      "whole_saved_original_v3_txt_read": true,
+      "read_coverage_inclusive": [
+        1,
+        390
+      ],
+      "actual_read_chunks_inclusive": [
+        [
+          1,
+          130
+        ],
+        [
+          131,
+          260
+        ],
+        [
+          261,
+          390
+        ]
+      ],
+      "first_saved_timestamp": "00:00:00",
+      "last_saved_timestamp": "00:27:19",
+      "reading_completed_utc": "2026-12-08T20:06:44.879817+00:00",
+      "audio_listened": false,
+      "new_asr_performed": false,
+      "same_guid_other_versions_in_before_table": [],
+      "identity_counting_limit": "versão adicional de GUID existente não é GUID novo; localizadores não são fontes extras",
+      "prior_excerpt_limit": null,
+      "proof_ledger_file": "ledger-leitura.jsonl",
+      "proof_ledger_line": 18,
+      "proof_ledger_sha256": "719510037595983b09c5da3f7a437172b8a26780d624dcd972b1666c4a38d467",
+      "fixed_catalog_file": "catalogo-fixo.jsonl",
+      "fixed_catalog_line": 18,
+      "fixed_catalog_sha256": "91a37a8463b95d763b9dcdd4f8af164bd700fe8af39fffb6afdddca8b8e5bc20",
+      "before_version_table_sha256": "a826d7dfe551b74d5b9663d60c7af6498d2f8ab882d5946ed40b99522d8f5ac6",
+      "processing_command_status": "não preservado no log histórico; não reconstruído",
+      "processing_announced_chunk_counts": [
+        14
+      ],
+      "processing_completed_chunk_counts": [
+        14
+      ],
+      "quality_note": "Saltos07:00→07:14,10:22→10:53,12:18→12:32 e13:03→13:25, frases repetidas/fragmentadas.",
+      "limitations": "Leitura de todo TXT disponível não comprova fidelidade, áudio completo, estudos primários ou leitura de destinos remetidos."
+    },
+    {
+      "guid": "93c9f80fd6914ba5804c8492ddd981f8",
+      "episode": 185,
+      "language_observed": "en",
+      "version": "original_v3",
+      "title": "185: Mimicking ancestral living",
+      "author_organization": "Weston A. Price Foundation",
+      "guest_identification": "Ben Greenfield",
+      "guest_name_observed_asr": "Ben Greenfield",
+      "guest_identification_basis": "fala do ASR; grafia pública conciliada com descrição do RSS salvo",
+      "host_identification": "Hilda Labrada Gore",
+      "page_url": "https://wisetraditions.libsyn.com/185-mimicking-ancestral-living",
+      "requested_url_sha256": "9552c5d9c46acc806ab30214f4fdad1bd2abc3ae63813ab09b679c911947c1b7",
+      "media_url": "https://traffic.libsyn.com/secure/wisetraditions/Mimicking_ancestral_living.mp3?dest-id=323969",
+      "publication_date_rss": "Mon, 29 Apr 2019 10:00:00 +0000",
+      "metadata_rss_sha256": "118fb169332e6115aa14646f48607f6e629190bc125a78809b0c5dbec967fb1d",
+      "rss_position": 424,
+      "rss_duration": "36:29",
+      "rss_length_bytes": 38877503,
+      "verified_status_historical": "verified",
+      "verified_duration_seconds": 2188.873039,
+      "verified_first_timestamp": "00:00:00",
+      "verified_last_timestamp": "00:36:19",
+      "txt_sha256": "237260023ada1004bb049499e9a88cf98ed7217d401799a39e5500480edd5023",
+      "mp3_sha256": "c0fe81d343bb024de08ece8b9b9e371fc40d8a289a047b00b5abfb69d9f4c76d",
+      "processing_log_sha256": "58bf7bb5eb9a89bc3a53a53d044626a1d8ce03433c3a8205638e3dee1b2c5665",
+      "verified_json_sha256": "d142bf0e8101b2b4bd8fab0a46815741608cc3a2aa55d5f48dd0da83d0c448ca",
+      "txt_lines": 298,
+      "txt_chars": 41608,
+      "txt_bytes": 41608,
+      "prior_table_exact_reading_proof": false,
+      "read_by": "delegated_agent_semantic_reading",
+      "whole_saved_original_v3_txt_read": true,
+      "read_coverage_inclusive": [
+        1,
+        298
+      ],
+      "actual_read_chunks_inclusive": [
+        [
+          1,
+          100
+        ],
+        [
+          101,
+          200
+        ],
+        [
+          201,
+          298
+        ]
+      ],
+      "first_saved_timestamp": "00:00:00",
+      "last_saved_timestamp": "00:36:19",
+      "reading_completed_utc": "2026-12-08T20:07:09.757191+00:00",
+      "audio_listened": false,
+      "new_asr_performed": false,
+      "same_guid_other_versions_in_before_table": [],
+      "identity_counting_limit": "versão adicional de GUID existente não é GUID novo; localizadores não são fontes extras",
+      "prior_excerpt_limit": "excerto em montagem EN221 não comprova corpo integral EN185; prova deste original independente",
+      "proof_ledger_file": "ledger-leitura.jsonl",
+      "proof_ledger_line": 19,
+      "proof_ledger_sha256": "719510037595983b09c5da3f7a437172b8a26780d624dcd972b1666c4a38d467",
+      "fixed_catalog_file": "catalogo-fixo.jsonl",
+      "fixed_catalog_line": 19,
+      "fixed_catalog_sha256": "91a37a8463b95d763b9dcdd4f8af164bd700fe8af39fffb6afdddca8b8e5bc20",
+      "before_version_table_sha256": "a826d7dfe551b74d5b9663d60c7af6498d2f8ab882d5946ed40b99522d8f5ac6",
+      "processing_command_status": "não preservado no log histórico; não reconstruído",
+      "processing_announced_chunk_counts": [
+        19
+      ],
+      "processing_completed_chunk_counts": [
+        19
+      ],
+      "quality_note": "Anúncios fragmentados:18:46→19:07 e narrativa cortada L153. Não completar por EN186/187 nem montagem EN221.",
+      "limitations": "Leitura de todo TXT disponível não comprova fidelidade, áudio completo, estudos primários ou leitura de destinos remetidos."
+    },
+    {
+      "guid": "9781c55b7eda4fac8718c7fda8309578",
+      "episode": 184,
+      "language_observed": "en",
+      "version": "original_v3",
+      "title": "184: What is homeopathy?",
+      "author_organization": "Weston A. Price Foundation",
+      "guest_identification": "Ananda More",
+      "guest_name_observed_asr": "Ananda Moore",
+      "guest_identification_basis": "fala do ASR; grafia pública conciliada com descrição do RSS salvo",
+      "host_identification": "Hilda Labrada Gore",
+      "page_url": "https://wisetraditions.libsyn.com/184-what-is-homeopathy",
+      "requested_url_sha256": "046ce159c13672e5d66958a17cead523b126ad0ebdeb0c07d046f3296f22bde1",
+      "media_url": "https://traffic.libsyn.com/secure/wisetraditions/What_is_homeopathy.mp3?dest-id=323969",
+      "publication_date_rss": "Mon, 22 Apr 2019 10:00:00 +0000",
+      "metadata_rss_sha256": "118fb169332e6115aa14646f48607f6e629190bc125a78809b0c5dbec967fb1d",
+      "rss_position": 425,
+      "rss_duration": "28:32",
+      "rss_length_bytes": 28097728,
+      "verified_status_historical": "verified",
+      "verified_duration_seconds": 1711.020839,
+      "verified_first_timestamp": "00:00:00",
+      "verified_last_timestamp": "00:28:22",
+      "txt_sha256": "804e7487947d5286445f9a009454a7d59db3aa2df09fa54f258c533c18af4efa",
+      "mp3_sha256": "8b3545ee0c5eb8d8a759626fd4de318c57f8a687b9cafe4fb9ce162238304641",
+      "processing_log_sha256": "0f763fbbc58b595d798747a78eb84562a48e7b76b1324e3a949cfca535166d66",
+      "verified_json_sha256": "4367dd8dd3d19e03d65ff828204c7384dcb4f58df5f6cdada79bbf298685d0e9",
+      "txt_lines": 290,
+      "txt_chars": 30179,
+      "txt_bytes": 30179,
+      "prior_table_exact_reading_proof": false,
+      "read_by": "delegated_agent_semantic_reading",
+      "whole_saved_original_v3_txt_read": true,
+      "read_coverage_inclusive": [
+        1,
+        290
+      ],
+      "actual_read_chunks_inclusive": [
+        [
+          1,
+          100
+        ],
+        [
+          101,
+          200
+        ],
+        [
+          201,
+          290
+        ]
+      ],
+      "first_saved_timestamp": "00:00:00",
+      "last_saved_timestamp": "00:28:22",
+      "reading_completed_utc": "2026-12-08T20:07:29.516798+00:00",
+      "audio_listened": false,
+      "new_asr_performed": false,
+      "same_guid_other_versions_in_before_table": [],
+      "identity_counting_limit": "versão adicional de GUID existente não é GUID novo; localizadores não são fontes extras",
+      "prior_excerpt_limit": null,
+      "proof_ledger_file": "ledger-leitura.jsonl",
+      "proof_ledger_line": 20,
+      "proof_ledger_sha256": "719510037595983b09c5da3f7a437172b8a26780d624dcd972b1666c4a38d467",
+      "fixed_catalog_file": "catalogo-fixo.jsonl",
+      "fixed_catalog_line": 20,
+      "fixed_catalog_sha256": "91a37a8463b95d763b9dcdd4f8af164bd700fe8af39fffb6afdddca8b8e5bc20",
+      "before_version_table_sha256": "a826d7dfe551b74d5b9663d60c7af6498d2f8ab882d5946ed40b99522d8f5ac6",
+      "processing_command_status": "não preservado no log histórico; não reconstruído",
+      "processing_announced_chunk_counts": [
+        15
+      ],
+      "processing_completed_chunk_counts": [
+        15
+      ],
+      "quality_note": "Salto05:04→05:23, frases fragmentadas; não completar histórico.",
+      "limitations": "Leitura de todo TXT disponível não comprova fidelidade, áudio completo, estudos primários ou leitura de destinos remetidos."
+    }
+  ],
+  "totals": {
+    "guids": 20,
+    "versions": 20,
+    "lines": 6902,
+    "chars": 698845
+  },
+  "qa": {
+    "universe": 20,
+    "episodes_order": [
+      204,
+      203,
+      202,
+      201,
+      199,
+      198,
+      197,
+      196,
+      195,
+      194,
+      193,
+      192,
+      191,
+      190,
+      189,
+      188,
+      187,
+      186,
+      185,
+      184
+    ],
+    "complete_saved_asr_bodies": 20,
+    "pending": 0,
+    "lines": 6902,
+    "chars": 698845,
+    "bytes": 698845,
+    "all_selected_original_v3_and_false_before_reading": true,
+    "unique_guids_in_local_batch": 20,
+    "unique_txt_hashes": 20,
+    "exact_hash_checks_txt_mp3_log_verified": 80,
+    "all_read_ranges_cover_1_to_end": true,
+    "fixed_catalog_sha256": "91a37a8463b95d763b9dcdd4f8af164bd700fe8af39fffb6afdddca8b8e5bc20",
+    "ledger_sha256": "719510037595983b09c5da3f7a437172b8a26780d624dcd972b1666c4a38d467",
+    "public_inventory_sha256": "4e80aded0b532ecb68f3fb072f93abb69e1f110b1d0fb28edcdae01332cf1b4c",
+    "version_table_sha256_before_reading": "a826d7dfe551b74d5b9663d60c7af6498d2f8ab882d5946ed40b99522d8f5ac6",
+    "metadata_rss_sha256": "118fb169332e6115aa14646f48607f6e629190bc125a78809b0c5dbec967fb1d",
+    "audio_listened": false,
+    "new_asr_performed": false,
+    "original_asr_command_present_in_logs": false,
+    "clinical_operational_protocols_in_public_output": false,
+    "private_text_log_verified_snapshots": 60,
+    "mp3_snapshot_copied": false,
+    "mp3_originals_hashed_and_preserved": true,
+    "saved_text_read_not_audio_completeness_proof": true,
+    "source_versions_not_merged": true,
+    "EN181_in_batch": false,
+    "EN185_reading_transferred_from_EN221": false,
+    "new_global_GUID_count_asserted": false,
+    "truncated_EN188_attempt_counted": false,
+    "EN188_range241_353_reopened_fully": true,
+    "all20_processing_logs_read": true,
+    "single_matching_processing_cycle_count": 19,
+    "historical_restart_episodes": [
+      196
+    ],
+    "all_last_completed_chunk_counts_match_last_announced": true,
+    "focal_recheck_not_extra_whole_body_reading": {
+      "197": [
+        [
+          45,
+          110
+        ]
+      ]
+    },
+    "git_wiki_network_publication": false,
+    "public_no_local_paths_or_contacts": true,
+    "public_no_extensive_source_copies": true
+  },
+  "public_manifest": {
+    "frozen_at_utc": "2026-12-08T20:12:19.960315+00:00",
+    "scope": "20 EN original_v3; whole saved TXT read, not audio integrity/listening",
+    "episodes_order": [
+      204,
+      203,
+      202,
+      201,
+      199,
+      198,
+      197,
+      196,
+      195,
+      194,
+      193,
+      192,
+      191,
+      190,
+      189,
+      188,
+      187,
+      186,
+      185,
+      184
+    ],
+    "files": [
+      {
+        "file": "LEIA-ME.md",
+        "sha256": "29c086efbf3b7c9b6d878236c4e8438f1c8479b279be551c4889576a94f2cca9",
+        "bytes": 722
+      },
+      {
+        "file": "caderno-culinario.md",
+        "sha256": "3d9dfd51349817ebeb7dd109cd36eb5a06d10ed099cff1c0fcfef68b3a7641dc",
+        "bytes": 20453
+      },
+      {
+        "file": "classificacao.md",
+        "sha256": "ff3ea46d9597987fcd201c165556a2dc03c95c4d12d3b2b12e27457ec48a7cc6",
+        "bytes": 5362
+      },
+      {
+        "file": "inventario-unico-20.jsonl",
+        "sha256": "4e80aded0b532ecb68f3fb072f93abb69e1f110b1d0fb28edcdae01332cf1b4c",
+        "bytes": 60167
+      },
+      {
+        "file": "nota.md",
+        "sha256": "83e2a181366d3932dd52a9e66336fc12fabcdd3b622bff9e37fabae1b15b6152",
+        "bytes": 3079
+      },
+      {
+        "file": "qa.json",
+        "sha256": "5af5ccb4cbf970e19c4665db2225a71eae676d45baf977bd1d50da7317625fb1",
+        "bytes": 2062
+      }
+    ],
+    "archive": {
+      "file": "lote20c-EN-B-publico-congelado.zip",
+      "sha256": "14aad34bb7a1355c645144ec50fb5a921ae59b8310c8225d84df3bb8cab25477",
+      "bytes": 23821
+    }
+  },
+  "private_manifest_sha256": "6dfc0600aed946e6d6196ae51ffec057cea657baa7ade09a94b3848f93f261f1",
+  "root_review": {
+    "frozen_manifest_files_hashes_checked": 109,
+    "private_current_files_different_from_frozen_snapshot": [
+      {
+        "package": "asr-reparo-en189193-B-2026-12-08",
+        "file": "CONTINUAR.md",
+        "frozen_archive_preserved": true
+      }
+    ],
+    "original20_four_hashes_checked": 80,
+    "new2_four_hashes_checked": 8,
+    "original20_identities_full_ranges_checked": 20,
+    "repair2_actual_argv_returncodes_full_file_and_ranges_checked": 2,
+    "base435_before": {
+      "read_guids": 87,
+      "read_versions": 90
+    },
+    "base435_after20c": {
+      "read_guids": 107,
+      "read_versions": 110,
+      "pending_guids": 319,
+      "pending_versions": 325
+    },
+    "additional_repair_versions_outside_fixed435": 2,
+    "root_notes_and_cookbooks_fully_read": true,
+    "root_all20_original_txts_reread": false,
+    "privacy": "No protected text copied into this proof",
+    "root_original_focal_ranges": {
+      "original_v3_EN197": [
+        [
+          45,
+          110
+        ]
+      ],
+      "original_v3_EN193": [
+        [
+          169,
+          179
+        ]
+      ],
+      "repair_EN189": [
+        [
+          18,
+          38
+        ],
+        [
+          179,
+          191
+        ]
+      ],
+      "repair_EN193": [
+        [
+          174,
+          186
+        ]
+      ]
+    },
+    "root_repair2_logs_read_in_full": true
+  },
+  "base435_counts_after": {
+    "read_guids": 107,
+    "read_versions": 110,
+    "pending_guids": 319,
+    "pending_versions": 325
+  },
+  "limits": [
+    "Processing, complete saved-text reading, and listening are separate. No whole-audio listening.",
+    "Historical literal fscript argv absent; not reconstructed.",
+    "EN189/193 old texts remain frozen; improved ASRs have separate proof outside fixed435."
+  ]
+}

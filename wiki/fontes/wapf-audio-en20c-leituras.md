@@ -1,0 +1,48 @@
+# Wise Traditions: vinte textos ASR EN, lote20c
+
+Leitura semântica integral dos **20 textos salvos original_v3**, incluindo apresentações, anúncios, repetições e finais: **204,203,202,201,199,198,197,196,195,194,193,192,191,190,189,188,187,186,185,184**. São **6.902 linhas e 698.845 caracteres**. Catálogo fixado antes de abrir corpos, em ordem decrescente abaixo de 205, somente EN com prova exata `False` na tabela435 preservada. Essa etapa delegada leu arquivos existentes, sem novo ASR ou escuta; a publicação e o reparo posterior têm registros separados abaixo.
+
+Nenhuma receita temática completa e reproduzível foi encontrada. EN197 descreve feijão com orelha de porco ou jarrete, retirado antes de servir, mas não informa quantidades/condições. Há menções de caldo/stock em EN203/202/201/197/195/193/190/185 e head cheese em EN185. O [caderno](../temas/receitas-wapf-audio-en20c.md) preserva ingredientes, métodos, variantes, números disponíveis e lacunas, distinguindo cozinha escolar, história, publicidade e contexto clínico/infantil. Açúcar e amido não foram critérios de exclusão. Adjacentes fora do tema estão explicitados, sem alegar que suas medidas inexistem na fonte.
+
+Os suplementos de tutano/gelatina, cartilagem e intestinos são publicidade, sem fórmula, dose ou análise de caldo; 19 textos contêm inserções temáticas, e EN193 apenas remete a recursos de caldo. EN189 não preserva a conclusão de colágeno do anúncio encontrada em outros episódios, nem EN185 a frase inteira de fígado dos vizinhos. Nada foi transferido entre versões. Sebo cosmético, pele humana, gel celular, metáforas e vestuário foram distinguidos de ingredientes alimentares.
+
+A prova é de leitura do **TXT disponível**, não de fidelidade ou integridade de áudio. EN189 tem grandes saltos, EN193 forte fragmentação; outros saltos estão discriminados no inventário. EN196 tem duas inicializações históricas no log: a primeira chega ao bloco 18/19 sem conclusão, a segunda conclui 19/19. Isso foi preservado como ressalva, sem atribuição automática de correção do texto ou áudio. Os demais 19 logs registram um ciclo anunciado e concluído. O comando exato histórico não está preservado. A saída truncada de EN188/L241–353 foi invalidada e reaberta antes da prova. EN181 não integra este catálogo. Ler EN185 agora não herda prova de seu excerto na montagem EN221 nem torna o GUID uma fonte global nova por si só.
+
+Entrevistas, tradição, casos, opinião, publicidade e mecanismos citados não são ensaios de caldo nem laudos de composição. Artigos, vídeos, livros e cursos remetidos não foram lidos por remissão. Protocolos clínicos/infantis e dados particulares não são instruções públicas. Não há adaptações nossas, cálculo de carboidratos ou recomendação terapêutica. O [inventário único](../../raw/wapf-audio-en20c-leituras-2026-12-08.json) contém autorias públicas, dataRSS, idioma observado, episódio/GUID, URLs, quatro hashes, faixas e ponteiros de prova; a [classificação](#classificação-das-vinte-fontes), o [QA](../../raw/wapf-audio-en20c-leituras-2026-12-08.json) e os manifestos conciliam o lote. Caminhos, transcrições protegidas e notas críticas permanecem privados.
+
+## Revisão principal e conciliação
+
+O principal leu a nota, caderno, classificação, QA e a comparação do reparo inteiros; conferiu80 hashes originais,20 identidades/faixas e os109 arquivos dos quatro manifestos congelados de20c/reparo. O CONTINUAR privado do reparo tem atualização posterior ao ZIP, identificada sem alterar o snapshot. A revisão focal deEN197/L45–110 confirma que os48h são do pão,113alunos são o serviço diário e a janela7h30–12h30 é da refeição inteira, sem convertê-los em parâmetros do feijão. Não houve segunda leitura integral de todos os20 textos pelo principal.
+
+A atualização exata da [tabela435](../../raw/wapf-audio-versoes435-en20c-2026-12-08.tsv) leva a **107GUIDs/110versões com prova integral**;319GUIDs/325versões permanecem sem prova exata localizada nesse universo. Ausência de prova não significa nunca lido. O lote acrescenta20GUIDs/20versões à união87/90, sem sobreposição de provas.
+
+**EN189 eEN193 tiveram ASRs adicionais**, executados depois da leitura destes V3 por defeitos materiais, em arquivos novos. Seus comandos reais, logs e leitura integral têm [nota e prova próprias](wapf-audio-reparo-en189193.md). As diferenças não foram retroinseridas no lote20c; são duas versões fora da base435, sem GUID novo.
+
+## Classificação das vinte fontes
+
+Entrevistas/comentários com promoção institucional ou comercial; fontes primárias citadas não examinadas. Nenhum ensaio de caldo ou análise composicional do líquido. Casos e protocolos clínicos permanecem separados de cozinha.
+
+| Fonte | Classe e limite |
+|---|---|
+| [EN204](https://wisetraditions.libsyn.com/204-what-is-farming-really-like) | Relato de fazenda regenerativa, trabalho/logística/eventos e experiência dietética. Nenhum ensaio; tema apenas no anúncio. |
+| [EN203](https://wisetraditions.libsyn.com/203-balanced-weight-and-mind) | Comentário de journal, hipóteses, tradições e opiniões clínicas. Stock ucraniano sem fórmula; estudos citados não examinados. |
+| [EN202](https://wisetraditions.libsyn.com/202-what-you-dont-know-about-ferments) | Conversa ao vivo de profissionais de fermentação, práticas comerciais e relatos. Candidíase com múltiplas intervenções não isola caldo; conjecturas e saltos de ASR preservados. |
+| [EN201](https://wisetraditions.libsyn.com/201-anxiety-allergies-food-sensitivities) | GAPS e relatos familiares/clientes, com medicamentos/CBT concomitantes. Stock citado sem fórmula; casos infantis e retiradas terapêuticas não operacionais no público. |
+| [EN199](https://wisetraditions.libsyn.com/199-harmonious-living) | Restauração florestal e negócio de frutas nativas; saberes/história/advocacy. Processamento de nozes sem identificação/condições suficientes não vira destoxificação doméstica. |
+| [EN198](https://wisetraditions.libsyn.com/198-the-buzz-on-bees-honey) | Apicultura e mel; distingue açúcar atual do uso histórico e questiona lenda de Einstein. Sem receita temática principal; claims de cartilagem apenas publicitários. |
+| [EN197](https://wisetraditions.libsyn.com/197-school-lunch-makeover) | Refeições escolares e formação profissional; prática culinária parcial e relatos, sem prova de prevenção/cura. Alega gelatina/colágeno no feijão sem teor medido. |
+| [EN196](https://wisetraditions.libsyn.com/196-hold-hands-with-the-earth) | Agricultura regenerativa/economia; medidas de solo e alegada densidade de alimentos não são análise de caldo. Log histórico reiniciado com ressalva mantida. |
+| [EN195](https://wisetraditions.libsyn.com/195-feet-first) | Calçados minimalistas por cofundador comercial; relatos e estudos resumidos, admite limitações/exceções e ausência de estudo específico da marca. Caldo apenas no anúncio de conferência. |
+| [EN194](https://wisetraditions.libsyn.com/194-thyroid-help) | Modelo clínico endócrino/iodo e relatos com intervenções múltiplas. Reconhece atribuição intuitiva parcial; não causa dietética provada, posologia ou receita. |
+| [EN193](https://wisetraditions.libsyn.com/193-rfk-jr-speaks-out) | Entrevista especial de advocacia/litígio e alegações sobre vacinas. Fragmentação grave impede reconstruir depoimento; não validação jurídica/médica. Caldo só remetido. |
+| [EN192](https://wisetraditions.libsyn.com/192-cancer-what-next) | Entrevista oncológica parte2, testes/equipe e combinação de cuidados; admite papel convencional e rejeita dieta universal. Hipóteses e serviços/livro, sem ensaio de alimento. |
+| [EN191](https://wisetraditions.libsyn.com/191-cancer-how-did-we-get-here) | Entrevista oncológica parte1, história e modelo de terreno/mitocôndria. Relato e mecanismos não demonstram cura/prevenção, nem convertem gel celular em gelatina alimentar. |
+| [EN190](https://wisetraditions.libsyn.com/190-bucking-the-system) | Comentário de journal sobre EAT-Lancet, alumínio, cannabis e fluoreto; opiniões/revisão secundária. Caldo com alegação detox sem laudo/ensaio ou receita. |
+| [EN189](https://wisetraditions.libsyn.com/189-secrets-of-the-biggest-little-farm) | Agricultura regenerativa/filme e alegações de nutrientes de ovos sem métodos/dados. Grandes lacunas de texto; não laudo de caldo ou prova clínica. |
+| [EN188](https://wisetraditions.libsyn.com/188-primal-posture) | Método postural comercial, relatos, avaliações crowdsourced e estudos internos alegados; aguarda controlados. Não ensaio clínico validado nem preparo alimentar. |
+| [EN187](https://wisetraditions.libsyn.com/187-home-birth-a-safe-beautiful-option) | Defesa de parto domiciliar de baixo risco e histórias; reconhece hospital para alto risco/emergências e transferência. Comparações não examinadas como primários; sem orientação obstétrica validada. |
+| [EN186](https://wisetraditions.libsyn.com/186-the-problem-with-fluoride) | Ativismo odontológico contra fluoretação; distingue efeito tópico e sistêmico na própria argumentação. Estatísticas/histórias e classificação de estudos não verificadas, sem recomendação clínica desta revisão. |
+| [EN185](https://wisetraditions.libsyn.com/185-mimicking-ancestral-living) | Biohacking, experimentação pessoal, dispositivos e promoção de livro/serviços. Água/energia/luz e radioproteção alegadas não validadas; contexto infantil do caldo separado. |
+| [EN184](https://wisetraditions.libsyn.com/184-what-is-homeopathy) | Defesa da homeopatia/filme/ativismo e relatos. Admite especulação não publicada e relata falha de remédios com papel salvador do inalador convencional; não apagar condição nem inferir substituição eficaz. |
+
+[Conciliação de áudio](wapf-audio-leituras426.md) · [Cobertura](../cobertura.md)

@@ -1,0 +1,334 @@
+{
+  "data": "2026-12-08",
+  "scope": "Two new full-file fscript versions of existing EN189/193 GUIDs, outside fixed435 version table",
+  "items": [
+    {
+      "guid": "d0ebe37eef1d49a3a181baf556018d15",
+      "episode": 189,
+      "language_observed": "en",
+      "old_version": "original_v3",
+      "new_version": "repair_parakeet_ultra_raw_full_2026-12-08",
+      "title": "189: Secrets of the Biggest Little Farm",
+      "author_organization": "Weston A. Price Foundation",
+      "guest_identification": "John Chester",
+      "host_identification": "Hilda Labrada Gore",
+      "publication_date_rss": "Mon, 27 May 2019 10:00:00 +0000",
+      "page_url": "https://wisetraditions.libsyn.com/189-secrets-of-the-biggest-little-farm",
+      "requested_url_sha256": "ae87de10b0605597cfec8a29f89a1987a57033deb96f6cfa9579d07c42f3e2b5",
+      "media_url": "https://traffic.libsyn.com/secure/wisetraditions/Secrets_of_the_biggest_little_farm.mp3?dest-id=323969",
+      "rss_duration": "32:39",
+      "original4_hashes": {
+        "txt": "6943bfffdccdb1bfd5bdd170ecc42091a964b3212b19299de85861882446a0d3",
+        "mp3": "6c94106c07bb33d38c2d00a8f61e57f5af1c304fbedf6325bd4f5faf3a47b3f1",
+        "log": "56b44785c752ffa05a61e7842c25164675956a20ca63dc92a32c7672b9bc93b1",
+        "verified.json": "721a708769fc571b8a26caf5291ac76e68ced48b8c8f42251c92fbd1042e73ad"
+      },
+      "new4_hashes": {
+        "txt": "22e97574a85e5c8a5c5077aab65ac69b1d92c726223012dec637bf2cb5c7a260",
+        "mp3": "6c94106c07bb33d38c2d00a8f61e57f5af1c304fbedf6325bd4f5faf3a47b3f1",
+        "log": "3fded79bf5e7caaad001050f162b3ac24f965d110ef05c68eecda32578a9e5fa",
+        "verified.json": "2ccdb0a872653e784b766e979c9e038ca75c6d08a474119e085d42cd52d03e2c"
+      },
+      "mp3_shared_by_old_and_new_version": true,
+      "old_txt_lines": 290,
+      "old_txt_chars": 31262,
+      "new_txt_lines": 346,
+      "new_txt_chars": 35394,
+      "new_txt_bytes": 35394,
+      "whole_saved_new_txt_read": true,
+      "read_coverage_inclusive": [
+        1,
+        346
+      ],
+      "actual_read_chunks_inclusive": [
+        [
+          1,
+          115
+        ],
+        [
+          116,
+          230
+        ],
+        [
+          231,
+          346
+        ]
+      ],
+      "read_by": "delegated_agent_semantic_reading",
+      "reading_completed_utc": "2026-12-08T20:20:22.992327+00:00",
+      "audio_listened": false,
+      "whole_mp3_processed": true,
+      "duration_limit_passed": false,
+      "model_argument_actual": "parakeet-ultra",
+      "flags_actual": [
+        "--text",
+        "--raw",
+        "--local",
+        "--model",
+        "parakeet-ultra"
+      ],
+      "argv_privately_preserved": "189.execucao.json",
+      "returncode": 0,
+      "blocks_announced": [
+        17
+      ],
+      "blocks_completed": [
+        17
+      ],
+      "internal_block_intervals": null,
+      "internal_block_intervals_status": "log does not supply intervals; none invented",
+      "ffprobe_duration_seconds": 1958.639093,
+      "ffprobe_size_bytes": 32212097,
+      "ffprobe_sha256": "807c7b2a0ff6d3f81e7c1d2d94db17c93184a9288cca735ad3c1f293cec80616",
+      "new_verification_status": "processed_saved_txt_read_not_audio_validated",
+      "first_saved_timestamp": "00:00:00",
+      "last_saved_timestamp": "00:32:34",
+      "proof_ledger_file": "ledger-leitura-reparo.jsonl",
+      "proof_ledger_line": 1,
+      "fixed_catalog_file": "catalogo-reparo-fixo.jsonl",
+      "fixed_catalog_line": 1,
+      "fixed_catalog_sha256": "5198b4bed8fea1ca532be4885af1e3fe528fa03497bfbedd5585a28626ab72a7",
+      "old_reading_proof_file": "lote20c inventario-unico-20.jsonl",
+      "old_reading_proof_sha256": "4e80aded0b532ecb68f3fb072f93abb69e1f110b1d0fb28edcdae01332cf1b4c",
+      "old_reading_proof_ledger_sha256": "719510037595983b09c5da3f7a437172b8a26780d624dcd972b1666c4a38d467",
+      "old_reading_proof_ledger_line": 15,
+      "no_proof_transfer_or_version_merge": true,
+      "new_global_guid_increment": 0,
+      "base435_or_published_counts_changed": false,
+      "limits": "Reparo por defeito material; melhora textual não prova áudio íntegro, precisão total ou validade das alegações. Comandos/logs integrais privados.",
+      "proof_ledger_sha256": "c69b5c4c240ee58ef5ce11ac5cdd6fac9a7b6dd7b08a00a7b34d81ff9cc63cf9"
+    },
+    {
+      "guid": "bb5e189b6b2846048284e3c4637431be",
+      "episode": 193,
+      "language_observed": "en",
+      "old_version": "original_v3",
+      "new_version": "repair_parakeet_ultra_raw_full_2026-12-08",
+      "title": "193: RFK Jr. speaks out",
+      "author_organization": "Weston A. Price Foundation",
+      "guest_identification": "Robert F. Kennedy Jr.",
+      "host_identification": "Sally Fallon Morell (entrevista); Hilda Labrada Gore (introdução/intervalo/final)",
+      "publication_date_rss": "Mon, 24 Jun 2019 10:00:00 +0000",
+      "page_url": "https://wisetraditions.libsyn.com/193-rfk-jr-speaks-out",
+      "requested_url_sha256": "75d57517c4d3185a5a2fb6e29da5bc2eda49044adf0a7bd6a1be66efd1d0b891",
+      "media_url": "https://traffic.libsyn.com/secure/wisetraditions/RFK_Jr_speaks_out.mp3?dest-id=323969",
+      "rss_duration": "20:55",
+      "original4_hashes": {
+        "txt": "6a3396ed828ce2c53a564f5965c010d974223a23f80c32bb4a0dec64951fdadb",
+        "mp3": "35b92c2305cfb13aa8eebd0447d93a9bac7c37b36489c537d592aac29521b0a0",
+        "log": "2bdec621e9594b955087ed98c7b9432b68c5b175dd13a974a72f3e4cec5b0b28",
+        "verified.json": "baacbe36369912dc501ee341bccaed583157061cae34bff7a5f277ec17be009b"
+      },
+      "new4_hashes": {
+        "txt": "521e4ef3c31dddb009902503dbe72cab5b09639be8141653796d94d13f24d502",
+        "mp3": "35b92c2305cfb13aa8eebd0447d93a9bac7c37b36489c537d592aac29521b0a0",
+        "log": "055e5163d4a3adc63b6a9ee53a583218bbbaa6037c2985510424ee31aad5349a",
+        "verified.json": "40e13a37b1d85faf7485e5b0bf83c34ac5df070bbf651f44a01c07b79c04f750"
+      },
+      "mp3_shared_by_old_and_new_version": true,
+      "old_txt_lines": 212,
+      "old_txt_chars": 18594,
+      "new_txt_lines": 220,
+      "new_txt_chars": 20060,
+      "new_txt_bytes": 20060,
+      "whole_saved_new_txt_read": true,
+      "read_coverage_inclusive": [
+        1,
+        220
+      ],
+      "actual_read_chunks_inclusive": [
+        [
+          1,
+          110
+        ],
+        [
+          111,
+          220
+        ]
+      ],
+      "read_by": "delegated_agent_semantic_reading",
+      "reading_completed_utc": "2026-12-08T20:20:23.005125+00:00",
+      "audio_listened": false,
+      "whole_mp3_processed": true,
+      "duration_limit_passed": false,
+      "model_argument_actual": "parakeet-ultra",
+      "flags_actual": [
+        "--text",
+        "--raw",
+        "--local",
+        "--model",
+        "parakeet-ultra"
+      ],
+      "argv_privately_preserved": "193.execucao.json",
+      "returncode": 0,
+      "blocks_announced": [
+        11
+      ],
+      "blocks_completed": [
+        11
+      ],
+      "internal_block_intervals": null,
+      "internal_block_intervals_status": "log does not supply intervals; none invented",
+      "ffprobe_duration_seconds": 1254.387551,
+      "ffprobe_size_bytes": 21322120,
+      "ffprobe_sha256": "0c2f88865698300259d95b0e5f69e94e61ab504c3b606588c5378235e7ac18fc",
+      "new_verification_status": "processed_saved_txt_read_not_audio_validated",
+      "first_saved_timestamp": "00:00:00",
+      "last_saved_timestamp": "00:20:51",
+      "proof_ledger_file": "ledger-leitura-reparo.jsonl",
+      "proof_ledger_line": 2,
+      "fixed_catalog_file": "catalogo-reparo-fixo.jsonl",
+      "fixed_catalog_line": 2,
+      "fixed_catalog_sha256": "5198b4bed8fea1ca532be4885af1e3fe528fa03497bfbedd5585a28626ab72a7",
+      "old_reading_proof_file": "lote20c inventario-unico-20.jsonl",
+      "old_reading_proof_sha256": "4e80aded0b532ecb68f3fb072f93abb69e1f110b1d0fb28edcdae01332cf1b4c",
+      "old_reading_proof_ledger_sha256": "719510037595983b09c5da3f7a437172b8a26780d624dcd972b1666c4a38d467",
+      "old_reading_proof_ledger_line": 11,
+      "no_proof_transfer_or_version_merge": true,
+      "new_global_guid_increment": 0,
+      "base435_or_published_counts_changed": false,
+      "limits": "Reparo por defeito material; melhora textual não prova áudio íntegro, precisão total ou validade das alegações. Comandos/logs integrais privados.",
+      "proof_ledger_sha256": "c69b5c4c240ee58ef5ce11ac5cdd6fac9a7b6dd7b08a00a7b34d81ff9cc63cf9"
+    }
+  ],
+  "qa": {
+    "universe_existing_guids": 2,
+    "new_version_objects": 2,
+    "new_global_guids": 0,
+    "complete_new_saved_asr_texts_read": 2,
+    "total_lines": 566,
+    "total_chars": 55454,
+    "read_ranges_cover_1_to_end": true,
+    "original_four_hashes_preserved_per_episode": true,
+    "new_four_hashes_preserved_per_episode": true,
+    "new_and_old_mp3_same_hash": true,
+    "full_original_mp3_requested": true,
+    "duration_limits": false,
+    "returncodes": {
+      "189": 0,
+      "193": 0
+    },
+    "blocks_announced_completed": {
+      "189": [
+        17,
+        17
+      ],
+      "193": [
+        11,
+        11
+      ]
+    },
+    "all_block_indices_logged_in_order": true,
+    "internal_block_intervals_supplied_by_log": false,
+    "internal_block_intervals_invented": false,
+    "audio_listened": false,
+    "audio_integrity_proven": false,
+    "all_new_asr_logs_read": true,
+    "all_old_logs_preserved": true,
+    "first_failed189_attempt_preserved": true,
+    "failed189_attempt_produced_txt": false,
+    "retry_after_real_failure_not_observation_timeout": true,
+    "versions_or_reading_proofs_transferred": false,
+    "base435_changed": false,
+    "git_wiki_changed": false,
+    "previous20c_archives_unchanged": true,
+    "fixed_catalog_sha256": "5198b4bed8fea1ca532be4885af1e3fe528fa03497bfbedd5585a28626ab72a7",
+    "new_reading_ledger_sha256": "c69b5c4c240ee58ef5ce11ac5cdd6fac9a7b6dd7b08a00a7b34d81ff9cc63cf9",
+    "public_inventory_sha256": "d1ae175d8fee9236dfc4552fde4e46b21e4d76b6e4875c1180055652efd9dabf",
+    "old_inventory_sha256": "4e80aded0b532ecb68f3fb072f93abb69e1f110b1d0fb28edcdae01332cf1b4c",
+    "privacy": "public derivative excludes local paths, contact details, extensive transcripts and operational clinical protocols"
+  },
+  "public_manifest": {
+    "frozen_at_utc": "2026-12-08T20:20:23.015072+00:00",
+    "scope": "two exact new ASR versions repaired for material defects; full saved new TXT reading, no listening/audio integrity claim",
+    "episodes": [
+      189,
+      193
+    ],
+    "files": [
+      {
+        "file": "LEIA-ME.md",
+        "sha256": "ef194a33fa01f4e64982b9aab521c243e79badcfdc2263d9558d00a8fea8dd6b",
+        "bytes": 467
+      },
+      {
+        "file": "caderno-comparacao.md",
+        "sha256": "a9f6f624cd6a8fa82572eb9a0fab4bb954b60d711a5f715fd3c3877f0d01e9d5",
+        "bytes": 5429
+      },
+      {
+        "file": "inventario-reparo-2.jsonl",
+        "sha256": "d1ae175d8fee9236dfc4552fde4e46b21e4d76b6e4875c1180055652efd9dabf",
+        "bytes": 6984
+      },
+      {
+        "file": "nota.md",
+        "sha256": "1e3e54fd4421457996cd9aefb1948330df35f489263614c0a06c03d38b6d9063",
+        "bytes": 2473
+      },
+      {
+        "file": "qa.json",
+        "sha256": "50eec098296e93a33314e68e62047d9babf3d139a1008a787665ebdd5c7772cd",
+        "bytes": 1673
+      }
+    ],
+    "archive": {
+      "file": "reparo2-EN-B-publico-congelado.zip",
+      "sha256": "c1877f9392425e86a989764c2c29af1edb89f1d4375158e2ef0596868748393e",
+      "bytes": 7890
+    }
+  },
+  "private_manifest_sha256": "b9ae3e4add3c7b6b20f0b19d1cfe488d0de38b4667b457eae7ffaafb88b9dffb",
+  "root_review": {
+    "original_and_new_hashes_checked": true,
+    "literal_actual_argv_flags_and_returncodes_checked": true,
+    "logs_fully_read": true,
+    "derivative_note_and_comparison_fully_read": true,
+    "original_focal_ranges": {
+      "original_v3_EN197": [
+        [
+          45,
+          110
+        ]
+      ],
+      "original_v3_EN193": [
+        [
+          169,
+          179
+        ]
+      ],
+      "repair_EN189": [
+        [
+          18,
+          38
+        ],
+        [
+          179,
+          191
+        ]
+      ],
+      "repair_EN193": [
+        [
+          174,
+          186
+        ]
+      ]
+    },
+    "root_all2_new_txts_reread": false
+  },
+  "counting": {
+    "new_global_guids": 0,
+    "additional_versions_outside_fixed435": 2,
+    "fixed435_read_versions": 110,
+    "read_versions_including_these2": 112,
+    "guid_union": 107
+  },
+  "command_public_template_not_literal_argv": "fscript <MP3-inteiro> <novo-TXT> --text --raw --local --model parakeet-ultra",
+  "private_argv_notice": "Literal executed argv preserved privately; source/destination paths replaced here by markers. Flags/model/whole-file/returncodes are actual.",
+  "limits": [
+    "Saved text fully read by delegated agent, without whole-audio listening or guaranteed fidelity.",
+    "No internal chunk intervals emitted; none reconstructed.",
+    "Original_v3 files, old logs, unsuccessful cache attempt and frozen20c package preserved.",
+    "A repair preserves transcription differences without validating medical/legal claims."
+  ]
+}

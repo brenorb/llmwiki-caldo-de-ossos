@@ -342,3 +342,6 @@
 - [Scrapple de cabeça suína:descrição histórica, ingredientes e lacunas](wiki/temas/receitas-wapf-oiling-video.md)
 
 - [Wise Traditions254:íntegra lida, publicidade e cena ficcional de caldo](wiki/fontes/wapf-audio-en254-leitura.md)
+
+- [WAPF:42 comentários A — leitura integral, contextos e ausência de fórmula completa](wiki/fontes/wapf-health-comentarios-a42.md)
+- [Pés de frango, tutano assado, reaquecimento e sopas10h:42 entradas atribuídas](wiki/temas/receitas-wapf-comentarios-a42.md)

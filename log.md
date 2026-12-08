@@ -1270,3 +1270,7 @@ Transcrito [vídeo1h16min28s](wiki/fontes/wapf-oiling-america-video.md),39/39 bl
 ## [2026-12-08] ingestão |EN254:íntegra concluída e carta ficcional identificada
 
 Concluída [leitura de349 linhas/35.160 caracteres](wiki/fontes/wapf-audio-en254-leitura.md), iniciada em26/11. Conferidos quatro hashes originais; sem novaASR ou escuta. Publicidade de órgãos/gelatina e metáfora de sopa não são receitas; carta final descreve cena deGran Hotel, sem paciente observado ou efeito de caldo. [Base426](wiki/fontes/wapf-audio-leituras426.md) atualizada por delta para52GUIDs/55 versões com prova exata; tabela completa435 preserva snapshot anterior.
+
+## [2026-12-08] ingestão |42 comentários A:usos culinários e relatos sem controle
+
+Incorporados [42 comentários integrais](wiki/fontes/wapf-health-comentarios-a42.md),39.355 caracteres/24ocorrências de ancestrais. [Caderno de42 entradas](wiki/temas/receitas-wapf-comentarios-a42.md) mantém autoria/fontes, tutano assado, caldo com pés, reaquecimento e sopas com carne≈10h, sem completar medidas. Revisor conferiu hashes/faixas e cinco originais focais. Não se presumiu a carcaça do frango semanal no caldo; mantido relato de problema dentário persistente, sem atribuir efeito causal ou receita terapêutica.

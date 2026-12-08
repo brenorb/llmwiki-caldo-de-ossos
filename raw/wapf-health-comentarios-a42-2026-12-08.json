@@ -1,0 +1,2175 @@
+{
+  "date": "2026-12-08",
+  "scope": "Acomments000–041ofthe125flaggedcommentswithoutpriorproofinthefixed921acquisition;notallsitecomments",
+  "comments_read": 42,
+  "comment_characters": 39355,
+  "comment_lines": 145,
+  "ancestor_occurrences_read": 24,
+  "distinct_ancestor_identity_hashes": 22,
+  "unique_comment_ancestor_txt_files_rehashed": 62,
+  "private_ledger_sha256": "5f519e949c53c9ddb3420ab006cdd57e9c06f07586a7d5ab3f83546b1d28324b",
+  "private_manifest_sha256": "61fd4df17e6ffa515124c2af1c4b9114469b06bfeeed091aeaed1031b41a762e",
+  "private_own_notebook_sha256": "a40280315bb79a215cffeffc28e6b010c189bb1372e44631775a2aaed5f67c8e",
+  "proof_kind": "delegated_agent_semantic_reading",
+  "root_review": {
+    "own42row_notebook_read_in_full": true,
+    "all42comment_and24ancestor_hashes_and_ranges_checked": true,
+    "original_comments_and_available_ancestors_read_by_root": [
+      "C004",
+      "C016",
+      "C017",
+      "C034",
+      "C036"
+    ],
+    "second_full_reading_of_all42_by_root": false,
+    "prepublication_clarification": "C004weeklyfrequencyappliestochickenroasting;usingthatcarcassinthebrothnotexplicit.Originalfrozennotebookpreserved."
+  },
+  "rows": [
+    {
+      "item_id": "C000",
+      "partition_position": 0,
+      "source_text_sha256": "2359455f349d59adc0e9ae56ba50e0aea78cedd83ec31fdf2824fbe8afbfc887",
+      "source_lines": 22,
+      "source_chars": 5019,
+      "comment_line_ranges_inclusive": [
+        [
+          1,
+          22
+        ]
+      ],
+      "decision": "menção_caldo_relato_histórico",
+      "summary_own_words": "Comentadora elogia capítulo de Price e interpreta ensaio de saliva com pó de osso; enumera caldo entre padrões tradicionais. Não é receita nem demonstração clínica do caldo. As comparações de raios X são descritas, não examinadas visualmente.",
+      "culinary_notes_own_words": "Caldo apenas na lista alimentar; pó de osso é substrato do teste, não ingrediente de sopa.",
+      "actual_language": "English",
+      "carbohydrates_grams": null,
+      "carbohydrates_absence": "Não fornecidos para caldo/gelatina/sopa/tutano; não estimados.",
+      "culinary_adaptations_by_us": [],
+      "source_attribution": "Comentador e ancestrais, não editorial; opiniões/relatos/perguntas não equivalem a evidência clínica.",
+      "limits": [
+        "Leitura textual de agente; não leitura humana, visual ou escuta.",
+        "Não abriu links, referências, outras respostas ou artigo editorial por menção.",
+        "Não é receita completa nem orientação terapêutica ou infantil."
+      ],
+      "partition": "A",
+      "identity": {
+        "acquisition_index": 84,
+        "health_index": 255,
+        "article_title": "Chapter 22 of Nutrition and Physical Degeneration on the Fat-Soluble Vitamins",
+        "author": "Lauren Ayers says",
+        "time_text": "February 5, 2023 at 1:09 am",
+        "comment_id": "comment-1352007",
+        "parent_comment_id": null
+      },
+      "source_page": "https://www.westonaprice.org/health-topics/chapter-22-of-nutrition-and-physical-degeneration-on-the-fat-soluble-vitamins/",
+      "comment_url": "https://www.westonaprice.org/health-topics/chapter-22-of-nutrition-and-physical-degeneration-on-the-fat-soluble-vitamins/#comment-1352007",
+      "ancestors": [],
+      "whole_comment_read": true,
+      "editorial_body_read_in_this_step": false,
+      "proof_kind": "delegated_agent_semantic_reading"
+    },
+    {
+      "item_id": "C001",
+      "partition_position": 1,
+      "source_text_sha256": "d6fc8eacd725ccb8a8540185010db14d7509004801e15366fd918e939c8c74fb",
+      "source_lines": 14,
+      "source_chars": 303,
+      "comment_line_ranges_inclusive": [
+        [
+          1,
+          14
+        ]
+      ],
+      "decision": "sopa_genérica",
+      "summary_own_words": "Lista em francês de doze alimentos para emagrecimento; inclui sopas sem identificar caldo ou fórmula. Link comercial não aberto.",
+      "culinary_notes_own_words": "Nenhum método de sopa.",
+      "actual_language": "French",
+      "carbohydrates_grams": null,
+      "carbohydrates_absence": "Não fornecidos para caldo/gelatina/sopa/tutano; não estimados.",
+      "culinary_adaptations_by_us": [],
+      "source_attribution": "Comentador e ancestrais, não editorial; opiniões/relatos/perguntas não equivalem a evidência clínica.",
+      "limits": [
+        "Leitura textual de agente; não leitura humana, visual ou escuta.",
+        "Não abriu links, referências, outras respostas ou artigo editorial por menção.",
+        "Não é receita completa nem orientação terapêutica ou infantil."
+      ],
+      "partition": "A",
+      "identity": {
+        "acquisition_index": 92,
+        "health_index": 266,
+        "article_title": "A Dietitian’s Experience",
+        "author": "Sport et nutrition says",
+        "time_text": "June 27, 2015 at 10:22 pm",
+        "comment_id": "comment-764",
+        "parent_comment_id": null
+      },
+      "source_page": "https://www.westonaprice.org/health-topics/childrens-health/a-dietitians-experience/",
+      "comment_url": "https://www.westonaprice.org/health-topics/childrens-health/a-dietitians-experience/#comment-764",
+      "ancestors": [],
+      "whole_comment_read": true,
+      "editorial_body_read_in_this_step": false,
+      "proof_kind": "delegated_agent_semantic_reading"
+    },
+    {
+      "item_id": "C002",
+      "partition_position": 2,
+      "source_text_sha256": "2a684937acf8573f63668704f7e4f14b73b22527b52678c2098181cfc830718e",
+      "source_lines": 2,
+      "source_chars": 226,
+      "comment_line_ranges_inclusive": [
+        [
+          1,
+          2
+        ]
+      ],
+      "decision": "pergunta_conservação",
+      "summary_own_words": "Pergunta se há alimentos adequados para enlatamento e se caldo é um deles; não há resposta no comentário ou ancestrais disponíveis.",
+      "culinary_notes_own_words": "Nenhum processo de conserva validado; equipamento presenteado não constitui protocolo.",
+      "actual_language": "English",
+      "carbohydrates_grams": null,
+      "carbohydrates_absence": "Não fornecidos para caldo/gelatina/sopa/tutano; não estimados.",
+      "culinary_adaptations_by_us": [],
+      "source_attribution": "Comentador e ancestrais, não editorial; opiniões/relatos/perguntas não equivalem a evidência clínica.",
+      "limits": [
+        "Leitura textual de agente; não leitura humana, visual ou escuta.",
+        "Não abriu links, referências, outras respostas ou artigo editorial por menção.",
+        "Não é receita completa nem orientação terapêutica ou infantil."
+      ],
+      "partition": "A",
+      "identity": {
+        "acquisition_index": 107,
+        "health_index": 290,
+        "article_title": "Making the Most of Autumn Abundance",
+        "author": "Julia says",
+        "time_text": "January 12, 2013 at 5:53 pm",
+        "comment_id": "comment-743",
+        "parent_comment_id": null
+      },
+      "source_page": "https://www.westonaprice.org/health-topics/childrens-health/making-the-most-of-autumn-abundance/",
+      "comment_url": "https://www.westonaprice.org/health-topics/childrens-health/making-the-most-of-autumn-abundance/#comment-743",
+      "ancestors": [],
+      "whole_comment_read": true,
+      "editorial_body_read_in_this_step": false,
+      "proof_kind": "delegated_agent_semantic_reading"
+    },
+    {
+      "item_id": "C003",
+      "partition_position": 3,
+      "source_text_sha256": "53ddb68d07bb23380f7e950ebdf02fa5c93dc50f15e2d7f6329860d0fbdfd6b9",
+      "source_lines": 4,
+      "source_chars": 502,
+      "comment_line_ranges_inclusive": [
+        [
+          1,
+          4
+        ]
+      ],
+      "decision": "pergunta_infantil",
+      "summary_own_words": "Mãe pergunta sobre alimentação de filha de14meses, fígado e gelatina. Sem resposta, composição ou preparo.",
+      "culinary_notes_own_words": "Gelatina apenas em pergunta; não receita para criança.",
+      "actual_language": "English",
+      "carbohydrates_grams": null,
+      "carbohydrates_absence": "Não fornecidos para caldo/gelatina/sopa/tutano; não estimados.",
+      "culinary_adaptations_by_us": [],
+      "source_attribution": "Comentador e ancestrais, não editorial; opiniões/relatos/perguntas não equivalem a evidência clínica.",
+      "limits": [
+        "Leitura textual de agente; não leitura humana, visual ou escuta.",
+        "Não abriu links, referências, outras respostas ou artigo editorial por menção.",
+        "Não é receita completa nem orientação terapêutica ou infantil."
+      ],
+      "partition": "A",
+      "identity": {
+        "acquisition_index": 113,
+        "health_index": 304,
+        "article_title": "Traditional Diets for Healthy Children",
+        "author": "Serenity says",
+        "time_text": "September 17, 2015 at 12:15 am",
+        "comment_id": "comment-779",
+        "parent_comment_id": null
+      },
+      "source_page": "https://www.westonaprice.org/health-topics/childrens-health/traditional-diets-for-healthy-children/",
+      "comment_url": "https://www.westonaprice.org/health-topics/childrens-health/traditional-diets-for-healthy-children/#comment-779",
+      "ancestors": [],
+      "whole_comment_read": true,
+      "editorial_body_read_in_this_step": false,
+      "proof_kind": "delegated_agent_semantic_reading"
+    },
+    {
+      "item_id": "C004",
+      "partition_position": 4,
+      "source_text_sha256": "d6606f28eb11f88a1122f528d85cca3cfd16e74e398e47f60a79d907d702e3bd",
+      "source_lines": 1,
+      "source_chars": 1384,
+      "comment_line_ranges_inclusive": [
+        [
+          1,
+          1
+        ]
+      ],
+      "decision": "relato_caldo_pés",
+      "summary_own_words": "Relata assar frango inteiro semanalmente e fazer caldo de ossos com pés de galinha; restante é preocupação com alimentação e dentes de criança.",
+      "culinary_notes_own_words": "Assa frango inteiro uma vez por semana e faz caldo de ossos com pés de frango. O comentário não explicita usar a carcaça desse frango assado no caldo. Sem massas, água, tempo ou rendimento do caldo.",
+      "actual_language": "English",
+      "carbohydrates_grams": null,
+      "carbohydrates_absence": "Não fornecidos para caldo/gelatina/sopa/tutano; não estimados.",
+      "culinary_adaptations_by_us": [],
+      "source_attribution": "Comentador e ancestrais, não editorial; opiniões/relatos/perguntas não equivalem a evidência clínica.",
+      "limits": [
+        "Leitura textual de agente; não leitura humana, visual ou escuta.",
+        "Não abriu links, referências, outras respostas ou artigo editorial por menção.",
+        "Não é receita completa nem orientação terapêutica ou infantil."
+      ],
+      "partition": "A",
+      "identity": {
+        "acquisition_index": 113,
+        "health_index": 304,
+        "article_title": "Traditional Diets for Healthy Children",
+        "author": "Rebecca says",
+        "time_text": "April 4, 2016 at 9:01 pm",
+        "comment_id": "comment-782",
+        "parent_comment_id": null
+      },
+      "source_page": "https://www.westonaprice.org/health-topics/childrens-health/traditional-diets-for-healthy-children/",
+      "comment_url": "https://www.westonaprice.org/health-topics/childrens-health/traditional-diets-for-healthy-children/#comment-782",
+      "ancestors": [],
+      "whole_comment_read": true,
+      "editorial_body_read_in_this_step": false,
+      "proof_kind": "delegated_agent_semantic_reading"
+    },
+    {
+      "item_id": "C005",
+      "partition_position": 5,
+      "source_text_sha256": "3980eb2630b78af4f6c3e115d4ad20d5fe07bdb39be94f75ce7947c39086a927",
+      "source_lines": 1,
+      "source_chars": 372,
+      "comment_line_ranges_inclusive": [
+        [
+          1,
+          1
+        ]
+      ],
+      "decision": "alegação_cálcio",
+      "summary_own_words": "Comentador recomenda caldo caseiro para disponibilidade de cálcio, junto a gorduras e órgãos. Sem análise composicional ou teste do caldo.",
+      "culinary_notes_own_words": "Caldo caseiro sem fórmula; alegação de cálcio não quantificada.",
+      "actual_language": "English",
+      "carbohydrates_grams": null,
+      "carbohydrates_absence": "Não fornecidos para caldo/gelatina/sopa/tutano; não estimados.",
+      "culinary_adaptations_by_us": [],
+      "source_attribution": "Comentador e ancestrais, não editorial; opiniões/relatos/perguntas não equivalem a evidência clínica.",
+      "limits": [
+        "Leitura textual de agente; não leitura humana, visual ou escuta.",
+        "Não abriu links, referências, outras respostas ou artigo editorial por menção.",
+        "Não é receita completa nem orientação terapêutica ou infantil."
+      ],
+      "partition": "A",
+      "identity": {
+        "acquisition_index": 121,
+        "health_index": 314,
+        "article_title": "Cod Liver Oil: The Number One Superfood",
+        "author": "Teri Sue Wright, DVM says",
+        "time_text": "May 6, 2021 at 6:26 pm",
+        "comment_id": "comment-753173",
+        "parent_comment_id": null
+      },
+      "source_page": "https://www.westonaprice.org/health-topics/cod-liver-oil-the-number-one-superfood/",
+      "comment_url": "https://www.westonaprice.org/health-topics/cod-liver-oil-the-number-one-superfood/#comment-753173",
+      "ancestors": [],
+      "whole_comment_read": true,
+      "editorial_body_read_in_this_step": false,
+      "proof_kind": "delegated_agent_semantic_reading"
+    },
+    {
+      "item_id": "C006",
+      "partition_position": 6,
+      "source_text_sha256": "54853eb89f0f3798ee4c6ef7bcc23b55e3bad548e4621db13088f1a60358e2d5",
+      "source_lines": 2,
+      "source_chars": 606,
+      "comment_line_ranges_inclusive": [
+        [
+          1,
+          2
+        ]
+      ],
+      "decision": "gelatina_cápsula",
+      "summary_own_words": "Critica produtos de Mercola e suas cápsulas de gelatina. Ancestral pergunta sobre óleos durante gestação; ambos lidos.",
+      "culinary_notes_own_words": "Revestimento de suplemento, não preparo alimentar.",
+      "actual_language": "English",
+      "carbohydrates_grams": null,
+      "carbohydrates_absence": "Não fornecidos para caldo/gelatina/sopa/tutano; não estimados.",
+      "culinary_adaptations_by_us": [],
+      "source_attribution": "Comentador e ancestrais, não editorial; opiniões/relatos/perguntas não equivalem a evidência clínica.",
+      "limits": [
+        "Leitura textual de agente; não leitura humana, visual ou escuta.",
+        "Não abriu links, referências, outras respostas ou artigo editorial por menção.",
+        "Não é receita completa nem orientação terapêutica ou infantil."
+      ],
+      "partition": "A",
+      "identity": {
+        "acquisition_index": 123,
+        "health_index": 316,
+        "article_title": "A Response to Dr. Joe Mercola on Cod Liver Oil",
+        "author": "lin says",
+        "time_text": "July 25, 2016 at 12:02 pm",
+        "comment_id": "comment-2797",
+        "parent_comment_id": "comment-2753"
+      },
+      "source_page": "https://www.westonaprice.org/health-topics/cod-liver-oil/a-response-to-dr-joe-mercola-on-cod-liver-oil/",
+      "comment_url": "https://www.westonaprice.org/health-topics/cod-liver-oil/a-response-to-dr-joe-mercola-on-cod-liver-oil/#comment-2797",
+      "ancestors": [
+        {
+          "comment_id": "comment-2753",
+          "parent_comment_id": null,
+          "author": "Sarah says",
+          "time_text": "September 27, 2012 at 4:46 am",
+          "text_sha256": "c9849d8637832e121208ed17a52638d8c0267ceebaee8b10257431ab8a085721",
+          "lines": 4,
+          "chars": 448,
+          "line_ranges_inclusive": [
+            [
+              1,
+              4
+            ]
+          ]
+        }
+      ],
+      "whole_comment_read": true,
+      "editorial_body_read_in_this_step": false,
+      "proof_kind": "delegated_agent_semantic_reading"
+    },
+    {
+      "item_id": "C007",
+      "partition_position": 7,
+      "source_text_sha256": "64b6fe57b1d8e4a53f061691ee9330e8502202b8cfe7bb16eb9181fc6d43d11b",
+      "source_lines": 4,
+      "source_chars": 478,
+      "comment_line_ranges_inclusive": [
+        [
+          1,
+          4
+        ]
+      ],
+      "decision": "orientação_infantil_não_validada",
+      "summary_own_words": "Comentário atribui a Sally recomendações para bebê com raquitismo, incluindo muito caldo como alternativa ao leite. Atribuição de terceira pessoa não é autoria editorial comprovada nem evidência clínica.",
+      "culinary_notes_own_words": "Caldo sem dose/método; dose de óleo presente na fonte não é dose de caldo ou gelatina.",
+      "actual_language": "English",
+      "carbohydrates_grams": null,
+      "carbohydrates_absence": "Não fornecidos para caldo/gelatina/sopa/tutano; não estimados.",
+      "culinary_adaptations_by_us": [],
+      "source_attribution": "Comentador e ancestrais, não editorial; opiniões/relatos/perguntas não equivalem a evidência clínica.",
+      "limits": [
+        "Leitura textual de agente; não leitura humana, visual ou escuta.",
+        "Não abriu links, referências, outras respostas ou artigo editorial por menção.",
+        "Não é receita completa nem orientação terapêutica ou infantil."
+      ],
+      "partition": "A",
+      "identity": {
+        "acquisition_index": 124,
+        "health_index": 317,
+        "article_title": "Cod Liver Oil Basics and Recommendations",
+        "author": "Carolyn Graff says",
+        "time_text": "May 18, 2010 at 8:45 pm",
+        "comment_id": "comment-3031",
+        "parent_comment_id": null
+      },
+      "source_page": "https://www.westonaprice.org/health-topics/cod-liver-oil/cod-liver-oil-basics-and-recommendations/",
+      "comment_url": "https://www.westonaprice.org/health-topics/cod-liver-oil/cod-liver-oil-basics-and-recommendations/#comment-3031",
+      "ancestors": [],
+      "whole_comment_read": true,
+      "editorial_body_read_in_this_step": false,
+      "proof_kind": "delegated_agent_semantic_reading"
+    },
+    {
+      "item_id": "C008",
+      "partition_position": 8,
+      "source_text_sha256": "84797323535de2c29dc10a80966c2933d6c4af4d0f5612e4f3ca1a891bbbd3d2",
+      "source_lines": 2,
+      "source_chars": 528,
+      "comment_line_ranges_inclusive": [
+        [
+          1,
+          2
+        ]
+      ],
+      "decision": "fora_tema",
+      "summary_own_words": "Reclama do sabor/cheiro de óleo de fígado de bacalhau e custo de cápsulas. Gag é reflexo de náusea, não GAG composicional.",
+      "culinary_notes_own_words": "Não há caldo ou receita de gelatina.",
+      "actual_language": "English",
+      "carbohydrates_grams": null,
+      "carbohydrates_absence": "Não fornecidos para caldo/gelatina/sopa/tutano; não estimados.",
+      "culinary_adaptations_by_us": [],
+      "source_attribution": "Comentador e ancestrais, não editorial; opiniões/relatos/perguntas não equivalem a evidência clínica.",
+      "limits": [
+        "Leitura textual de agente; não leitura humana, visual ou escuta.",
+        "Não abriu links, referências, outras respostas ou artigo editorial por menção.",
+        "Não é receita completa nem orientação terapêutica ou infantil."
+      ],
+      "partition": "A",
+      "identity": {
+        "acquisition_index": 124,
+        "health_index": 317,
+        "article_title": "Cod Liver Oil Basics and Recommendations",
+        "author": "Emily says",
+        "time_text": "March 19, 2011 at 8:23 pm",
+        "comment_id": "comment-2965",
+        "parent_comment_id": null
+      },
+      "source_page": "https://www.westonaprice.org/health-topics/cod-liver-oil/cod-liver-oil-basics-and-recommendations/",
+      "comment_url": "https://www.westonaprice.org/health-topics/cod-liver-oil/cod-liver-oil-basics-and-recommendations/#comment-2965",
+      "ancestors": [],
+      "whole_comment_read": true,
+      "editorial_body_read_in_this_step": false,
+      "proof_kind": "delegated_agent_semantic_reading"
+    },
+    {
+      "item_id": "C009",
+      "partition_position": 9,
+      "source_text_sha256": "7c18549d7231bd7f1bd32651741f9219a3a158a9f882358111ed22b5d531253c",
+      "source_lines": 3,
+      "source_chars": 1074,
+      "comment_line_ranges_inclusive": [
+        [
+          1,
+          3
+        ]
+      ],
+      "decision": "veículo_sopa_relato",
+      "summary_own_words": "Relata adicionar óleo de fígado de bacalhau à sopa dos filhos e associa melhora da dor dentária a ingestão pessoal do óleo. Relato sem controle, caldo não isolado.",
+      "culinary_notes_own_words": "Sopa como veículo; sem ingredientes ou volume; regime do óleo não transferível à sopa.",
+      "actual_language": "English",
+      "carbohydrates_grams": null,
+      "carbohydrates_absence": "Não fornecidos para caldo/gelatina/sopa/tutano; não estimados.",
+      "culinary_adaptations_by_us": [],
+      "source_attribution": "Comentador e ancestrais, não editorial; opiniões/relatos/perguntas não equivalem a evidência clínica.",
+      "limits": [
+        "Leitura textual de agente; não leitura humana, visual ou escuta.",
+        "Não abriu links, referências, outras respostas ou artigo editorial por menção.",
+        "Não é receita completa nem orientação terapêutica ou infantil."
+      ],
+      "partition": "A",
+      "identity": {
+        "acquisition_index": 124,
+        "health_index": 317,
+        "article_title": "Cod Liver Oil Basics and Recommendations",
+        "author": "Lisa @ Lifetothefulest.net says",
+        "time_text": "March 6, 2013 at 7:18 pm",
+        "comment_id": "comment-2841",
+        "parent_comment_id": null
+      },
+      "source_page": "https://www.westonaprice.org/health-topics/cod-liver-oil/cod-liver-oil-basics-and-recommendations/",
+      "comment_url": "https://www.westonaprice.org/health-topics/cod-liver-oil/cod-liver-oil-basics-and-recommendations/#comment-2841",
+      "ancestors": [],
+      "whole_comment_read": true,
+      "editorial_body_read_in_this_step": false,
+      "proof_kind": "delegated_agent_semantic_reading"
+    },
+    {
+      "item_id": "C010",
+      "partition_position": 10,
+      "source_text_sha256": "7728ff807c5dc5774414e7f3e23ea25aab97726779d4dae1d816b8bdb8986dbe",
+      "source_lines": 1,
+      "source_chars": 225,
+      "comment_line_ranges_inclusive": [
+        [
+          1,
+          1
+        ]
+      ],
+      "decision": "gelatina_cápsula",
+      "summary_own_words": "Questiona cápsulas de gelatina bovina e se o gado é criado a pasto; origem não confirmada.",
+      "culinary_notes_own_words": "Não há receita ou análise de produto.",
+      "actual_language": "English",
+      "carbohydrates_grams": null,
+      "carbohydrates_absence": "Não fornecidos para caldo/gelatina/sopa/tutano; não estimados.",
+      "culinary_adaptations_by_us": [],
+      "source_attribution": "Comentador e ancestrais, não editorial; opiniões/relatos/perguntas não equivalem a evidência clínica.",
+      "limits": [
+        "Leitura textual de agente; não leitura humana, visual ou escuta.",
+        "Não abriu links, referências, outras respostas ou artigo editorial por menção.",
+        "Não é receita completa nem orientação terapêutica ou infantil."
+      ],
+      "partition": "A",
+      "identity": {
+        "acquisition_index": 126,
+        "health_index": 319,
+        "article_title": "Cod Liver Oil: Setting the Record Straight",
+        "author": "Jess says",
+        "time_text": "January 27, 2010 at 3:31 am",
+        "comment_id": "comment-2729",
+        "parent_comment_id": null
+      },
+      "source_page": "https://www.westonaprice.org/health-topics/cod-liver-oil/cod-liver-oil-setting-the-record-straight/",
+      "comment_url": "https://www.westonaprice.org/health-topics/cod-liver-oil/cod-liver-oil-setting-the-record-straight/#comment-2729",
+      "ancestors": [],
+      "whole_comment_read": true,
+      "editorial_body_read_in_this_step": false,
+      "proof_kind": "delegated_agent_semantic_reading"
+    },
+    {
+      "item_id": "C011",
+      "partition_position": 11,
+      "source_text_sha256": "314c8fd5a62b3f61c8fbd2d41ae5e9fac03bd0c647eeca5ab0f0943f299ee0f3",
+      "source_lines": 3,
+      "source_chars": 436,
+      "comment_line_ranges_inclusive": [
+        [
+          1,
+          3
+        ]
+      ],
+      "decision": "relato_caldo_gestação",
+      "summary_own_words": "Gestante relata alergia a laticínios, uso de caldos caseiros e pergunta por cálcio; sem resposta ou resultado.",
+      "culinary_notes_own_words": "Caldo caseiro no plural, sem tipo/volume/preparo.",
+      "actual_language": "English",
+      "carbohydrates_grams": null,
+      "carbohydrates_absence": "Não fornecidos para caldo/gelatina/sopa/tutano; não estimados.",
+      "culinary_adaptations_by_us": [],
+      "source_attribution": "Comentador e ancestrais, não editorial; opiniões/relatos/perguntas não equivalem a evidência clínica.",
+      "limits": [
+        "Leitura textual de agente; não leitura humana, visual ou escuta.",
+        "Não abriu links, referências, outras respostas ou artigo editorial por menção.",
+        "Não é receita completa nem orientação terapêutica ou infantil."
+      ],
+      "partition": "A",
+      "identity": {
+        "acquisition_index": 126,
+        "health_index": 319,
+        "article_title": "Cod Liver Oil: Setting the Record Straight",
+        "author": "Angie says",
+        "time_text": "February 16, 2010 at 3:30 am",
+        "comment_id": "comment-2727",
+        "parent_comment_id": null
+      },
+      "source_page": "https://www.westonaprice.org/health-topics/cod-liver-oil/cod-liver-oil-setting-the-record-straight/",
+      "comment_url": "https://www.westonaprice.org/health-topics/cod-liver-oil/cod-liver-oil-setting-the-record-straight/#comment-2727",
+      "ancestors": [],
+      "whole_comment_read": true,
+      "editorial_body_read_in_this_step": false,
+      "proof_kind": "delegated_agent_semantic_reading"
+    },
+    {
+      "item_id": "C012",
+      "partition_position": 12,
+      "source_text_sha256": "03867feb945557834734701cb90f9c6e972fa00c71f2e32c4c3ffac777293bf3",
+      "source_lines": 1,
+      "source_chars": 151,
+      "comment_line_ranges_inclusive": [
+        [
+          1,
+          1
+        ]
+      ],
+      "decision": "stock_populacional",
+      "summary_own_words": "Stocks são populações de bacalhau no mar e discussão de conservação da espécie.",
+      "culinary_notes_own_words": "Sem caldo culinário.",
+      "actual_language": "English",
+      "carbohydrates_grams": null,
+      "carbohydrates_absence": "Não fornecidos para caldo/gelatina/sopa/tutano; não estimados.",
+      "culinary_adaptations_by_us": [],
+      "source_attribution": "Comentador e ancestrais, não editorial; opiniões/relatos/perguntas não equivalem a evidência clínica.",
+      "limits": [
+        "Leitura textual de agente; não leitura humana, visual ou escuta.",
+        "Não abriu links, referências, outras respostas ou artigo editorial por menção.",
+        "Não é receita completa nem orientação terapêutica ou infantil."
+      ],
+      "partition": "A",
+      "identity": {
+        "acquisition_index": 126,
+        "health_index": 319,
+        "article_title": "Cod Liver Oil: Setting the Record Straight",
+        "author": "Fred says",
+        "time_text": "April 5, 2010 at 3:20 am",
+        "comment_id": "comment-2716",
+        "parent_comment_id": null
+      },
+      "source_page": "https://www.westonaprice.org/health-topics/cod-liver-oil/cod-liver-oil-setting-the-record-straight/",
+      "comment_url": "https://www.westonaprice.org/health-topics/cod-liver-oil/cod-liver-oil-setting-the-record-straight/#comment-2716",
+      "ancestors": [],
+      "whole_comment_read": true,
+      "editorial_body_read_in_this_step": false,
+      "proof_kind": "delegated_agent_semantic_reading"
+    },
+    {
+      "item_id": "C013",
+      "partition_position": 13,
+      "source_text_sha256": "77919460b528fcc04f33e1f99225ad2be0dbbed0aefdc53b32d745fa669dd435",
+      "source_lines": 1,
+      "source_chars": 266,
+      "comment_line_ranges_inclusive": [
+        [
+          1,
+          1
+        ]
+      ],
+      "decision": "recomendação_meat_stock",
+      "summary_own_words": "Resposta especula digestão inadequada e sugere ferments, laticínios cultivados e muito meat stock. Ancestral relata falta de efeito do óleo e consulta na Malásia.",
+      "culinary_notes_own_words": "Caldo de carne sem método ou dose; hipótese digestiva não testada.",
+      "actual_language": "English",
+      "carbohydrates_grams": null,
+      "carbohydrates_absence": "Não fornecidos para caldo/gelatina/sopa/tutano; não estimados.",
+      "culinary_adaptations_by_us": [],
+      "source_attribution": "Comentador e ancestrais, não editorial; opiniões/relatos/perguntas não equivalem a evidência clínica.",
+      "limits": [
+        "Leitura textual de agente; não leitura humana, visual ou escuta.",
+        "Não abriu links, referências, outras respostas ou artigo editorial por menção.",
+        "Não é receita completa nem orientação terapêutica ou infantil."
+      ],
+      "partition": "A",
+      "identity": {
+        "acquisition_index": 135,
+        "health_index": 330,
+        "article_title": "The Yin and Yang of Cod Liver Oil",
+        "author": "Maureen Diaz says",
+        "time_text": "July 17, 2018 at 4:43 pm",
+        "comment_id": "comment-164874",
+        "parent_comment_id": "comment-163964"
+      },
+      "source_page": "https://www.westonaprice.org/health-topics/cod-liver-oil/the-yin-and-yang-of-cod-liver-oil/",
+      "comment_url": "https://www.westonaprice.org/health-topics/cod-liver-oil/the-yin-and-yang-of-cod-liver-oil/#comment-164874",
+      "ancestors": [
+        {
+          "comment_id": "comment-163964",
+          "parent_comment_id": null,
+          "author": "Crystal Burson says",
+          "time_text": "July 13, 2018 at 7:08 am",
+          "text_sha256": "aafbab29ed5f6e1684551f04e92e0fa14cfb5b8ed1d59b94fe9c5865f86e2c03",
+          "lines": 1,
+          "chars": 339,
+          "line_ranges_inclusive": [
+            [
+              1,
+              1
+            ]
+          ]
+        }
+      ],
+      "whole_comment_read": true,
+      "editorial_body_read_in_this_step": false,
+      "proof_kind": "delegated_agent_semantic_reading"
+    },
+    {
+      "item_id": "C014",
+      "partition_position": 14,
+      "source_text_sha256": "af810d035805230aaf7bc8b47a8c964ff9badfde5b92ce052825449710bee3e2",
+      "source_lines": 5,
+      "source_chars": 654,
+      "comment_line_ranges_inclusive": [
+        [
+          1,
+          5
+        ]
+      ],
+      "decision": "relato_serviço",
+      "summary_own_words": "Relata tomar óleo com caneca de caldo de ossos quente e gorduroso ou refeição; atribui necessidade de gordura à absorção do óleo.",
+      "culinary_notes_own_words": "Uma caneca como recipiente, volume ausente; caldo quente e gorduroso; sem cocção ou proporções.",
+      "actual_language": "English",
+      "carbohydrates_grams": null,
+      "carbohydrates_absence": "Não fornecidos para caldo/gelatina/sopa/tutano; não estimados.",
+      "culinary_adaptations_by_us": [],
+      "source_attribution": "Comentador e ancestrais, não editorial; opiniões/relatos/perguntas não equivalem a evidência clínica.",
+      "limits": [
+        "Leitura textual de agente; não leitura humana, visual ou escuta.",
+        "Não abriu links, referências, outras respostas ou artigo editorial por menção.",
+        "Não é receita completa nem orientação terapêutica ou infantil."
+      ],
+      "partition": "A",
+      "identity": {
+        "acquisition_index": 137,
+        "health_index": 333,
+        "article_title": "Update on Freshness of Fermented Cod Liver Oil",
+        "author": "Hélène says",
+        "time_text": "October 8, 2019 at 3:57 am",
+        "comment_id": "comment-419934",
+        "parent_comment_id": null
+      },
+      "source_page": "https://www.westonaprice.org/health-topics/cod-liver-oil/update-on-fermented-cod-liver-oil/",
+      "comment_url": "https://www.westonaprice.org/health-topics/cod-liver-oil/update-on-fermented-cod-liver-oil/#comment-419934",
+      "ancestors": [],
+      "whole_comment_read": true,
+      "editorial_body_read_in_this_step": false,
+      "proof_kind": "delegated_agent_semantic_reading"
+    },
+    {
+      "item_id": "C015",
+      "partition_position": 15,
+      "source_text_sha256": "00428b459f9b5b0bddad398345b1e0d15d4d336ea84db1b8c1c84c482db64154",
+      "source_lines": 4,
+      "source_chars": 1075,
+      "comment_line_ranges_inclusive": [
+        [
+          1,
+          4
+        ]
+      ],
+      "decision": "menção_lista_dieta",
+      "summary_own_words": "Caldo integra lista dietética em comentário que nega causalidade viral. Dois ancestrais debatem hipóteses e tratamentos; todos lidos. Não há teste de caldo.",
+      "culinary_notes_own_words": "Nenhuma fórmula.",
+      "actual_language": "English",
+      "carbohydrates_grams": null,
+      "carbohydrates_absence": "Não fornecidos para caldo/gelatina/sopa/tutano; não estimados.",
+      "culinary_adaptations_by_us": [],
+      "source_attribution": "Comentador e ancestrais, não editorial; opiniões/relatos/perguntas não equivalem a evidência clínica.",
+      "limits": [
+        "Leitura textual de agente; não leitura humana, visual ou escuta.",
+        "Não abriu links, referências, outras respostas ou artigo editorial por menção.",
+        "Não é receita completa nem orientação terapêutica ou infantil."
+      ],
+      "partition": "A",
+      "identity": {
+        "acquisition_index": 149,
+        "health_index": 350,
+        "article_title": "The Great Covid Virus Debate",
+        "author": "Judy T says",
+        "time_text": "June 10, 2022 at 11:12 pm",
+        "comment_id": "comment-1164802",
+        "parent_comment_id": "comment-1139920"
+      },
+      "source_page": "https://www.westonaprice.org/health-topics/covid-virus-debate/",
+      "comment_url": "https://www.westonaprice.org/health-topics/covid-virus-debate/#comment-1164802",
+      "ancestors": [
+        {
+          "comment_id": "comment-1139920",
+          "parent_comment_id": "comment-1117657",
+          "author": "Allie Tyler says",
+          "time_text": "May 25, 2022 at 1:34 pm",
+          "text_sha256": "c21a9f7ecbe689741e560bb19d226ac3681f69719f115dafabc7bef62e46f72f",
+          "lines": 7,
+          "chars": 1536,
+          "line_ranges_inclusive": [
+            [
+              1,
+              7
+            ]
+          ]
+        },
+        {
+          "comment_id": "comment-1117657",
+          "parent_comment_id": null,
+          "author": "John L Poag II, MD says",
+          "time_text": "May 8, 2022 at 9:46 pm",
+          "text_sha256": "88a8df63b5d4421dfebd79ee1397d8175b3ce380e19ef80ba8cad069e13d11cb",
+          "lines": 5,
+          "chars": 1190,
+          "line_ranges_inclusive": [
+            [
+              1,
+              5
+            ]
+          ]
+        }
+      ],
+      "whole_comment_read": true,
+      "editorial_body_read_in_this_step": false,
+      "proof_kind": "delegated_agent_semantic_reading"
+    },
+    {
+      "item_id": "C016",
+      "partition_position": 16,
+      "source_text_sha256": "6232f328543a08ab0b66ad1892a34fcdea7f22773e89e149199b6c6ec64d05c8",
+      "source_lines": 1,
+      "source_chars": 239,
+      "comment_line_ranges_inclusive": [
+        [
+          1,
+          1
+        ]
+      ],
+      "decision": "tutano_assado_opinião",
+      "summary_own_words": "Comentarista elogia ossos com tutano de animais a pasto assados e especula fonte pré-histórica de K2. Não há dosagem ou análise do alimento.",
+      "culinary_notes_own_words": "Assar ossos com tutano; sem temperatura, duração ou quantidade.",
+      "actual_language": "English",
+      "carbohydrates_grams": null,
+      "carbohydrates_absence": "Não fornecidos para caldo/gelatina/sopa/tutano; não estimados.",
+      "culinary_adaptations_by_us": [],
+      "source_attribution": "Comentador e ancestrais, não editorial; opiniões/relatos/perguntas não equivalem a evidência clínica.",
+      "limits": [
+        "Leitura textual de agente; não leitura humana, visual ou escuta.",
+        "Não abriu links, referências, outras respostas ou artigo editorial por menção.",
+        "Não é receita completa nem orientação terapêutica ou infantil."
+      ],
+      "partition": "A",
+      "identity": {
+        "acquisition_index": 152,
+        "health_index": 353,
+        "article_title": "Cure for Cancer: Activator X May Be the Missing Link",
+        "author": "Ed says",
+        "time_text": "January 31, 2010 at 2:38 am",
+        "comment_id": "comment-7232",
+        "parent_comment_id": null
+      },
+      "source_page": "https://www.westonaprice.org/health-topics/cure-for-cancer-activator-x-may-be-the-missing-link/",
+      "comment_url": "https://www.westonaprice.org/health-topics/cure-for-cancer-activator-x-may-be-the-missing-link/#comment-7232",
+      "ancestors": [],
+      "whole_comment_read": true,
+      "editorial_body_read_in_this_step": false,
+      "proof_kind": "delegated_agent_semantic_reading"
+    },
+    {
+      "item_id": "C017",
+      "partition_position": 17,
+      "source_text_sha256": "fb15ac7d50cd6f27ad3d6f906a733d2f98c518f3cb3664f15c3307b1e0831c1f",
+      "source_lines": 1,
+      "source_chars": 100,
+      "comment_line_ranges_inclusive": [
+        [
+          1,
+          1
+        ]
+      ],
+      "decision": "método_reaquecer",
+      "summary_own_words": "Resposta à pergunta sobre alternativas ao micro-ondas sugere panela com um pouco de caldo ou travessa de vidro em forno pequeno.",
+      "culinary_notes_own_words": "Reaquecer em panela com pouco caldo; alternativa forno de bancada; sem volume/tempo/temperatura.",
+      "actual_language": "English",
+      "carbohydrates_grams": null,
+      "carbohydrates_absence": "Não fornecidos para caldo/gelatina/sopa/tutano; não estimados.",
+      "culinary_adaptations_by_us": [],
+      "source_attribution": "Comentador e ancestrais, não editorial; opiniões/relatos/perguntas não equivalem a evidência clínica.",
+      "limits": [
+        "Leitura textual de agente; não leitura humana, visual ou escuta.",
+        "Não abriu links, referências, outras respostas ou artigo editorial por menção.",
+        "Não é receita completa nem orientação terapêutica ou infantil."
+      ],
+      "partition": "A",
+      "identity": {
+        "acquisition_index": 153,
+        "health_index": 356,
+        "article_title": "Debunking the Myth That Microwave Ovens Are Harmless",
+        "author": "Jessica K says",
+        "time_text": "November 21, 2020 at 7:52 pm",
+        "comment_id": "comment-658182",
+        "parent_comment_id": "comment-580296"
+      },
+      "source_page": "https://www.westonaprice.org/health-topics/debunking-the-myth-that-microwave-ovens-are-harmless/",
+      "comment_url": "https://www.westonaprice.org/health-topics/debunking-the-myth-that-microwave-ovens-are-harmless/#comment-658182",
+      "ancestors": [
+        {
+          "comment_id": "comment-580296",
+          "parent_comment_id": null,
+          "author": "Lauri says",
+          "time_text": "June 12, 2020 at 9:58 am",
+          "text_sha256": "ba638bdd02a30ca3d09a50ce39a609ddef07002615be4c7516c949e16ad1f072",
+          "lines": 1,
+          "chars": 88,
+          "line_ranges_inclusive": [
+            [
+              1,
+              1
+            ]
+          ]
+        }
+      ],
+      "whole_comment_read": true,
+      "editorial_body_read_in_this_step": false,
+      "proof_kind": "delegated_agent_semantic_reading"
+    },
+    {
+      "item_id": "C018",
+      "partition_position": 18,
+      "source_text_sha256": "301df08c53983755d8a72fc7e93992ac138887c4226ee6335e63953ff68b7af8",
+      "source_lines": 1,
+      "source_chars": 896,
+      "comment_line_ranges_inclusive": [
+        [
+          1,
+          1
+        ]
+      ],
+      "decision": "fora_tema_dentário",
+      "summary_own_words": "Relato de deterioração dentária após bypass gástrico e pergunta sobre implantes/enxerto; não há tutano comestível ou caldo.",
+      "culinary_notes_own_words": "Sem receita.",
+      "actual_language": "English",
+      "carbohydrates_grams": null,
+      "carbohydrates_absence": "Não fornecidos para caldo/gelatina/sopa/tutano; não estimados.",
+      "culinary_adaptations_by_us": [],
+      "source_attribution": "Comentador e ancestrais, não editorial; opiniões/relatos/perguntas não equivalem a evidência clínica.",
+      "limits": [
+        "Leitura textual de agente; não leitura humana, visual ou escuta.",
+        "Não abriu links, referências, outras respostas ou artigo editorial por menção.",
+        "Não é receita completa nem orientação terapêutica ou infantil."
+      ],
+      "partition": "A",
+      "identity": {
+        "acquisition_index": 157,
+        "health_index": 361,
+        "article_title": "Dental Implants: An Integrative Perspective",
+        "author": "Kel says",
+        "time_text": "February 1, 2021 at 7:38 am",
+        "comment_id": "comment-699213",
+        "parent_comment_id": null
+      },
+      "source_page": "https://www.westonaprice.org/health-topics/dentistry/dental-implants-an-integrative-perspective/",
+      "comment_url": "https://www.westonaprice.org/health-topics/dentistry/dental-implants-an-integrative-perspective/#comment-699213",
+      "ancestors": [],
+      "whole_comment_read": true,
+      "editorial_body_read_in_this_step": false,
+      "proof_kind": "delegated_agent_semantic_reading"
+    },
+    {
+      "item_id": "C019",
+      "partition_position": 19,
+      "source_text_sha256": "cd626b6d826de255c0a5b5d9d9b0722344cba512d8a494d0ad36e1c987e22a12",
+      "source_lines": 1,
+      "source_chars": 589,
+      "comment_line_ranges_inclusive": [
+        [
+          1,
+          1
+        ]
+      ],
+      "decision": "relato_caldo_dentes",
+      "summary_own_words": "Relata começar caldo diário na esperança de melhorar dentes após gestações. Três ancestrais discutem dieta, grãos e cáries; não demonstram efeito do caldo.",
+      "culinary_notes_own_words": "Frequência diária, volume e preparo ausentes; resultado ainda não relatado.",
+      "actual_language": "English",
+      "carbohydrates_grams": null,
+      "carbohydrates_absence": "Não fornecidos para caldo/gelatina/sopa/tutano; não estimados.",
+      "culinary_adaptations_by_us": [],
+      "source_attribution": "Comentador e ancestrais, não editorial; opiniões/relatos/perguntas não equivalem a evidência clínica.",
+      "limits": [
+        "Leitura textual de agente; não leitura humana, visual ou escuta.",
+        "Não abriu links, referências, outras respostas ou artigo editorial por menção.",
+        "Não é receita completa nem orientação terapêutica ou infantil."
+      ],
+      "partition": "A",
+      "identity": {
+        "acquisition_index": 158,
+        "health_index": 362,
+        "article_title": "Diet in Relation to Dental Caries",
+        "author": "Taylor says",
+        "time_text": "October 8, 2021 at 7:11 pm",
+        "comment_id": "comment-865633",
+        "parent_comment_id": "comment-787637"
+      },
+      "source_page": "https://www.westonaprice.org/health-topics/dentistry/diet-in-relation-to-dental-caries/",
+      "comment_url": "https://www.westonaprice.org/health-topics/dentistry/diet-in-relation-to-dental-caries/#comment-865633",
+      "ancestors": [
+        {
+          "comment_id": "comment-787637",
+          "parent_comment_id": "comment-776640",
+          "author": "Amanda says",
+          "time_text": "July 11, 2021 at 4:48 pm",
+          "text_sha256": "b50cd39ef36ccac5538fedafda60177888560c94b2fcd3489996d3ac9fcd0d19",
+          "lines": 2,
+          "chars": 405,
+          "line_ranges_inclusive": [
+            [
+              1,
+              2
+            ]
+          ]
+        },
+        {
+          "comment_id": "comment-776640",
+          "parent_comment_id": "comment-773485",
+          "author": "Nino says",
+          "time_text": "June 18, 2021 at 1:02 pm",
+          "text_sha256": "839c15bb339eb63f88b8db76259f4da154523f2ea518a95f873c23ed781c77da",
+          "lines": 1,
+          "chars": 77,
+          "line_ranges_inclusive": [
+            [
+              1,
+              1
+            ]
+          ]
+        },
+        {
+          "comment_id": "comment-773485",
+          "parent_comment_id": null,
+          "author": "Amanda K says",
+          "time_text": "June 12, 2021 at 11:58 am",
+          "text_sha256": "eed20f6680a2caccd51c1c912c12687d1a658e54dc7bfc25b453f5d8e464c08a",
+          "lines": 1,
+          "chars": 438,
+          "line_ranges_inclusive": [
+            [
+              1,
+              1
+            ]
+          ]
+        }
+      ],
+      "whole_comment_read": true,
+      "editorial_body_read_in_this_step": false,
+      "proof_kind": "delegated_agent_semantic_reading"
+    },
+    {
+      "item_id": "C020",
+      "partition_position": 20,
+      "source_text_sha256": "ca26e9f1ff02db7983557b1f770fa580c5d831368cea52e4e221a2af5ff59b91",
+      "source_lines": 10,
+      "source_chars": 1808,
+      "comment_line_ranges_inclusive": [
+        [
+          1,
+          10
+        ]
+      ],
+      "decision": "relato_multifatorial",
+      "summary_own_words": "Adulto relata expansão palatal com aparelho e dieta que inclui caldo; medidas e dias descrevem tratamento ortodôntico, não experimento do caldo.",
+      "culinary_notes_own_words": "Caldo na lista, sem método/dose.",
+      "actual_language": "English",
+      "carbohydrates_grams": null,
+      "carbohydrates_absence": "Não fornecidos para caldo/gelatina/sopa/tutano; não estimados.",
+      "culinary_adaptations_by_us": [],
+      "source_attribution": "Comentador e ancestrais, não editorial; opiniões/relatos/perguntas não equivalem a evidência clínica.",
+      "limits": [
+        "Leitura textual de agente; não leitura humana, visual ou escuta.",
+        "Não abriu links, referências, outras respostas ou artigo editorial por menção.",
+        "Não é receita completa nem orientação terapêutica ou infantil."
+      ],
+      "partition": "A",
+      "identity": {
+        "acquisition_index": 159,
+        "health_index": 363,
+        "article_title": "From Attention Deficit to Sleep Apnea",
+        "author": "Suvetar says",
+        "time_text": "September 27, 2010 at 8:39 pm",
+        "comment_id": "comment-1586",
+        "parent_comment_id": null
+      },
+      "source_page": "https://www.westonaprice.org/health-topics/dentistry/from-attention-deficit-to-sleep-apnea/",
+      "comment_url": "https://www.westonaprice.org/health-topics/dentistry/from-attention-deficit-to-sleep-apnea/#comment-1586",
+      "ancestors": [],
+      "whole_comment_read": true,
+      "editorial_body_read_in_this_step": false,
+      "proof_kind": "delegated_agent_semantic_reading"
+    },
+    {
+      "item_id": "C021",
+      "partition_position": 21,
+      "source_text_sha256": "16b7a4913a34c87379fe9801f9241aba6a020f4ffc361e5989b169f35f6c7c4d",
+      "source_lines": 8,
+      "source_chars": 1726,
+      "comment_line_ranges_inclusive": [
+        [
+          1,
+          8
+        ]
+      ],
+      "decision": "relato_multifatorial",
+      "summary_own_words": "Seguimento da expansão palatal relata medidas e melhora atribuída à dieta ampla, sem identificar dose de caldo neste comentário.",
+      "culinary_notes_own_words": "Não inferir caldo por nome da dieta; medidas são do arco dentário.",
+      "actual_language": "English",
+      "carbohydrates_grams": null,
+      "carbohydrates_absence": "Não fornecidos para caldo/gelatina/sopa/tutano; não estimados.",
+      "culinary_adaptations_by_us": [],
+      "source_attribution": "Comentador e ancestrais, não editorial; opiniões/relatos/perguntas não equivalem a evidência clínica.",
+      "limits": [
+        "Leitura textual de agente; não leitura humana, visual ou escuta.",
+        "Não abriu links, referências, outras respostas ou artigo editorial por menção.",
+        "Não é receita completa nem orientação terapêutica ou infantil."
+      ],
+      "partition": "A",
+      "identity": {
+        "acquisition_index": 159,
+        "health_index": 363,
+        "article_title": "From Attention Deficit to Sleep Apnea",
+        "author": "Suvetar says",
+        "time_text": "January 22, 2011 at 8:39 pm",
+        "comment_id": "comment-1585",
+        "parent_comment_id": null
+      },
+      "source_page": "https://www.westonaprice.org/health-topics/dentistry/from-attention-deficit-to-sleep-apnea/",
+      "comment_url": "https://www.westonaprice.org/health-topics/dentistry/from-attention-deficit-to-sleep-apnea/#comment-1585",
+      "ancestors": [],
+      "whole_comment_read": true,
+      "editorial_body_read_in_this_step": false,
+      "proof_kind": "delegated_agent_semantic_reading"
+    },
+    {
+      "item_id": "C022",
+      "partition_position": 22,
+      "source_text_sha256": "e4c5596b871dd6e381795888643978117263fb203941550689aa92998db43035",
+      "source_lines": 1,
+      "source_chars": 732,
+      "comment_line_ranges_inclusive": [
+        [
+          1,
+          1
+        ]
+      ],
+      "decision": "relato_caldo_sardinha",
+      "summary_own_words": "Atribui melhora dentária infantil à dieta com sardinhas com ossos e caldos diários. Menciona sardinha seca pulverizada adicionada a mingau/Ogi em mercados africanos. Ancestral pergunta tratamento de cáries.",
+      "culinary_notes_own_words": "Caldo diário sem fórmula; sardinha em pó no mingau é preparo separado, sem quantidade.",
+      "actual_language": "English",
+      "carbohydrates_grams": null,
+      "carbohydrates_absence": "Não fornecidos para caldo/gelatina/sopa/tutano; não estimados.",
+      "culinary_adaptations_by_us": [],
+      "source_attribution": "Comentador e ancestrais, não editorial; opiniões/relatos/perguntas não equivalem a evidência clínica.",
+      "limits": [
+        "Leitura textual de agente; não leitura humana, visual ou escuta.",
+        "Não abriu links, referências, outras respostas ou artigo editorial por menção.",
+        "Não é receita completa nem orientação terapêutica ou infantil."
+      ],
+      "partition": "A",
+      "identity": {
+        "acquisition_index": 160,
+        "health_index": 364,
+        "article_title": "Principles of Holistic Dentistry and Finding Dentists",
+        "author": "Hinda says",
+        "time_text": "January 25, 2020 at 4:14 pm",
+        "comment_id": "comment-493720",
+        "parent_comment_id": "comment-1808"
+      },
+      "source_page": "https://www.westonaprice.org/health-topics/dentistry/guide-to-holistic-dentistry/",
+      "comment_url": "https://www.westonaprice.org/health-topics/dentistry/guide-to-holistic-dentistry/#comment-493720",
+      "ancestors": [
+        {
+          "comment_id": "comment-1808",
+          "parent_comment_id": null,
+          "author": "Candice T. Aguirre says",
+          "time_text": "September 3, 2014 at 12:29 am",
+          "text_sha256": "cb321a692171f47cdfe1ec763e62e58ff2978b6f47aef646394fa32791554c66",
+          "lines": 3,
+          "chars": 1440,
+          "line_ranges_inclusive": [
+            [
+              1,
+              3
+            ]
+          ]
+        }
+      ],
+      "whole_comment_read": true,
+      "editorial_body_read_in_this_step": false,
+      "proof_kind": "delegated_agent_semantic_reading"
+    },
+    {
+      "item_id": "C023",
+      "partition_position": 23,
+      "source_text_sha256": "1236729b201e14656afa4fda85f057eab3017b8787cb02ac9a988b9ee36db892",
+      "source_lines": 8,
+      "source_chars": 1410,
+      "comment_line_ranges_inclusive": [
+        [
+          1,
+          8
+        ]
+      ],
+      "decision": "fora_tema_dentário",
+      "summary_own_words": "Relata dieta de pouco/nenhum carboidrato e especula remodelação óssea; cabelo brilhante aparece em analogia com cães, não repigmentação ou efeito de caldo. Ancestral pergunta correção facial.",
+      "culinary_notes_own_words": "Sem caldo/receita; rótulo low carb não fornece gramas.",
+      "actual_language": "English",
+      "carbohydrates_grams": null,
+      "carbohydrates_absence": "Não fornecidos para caldo/gelatina/sopa/tutano; não estimados.",
+      "culinary_adaptations_by_us": [],
+      "source_attribution": "Comentador e ancestrais, não editorial; opiniões/relatos/perguntas não equivalem a evidência clínica.",
+      "limits": [
+        "Leitura textual de agente; não leitura humana, visual ou escuta.",
+        "Não abriu links, referências, outras respostas ou artigo editorial por menção.",
+        "Não é receita completa nem orientação terapêutica ou infantil."
+      ],
+      "partition": "A",
+      "identity": {
+        "acquisition_index": 161,
+        "health_index": 365,
+        "article_title": "Is it Mental or is it Dental?",
+        "author": "Shawna says",
+        "time_text": "January 19, 2016 at 3:22 am",
+        "comment_id": "comment-1728",
+        "parent_comment_id": "comment-1703"
+      },
+      "source_page": "https://www.westonaprice.org/health-topics/dentistry/is-it-mental-or-is-it-dental/",
+      "comment_url": "https://www.westonaprice.org/health-topics/dentistry/is-it-mental-or-is-it-dental/#comment-1728",
+      "ancestors": [
+        {
+          "comment_id": "comment-1703",
+          "parent_comment_id": null,
+          "author": "Teal says",
+          "time_text": "September 6, 2014 at 10:47 pm",
+          "text_sha256": "600bb7f1378cf18e6f5e48d9873f36d586f6475d8ed0af48840bf5a264ae92be",
+          "lines": 1,
+          "chars": 362,
+          "line_ranges_inclusive": [
+            [
+              1,
+              1
+            ]
+          ]
+        }
+      ],
+      "whole_comment_read": true,
+      "editorial_body_read_in_this_step": false,
+      "proof_kind": "delegated_agent_semantic_reading"
+    },
+    {
+      "item_id": "C024",
+      "partition_position": 24,
+      "source_text_sha256": "939003cf7aa9e89648750fa5d1f6da6005697edfe7290558c3fd9330a3b56a64",
+      "source_lines": 1,
+      "source_chars": 3564,
+      "comment_line_ranges_inclusive": [
+        [
+          1,
+          1
+        ]
+      ],
+      "decision": "sopa_alimentação_macia",
+      "summary_own_words": "Relato de problemas mandibulares e uso de sopa em dias de limitação, sem composição ou preparo.",
+      "culinary_notes_own_words": "Sopa o dia todo como descrição, sem volume/ingredientes.",
+      "actual_language": "English",
+      "carbohydrates_grams": null,
+      "carbohydrates_absence": "Não fornecidos para caldo/gelatina/sopa/tutano; não estimados.",
+      "culinary_adaptations_by_us": [],
+      "source_attribution": "Comentador e ancestrais, não editorial; opiniões/relatos/perguntas não equivalem a evidência clínica.",
+      "limits": [
+        "Leitura textual de agente; não leitura humana, visual ou escuta.",
+        "Não abriu links, referências, outras respostas ou artigo editorial por menção.",
+        "Não é receita completa nem orientação terapêutica ou infantil."
+      ],
+      "partition": "A",
+      "identity": {
+        "acquisition_index": 161,
+        "health_index": 365,
+        "article_title": "Is it Mental or is it Dental?",
+        "author": "Jason zukowski says",
+        "time_text": "September 25, 2017 at 12:54 am",
+        "comment_id": "comment-72335",
+        "parent_comment_id": null
+      },
+      "source_page": "https://www.westonaprice.org/health-topics/dentistry/is-it-mental-or-is-it-dental/",
+      "comment_url": "https://www.westonaprice.org/health-topics/dentistry/is-it-mental-or-is-it-dental/#comment-72335",
+      "ancestors": [],
+      "whole_comment_read": true,
+      "editorial_body_read_in_this_step": false,
+      "proof_kind": "delegated_agent_semantic_reading"
+    },
+    {
+      "item_id": "C025",
+      "partition_position": 25,
+      "source_text_sha256": "d1c04b83a12da95b827c54a4db585df9f3d3d282ec598c6f622ba84af6c9ad33",
+      "source_lines": 2,
+      "source_chars": 1244,
+      "comment_line_ranges_inclusive": [
+        [
+          1,
+          2
+        ]
+      ],
+      "decision": "tutano_suplemento",
+      "summary_own_words": "Relata dieta com fígado e leite e comprimidos de órgãos incluindo tutano e ovas. Ancestral pergunta por escovação.",
+      "culinary_notes_own_words": "Tutano em comprimidos;1oz refere-se ao fígado, não ao tutano/caldo.",
+      "actual_language": "English",
+      "carbohydrates_grams": null,
+      "carbohydrates_absence": "Não fornecidos para caldo/gelatina/sopa/tutano; não estimados.",
+      "culinary_adaptations_by_us": [],
+      "source_attribution": "Comentador e ancestrais, não editorial; opiniões/relatos/perguntas não equivalem a evidência clínica.",
+      "limits": [
+        "Leitura textual de agente; não leitura humana, visual ou escuta.",
+        "Não abriu links, referências, outras respostas ou artigo editorial por menção.",
+        "Não é receita completa nem orientação terapêutica ou infantil."
+      ],
+      "partition": "A",
+      "identity": {
+        "acquisition_index": 162,
+        "health_index": 366,
+        "article_title": "Nutrition, Fluoridation and Dental Health",
+        "author": "Michael says",
+        "time_text": "August 25, 2022 at 1:27 pm",
+        "comment_id": "comment-1247573",
+        "parent_comment_id": "comment-1024454"
+      },
+      "source_page": "https://www.westonaprice.org/health-topics/dentistry/nutrition-fluoridation-and-dental-health/",
+      "comment_url": "https://www.westonaprice.org/health-topics/dentistry/nutrition-fluoridation-and-dental-health/#comment-1247573",
+      "ancestors": [
+        {
+          "comment_id": "comment-1024454",
+          "parent_comment_id": null,
+          "author": "Laura says",
+          "time_text": "February 22, 2022 at 7:38 pm",
+          "text_sha256": "103b72ba291bdd4008993a42c1641aa2ab171524e01e58d7b32ab77d9b04a684",
+          "lines": 1,
+          "chars": 39,
+          "line_ranges_inclusive": [
+            [
+              1,
+              1
+            ]
+          ]
+        }
+      ],
+      "whole_comment_read": true,
+      "editorial_body_read_in_this_step": false,
+      "proof_kind": "delegated_agent_semantic_reading"
+    },
+    {
+      "item_id": "C026",
+      "partition_position": 26,
+      "source_text_sha256": "8d78669b7fa1ba1997ab222ab3989fda32bad6c8be098efe12f8ab4a5f24a1c1",
+      "source_lines": 1,
+      "source_chars": 145,
+      "comment_line_ranges_inclusive": [
+        [
+          1,
+          1
+        ]
+      ],
+      "decision": "fora_tema_cirurgia",
+      "summary_own_words": "Discussão de extração, ligamento e raspagem óssea. Ancestral pergunta alternativa ao canal.",
+      "culinary_notes_own_words": "Osso anatômico; sem preparo alimentar.",
+      "actual_language": "English",
+      "carbohydrates_grams": null,
+      "carbohydrates_absence": "Não fornecidos para caldo/gelatina/sopa/tutano; não estimados.",
+      "culinary_adaptations_by_us": [],
+      "source_attribution": "Comentador e ancestrais, não editorial; opiniões/relatos/perguntas não equivalem a evidência clínica.",
+      "limits": [
+        "Leitura textual de agente; não leitura humana, visual ou escuta.",
+        "Não abriu links, referências, outras respostas ou artigo editorial por menção.",
+        "Não é receita completa nem orientação terapêutica ou infantil."
+      ],
+      "partition": "A",
+      "identity": {
+        "acquisition_index": 163,
+        "health_index": 367,
+        "article_title": "Root Canal Dangers",
+        "author": "Todd says",
+        "time_text": "December 19, 2015 at 3:09 am",
+        "comment_id": "comment-1544",
+        "parent_comment_id": "comment-1520"
+      },
+      "source_page": "https://www.westonaprice.org/health-topics/dentistry/root-canal-dangers/",
+      "comment_url": "https://www.westonaprice.org/health-topics/dentistry/root-canal-dangers/#comment-1544",
+      "ancestors": [
+        {
+          "comment_id": "comment-1520",
+          "parent_comment_id": null,
+          "author": "Ali says",
+          "time_text": "September 4, 2014 at 12:10 am",
+          "text_sha256": "ac01d5492a2cec5d8e2e00daa87d4533adfb441ec6ae7c470ea5301aafd9c453",
+          "lines": 1,
+          "chars": 50,
+          "line_ranges_inclusive": [
+            [
+              1,
+              1
+            ]
+          ]
+        }
+      ],
+      "whole_comment_read": true,
+      "editorial_body_read_in_this_step": false,
+      "proof_kind": "delegated_agent_semantic_reading"
+    },
+    {
+      "item_id": "C027",
+      "partition_position": 27,
+      "source_text_sha256": "a0e98f9e12120d17b5e178ad3b53983884675ea8796ba6f08d6ee39b7148b047",
+      "source_lines": 3,
+      "source_chars": 580,
+      "comment_line_ranges_inclusive": [
+        [
+          1,
+          3
+        ]
+      ],
+      "decision": "fora_tema_cirurgia",
+      "summary_own_words": "Relato de canal, coroas e intenção de extração com raspagem. Ancestral relata dor e busca dentista.",
+      "culinary_notes_own_words": "Milímetro refere-se à raspagem cirúrgica, não ingrediente.",
+      "actual_language": "English",
+      "carbohydrates_grams": null,
+      "carbohydrates_absence": "Não fornecidos para caldo/gelatina/sopa/tutano; não estimados.",
+      "culinary_adaptations_by_us": [],
+      "source_attribution": "Comentador e ancestrais, não editorial; opiniões/relatos/perguntas não equivalem a evidência clínica.",
+      "limits": [
+        "Leitura textual de agente; não leitura humana, visual ou escuta.",
+        "Não abriu links, referências, outras respostas ou artigo editorial por menção.",
+        "Não é receita completa nem orientação terapêutica ou infantil."
+      ],
+      "partition": "A",
+      "identity": {
+        "acquisition_index": 163,
+        "health_index": 367,
+        "article_title": "Root Canal Dangers",
+        "author": "Christine says",
+        "time_text": "September 25, 2014 at 2:35 pm",
+        "comment_id": "comment-1527",
+        "parent_comment_id": "comment-1526"
+      },
+      "source_page": "https://www.westonaprice.org/health-topics/dentistry/root-canal-dangers/",
+      "comment_url": "https://www.westonaprice.org/health-topics/dentistry/root-canal-dangers/#comment-1527",
+      "ancestors": [
+        {
+          "comment_id": "comment-1526",
+          "parent_comment_id": null,
+          "author": "Helena Pokoyski says",
+          "time_text": "September 22, 2014 at 4:41 pm",
+          "text_sha256": "e5da92ea5ea272f56aa04b60ac97822681bc609042986c9f130dbc3398b28197",
+          "lines": 3,
+          "chars": 426,
+          "line_ranges_inclusive": [
+            [
+              1,
+              3
+            ]
+          ]
+        }
+      ],
+      "whole_comment_read": true,
+      "editorial_body_read_in_this_step": false,
+      "proof_kind": "delegated_agent_semantic_reading"
+    },
+    {
+      "item_id": "C028",
+      "partition_position": 28,
+      "source_text_sha256": "5aa9caf75b3de338aa58092792230aa4f0c038631741d3f205bccc6bc95e0b1f",
+      "source_lines": 1,
+      "source_chars": 418,
+      "comment_line_ranges_inclusive": [
+        [
+          1,
+          1
+        ]
+      ],
+      "decision": "relato_caldo_pós_extração",
+      "summary_own_words": "Relata extrações e dieta com caldo, fígado a pasto e óleos. Dois ancestrais mantêm contexto cirúrgico, sem teste do caldo.",
+      "culinary_notes_own_words": "Caldo sem quantidade, tempo ou resultado isolado.",
+      "actual_language": "English",
+      "carbohydrates_grams": null,
+      "carbohydrates_absence": "Não fornecidos para caldo/gelatina/sopa/tutano; não estimados.",
+      "culinary_adaptations_by_us": [],
+      "source_attribution": "Comentador e ancestrais, não editorial; opiniões/relatos/perguntas não equivalem a evidência clínica.",
+      "limits": [
+        "Leitura textual de agente; não leitura humana, visual ou escuta.",
+        "Não abriu links, referências, outras respostas ou artigo editorial por menção.",
+        "Não é receita completa nem orientação terapêutica ou infantil."
+      ],
+      "partition": "A",
+      "identity": {
+        "acquisition_index": 163,
+        "health_index": 367,
+        "article_title": "Root Canal Dangers",
+        "author": "Lauren Ayers says",
+        "time_text": "December 22, 2024 at 6:17 pm",
+        "comment_id": "comment-1668605",
+        "parent_comment_id": "comment-1527"
+      },
+      "source_page": "https://www.westonaprice.org/health-topics/dentistry/root-canal-dangers/",
+      "comment_url": "https://www.westonaprice.org/health-topics/dentistry/root-canal-dangers/#comment-1668605",
+      "ancestors": [
+        {
+          "comment_id": "comment-1527",
+          "parent_comment_id": "comment-1526",
+          "author": "Christine says",
+          "time_text": "September 25, 2014 at 2:35 pm",
+          "text_sha256": "a0e98f9e12120d17b5e178ad3b53983884675ea8796ba6f08d6ee39b7148b047",
+          "lines": 3,
+          "chars": 580,
+          "line_ranges_inclusive": [
+            [
+              1,
+              3
+            ]
+          ]
+        },
+        {
+          "comment_id": "comment-1526",
+          "parent_comment_id": null,
+          "author": "Helena Pokoyski says",
+          "time_text": "September 22, 2014 at 4:41 pm",
+          "text_sha256": "e5da92ea5ea272f56aa04b60ac97822681bc609042986c9f130dbc3398b28197",
+          "lines": 3,
+          "chars": 426,
+          "line_ranges_inclusive": [
+            [
+              1,
+              3
+            ]
+          ]
+        }
+      ],
+      "whole_comment_read": true,
+      "editorial_body_read_in_this_step": false,
+      "proof_kind": "delegated_agent_semantic_reading"
+    },
+    {
+      "item_id": "C029",
+      "partition_position": 29,
+      "source_text_sha256": "f2e2600a7aff6ff310bd195680bd11ba1515a8305e8ec4e4cad5164190cde98f",
+      "source_lines": 1,
+      "source_chars": 961,
+      "comment_line_ranges_inclusive": [
+        [
+          1,
+          1
+        ]
+      ],
+      "decision": "fora_tema_relato",
+      "summary_own_words": "Doenças e dificuldades com múltiplos canais; chondroitin é parte do nome de condição relatada. Ancestral pede dentista para extração.",
+      "culinary_notes_own_words": "Sem caldo/GAG alimentar.",
+      "actual_language": "English",
+      "carbohydrates_grams": null,
+      "carbohydrates_absence": "Não fornecidos para caldo/gelatina/sopa/tutano; não estimados.",
+      "culinary_adaptations_by_us": [],
+      "source_attribution": "Comentador e ancestrais, não editorial; opiniões/relatos/perguntas não equivalem a evidência clínica.",
+      "limits": [
+        "Leitura textual de agente; não leitura humana, visual ou escuta.",
+        "Não abriu links, referências, outras respostas ou artigo editorial por menção.",
+        "Não é receita completa nem orientação terapêutica ou infantil."
+      ],
+      "partition": "A",
+      "identity": {
+        "acquisition_index": 163,
+        "health_index": 367,
+        "article_title": "Root Canal Dangers",
+        "author": "Jennifer Reynolds says",
+        "time_text": "May 21, 2015 at 3:36 am",
+        "comment_id": "comment-1535",
+        "parent_comment_id": "comment-1532"
+      },
+      "source_page": "https://www.westonaprice.org/health-topics/dentistry/root-canal-dangers/",
+      "comment_url": "https://www.westonaprice.org/health-topics/dentistry/root-canal-dangers/#comment-1535",
+      "ancestors": [
+        {
+          "comment_id": "comment-1532",
+          "parent_comment_id": null,
+          "author": "Saf says",
+          "time_text": "January 30, 2015 at 11:46 am",
+          "text_sha256": "ff7aecac8ba39d30961ac3b55fa6dd896620845aecac749b171304df826146ab",
+          "lines": 1,
+          "chars": 369,
+          "line_ranges_inclusive": [
+            [
+              1,
+              1
+            ]
+          ]
+        }
+      ],
+      "whole_comment_read": true,
+      "editorial_body_read_in_this_step": false,
+      "proof_kind": "delegated_agent_semantic_reading"
+    },
+    {
+      "item_id": "C030",
+      "partition_position": 30,
+      "source_text_sha256": "2d201af7b86fe257743b59e8347183c910f01b1df9c51ae7553e270cf39c68c5",
+      "source_lines": 4,
+      "source_chars": 378,
+      "comment_line_ranges_inclusive": [
+        [
+          1,
+          4
+        ]
+      ],
+      "decision": "fora_tema_protocolos",
+      "summary_own_words": "Sugere prata coloidal e procedimentos dentários. Quatro ancestrais descrevem sofrimento, medicamentos, dieta e hipóteses; todos lidos, não verificados.",
+      "culinary_notes_own_words": "Sem preparo de caldo; regimes terapêuticos não se tornam caderno culinário.",
+      "actual_language": "English",
+      "carbohydrates_grams": null,
+      "carbohydrates_absence": "Não fornecidos para caldo/gelatina/sopa/tutano; não estimados.",
+      "culinary_adaptations_by_us": [],
+      "source_attribution": "Comentador e ancestrais, não editorial; opiniões/relatos/perguntas não equivalem a evidência clínica.",
+      "limits": [
+        "Leitura textual de agente; não leitura humana, visual ou escuta.",
+        "Não abriu links, referências, outras respostas ou artigo editorial por menção.",
+        "Não é receita completa nem orientação terapêutica ou infantil."
+      ],
+      "partition": "A",
+      "identity": {
+        "acquisition_index": 163,
+        "health_index": 367,
+        "article_title": "Root Canal Dangers",
+        "author": "Serina says",
+        "time_text": "August 13, 2020 at 12:29 pm",
+        "comment_id": "comment-612754",
+        "parent_comment_id": "comment-161575"
+      },
+      "source_page": "https://www.westonaprice.org/health-topics/dentistry/root-canal-dangers/",
+      "comment_url": "https://www.westonaprice.org/health-topics/dentistry/root-canal-dangers/#comment-612754",
+      "ancestors": [
+        {
+          "comment_id": "comment-161575",
+          "parent_comment_id": "comment-1546",
+          "author": "Sugarboo says",
+          "time_text": "July 2, 2018 at 7:41 am",
+          "text_sha256": "dfb5c866ec2c6f135816adc0b72eaadf234197bde6cf5a50dbf1331b4d67dea7",
+          "lines": 5,
+          "chars": 3466,
+          "line_ranges_inclusive": [
+            [
+              1,
+              5
+            ]
+          ]
+        },
+        {
+          "comment_id": "comment-1546",
+          "parent_comment_id": "comment-1535",
+          "author": "Todd says",
+          "time_text": "December 19, 2015 at 3:24 am",
+          "text_sha256": "1da24354b8a981ff2c1d0570a52f3d25dbf81c7b3fba8d2e25005cb22d02531b",
+          "lines": 1,
+          "chars": 1013,
+          "line_ranges_inclusive": [
+            [
+              1,
+              1
+            ]
+          ]
+        },
+        {
+          "comment_id": "comment-1535",
+          "parent_comment_id": "comment-1532",
+          "author": "Jennifer Reynolds says",
+          "time_text": "May 21, 2015 at 3:36 am",
+          "text_sha256": "f2e2600a7aff6ff310bd195680bd11ba1515a8305e8ec4e4cad5164190cde98f",
+          "lines": 1,
+          "chars": 961,
+          "line_ranges_inclusive": [
+            [
+              1,
+              1
+            ]
+          ]
+        },
+        {
+          "comment_id": "comment-1532",
+          "parent_comment_id": null,
+          "author": "Saf says",
+          "time_text": "January 30, 2015 at 11:46 am",
+          "text_sha256": "ff7aecac8ba39d30961ac3b55fa6dd896620845aecac749b171304df826146ab",
+          "lines": 1,
+          "chars": 369,
+          "line_ranges_inclusive": [
+            [
+              1,
+              1
+            ]
+          ]
+        }
+      ],
+      "whole_comment_read": true,
+      "editorial_body_read_in_this_step": false,
+      "proof_kind": "delegated_agent_semantic_reading"
+    },
+    {
+      "item_id": "C031",
+      "partition_position": 31,
+      "source_text_sha256": "e304951e8e8f5779b14ae7ae495f340f9446807c128effaddda30ec454027527",
+      "source_lines": 3,
+      "source_chars": 369,
+      "comment_line_ranges_inclusive": [
+        [
+          1,
+          3
+        ]
+      ],
+      "decision": "fora_tema_implante",
+      "summary_own_words": "Perguntas sobre implante e ligamento periodontal.",
+      "culinary_notes_own_words": "Sem caldo/gelatina alimentar.",
+      "actual_language": "English",
+      "carbohydrates_grams": null,
+      "carbohydrates_absence": "Não fornecidos para caldo/gelatina/sopa/tutano; não estimados.",
+      "culinary_adaptations_by_us": [],
+      "source_attribution": "Comentador e ancestrais, não editorial; opiniões/relatos/perguntas não equivalem a evidência clínica.",
+      "limits": [
+        "Leitura textual de agente; não leitura humana, visual ou escuta.",
+        "Não abriu links, referências, outras respostas ou artigo editorial por menção.",
+        "Não é receita completa nem orientação terapêutica ou infantil."
+      ],
+      "partition": "A",
+      "identity": {
+        "acquisition_index": 163,
+        "health_index": 367,
+        "article_title": "Root Canal Dangers",
+        "author": "Laura says",
+        "time_text": "March 8, 2017 at 11:56 am",
+        "comment_id": "comment-14880",
+        "parent_comment_id": null
+      },
+      "source_page": "https://www.westonaprice.org/health-topics/dentistry/root-canal-dangers/",
+      "comment_url": "https://www.westonaprice.org/health-topics/dentistry/root-canal-dangers/#comment-14880",
+      "ancestors": [],
+      "whole_comment_read": true,
+      "editorial_body_read_in_this_step": false,
+      "proof_kind": "delegated_agent_semantic_reading"
+    },
+    {
+      "item_id": "C032",
+      "partition_position": 32,
+      "source_text_sha256": "69b41cd7a61cbe440eb8c6467a36d0470e2f735f659b038265c3d947dec52c26",
+      "source_lines": 1,
+      "source_chars": 1489,
+      "comment_line_ranges_inclusive": [
+        [
+          1,
+          1
+        ]
+      ],
+      "decision": "fora_tema_medula",
+      "summary_own_words": "Bone marrow descreve sensação de queimação anatômica. Ancestral associa canal a doenças.",
+      "culinary_notes_own_words": "Medula não é tutano preparado.",
+      "actual_language": "English",
+      "carbohydrates_grams": null,
+      "carbohydrates_absence": "Não fornecidos para caldo/gelatina/sopa/tutano; não estimados.",
+      "culinary_adaptations_by_us": [],
+      "source_attribution": "Comentador e ancestrais, não editorial; opiniões/relatos/perguntas não equivalem a evidência clínica.",
+      "limits": [
+        "Leitura textual de agente; não leitura humana, visual ou escuta.",
+        "Não abriu links, referências, outras respostas ou artigo editorial por menção.",
+        "Não é receita completa nem orientação terapêutica ou infantil."
+      ],
+      "partition": "A",
+      "identity": {
+        "acquisition_index": 163,
+        "health_index": 367,
+        "article_title": "Root Canal Dangers",
+        "author": "Lara says",
+        "time_text": "May 10, 2017 at 4:55 pm",
+        "comment_id": "comment-35457",
+        "parent_comment_id": "comment-33925"
+      },
+      "source_page": "https://www.westonaprice.org/health-topics/dentistry/root-canal-dangers/",
+      "comment_url": "https://www.westonaprice.org/health-topics/dentistry/root-canal-dangers/#comment-35457",
+      "ancestors": [
+        {
+          "comment_id": "comment-33925",
+          "parent_comment_id": null,
+          "author": "Kenneth says",
+          "time_text": "May 5, 2017 at 5:05 am",
+          "text_sha256": "41c61cabe3033c4a752a45835e25cea31d68bcadf92d4526f2839886ffebdbec",
+          "lines": 5,
+          "chars": 1565,
+          "line_ranges_inclusive": [
+            [
+              1,
+              5
+            ]
+          ]
+        }
+      ],
+      "whole_comment_read": true,
+      "editorial_body_read_in_this_step": false,
+      "proof_kind": "delegated_agent_semantic_reading"
+    },
+    {
+      "item_id": "C033",
+      "partition_position": 33,
+      "source_text_sha256": "3a16535eb9a16c3424a20b5d553e5ea083f5811d12982c54193411cd9d48a217",
+      "source_lines": 1,
+      "source_chars": 221,
+      "comment_line_ranges_inclusive": [
+        [
+          1,
+          1
+        ]
+      ],
+      "decision": "fora_tema_ligamento",
+      "summary_own_words": "Pergunta sobre limpeza de ligamentos após extrações.",
+      "culinary_notes_own_words": "Sem receita.",
+      "actual_language": "English",
+      "carbohydrates_grams": null,
+      "carbohydrates_absence": "Não fornecidos para caldo/gelatina/sopa/tutano; não estimados.",
+      "culinary_adaptations_by_us": [],
+      "source_attribution": "Comentador e ancestrais, não editorial; opiniões/relatos/perguntas não equivalem a evidência clínica.",
+      "limits": [
+        "Leitura textual de agente; não leitura humana, visual ou escuta.",
+        "Não abriu links, referências, outras respostas ou artigo editorial por menção.",
+        "Não é receita completa nem orientação terapêutica ou infantil."
+      ],
+      "partition": "A",
+      "identity": {
+        "acquisition_index": 163,
+        "health_index": 367,
+        "article_title": "Root Canal Dangers",
+        "author": "Joel says",
+        "time_text": "November 4, 2017 at 2:37 pm",
+        "comment_id": "comment-82136",
+        "parent_comment_id": null
+      },
+      "source_page": "https://www.westonaprice.org/health-topics/dentistry/root-canal-dangers/",
+      "comment_url": "https://www.westonaprice.org/health-topics/dentistry/root-canal-dangers/#comment-82136",
+      "ancestors": [],
+      "whole_comment_read": true,
+      "editorial_body_read_in_this_step": false,
+      "proof_kind": "delegated_agent_semantic_reading"
+    },
+    {
+      "item_id": "C034",
+      "partition_position": 34,
+      "source_text_sha256": "84ecba60b39fe90b80f286203352628ea849099b28d892d420bd89628fcbc3fa",
+      "source_lines": 2,
+      "source_chars": 330,
+      "comment_line_ranges_inclusive": [
+        [
+          1,
+          2
+        ]
+      ],
+      "decision": "contrarrelato_caldo_dentes",
+      "summary_own_words": "Relata descalcificação dentária em criança apesar de óleo, manteiga, caldos e restrição de açúcar; pergunta por remineralização. Não prova dano ou ausência de efeito causal do caldo.",
+      "culinary_notes_own_words": "Caldos sem quantidade/preparo; preservar relato de ausência de melhora no conjunto dietético.",
+      "actual_language": "English",
+      "carbohydrates_grams": null,
+      "carbohydrates_absence": "Não fornecidos para caldo/gelatina/sopa/tutano; não estimados.",
+      "culinary_adaptations_by_us": [],
+      "source_attribution": "Comentador e ancestrais, não editorial; opiniões/relatos/perguntas não equivalem a evidência clínica.",
+      "limits": [
+        "Leitura textual de agente; não leitura humana, visual ou escuta.",
+        "Não abriu links, referências, outras respostas ou artigo editorial por menção.",
+        "Não é receita completa nem orientação terapêutica ou infantil."
+      ],
+      "partition": "A",
+      "identity": {
+        "acquisition_index": 165,
+        "health_index": 369,
+        "article_title": "1928: The Arrest of Dental Caries in Childhood",
+        "author": "Hanna Castaneda says",
+        "time_text": "November 15, 2023 at 2:55 am",
+        "comment_id": "comment-1484485",
+        "parent_comment_id": null
+      },
+      "source_page": "https://www.westonaprice.org/health-topics/dentistry/the-arrest-of-dental-caries-in-childhood/",
+      "comment_url": "https://www.westonaprice.org/health-topics/dentistry/the-arrest-of-dental-caries-in-childhood/#comment-1484485",
+      "ancestors": [],
+      "whole_comment_read": true,
+      "editorial_body_read_in_this_step": false,
+      "proof_kind": "delegated_agent_semantic_reading"
+    },
+    {
+      "item_id": "C035",
+      "partition_position": 35,
+      "source_text_sha256": "0944aeb4b039718e301aa89eaad11a227f21fb05583728919a57369b7cdd161f",
+      "source_lines": 1,
+      "source_chars": 683,
+      "comment_line_ranges_inclusive": [
+        [
+          1,
+          1
+        ]
+      ],
+      "decision": "stock_financeiro",
+      "summary_own_words": "Comentário sobre dinheiro, instituições e indústria de investimento; Stock Market é bolsa.",
+      "culinary_notes_own_words": "Sem caldo.",
+      "actual_language": "English",
+      "carbohydrates_grams": null,
+      "carbohydrates_absence": "Não fornecidos para caldo/gelatina/sopa/tutano; não estimados.",
+      "culinary_adaptations_by_us": [],
+      "source_attribution": "Comentador e ancestrais, não editorial; opiniões/relatos/perguntas não equivalem a evidência clínica.",
+      "limits": [
+        "Leitura textual de agente; não leitura humana, visual ou escuta.",
+        "Não abriu links, referências, outras respostas ou artigo editorial por menção.",
+        "Não é receita completa nem orientação terapêutica ou infantil."
+      ],
+      "partition": "A",
+      "identity": {
+        "acquisition_index": 176,
+        "health_index": 382,
+        "article_title": "The Baneful Consequences of the U.S. Dietary Guidelines",
+        "author": "Ernest Rider says",
+        "time_text": "March 29, 2016 at 8:06 am",
+        "comment_id": "comment-716",
+        "parent_comment_id": null
+      },
+      "source_page": "https://www.westonaprice.org/health-topics/dietary-guidelines-from-the-usda/the-baneful-consequences-of-the-u-s-dietary-guidelines/",
+      "comment_url": "https://www.westonaprice.org/health-topics/dietary-guidelines-from-the-usda/the-baneful-consequences-of-the-u-s-dietary-guidelines/#comment-716",
+      "ancestors": [],
+      "whole_comment_read": true,
+      "editorial_body_read_in_this_step": false,
+      "proof_kind": "delegated_agent_semantic_reading"
+    },
+    {
+      "item_id": "C036",
+      "partition_position": 36,
+      "source_text_sha256": "ea5898aa9ce2e95e77071051200eb6c78ef50455ed6d41591c07b1003a0f08b8",
+      "source_lines": 4,
+      "source_chars": 1727,
+      "comment_line_ranges_inclusive": [
+        [
+          1,
+          4
+        ]
+      ],
+      "decision": "memória_sopa_longa",
+      "summary_own_words": "Lembra sopas quentes com carne cozidas no fogão cerca de10horas, ao lado de outras refeições da família. Afirma boa saúde familiar sem demonstração causal.",
+      "culinary_notes_own_words": "Carne+sopa no fogão≈10h; sem ossos explicitados, proporções/volume/rendimento/temperatura ausentes.",
+      "actual_language": "English",
+      "carbohydrates_grams": null,
+      "carbohydrates_absence": "Não fornecidos para caldo/gelatina/sopa/tutano; não estimados.",
+      "culinary_adaptations_by_us": [],
+      "source_attribution": "Comentador e ancestrais, não editorial; opiniões/relatos/perguntas não equivalem a evidência clínica.",
+      "limits": [
+        "Leitura textual de agente; não leitura humana, visual ou escuta.",
+        "Não abriu links, referências, outras respostas ou artigo editorial por menção.",
+        "Não é receita completa nem orientação terapêutica ou infantil."
+      ],
+      "partition": "A",
+      "identity": {
+        "acquisition_index": 177,
+        "health_index": 383,
+        "article_title": "The USDA’s Pyramid Scheme",
+        "author": "Geoff says",
+        "time_text": "November 28, 2019 at 6:10 pm",
+        "comment_id": "comment-466833",
+        "parent_comment_id": null
+      },
+      "source_page": "https://www.westonaprice.org/health-topics/dietary-guidelines-from-the-usda/the-usdas-pyramid-scheme/",
+      "comment_url": "https://www.westonaprice.org/health-topics/dietary-guidelines-from-the-usda/the-usdas-pyramid-scheme/#comment-466833",
+      "ancestors": [],
+      "whole_comment_read": true,
+      "editorial_body_read_in_this_step": false,
+      "proof_kind": "delegated_agent_semantic_reading"
+    },
+    {
+      "item_id": "C037",
+      "partition_position": 37,
+      "source_text_sha256": "679da899869467bef0c1bca29965a05d34ac3435b1481c0112cb3a627f542d53",
+      "source_lines": 1,
+      "source_chars": 1635,
+      "comment_line_ranges_inclusive": [
+        [
+          1,
+          1
+        ]
+      ],
+      "decision": "stock_financeiro",
+      "summary_own_words": "Ações de empresas de telefonia e alegações sobre pesquisas; dois ancestrais discutem indústria e proteção.",
+      "culinary_notes_own_words": "Sem caldo ou gelatina.",
+      "actual_language": "English",
+      "carbohydrates_grams": null,
+      "carbohydrates_absence": "Não fornecidos para caldo/gelatina/sopa/tutano; não estimados.",
+      "culinary_adaptations_by_us": [],
+      "source_attribution": "Comentador e ancestrais, não editorial; opiniões/relatos/perguntas não equivalem a evidência clínica.",
+      "limits": [
+        "Leitura textual de agente; não leitura humana, visual ou escuta.",
+        "Não abriu links, referências, outras respostas ou artigo editorial por menção.",
+        "Não é receita completa nem orientação terapêutica ou infantil."
+      ],
+      "partition": "A",
+      "identity": {
+        "acquisition_index": 183,
+        "health_index": 393,
+        "article_title": "Does Short-term Exposure to Cell Phone Radiation Affect the Blood?",
+        "author": "Brad ( Ditterich) says",
+        "time_text": "May 25, 2018 at 1:25 am",
+        "comment_id": "comment-146912",
+        "parent_comment_id": "comment-5948"
+      },
+      "source_page": "https://www.westonaprice.org/health-topics/does-short-term-exposure-to-cell-phone-radiation-affect-the-blood/",
+      "comment_url": "https://www.westonaprice.org/health-topics/does-short-term-exposure-to-cell-phone-radiation-affect-the-blood/#comment-146912",
+      "ancestors": [
+        {
+          "comment_id": "comment-5948",
+          "parent_comment_id": "comment-5942",
+          "author": "John Black says",
+          "time_text": "November 16, 2015 at 6:17 pm",
+          "text_sha256": "14b812080093c05481191a3c43f975450736d82ad5410b5dbca91103d7bac767",
+          "lines": 2,
+          "chars": 542,
+          "line_ranges_inclusive": [
+            [
+              1,
+              2
+            ]
+          ]
+        },
+        {
+          "comment_id": "comment-5942",
+          "parent_comment_id": null,
+          "author": "Lynn says",
+          "time_text": "January 20, 2015 at 10:43 pm",
+          "text_sha256": "32b8c08fd769778cab816ea672e326ba031cdd822f6b3ff06988da171bf4aa62",
+          "lines": 1,
+          "chars": 450,
+          "line_ranges_inclusive": [
+            [
+              1,
+              1
+            ]
+          ]
+        }
+      ],
+      "whole_comment_read": true,
+      "editorial_body_read_in_this_step": false,
+      "proof_kind": "delegated_agent_semantic_reading"
+    },
+    {
+      "item_id": "C038",
+      "partition_position": 38,
+      "source_text_sha256": "ffd169d7aaa32ed034ed1060e82ae52243141bf613863ea1266005395c379a5c",
+      "source_lines": 1,
+      "source_chars": 437,
+      "comment_line_ranges_inclusive": [
+        [
+          1,
+          1
+        ]
+      ],
+      "decision": "sopa_metafórica",
+      "summary_own_words": "Toxic soup é metáfora da exposição ambiental; relato sobre spray de zeólita.",
+      "culinary_notes_own_words": "Sem sopa alimentar.",
+      "actual_language": "English",
+      "carbohydrates_grams": null,
+      "carbohydrates_absence": "Não fornecidos para caldo/gelatina/sopa/tutano; não estimados.",
+      "culinary_adaptations_by_us": [],
+      "source_attribution": "Comentador e ancestrais, não editorial; opiniões/relatos/perguntas não equivalem a evidência clínica.",
+      "limits": [
+        "Leitura textual de agente; não leitura humana, visual ou escuta.",
+        "Não abriu links, referências, outras respostas ou artigo editorial por menção.",
+        "Não é receita completa nem orientação terapêutica ou infantil."
+      ],
+      "partition": "A",
+      "identity": {
+        "acquisition_index": 225,
+        "health_index": 456,
+        "article_title": "Using the Andy Cutler Protocol to Address Mercury Poisoning",
+        "author": "Sally Oh says",
+        "time_text": "July 28, 2021 at 10:56 pm",
+        "comment_id": "comment-798070",
+        "parent_comment_id": null
+      },
+      "source_page": "https://www.westonaprice.org/health-topics/environmental-toxins/using-the-andy-cutler-protocol-to-address-mercury-poisoning/",
+      "comment_url": "https://www.westonaprice.org/health-topics/environmental-toxins/using-the-andy-cutler-protocol-to-address-mercury-poisoning/#comment-798070",
+      "ancestors": [],
+      "whole_comment_read": true,
+      "editorial_body_read_in_this_step": false,
+      "proof_kind": "delegated_agent_semantic_reading"
+    },
+    {
+      "item_id": "C039",
+      "partition_position": 39,
+      "source_text_sha256": "198adcd4fcf86d0516a57dffa2b7bbdc0d1bad549213aea7dd5761e676fca360",
+      "source_lines": 11,
+      "source_chars": 2378,
+      "comment_line_ranges_inclusive": [
+        [
+          1,
+          11
+        ]
+      ],
+      "decision": "stock_sobrenome",
+      "summary_own_words": "Crítica ao protocolo Cutler; Alfred Stock é pessoa. Cobre e cabelo aparecem em testes de minerais, não composição de caldo ou repigmentação.",
+      "culinary_notes_own_words": "Sem preparo alimentar.",
+      "actual_language": "English",
+      "carbohydrates_grams": null,
+      "carbohydrates_absence": "Não fornecidos para caldo/gelatina/sopa/tutano; não estimados.",
+      "culinary_adaptations_by_us": [],
+      "source_attribution": "Comentador e ancestrais, não editorial; opiniões/relatos/perguntas não equivalem a evidência clínica.",
+      "limits": [
+        "Leitura textual de agente; não leitura humana, visual ou escuta.",
+        "Não abriu links, referências, outras respostas ou artigo editorial por menção.",
+        "Não é receita completa nem orientação terapêutica ou infantil."
+      ],
+      "partition": "A",
+      "identity": {
+        "acquisition_index": 225,
+        "health_index": 456,
+        "article_title": "Using the Andy Cutler Protocol to Address Mercury Poisoning",
+        "author": "Alex says",
+        "time_text": "August 28, 2025 at 11:20 am",
+        "comment_id": "comment-1761584",
+        "parent_comment_id": null
+      },
+      "source_page": "https://www.westonaprice.org/health-topics/environmental-toxins/using-the-andy-cutler-protocol-to-address-mercury-poisoning/",
+      "comment_url": "https://www.westonaprice.org/health-topics/environmental-toxins/using-the-andy-cutler-protocol-to-address-mercury-poisoning/#comment-1761584",
+      "ancestors": [],
+      "whole_comment_read": true,
+      "editorial_body_read_in_this_step": false,
+      "proof_kind": "delegated_agent_semantic_reading"
+    },
+    {
+      "item_id": "C040",
+      "partition_position": 40,
+      "source_text_sha256": "9388cf3a83235f851cea9021573808ebfdf5bb8fe81b6e934808ed5b9e6751ff",
+      "source_lines": 1,
+      "source_chars": 382,
+      "comment_line_ranges_inclusive": [
+        [
+          1,
+          1
+        ]
+      ],
+      "decision": "menção_lista_animal",
+      "summary_own_words": "Resposta amplia carne muscular para órgãos, gordura, caldo, tutano, farinha de osso e outros alimentos; ancestral propõe interpretação de conselho. Alegação de suficiência nutricional não demonstrada.",
+      "culinary_notes_own_words": "Lista alimentar sem método/medidas; bone meal não é automaticamente ingrediente de caldo.",
+      "actual_language": "English",
+      "carbohydrates_grams": null,
+      "carbohydrates_absence": "Não fornecidos para caldo/gelatina/sopa/tutano; não estimados.",
+      "culinary_adaptations_by_us": [],
+      "source_attribution": "Comentador e ancestrais, não editorial; opiniões/relatos/perguntas não equivalem a evidência clínica.",
+      "limits": [
+        "Leitura textual de agente; não leitura humana, visual ou escuta.",
+        "Não abriu links, referências, outras respostas ou artigo editorial por menção.",
+        "Não é receita completa nem orientação terapêutica ou infantil."
+      ],
+      "partition": "A",
+      "identity": {
+        "acquisition_index": 226,
+        "health_index": 457,
+        "article_title": "Violent Behavior: A Solution in Plain Sight",
+        "author": "Benjamin David Steele says",
+        "time_text": "January 7, 2021 at 3:24 pm",
+        "comment_id": "comment-684714",
+        "parent_comment_id": "comment-355133"
+      },
+      "source_page": "https://www.westonaprice.org/health-topics/environmental-toxins/violent-behavior-a-solution-in-plain-sight/",
+      "comment_url": "https://www.westonaprice.org/health-topics/environmental-toxins/violent-behavior-a-solution-in-plain-sight/#comment-684714",
+      "ancestors": [
+        {
+          "comment_id": "comment-355133",
+          "parent_comment_id": null,
+          "author": "Bryan Harris says",
+          "time_text": "August 9, 2019 at 4:25 pm",
+          "text_sha256": "f194950d03d0557592acb7a2928ae3710dfe76aae0b44dc11ccb5ec628c16f7e",
+          "lines": 4,
+          "chars": 156,
+          "line_ranges_inclusive": [
+            [
+              1,
+              4
+            ]
+          ]
+        }
+      ],
+      "whole_comment_read": true,
+      "editorial_body_read_in_this_step": false,
+      "proof_kind": "delegated_agent_semantic_reading"
+    },
+    {
+      "item_id": "C041",
+      "partition_position": 41,
+      "source_text_sha256": "71334a46714881d55151d553b5bc6823d7ab6f323a3edd3cb88cfd152c1e7d3c",
+      "source_lines": 5,
+      "source_chars": 1615,
+      "comment_line_ranges_inclusive": [
+        [
+          1,
+          5
+        ]
+      ],
+      "decision": "stock_sobrenome",
+      "summary_own_words": "Pergunta sobre fitato em grãos, pasta de amendoim e feijão; Kevin Stock é sobrenome. Pés são edema pessoal.",
+      "culinary_notes_own_words": "Demolhar nozes2–4h é informação citada sobre outro alimento; não receita de caldo.",
+      "actual_language": "English",
+      "carbohydrates_grams": null,
+      "carbohydrates_absence": "Não fornecidos para caldo/gelatina/sopa/tutano; não estimados.",
+      "culinary_adaptations_by_us": [],
+      "source_attribution": "Comentador e ancestrais, não editorial; opiniões/relatos/perguntas não equivalem a evidência clínica.",
+      "limits": [
+        "Leitura textual de agente; não leitura humana, visual ou escuta.",
+        "Não abriu links, referências, outras respostas ou artigo editorial por menção.",
+        "Não é receita completa nem orientação terapêutica ou infantil."
+      ],
+      "partition": "A",
+      "identity": {
+        "acquisition_index": 240,
+        "health_index": 478,
+        "article_title": "FAQ-Miscellaneous",
+        "author": "Pure Energy says",
+        "time_text": "October 23, 2020 at 7:43 pm",
+        "comment_id": "comment-640692",
+        "parent_comment_id": null
+      },
+      "source_page": "https://www.westonaprice.org/health-topics/faq-miscellaneous/",
+      "comment_url": "https://www.westonaprice.org/health-topics/faq-miscellaneous/#comment-640692",
+      "ancestors": [],
+      "whole_comment_read": true,
+      "editorial_body_read_in_this_step": false,
+      "proof_kind": "delegated_agent_semantic_reading"
+    }
+  ],
+  "limits": [
+    "Commentandancestorreadingdoesnotautomaticallyreadtheeditorialorotherreplies.",
+    "Selected42ofthe125flags;not6933sitecommenttextsreadinthisstep.",
+    "Symptoms,questions,opinions,advertisinganddietaryclaimsnotclinicalprooforbrothcomposition.",
+    "Nooriginalfullcomments,privatepaths,phonesoremailsarepublished."
+  ]
+}

@@ -67,6 +67,8 @@
 
 ## Notas de fonte
 
+- [WAPF: ES161/160 refeitos inteiros com fscript multilíngue,27/27blocos](wiki/fontes/wapf-audio-reparo-es161160.md)
+
 - [WAPF: leitura integral de quinze textos ES171–157 e três anúncios sem número](wiki/fontes/wapf-audio-es18-leituras.md)
 
 - [WAPF: leitura integral de quinze textos ES186–172](wiki/fontes/wapf-audio-es15-leituras.md)

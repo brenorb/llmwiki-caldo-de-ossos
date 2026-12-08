@@ -1,0 +1,376 @@
+{
+  "data": "2026-12-08",
+  "scope": "Two full-file fscript repair versions of existing ES161/160 GUIDs, outside fixed435",
+  "items": [
+    {
+      "guid": "c37b609a-0290-4c18-b192-f4790bcb038f",
+      "episode": 161,
+      "version": "repair_redux_raw_120s_2s_2026-12-08",
+      "title": "161: Cuidados y mantenimiento de nuestro huerto, con Tatiana Cavaçana y João Rockett de Escuela Rama e Instituto de Permacultura de La Pampa",
+      "page_url": "https://sabiastradiciones.libsyn.com/160-cuidados-y-mantenimiento-de-nuestro-huerto-con-tatiana",
+      "media_url": "https://traffic.libsyn.com/secure/sabiastradiciones/Ep._160_-_TatiJoao_Huerto_Parte_2.mp3?dest-id=863873",
+      "page_url_sha256_utf8_exact": "84cd425af5571a1f6610915762100fc6d51a80555bcfc1c5f235c025d4fd47fe",
+      "media_url_sha256_utf8_exact": "dea0a828e5b807855ba7e50fbee262496f5c561bca3e7233c84c26ac77df5140",
+      "original4": {
+        "txt": {
+          "sha256": "59c7e8a936820e12f9b020a04a3ee07aa03a85d984cceac25447f20953df634b",
+          "bytes": 15684
+        },
+        "mp3": {
+          "sha256": "a2688b6528bf1bb8718586b2ffcfd8c181f768b86383b2326c95a9a33df65dae",
+          "bytes": 45491074
+        },
+        "log": {
+          "sha256": "a9f0998c0066c465b7a0b631bee87d35c2894737ef25fb40577266d763e0d0a1",
+          "bytes": 917
+        },
+        "verified": {
+          "sha256": "683825d6c01925a92a6e622c82cc255cd552f6e80d229b901ec6227647e357d4",
+          "bytes": 498
+        }
+      },
+      "new_txt": {
+        "sha256": "b446238730704ee9a635d6e62cef8f1766fb2b652019f5df73fde5d1bead6f3b",
+        "bytes": 48982,
+        "lines": 355,
+        "chars": 48110
+      },
+      "actual_tool": "fscript",
+      "actual_flags": [
+        "--text",
+        "--raw",
+        "--local",
+        "--model",
+        "parakeet-redux",
+        "--device",
+        "auto",
+        "--chunk",
+        "120",
+        "--overlap",
+        "2"
+      ],
+      "literal_actual_argv_preserved_privately": true,
+      "private_run_record_sha256": "5a1fdb4afd42342e3ec815f3f43fde6766faba3356620597fe83f798ff26cf53",
+      "returncode": 0,
+      "whole_input_requested": true,
+      "whole_input_cut_flags_used": false,
+      "restarts_of_live_process": 0,
+      "explicit_offline_environment_overrides": {
+        "HF_HUB_OFFLINE": "1",
+        "TRANSFORMERS_OFFLINE": "1",
+        "UV_OFFLINE": "1"
+      },
+      "start_utc": "2026-12-08T20:30:39.722495+00:00",
+      "end_utc": "2026-12-08T20:34:16.442925+00:00",
+      "wall_seconds": 216.72018483281136,
+      "ffprobe_duration_seconds": "3143.126313",
+      "rss_duration": "52:24",
+      "verified_duration_historical": 3143.126313,
+      "completed_chunk_sequence": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27
+      ],
+      "chunks_announced_and_concluded": 27,
+      "internal_chunk_intervals_emitted": false,
+      "log_hashes": {
+        "stdout_log": "08b77868e9eb8a63ea3b34da0d0291c92a5c954fbf269e3b64a2068571a4928f",
+        "stderr_log": "f80d15e867323413e73d43338da0acd0d634cbf0981d361f78a233ce49ad210b"
+      },
+      "whole_new_saved_text_read_by_delegated_agent": true,
+      "private_new_reading_record_sha256": "84b36cef0f73a41d969d5905ebd5974f3a1d576cf84a10c884a5ed3250ccef57",
+      "private_reading_manifest_sha256": "1e5b1bc90d8f5b22868e17e6e69a418d86d074b3b8cec2540b3379edcd5f03fa",
+      "read_ranges_inclusive": [
+        [
+          1,
+          355
+        ]
+      ],
+      "display_units": [
+        {
+          "local_label": "EP161-REDUX-U1",
+          "range_inclusive": [
+            1,
+            103
+          ],
+          "numbered_payload_sha256_utf8": "da0c908e99a73ff31ae2c724170770e604dba17a1611b8f12998db996591cbef",
+          "provider_chunk_id": "9cf915",
+          "actually_displayed_untruncated_and_read": true
+        },
+        {
+          "local_label": "EP161-REDUX-U2",
+          "range_inclusive": [
+            104,
+            231
+          ],
+          "numbered_payload_sha256_utf8": "2ea2394378af0acfc7811514642b8222d5b92da6541bc4a6a85d114ebb4fb31b",
+          "provider_chunk_id": "fec735",
+          "actually_displayed_untruncated_and_read": true
+        },
+        {
+          "local_label": "EP161-REDUX-U3",
+          "range_inclusive": [
+            232,
+            334
+          ],
+          "numbered_payload_sha256_utf8": "5d05870e836931568c0900add86b461f2e467e68ed29710a5b154da9bba7a2b4",
+          "provider_chunk_id": "2888a0",
+          "actually_displayed_untruncated_and_read": true
+        },
+        {
+          "local_label": "EP161-REDUX-U4",
+          "range_inclusive": [
+            335,
+            355
+          ],
+          "numbered_payload_sha256_utf8": "09b548a98875fb1e009eb033d5d7abb03be541f0285ffbcc50a4b6c6d7a2a0a5",
+          "provider_chunk_id": "1c1994",
+          "actually_displayed_untruncated_and_read": true
+        }
+      ],
+      "comparison": {
+        "original_lines": 153,
+        "original_chars": 15620,
+        "original_actual_text_language": "English/Spanish mixed (English predominant)",
+        "original_gaps_over120s": 0,
+        "new_lines": 355,
+        "new_chars": 48110,
+        "new_actual_text_language": "Spanish/Portuguese mixed",
+        "new_gaps_over120s": 0,
+        "new_timestamp_regressions": 0
+      },
+      "audio_listened": false,
+      "new_global_guid": false
+    },
+    {
+      "guid": "69522950-0ddb-4b84-85ff-0171e3a5d57d",
+      "episode": 160,
+      "version": "repair_redux_raw_120s_2s_2026-12-08",
+      "title": "160: Diseño y construcción de tu huerto en casa, con Tatiana Cavaçana y João Rockett de Escuela Rama e Instituto de Permacultura de La Pampa",
+      "page_url": "https://sabiastradiciones.libsyn.com/160-qu-considerar-al-iniciar-un-huerto-con-tatiana-cavaana-y-joo-rockett-de-escuela-rama-e-instituto-de-permacultura-de-la-pampa",
+      "media_url": "https://traffic.libsyn.com/secure/sabiastradiciones/Ep._160-__TatiJoao_Huerto_Parte1.mp3?dest-id=863873",
+      "page_url_sha256_utf8_exact": "f2d5978b3c6d2dd81871bfc837f9abe1d77db981c01c85bec82293717c1914ae",
+      "media_url_sha256_utf8_exact": "6cde0518aa6a57536013b99464ef90ddd223abb4590b92e4579d77c832041096",
+      "original4": {
+        "txt": {
+          "sha256": "1c76df2372d7b89ad87be154f8e2613183bc7fafec6900609d7630fcfaf3b7e4",
+          "bytes": 16953
+        },
+        "mp3": {
+          "sha256": "83d0b78f6f4b99278033b4bfcc65b6e27c384833ffbc093d687846891ca0c25c",
+          "bytes": 44999770
+        },
+        "log": {
+          "sha256": "383d3d509b783fb7f9c2281132fd3d037444162271203cd147ae4335f8d9a6af",
+          "bytes": 918
+        },
+        "verified": {
+          "sha256": "d0126f1d0accadd11df9605a2a706e792a2fadf68a6c04c7517a9c3bf71ee622",
+          "bytes": 570
+        }
+      },
+      "new_txt": {
+        "sha256": "dd4624b7b03d792abb6efb1b1e3e67005266ec08ce7d8ff8ba0137718daaf23d",
+        "bytes": 46889,
+        "lines": 308,
+        "chars": 46188
+      },
+      "actual_tool": "fscript",
+      "actual_flags": [
+        "--text",
+        "--raw",
+        "--local",
+        "--model",
+        "parakeet-redux",
+        "--device",
+        "auto",
+        "--chunk",
+        "120",
+        "--overlap",
+        "2"
+      ],
+      "literal_actual_argv_preserved_privately": true,
+      "private_run_record_sha256": "8d047cfd679dfc869242792a778606e236eff5f18bc89fe8aaca13de067829af",
+      "returncode": 0,
+      "whole_input_requested": true,
+      "whole_input_cut_flags_used": false,
+      "restarts_of_live_process": 0,
+      "explicit_offline_environment_overrides": {
+        "HF_HUB_OFFLINE": "1",
+        "TRANSFORMERS_OFFLINE": "1",
+        "UV_OFFLINE": "1"
+      },
+      "start_utc": "2026-12-08T20:34:28.891938+00:00",
+      "end_utc": "2026-12-08T20:37:37.213191+00:00",
+      "wall_seconds": 188.32106716604903,
+      "ffprobe_duration_seconds": "3106.084167",
+      "rss_duration": "51:47",
+      "verified_duration_historical": 3106.084167,
+      "completed_chunk_sequence": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27
+      ],
+      "chunks_announced_and_concluded": 27,
+      "internal_chunk_intervals_emitted": false,
+      "log_hashes": {
+        "stdout_log": "aec6fe830351db5195a76e1ccda1928426c96297a3d812610cd5b97e98eaa622",
+        "stderr_log": "de2027b3acba10575dc1e4ff2cf9a851cd25bc3d49f249eb6da26d11bb59dc86"
+      },
+      "whole_new_saved_text_read_by_delegated_agent": true,
+      "private_new_reading_record_sha256": "d11e3006247d252fc9d575e5f2c1f4db49381301c59b7e21dfbeae8ca33a1b3b",
+      "private_reading_manifest_sha256": "b8250ac6c598b017c783ec656c437f1ead4d592c9670ee1bba64c7a9f48a2eec",
+      "read_ranges_inclusive": [
+        [
+          1,
+          308
+        ]
+      ],
+      "display_units": [
+        {
+          "local_label": "EP160-REDUX-U1",
+          "range_inclusive": [
+            1,
+            113
+          ],
+          "numbered_payload_sha256_utf8": "589a5d52cc0fd3f0d682221fdf4f62e01b43fca677f33df6bd62c1c94af3488f",
+          "provider_chunk_id": "cd3db7",
+          "actually_displayed_untruncated_and_read": true
+        },
+        {
+          "local_label": "EP160-REDUX-U2",
+          "range_inclusive": [
+            114,
+            206
+          ],
+          "numbered_payload_sha256_utf8": "e5d5a3a8ebbfe24fa68aa3bc19c2fa1d2dc0e4c2dbdfdee345c345f0f9db0b13",
+          "provider_chunk_id": "315204",
+          "actually_displayed_untruncated_and_read": true
+        },
+        {
+          "local_label": "EP160-REDUX-U3",
+          "range_inclusive": [
+            207,
+            305
+          ],
+          "numbered_payload_sha256_utf8": "f42a341bec0f0f50a37d707af8847752f86a87c1daf35197983f5ab4b9f34f7e",
+          "provider_chunk_id": "bafaf1",
+          "actually_displayed_untruncated_and_read": true
+        },
+        {
+          "local_label": "EP160-REDUX-U4",
+          "range_inclusive": [
+            306,
+            308
+          ],
+          "numbered_payload_sha256_utf8": "5ba1af7f47c018d290a2d300f4ad5083382c28e0efbbe7a4a732efeedb9ce576",
+          "provider_chunk_id": "9238a7",
+          "actually_displayed_untruncated_and_read": true
+        }
+      ],
+      "comparison": {
+        "original_lines": 149,
+        "original_chars": 16875,
+        "original_actual_text_language": "English/Spanish mixed (English predominant)",
+        "original_gaps_over120s": 0,
+        "new_lines": 308,
+        "new_chars": 46188,
+        "new_actual_text_language": "Spanish/Portuguese mixed",
+        "new_gaps_over120s": 0,
+        "new_timestamp_regressions": 0
+      },
+      "audio_listened": false,
+      "new_global_guid": false
+    }
+  ],
+  "totals": {
+    "new_versions": 2,
+    "new_global_GUIDs": 0,
+    "new_lines": 663,
+    "new_chars": 94298,
+    "reading_display_units": 8
+  },
+  "root_review": {
+    "frozen_manifest_files_checked": 45,
+    "original_four_file_hashes_checked": 8,
+    "new_txts_and_run_argv_hashes_checked": 2,
+    "actual_argv_whole_file_model_and_no_cut_flags_checked": true,
+    "logs_read_in_full": 4,
+    "completed_chunks_each": 27,
+    "reading_payloads_and_whole_ranges_checked": 8,
+    "new_lines": 663,
+    "new_chars": 94298,
+    "new_guids": 0,
+    "root_full_derivative_note_cookbook_inventory_read": true,
+    "root_new_ASR_whole_texts_reread": false,
+    "whole_text_reading_by_delegated_agent": true,
+    "whole_audio_listened": false
+  },
+  "frozen_delivery_manifest_sha256": "674ba6f9bcd80cb2876c27e67f1f77e40bbc5adf6efb3967e9869f6b708428a9",
+  "private_metadata_inventory_sha256": "d541ffc30a9fcb4fd91bc39e4ed93ab88334fd89a485600f527ab4d273404eec",
+  "private_QA_sha256": "076f212f6a000db0ebda29fc8c3ce4fe5af1d3426efe49cff1e3f2dd1e2a45ce",
+  "counts_after": {
+    "fixed426_GUIDs_with_reading_proof": 140,
+    "fixed435_versions_with_proof": 143,
+    "extra_versions_outside435": 4,
+    "version_proofs_including_these_four": 147
+  },
+  "public_command_template_not_literal_argv": "fscript <MP3-inteiro> <novo-TXT> --text --raw --local --model parakeet-redux --device auto --chunk 120 --overlap 2",
+  "command_notice": "Tool/flags are actual; source/destination paths replaced by markers. Literal argv privately preserved.",
+  "limits": [
+    "ASR whole text read by delegated agent; root reviewed full derivatives, metadata, logs and hashes, without second whole reading of both new ASRs.",
+    "No full audio listening or demonstrated acoustic fidelity.",
+    "No exact internal block intervals emitted; input requested whole original MP3, no arbitrary duration limit.",
+    "The first cache failure of161 was terminal before authorized retry; not a live-process restart.",
+    "All old original_v3 texts and frozen18 package preserved; no retrospective proof transfer.",
+    "Agricultural caldas, milk/water spray and fertilizers are not edible broth recipes."
+  ]
+}

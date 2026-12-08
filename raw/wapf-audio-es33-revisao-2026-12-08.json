@@ -1,0 +1,79 @@
+{
+  "data": "2026-12-08",
+  "scope": "Independent delegated culinary focal review of the33ES original_v3 saved-text versions, not33 second full readings",
+  "texts_with_focal_review": 18,
+  "unique_original_lines_read": 1397,
+  "entries_and_mentions_checked": 54,
+  "public_files_final_hashes_checked_from_same_bytes": [
+    {
+      "file": "wiki/fontes/wapf-audio-es15-leituras.md",
+      "sha256": "79e59d3f3f6a82db2981a61838b46df231b3a1b3ed9791ce84ce6e1721e10b2d"
+    },
+    {
+      "file": "wiki/temas/receitas-wapf-audio-es15.md",
+      "sha256": "d5b660765e7a69ddaac64c40bcee37697719e1568ac6981e1814e44b569b5834"
+    },
+    {
+      "file": "raw/wapf-audio-es15-leituras-2026-12-08.json",
+      "sha256": "ea7e76b154c844f277dde562aaf8ba78b012d71b4ea0856ace8e99479dc72de4"
+    },
+    {
+      "file": "wiki/fontes/wapf-audio-es18-leituras.md",
+      "sha256": "48e7adf24e1ca5780d66383038792ec9ec300ead85d8646389bb9750f513156b"
+    },
+    {
+      "file": "wiki/temas/receitas-wapf-audio-es18.md",
+      "sha256": "52ab592e072087b0eb5d22e1f4ea1bb06e3dfc20b2d858465450e5d648b1311e"
+    },
+    {
+      "file": "raw/wapf-audio-es18-leituras-2026-12-08.json",
+      "sha256": "4a4d7fbbd3139a7ffe8ad78f8af6435021123e46f041fd3a9767a2c70ea46a73"
+    }
+  ],
+  "findings": [
+    {
+      "id": "QA01",
+      "scope": "ES18/EP163",
+      "kind": "tradução culinária",
+      "problem": "col/repollo virou repolho/couve e cenoura com couve; couve em portuguêsBR muda o ingrediente provável.",
+      "correction": "repolho (col/repollo na fala) na base e repolho nas variantes.",
+      "status": "resolvido no derivado atual do principal; congelados anteriores preservados"
+    },
+    {
+      "id": "QA02",
+      "scope": "ES18/EP163",
+      "kind": "localizador",
+      "problem": "O fim da faixaL171 foi associado a00:27:47, início deL170.",
+      "correction": "00:27:56 para o início do segmentoL171. Não é duração/fim do áudio.",
+      "status": "resolvido no derivado atual do principal; congelados anteriores preservados"
+    },
+    {
+      "id": "QA03",
+      "scope": "ES18/EP166",
+      "kind": "notação numérica ambígua",
+      "problem": "pH3,4 literal do ASR convertido em pH3/4, introduzindo fração/alternativa não determinada.",
+      "correction": "pH3,4 como no ASR, sem resolver pela fala não ouvida se decimal/faixa. Nenhum parâmetro validado de conserva.",
+      "status": "resolvido no derivado atual do principal; congelados anteriores preservados"
+    },
+    {
+      "id": "QA04",
+      "scope": "rascunho público ES15/tabela metadados",
+      "kind": "identidade alterada por formatter",
+      "problem": "Os15GUIDs tinham espaços internos; identificadores deixaram de ser literais.",
+      "correction": "Restaurados15/15 valores exatos do raw; conferência no mesmo conteúdo de bytes que produziu o hash final. Principal informou retirada da regra ampla letra→número e assert de invariância.",
+      "status": "resolvido no derivado atual do principal; congelados anteriores preservados"
+    }
+  ],
+  "open_findings_in_checked_fields": 0,
+  "original_frozen_notebooks_unchanged": true,
+  "private_manifest_sha256": "cc72887fde0cb3f50e8d255b041296a3acdea490b966bc218936849ca083325c",
+  "private_findings_sha256": "e6302357c4cc2076246b06f87aeb3b8d1ab39d2fa8f8bd4f6178ee5a97583a77",
+  "private_focal_ledger_sha256": "8254f9881c0372de8fdae26b5ea0475e8c4e11a3db40f42953020b3640492cf7",
+  "limits": [
+    "Reviewer read two frozen notebooks fully; checked54 entries against focal ranges of18 V3 texts. No new whole33-ASR reading or listening.",
+    "For root ES15 pages full reading plus final metadata changes; for root ES18 final changed culinary fields and GUIDs, not second full reading of both new editorial pages.",
+    "Expected132 original hash values compared to public metadata by reviewer; root separately physically rehashed all132 originals.",
+    "An early association of before-correction SHA87b34e with another GUID check was invalid; private erratum preserved, final hashes and cells checked from same byte objects in one call.",
+    "No new clinical primary study or sanitary process validation."
+  ]
+}

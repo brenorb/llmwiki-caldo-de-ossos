@@ -353,3 +353,9 @@ O [reparo EN189/193](fontes/wapf-audio-reparo-en189193.md) gerou2versões adicio
 ## Áudio WAPF: quinze textos ES171–157 e três anúncios sem número
 
 [Prova por versão e identidade](../raw/wapf-audio-es18-leituras-2026-12-08.json):18textos salvos inteiros por agente,3943linhas/564289caracteres; principal leu derivados e focais, conferiu72hashes originais, faixas/payloads e manifesto. São 18GUIDs adicionados à união de provas da base426, não novos episódios criados; **140GUIDs/143versões na base435** neste delta. [Caderno culinário](temas/receitas-wapf-audio-es18.md): medidas/ausências, açúcares/amidos, relatos e alegações separados. Propostas low carb não testadas; nenhum novo ensaio de caldo ou laudo composicional. Logs históricos preservados porhash, sem argv/modelo reconstruídos.
+
+## Reparo multilíngue ES161/160
+
+[DoisMP3s inteiros](fontes/wapf-audio-reparo-es161160.md) geraram2versões adicionais dos mesmosGUIDs,663linhas/94.298caracteres lidos integralmente pelo agente, sem escuta. Principal leu derivados/logs, conferiu45arquivos congelados, oito hashes originais, argv e oito payloads/faixas de leitura; sem segunda íntegra dosASRs.27/27blocos cada e retorno0 não certificam fidelidade. São4versões adicionais fora435 contando2EN anteriores,147versões com prova ao incluí-las e a mesma união de140GUIDs; as143provas da base435 têm tabela própria. Não há novo estudo/receita de caldo; agricultura e alimento foram separados.
+
+A [revisão culinária independente ES33](../raw/wapf-audio-es33-revisao-2026-12-08.json) confrontou54entradas/menções com1397linhas únicas de18V3 em focais, sem segunda leitura integral dos33. Repolho, timestamp final, pHliteral eGUIDs tiveram quatro achados corrigidos; zero aberto no alcance. Os hashes finais e as célulasGUID foram comparados a partir dos mesmos bytes, com errata da associação anterior preservada. Congelados originais intactos.

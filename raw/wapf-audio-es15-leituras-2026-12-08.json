@@ -1,0 +1,1543 @@
+{
+  "data": "2026-12-08",
+  "scope": "quinze textos ES186–172; whole available saved original_v3 texts, not whole-audio fidelity",
+  "items": [
+    {
+      "item_id": "ES15A00",
+      "guid": "d82120bd-e7ef-4cb9-8265-c6cdc3845de5",
+      "episode": 186,
+      "version": "original_v3",
+      "title": "186: Elementos clave para una restauración agroecosistémica efectiva, con Raimundo Labbe",
+      "author_rss": "Fundación Weston A. Price con Alberto Medina y Anette Ruiz",
+      "publication_date_rss": "Wed, 11 Nov 2026 10:00:00 +0000",
+      "language_catalog": "es",
+      "language_observed_in_saved_text": "Spanish",
+      "page_url": "https://sabiastradiciones.libsyn.com/186-podemos-restaurar-ecosistemas-mientras-producimos-alimentos-con-raimundo-labbe",
+      "media_url": "https://traffic.libsyn.com/secure/sabiastradiciones/EP._186_-_Raimundo_Restauracion_Agroecosistemcia.mp3?dest-id=863873",
+      "page_url_sha256_utf8_exact": "1ee2521d6f97a81af8389d0b4e1593e956e4a58e3c63852e7f63ebe417f314eb",
+      "media_url_sha256_utf8_exact": "0416fb2ce95bcb3d06b9893cc49166e18971fc54e7cbb173cac8ec26709d46f4",
+      "original4": {
+        "txt": {
+          "sha256": "d353be1dd82014e4907904e39e643c0294986f8163bf2941f62d9064d135686f",
+          "bytes": 44657
+        },
+        "mp3": {
+          "sha256": "9414a5aba5421f0f7a59f5b10830381c43ce0779b65c8ae37e7fcd18e5a22242",
+          "bytes": 42348298
+        },
+        "log": {
+          "sha256": "d0492f423b12db48a307749b74f46efbd0b3ddc2d4f96fd60116f584d0eeef3d",
+          "bytes": 843
+        },
+        "verified": {
+          "sha256": "05a87f77ef5772101f36f9de1c2b2462948debf8b62734c564e1c15c1d3d04ee",
+          "bytes": 468
+        }
+      },
+      "txt_lines": 244,
+      "txt_chars": 43852,
+      "whole_available_original_v3_txt_read_by_delegated_agent": true,
+      "read_ranges_inclusive": [
+        [
+          1,
+          244
+        ]
+      ],
+      "display_units": [
+        {
+          "local_label": "ES15A00-U1",
+          "range_inclusive": [
+            1,
+            89
+          ],
+          "first_timestamp_text": "00:00:01",
+          "last_timestamp_text": "00:15:27",
+          "numbered_payload_sha256_utf8": "cab72edbee62c255076fcdfae94f68a0e5d8f3faa63d2244d2dd0b85600f5b74",
+          "actually_displayed_untruncated_and_read": true,
+          "provider_chunk_id": "c034d9"
+        },
+        {
+          "local_label": "ES15A00-U2",
+          "range_inclusive": [
+            90,
+            156
+          ],
+          "first_timestamp_text": "00:15:31",
+          "last_timestamp_text": "00:31:25",
+          "numbered_payload_sha256_utf8": "092622a1ff8d11f402a66b6bc877994fc755aae33c251ed48e153eaa04f99a16",
+          "actually_displayed_untruncated_and_read": true,
+          "provider_chunk_id": "eb1260"
+        },
+        {
+          "local_label": "ES15A00-U3",
+          "range_inclusive": [
+            157,
+            244
+          ],
+          "first_timestamp_text": "00:31:28",
+          "last_timestamp_text": "00:45:11",
+          "numbered_payload_sha256_utf8": "fd23c9f0192522bc1bed9a4c94988ca11ffeca1cd8f030557cbef7329e76bfc2",
+          "actually_displayed_untruncated_and_read": true,
+          "provider_chunk_id": "483b3a"
+        }
+      ],
+      "private_reading_record_sha256": "e3bfba4015531e699fceb28d85aea2c6d586ef03f11424911d45a7a728a40aa3",
+      "selection_catalog_sha256": "d16de80bc4063d0ae5f81eccd62d22568faaa96340e278cc6e3fb53f9104a3e6",
+      "selection_table_sha256": "2fb53262bfe139d837a10ddeb741895d49d045a411592ea70c7143cc1f5f209e",
+      "prior_exact_proof_in_selection_snapshot": "False",
+      "rss_duration": "45:20",
+      "verified_duration_seconds": 2719.7475,
+      "verified_first_timestamp": "00:00:01",
+      "verified_last_timestamp": "00:45:11",
+      "verified_status_historical": "verified",
+      "whole_audio_listened": false,
+      "new_ASR_in_this_reading_batch": false,
+      "historical_literal_ASR_argv": "Not preserved; not reconstructed as fact."
+    },
+    {
+      "item_id": "ES15A01",
+      "guid": "c3cada06-7532-45e2-96c4-6e5e28435f93",
+      "episode": 185,
+      "version": "original_v3",
+      "title": "185: Consecuencias ecológicas y sociales de no cuidar y no entender el suelo, con Raimundo Labbe",
+      "author_rss": "Fundación Weston A. Price con Alberto Medina y Anette Ruiz",
+      "publication_date_rss": "Wed, 04 Nov 2026 10:00:00 +0000",
+      "language_catalog": "es",
+      "language_observed_in_saved_text": "Spanish",
+      "page_url": "https://sabiastradiciones.libsyn.com/185-el-rol-vital-del-suelo-en-la-restauracin-agroecosistmica-con-raimundo-labbe",
+      "media_url": "https://traffic.libsyn.com/secure/sabiastradiciones/Ep._185_-_Raimundo_Restauracion_Agroecosistemcia1.mp3?dest-id=863873",
+      "page_url_sha256_utf8_exact": "bbe1a01fc4ad701d30fbe2e861c18f494cec565ec9e772eff6d725eda547b6cf",
+      "media_url_sha256_utf8_exact": "9a7c3cd60ccdd241c60d11d502f958cbc5389166250f07e1eace323b6ec0f863",
+      "original4": {
+        "txt": {
+          "sha256": "b36b508ca332030d8d620f8da34f0f1616f5d0f4516315029b9c1cdc2d9aa92e",
+          "bytes": 45229
+        },
+        "mp3": {
+          "sha256": "841c257e0d43a785d11820866eb861ebdabf43b4fa83cc35d765137d291e7ff5",
+          "bytes": 46053298
+        },
+        "log": {
+          "sha256": "ad9916761ddb40dd6502793d705e33009541052eee10541e7ac515e827dc5562",
+          "bytes": 868
+        },
+        "verified": {
+          "sha256": "023652bba628ffa04e98bf51d5d33960e1abb3b3df41f722efcae1cc00a40c2d",
+          "bytes": 474
+        }
+      },
+      "txt_lines": 219,
+      "txt_chars": 44504,
+      "whole_available_original_v3_txt_read_by_delegated_agent": true,
+      "read_ranges_inclusive": [
+        [
+          1,
+          219
+        ]
+      ],
+      "display_units": [
+        {
+          "local_label": "ES15A01-U1",
+          "range_inclusive": [
+            1,
+            72
+          ],
+          "first_timestamp_text": "00:00:00",
+          "last_timestamp_text": "00:16:37",
+          "numbered_payload_sha256_utf8": "916e5a940b930ebcdab342422183493a74cbeb18e1a057451b3a25b6334af748",
+          "actually_displayed_untruncated_and_read": true,
+          "provider_chunk_id": "dba3d8"
+        },
+        {
+          "local_label": "ES15A01-U2",
+          "range_inclusive": [
+            73,
+            141
+          ],
+          "first_timestamp_text": "00:16:39",
+          "last_timestamp_text": "00:31:22",
+          "numbered_payload_sha256_utf8": "4e36c8d4f8cfc53087c5d8ac61333ad908ca13162def3ef76858f0c48d51ea1d",
+          "actually_displayed_untruncated_and_read": true,
+          "provider_chunk_id": "8f9685"
+        },
+        {
+          "local_label": "ES15A01-U3",
+          "range_inclusive": [
+            142,
+            219
+          ],
+          "first_timestamp_text": "00:33:26",
+          "last_timestamp_text": "00:47:18",
+          "numbered_payload_sha256_utf8": "137f88968bdd12162ba445d5117b24175fc94679ec23e0a3d2bb95ae5208706a",
+          "actually_displayed_untruncated_and_read": true,
+          "provider_chunk_id": "34293d"
+        }
+      ],
+      "private_reading_record_sha256": "336757bf0cc155fe64e1ea952d7b74145cf688f0667930a49aa5fb957523f417",
+      "selection_catalog_sha256": "d16de80bc4063d0ae5f81eccd62d22568faaa96340e278cc6e3fb53f9104a3e6",
+      "selection_table_sha256": "2fb53262bfe139d837a10ddeb741895d49d045a411592ea70c7143cc1f5f209e",
+      "prior_exact_proof_in_selection_snapshot": "False",
+      "rss_duration": "47:40",
+      "verified_duration_seconds": 2859.818542,
+      "verified_first_timestamp": "00:00:00",
+      "verified_last_timestamp": "00:47:18",
+      "verified_status_historical": "verified",
+      "whole_audio_listened": false,
+      "new_ASR_in_this_reading_batch": false,
+      "historical_literal_ASR_argv": "Not preserved; not reconstructed as fact."
+    },
+    {
+      "item_id": "ES15A02",
+      "guid": "c1d53e40-9d90-4933-8e76-31ff08aabee3",
+      "episode": 184,
+      "version": "original_v3",
+      "title": "184: ¿Qué pasó en la gira Tradiciones Sabias 2026? con Alberto Medina y Anette Ruiz",
+      "author_rss": "Fundación Weston A. Price con Alberto Medina y Anette Ruiz",
+      "publication_date_rss": "Wed, 28 Oct 2026 09:00:00 +0000",
+      "language_catalog": "es",
+      "language_observed_in_saved_text": "Spanish",
+      "page_url": "https://sabiastradiciones.libsyn.com/184-qu-pas-en-la-gira-tradiciones-sabias-2026-con-alberto-medina-y-anette-ruiz",
+      "media_url": "https://traffic.libsyn.com/secure/sabiastradiciones/Ep._184_-_Gira_TS_Oct._2026.mp3?dest-id=863873",
+      "page_url_sha256_utf8_exact": "0f732df653daa318f84a92ef56f5e0b1ec6633bb0dbdae0e8ad52a46fd43f987",
+      "media_url_sha256_utf8_exact": "7add013ecafd986419777a1d5ce96c316102dd868b7929551f0f2d9330f18649",
+      "original4": {
+        "txt": {
+          "sha256": "82ddf67e1cb2d1ee5fafb469828ea226c6dbc6f7f867adf61c22b15b977afa39",
+          "bytes": 52605
+        },
+        "mp3": {
+          "sha256": "bada911ab5cfcb778c13a49ad400b577538d6d7fbbd38dda516340f9c62e8a17",
+          "bytes": 103483126
+        },
+        "log": {
+          "sha256": "e9cc5aa51340aebada85c27160d321ec9ccd3a613ce567ab158a1770d96162a2",
+          "bytes": 1018
+        },
+        "verified": {
+          "sha256": "a8905f7bcf8dda2dcefb1c43e873e4a40eca5d3052e09e34072c02ef026646aa",
+          "bytes": 463
+        }
+      },
+      "txt_lines": 324,
+      "txt_chars": 51700,
+      "whole_available_original_v3_txt_read_by_delegated_agent": true,
+      "read_ranges_inclusive": [
+        [
+          1,
+          324
+        ]
+      ],
+      "display_units": [
+        {
+          "local_label": "ES15A02-U1",
+          "range_inclusive": [
+            1,
+            91
+          ],
+          "first_timestamp_text": "00:00:00",
+          "last_timestamp_text": "00:17:54",
+          "numbered_payload_sha256_utf8": "c20d67914396aa146e40cfcde44c841f63161eb71c74abc2b6d3dcca0686b088",
+          "actually_displayed_untruncated_and_read": true,
+          "provider_chunk_id": "6bb950"
+        },
+        {
+          "local_label": "ES15A02-U2",
+          "range_inclusive": [
+            92,
+            167
+          ],
+          "first_timestamp_text": "00:18:18",
+          "last_timestamp_text": "00:35:28",
+          "numbered_payload_sha256_utf8": "7f0741984ca8e04d251d386ea93fc2c4692cf810de41b223a3194969379a4f64",
+          "actually_displayed_untruncated_and_read": true,
+          "provider_chunk_id": "a8741b"
+        },
+        {
+          "local_label": "ES15A02-U3",
+          "range_inclusive": [
+            168,
+            276
+          ],
+          "first_timestamp_text": "00:35:48",
+          "last_timestamp_text": "00:52:43",
+          "numbered_payload_sha256_utf8": "0655d90b8cb780cb4581463b9a19a146f753a1aa04038dc5460cc38b20d3a9a2",
+          "actually_displayed_untruncated_and_read": true,
+          "provider_chunk_id": "c8d225"
+        },
+        {
+          "local_label": "ES15A02-U4",
+          "range_inclusive": [
+            277,
+            324
+          ],
+          "first_timestamp_text": "00:52:55",
+          "last_timestamp_text": "00:58:53",
+          "numbered_payload_sha256_utf8": "f89588d5fdbaaac47907425de37a3ae19e6eb7083f0cec5794d8d9c9c27444da",
+          "actually_displayed_untruncated_and_read": true,
+          "provider_chunk_id": "08f48f"
+        }
+      ],
+      "private_reading_record_sha256": "2aaffd033ff0118a22304a0be17efdc0d99dea9b1f8584378cbcf18bc8348922",
+      "selection_catalog_sha256": "d16de80bc4063d0ae5f81eccd62d22568faaa96340e278cc6e3fb53f9104a3e6",
+      "selection_table_sha256": "2fb53262bfe139d837a10ddeb741895d49d045a411592ea70c7143cc1f5f209e",
+      "prior_exact_proof_in_selection_snapshot": "False",
+      "rss_duration": "59:03",
+      "verified_duration_seconds": 3542.183521,
+      "verified_first_timestamp": "00:00:00",
+      "verified_last_timestamp": "00:58:53",
+      "verified_status_historical": "verified",
+      "whole_audio_listened": false,
+      "new_ASR_in_this_reading_batch": false,
+      "historical_literal_ASR_argv": "Not preserved; not reconstructed as fact."
+    },
+    {
+      "item_id": "ES15A03",
+      "guid": "e7b1563e-0e55-49f4-81e6-e524921ef0a5",
+      "episode": 183,
+      "version": "original_v3",
+      "title": "183: Recetar más alimentos y menos medicamentos para recuperar la buena salud, con el Dr. Diego Martínez Conde",
+      "author_rss": "Fundación Weston A. Price con Alberto Medina y Anette Ruiz",
+      "publication_date_rss": "Wed, 14 Oct 2026 09:00:00 +0000",
+      "language_catalog": "es",
+      "language_observed_in_saved_text": "Spanish",
+      "page_url": "https://sabiastradiciones.libsyn.com/183-por-qu-recetar-alimentos-de-proyectos-de-agricultura-regenerativa-con-el-dr-diego-martnez-conde",
+      "media_url": "https://traffic.libsyn.com/secure/sabiastradiciones/Ep.183._Diego_Recetar_Alimento.mp3?dest-id=863873",
+      "page_url_sha256_utf8_exact": "8b01e15c4058ca9257efe2b414a6b31e85655c3d8e303dc6bca4ea68c644c8c5",
+      "media_url_sha256_utf8_exact": "135827e68d0763e9ead3aa67ed83263f2e1421ec9b28425931832b51f01d5614",
+      "original4": {
+        "txt": {
+          "sha256": "9c7f5ab5c7d19f5e40f7a97a96945fc425c0f2002f34ad757ae11bbc0aec0406",
+          "bytes": 50729
+        },
+        "mp3": {
+          "sha256": "c689494963eb31f4dc90a5022efb69690ae6313502dbf3c93607853e905e000c",
+          "bytes": 45249106
+        },
+        "log": {
+          "sha256": "2e192d56392848336a03980318d58f593961af8fa87b8d157e3a8e058a9cf48c",
+          "bytes": 943
+        },
+        "verified": {
+          "sha256": "07139eba464fd0749322088d6ca2976a99cd0b1308a15f9e6cf57d3e58b1b4fe",
+          "bytes": 509
+        }
+      },
+      "txt_lines": 379,
+      "txt_chars": 49713,
+      "whole_available_original_v3_txt_read_by_delegated_agent": true,
+      "read_ranges_inclusive": [
+        [
+          1,
+          379
+        ]
+      ],
+      "display_units": [
+        {
+          "local_label": "ES15A03-U1",
+          "range_inclusive": [
+            1,
+            110
+          ],
+          "first_timestamp_text": "00:00:00",
+          "last_timestamp_text": "00:16:15",
+          "numbered_payload_sha256_utf8": "4ef0ae9340818b64e0c46db30bd5f1be30278643b486ffbeca27273e51763412",
+          "actually_displayed_untruncated_and_read": true,
+          "provider_chunk_id": "8f6793"
+        },
+        {
+          "local_label": "ES15A03-U2",
+          "range_inclusive": [
+            111,
+            226
+          ],
+          "first_timestamp_text": "00:16:29",
+          "last_timestamp_text": "00:33:26",
+          "numbered_payload_sha256_utf8": "03f3e9fceb471e37671070c22505d8c2a54736e790d1d9c84e9f2d90a0429e50",
+          "actually_displayed_untruncated_and_read": true,
+          "provider_chunk_id": "b7a772"
+        },
+        {
+          "local_label": "ES15A03-U3",
+          "range_inclusive": [
+            227,
+            341
+          ],
+          "first_timestamp_text": "00:33:28",
+          "last_timestamp_text": "00:49:15",
+          "numbered_payload_sha256_utf8": "34af6ecd50892318b8e0bfe234a7d7fc6abbde2741d5f7467d0aec1c0736d33b",
+          "actually_displayed_untruncated_and_read": true,
+          "provider_chunk_id": "755fc1"
+        },
+        {
+          "local_label": "ES15A03-U4",
+          "range_inclusive": [
+            342,
+            379
+          ],
+          "first_timestamp_text": "00:49:33",
+          "last_timestamp_text": "00:54:01",
+          "numbered_payload_sha256_utf8": "f09d327a9b2f0b2395ddf50622775a2f6bd3923cd527f97f36e6aeeea9dc0252",
+          "actually_displayed_untruncated_and_read": true,
+          "provider_chunk_id": "f7ee09"
+        }
+      ],
+      "private_reading_record_sha256": "3a181c016034f65c56b3c1e185f04e5d04eaf99acb65d29edf29ee151e5d04c8",
+      "selection_catalog_sha256": "d16de80bc4063d0ae5f81eccd62d22568faaa96340e278cc6e3fb53f9104a3e6",
+      "selection_table_sha256": "2fb53262bfe139d837a10ddeb741895d49d045a411592ea70c7143cc1f5f209e",
+      "prior_exact_proof_in_selection_snapshot": "False",
+      "rss_duration": "54:21",
+      "verified_duration_seconds": 3260.710375,
+      "verified_first_timestamp": "00:00:00",
+      "verified_last_timestamp": "00:54:01",
+      "verified_status_historical": "verified",
+      "whole_audio_listened": false,
+      "new_ASR_in_this_reading_batch": false,
+      "historical_literal_ASR_argv": "Not preserved; not reconstructed as fact."
+    },
+    {
+      "item_id": "ES15A04",
+      "guid": "2ff04dda-b11d-4a47-9eea-01f2ab34222c",
+      "episode": 182,
+      "version": "original_v3",
+      "title": "182:  Un nuevo acercamiento a la salud que integra la agricultura regenerativa, con el Dr. Diego Martínez Conde",
+      "author_rss": "Fundación Weston A. Price con Alberto Medina y Anette Ruiz",
+      "publication_date_rss": "Wed, 07 Oct 2026 09:00:00 +0000",
+      "language_catalog": "es",
+      "language_observed_in_saved_text": "Spanish",
+      "page_url": "https://sabiastradiciones.libsyn.com/182-conocer-los-productores-de-nuestros-alimentos-con-el-dr-diego-martnez-conde",
+      "media_url": "https://traffic.libsyn.com/secure/sabiastradiciones/Ep._182_Diego_Conocer_Productores.mp3?dest-id=863873",
+      "page_url_sha256_utf8_exact": "96512ea5a18c25793ccce6e7a521a59a6ff9d4811d61238c22447534e9243894",
+      "media_url_sha256_utf8_exact": "1df616c848af10942b1b39b812c983be0728fa2c9da82818b2597ee3b3df2952",
+      "original4": {
+        "txt": {
+          "sha256": "efaff21ddae02aeca754082ac4a1aedce2ef42e3f0261669ff2022ba4dcd342b",
+          "bytes": 49160
+        },
+        "mp3": {
+          "sha256": "cfba96f012e816473f3c6a819a4a9a14ab485270866ec9ef12b094579af07152",
+          "bytes": 47134858
+        },
+        "log": {
+          "sha256": "3250c962f72734a66680693875a5e1b0c301bf212023c5c09be63fab72ba5776",
+          "bytes": 967
+        },
+        "verified": {
+          "sha256": "eda5721ed2e0137cfffddbad595f02bfd05344d395955608da22d22cec7956bf",
+          "bytes": 489
+        }
+      },
+      "txt_lines": 340,
+      "txt_chars": 48092,
+      "whole_available_original_v3_txt_read_by_delegated_agent": true,
+      "read_ranges_inclusive": [
+        [
+          1,
+          340
+        ]
+      ],
+      "display_units": [
+        {
+          "local_label": "ES15A04-U1",
+          "range_inclusive": [
+            1,
+            115
+          ],
+          "first_timestamp_text": "00:00:00",
+          "last_timestamp_text": "00:17:15",
+          "numbered_payload_sha256_utf8": "f2006e9cb3230e871c5da9d39fee1097fbc509276101408cf99e8ed601e0a5b6",
+          "actually_displayed_untruncated_and_read": true,
+          "provider_chunk_id": "a86197"
+        },
+        {
+          "local_label": "ES15A04-U2",
+          "range_inclusive": [
+            116,
+            205
+          ],
+          "first_timestamp_text": "00:17:18",
+          "last_timestamp_text": "00:33:26",
+          "numbered_payload_sha256_utf8": "e441c9e98d7b7e46967e8d3b2aa429f572772aaf89d4b7d7ee122bf2e0edd999",
+          "actually_displayed_untruncated_and_read": true,
+          "provider_chunk_id": "974376"
+        },
+        {
+          "local_label": "ES15A04-U3",
+          "range_inclusive": [
+            206,
+            302
+          ],
+          "first_timestamp_text": "00:33:26",
+          "last_timestamp_text": "00:50:28",
+          "numbered_payload_sha256_utf8": "ef0a3e7b66a3f09419136b1ae50ab145da9ada01deefd0cc730b14ebd9bb6e8c",
+          "actually_displayed_untruncated_and_read": true,
+          "provider_chunk_id": "0a1bb5"
+        },
+        {
+          "local_label": "ES15A04-U4",
+          "range_inclusive": [
+            303,
+            340
+          ],
+          "first_timestamp_text": "00:50:31",
+          "last_timestamp_text": "00:55:22",
+          "numbered_payload_sha256_utf8": "479904aff640178e503b5596065dd2ae1950a4bd70d2394cf1ec1727bda6caf7",
+          "actually_displayed_untruncated_and_read": true,
+          "provider_chunk_id": "cb760c"
+        }
+      ],
+      "private_reading_record_sha256": "bfbd8c97bd1c0fe3fcd563d5f4e172c815db2cbdb91b1dd46ed5a8aa2b841b5c",
+      "selection_catalog_sha256": "d16de80bc4063d0ae5f81eccd62d22568faaa96340e278cc6e3fb53f9104a3e6",
+      "selection_table_sha256": "2fb53262bfe139d837a10ddeb741895d49d045a411592ea70c7143cc1f5f209e",
+      "prior_exact_proof_in_selection_snapshot": "False",
+      "rss_duration": "55:54",
+      "verified_duration_seconds": 3353.803208,
+      "verified_first_timestamp": "00:00:00",
+      "verified_last_timestamp": "00:55:22",
+      "verified_status_historical": "verified",
+      "whole_audio_listened": false,
+      "new_ASR_in_this_reading_batch": false,
+      "historical_literal_ASR_argv": "Not preserved; not reconstructed as fact."
+    },
+    {
+      "item_id": "ES15A05",
+      "guid": "b6244389-1041-469e-89b2-1f8bc666c035",
+      "episode": 181,
+      "version": "original_v3",
+      "title": "181: ¿Cuáles son los impactos de la agricultura industrial? con Raimundo Labbe",
+      "author_rss": "Fundación Weston A. Price con Alberto Medina y Anette Ruiz",
+      "publication_date_rss": "Wed, 30 Sep 2026 09:00:00 +0000",
+      "language_catalog": "es",
+      "language_observed_in_saved_text": "Spanish",
+      "page_url": "https://sabiastradiciones.libsyn.com/181-consecuencias-de-la-agroindustria-para-las-personas-y-los-ecosistemas-con-raimundo-labbe",
+      "media_url": "https://traffic.libsyn.com/secure/sabiastradiciones/Ep._181_-_Impactos_de_Agroindustria_Raimundo_Labbe.mp3?dest-id=863873",
+      "page_url_sha256_utf8_exact": "80c5073418bd2c734c24eda4ab869e081df8edbc6531709398b11d627d02afaa",
+      "media_url_sha256_utf8_exact": "9bf55eafd216e1f47841d7e76887577da4b71e88acb1963f80cfbd6b256ab1c0",
+      "original4": {
+        "txt": {
+          "sha256": "a492fca287e9dfb3b7695bfbd6df7859be7ecdb9942ac75ef05375b94e9d0379",
+          "bytes": 47692
+        },
+        "mp3": {
+          "sha256": "aa236c18d7a61f49fb92d0c9f34eeeda206c4be90b0040cf48b5339e586a429d",
+          "bytes": 45998914
+        },
+        "log": {
+          "sha256": "a0061f816c0655d0bafc4e7477ccccf64f713232967842c887e7af8b469ae947",
+          "bytes": 868
+        },
+        "verified": {
+          "sha256": "e995c9e78b6129cc7df130f23316d5ac3f06daa3f7e4d34ec9fe3f552d8cb7b7",
+          "bytes": 470
+        }
+      },
+      "txt_lines": 279,
+      "txt_chars": 46899,
+      "whole_available_original_v3_txt_read_by_delegated_agent": true,
+      "read_ranges_inclusive": [
+        [
+          1,
+          279
+        ]
+      ],
+      "display_units": [
+        {
+          "local_label": "ES15A05-U1",
+          "range_inclusive": [
+            1,
+            90
+          ],
+          "first_timestamp_text": "00:00:00",
+          "last_timestamp_text": "00:16:55",
+          "numbered_payload_sha256_utf8": "25c5637e6a5da61e3a876ea4123ba5863cf77a0b0ac46e32bbba6c7868c1bed8",
+          "actually_displayed_untruncated_and_read": true,
+          "provider_chunk_id": "e9efcf"
+        },
+        {
+          "local_label": "ES15A05-U2",
+          "range_inclusive": [
+            91,
+            160
+          ],
+          "first_timestamp_text": "00:16:57",
+          "last_timestamp_text": "00:32:42",
+          "numbered_payload_sha256_utf8": "b67297c0c937bf374801b203416cc52412e068797655b613d9cdfa4e709445f6",
+          "actually_displayed_untruncated_and_read": true,
+          "provider_chunk_id": "e77818"
+        },
+        {
+          "local_label": "ES15A05-U3",
+          "range_inclusive": [
+            161,
+            272
+          ],
+          "first_timestamp_text": "00:33:07",
+          "last_timestamp_text": "00:48:21",
+          "numbered_payload_sha256_utf8": "f09412d7f14f851a1fc691cda3728e903f212b9aa3d2d4f28b225678123ac57f",
+          "actually_displayed_untruncated_and_read": true,
+          "provider_chunk_id": "28ae63"
+        },
+        {
+          "local_label": "ES15A05-U4",
+          "range_inclusive": [
+            273,
+            279
+          ],
+          "first_timestamp_text": "00:48:30",
+          "last_timestamp_text": "00:49:02",
+          "numbered_payload_sha256_utf8": "25a9c03f2e2490eca92db7eda6f71dc086fa291149d7f8fc25d7154a6fde832f",
+          "actually_displayed_untruncated_and_read": true,
+          "provider_chunk_id": "9783f5"
+        }
+      ],
+      "private_reading_record_sha256": "a2f3816fafd2316f0040d17ac51df254ba174eed306dff6f6e488d15dda8471f",
+      "selection_catalog_sha256": "d16de80bc4063d0ae5f81eccd62d22568faaa96340e278cc6e3fb53f9104a3e6",
+      "selection_table_sha256": "2fb53262bfe139d837a10ddeb741895d49d045a411592ea70c7143cc1f5f209e",
+      "prior_exact_proof_in_selection_snapshot": "False",
+      "rss_duration": "49:11",
+      "verified_duration_seconds": 2950.447333,
+      "verified_first_timestamp": "00:00:00",
+      "verified_last_timestamp": "00:49:02",
+      "verified_status_historical": "verified",
+      "whole_audio_listened": false,
+      "new_ASR_in_this_reading_batch": false,
+      "historical_literal_ASR_argv": "Not preserved; not reconstructed as fact."
+    },
+    {
+      "item_id": "ES15A06",
+      "guid": "52aca813-ba71-4eb0-8168-53ba9fd20f68",
+      "episode": 180,
+      "version": "original_v3",
+      "title": "180: Mitos y promesas de la agricultura industrial, con Raimundo Labbe",
+      "author_rss": "Fundación Weston A. Price con Alberto Medina y Anette Ruiz",
+      "publication_date_rss": "Wed, 23 Sep 2026 09:00:00 +0000",
+      "language_catalog": "es",
+      "language_observed_in_saved_text": "Spanish",
+      "page_url": "https://sabiastradiciones.libsyn.com/180-mitos-y-promesas-de-la-agricultora-industrial-con-raimundo-labbe-de-rehidrata",
+      "media_url": "https://traffic.libsyn.com/secure/sabiastradiciones/Ep.180_-_Raimundo_Agricultura_INdustrial_Anuales.mp3?dest-id=863873",
+      "page_url_sha256_utf8_exact": "d84fc3eb2d3ac549db962f879a75c7e5618076e179914ba3e363fc982c8d8e34",
+      "media_url_sha256_utf8_exact": "2ed4bdaac7707b197dafd3995ba68cb5f20a7c4c3aaabe31c8838bf8f4dd691c",
+      "original4": {
+        "txt": {
+          "sha256": "f2a014ae6d0e2495276deed2448c004bd85dac24bc724c0c4295b9d0a5c000d2",
+          "bytes": 48031
+        },
+        "mp3": {
+          "sha256": "4f676ef372309b0c3edaef5d8388b4bc48385b5bbb3afa1535f5137fc50fe1e8",
+          "bytes": 48178066
+        },
+        "log": {
+          "sha256": "601b48429673ea30debfce3b2fd1a29393402f818322ac6438755774678b9fd9",
+          "bytes": 918
+        },
+        "verified": {
+          "sha256": "e08b9e339c570a984e2e2294b648728b71ada24bf268c51a1da1bc95184aa3ef",
+          "bytes": 449
+        }
+      },
+      "txt_lines": 318,
+      "txt_chars": 47183,
+      "whole_available_original_v3_txt_read_by_delegated_agent": true,
+      "read_ranges_inclusive": [
+        [
+          1,
+          318
+        ]
+      ],
+      "display_units": [
+        {
+          "local_label": "ES15A06-U1",
+          "range_inclusive": [
+            1,
+            103
+          ],
+          "first_timestamp_text": "00:00:02",
+          "last_timestamp_text": "00:16:29",
+          "numbered_payload_sha256_utf8": "ea4a1ebbee34062cb7240762f5500bb783fe2040c94afd316bb69c04151c2032",
+          "actually_displayed_untruncated_and_read": true,
+          "provider_chunk_id": "8baa07"
+        },
+        {
+          "local_label": "ES15A06-U2",
+          "range_inclusive": [
+            104,
+            206
+          ],
+          "first_timestamp_text": "00:16:46",
+          "last_timestamp_text": "00:33:30",
+          "numbered_payload_sha256_utf8": "9671c28c9a8bf73a10b256e7fb2ff52639a188985869997db758214500e30f70",
+          "actually_displayed_untruncated_and_read": true,
+          "provider_chunk_id": "3347fd"
+        },
+        {
+          "local_label": "ES15A06-U3",
+          "range_inclusive": [
+            207,
+            302
+          ],
+          "first_timestamp_text": "00:34:03",
+          "last_timestamp_text": "00:49:59",
+          "numbered_payload_sha256_utf8": "b5e6de5ed1210a516c0898ad92ad665da07b4d5170655d3d91660cdb1a7131df",
+          "actually_displayed_untruncated_and_read": true,
+          "provider_chunk_id": "4b4fe9"
+        },
+        {
+          "local_label": "ES15A06-U4",
+          "range_inclusive": [
+            303,
+            318
+          ],
+          "first_timestamp_text": "00:50:10",
+          "last_timestamp_text": "00:51:26",
+          "numbered_payload_sha256_utf8": "0d89a9ee7a7cd9a3f7b67a60463668dfcd6a36cae7a6f10767bc9229f0a4d753",
+          "actually_displayed_untruncated_and_read": true,
+          "provider_chunk_id": "ff5356"
+        }
+      ],
+      "private_reading_record_sha256": "ebaec72cb110bb704c577822d16db3d534e27c17d362ccc7b23cc564ffa65007",
+      "selection_catalog_sha256": "d16de80bc4063d0ae5f81eccd62d22568faaa96340e278cc6e3fb53f9104a3e6",
+      "selection_table_sha256": "2fb53262bfe139d837a10ddeb741895d49d045a411592ea70c7143cc1f5f209e",
+      "prior_exact_proof_in_selection_snapshot": "False",
+      "rss_duration": "51:50",
+      "verified_duration_seconds": 3109.906271,
+      "verified_first_timestamp": "00:00:02",
+      "verified_last_timestamp": "00:51:26",
+      "verified_status_historical": "verified",
+      "whole_audio_listened": false,
+      "new_ASR_in_this_reading_batch": false,
+      "historical_literal_ASR_argv": "Not preserved; not reconstructed as fact."
+    },
+    {
+      "item_id": "ES15A07",
+      "guid": "a61972ae-efe8-44fa-a773-b193f0dbd229",
+      "episode": 179,
+      "version": "original_v3",
+      "title": "179: ¿Cuánto saben los profesionales de la salud sobre el origen de nuestros alimentos?, con el Dr. Diego Martínez Conde",
+      "author_rss": "Fundación Weston A. Price con Alberto Medina y Anette Ruiz",
+      "publication_date_rss": "Wed, 16 Sep 2026 09:00:00 +0000",
+      "language_catalog": "es",
+      "language_observed_in_saved_text": "Spanish",
+      "page_url": "https://sabiastradiciones.libsyn.com/179-los-problemas-no-incluir-alimentos-en-formacin-mdica-con-el-dr-diego-martnez-conde",
+      "media_url": "https://traffic.libsyn.com/secure/sabiastradiciones/Ep._179_Diego_Alimentacion.mp3?dest-id=863873",
+      "page_url_sha256_utf8_exact": "8030e2e9cb7eba62cb1c0f901018340cd87e45dc44e2525ef66992670d7ef0df",
+      "media_url_sha256_utf8_exact": "7217c3b6fa508703e488b53f5fcdfc1a30b50ad44d56f6ea4d9c55aca1912dc0",
+      "original4": {
+        "txt": {
+          "sha256": "205179c0bc0a0ef2849109ad36a402186d36a017e7fee98142b2757f91b2fa04",
+          "bytes": 47553
+        },
+        "mp3": {
+          "sha256": "45558522b7f566a0eeedbcb0dd8c2c07176f6a4a161bbe3a2b1e6aff9d108e2c",
+          "bytes": 45363058
+        },
+        "log": {
+          "sha256": "8cf8945b89a64cbd17a3f811e36673a778d2587679295ff084cfde33b0617c9f",
+          "bytes": 1223
+        },
+        "verified": {
+          "sha256": "342005cdaa830ab6cae9ea2acccb46b2ca805fe22c20376c016541b548a3f4d4",
+          "bytes": 507
+        }
+      },
+      "txt_lines": 377,
+      "txt_chars": 46604,
+      "whole_available_original_v3_txt_read_by_delegated_agent": true,
+      "read_ranges_inclusive": [
+        [
+          1,
+          377
+        ]
+      ],
+      "display_units": [
+        {
+          "local_label": "ES15A07-U1",
+          "range_inclusive": [
+            1,
+            95
+          ],
+          "first_timestamp_text": "00:00:01",
+          "last_timestamp_text": "00:18:51",
+          "numbered_payload_sha256_utf8": "3d7f24a492f62e59a90f42f5674f59fbb48dd13656454618ff6f379a1e524c4a",
+          "actually_displayed_untruncated_and_read": true,
+          "provider_chunk_id": "caa894"
+        },
+        {
+          "local_label": "ES15A07-U2",
+          "range_inclusive": [
+            96,
+            228
+          ],
+          "first_timestamp_text": "00:18:53",
+          "last_timestamp_text": "00:34:55",
+          "numbered_payload_sha256_utf8": "6d959007d407598f464aebd9e8d6a2d6909efa48f6555863f6deca362756e055",
+          "actually_displayed_untruncated_and_read": true,
+          "provider_chunk_id": "6af956"
+        },
+        {
+          "local_label": "ES15A07-U3",
+          "range_inclusive": [
+            229,
+            366
+          ],
+          "first_timestamp_text": "00:35:09",
+          "last_timestamp_text": "00:50:58",
+          "numbered_payload_sha256_utf8": "886642e2b6f338c8e01bdbdee9200619c8dd3bde16b379805a1e777ba903930a",
+          "actually_displayed_untruncated_and_read": true,
+          "provider_chunk_id": "20e9e9"
+        },
+        {
+          "local_label": "ES15A07-U4",
+          "range_inclusive": [
+            367,
+            377
+          ],
+          "first_timestamp_text": "00:51:03",
+          "last_timestamp_text": "00:51:58",
+          "numbered_payload_sha256_utf8": "a2571545b822ad5690b8a637aeefefa62b219e376c7680c61ae97d6d10aad0bb",
+          "actually_displayed_untruncated_and_read": true,
+          "provider_chunk_id": "b44f7c"
+        }
+      ],
+      "private_reading_record_sha256": "a4925fbba08ecbc552c5106dc2b1e4737dc36789c8f3bda7329f9b8b7ba91a96",
+      "selection_catalog_sha256": "d16de80bc4063d0ae5f81eccd62d22568faaa96340e278cc6e3fb53f9104a3e6",
+      "selection_table_sha256": "2fb53262bfe139d837a10ddeb741895d49d045a411592ea70c7143cc1f5f209e",
+      "prior_exact_proof_in_selection_snapshot": "False",
+      "rss_duration": "52:08",
+      "verified_duration_seconds": 3127.183625,
+      "verified_first_timestamp": "00:00:01",
+      "verified_last_timestamp": "00:51:58",
+      "verified_status_historical": "verified",
+      "whole_audio_listened": false,
+      "new_ASR_in_this_reading_batch": false,
+      "historical_literal_ASR_argv": "Not preserved; not reconstructed as fact."
+    },
+    {
+      "item_id": "ES15A08",
+      "guid": "e5196928-e7e5-4d44-9c30-45c5c33e30a4",
+      "episode": 178,
+      "version": "original_v3",
+      "title": "178: Vinagre, un tesoro culinario milenario, con Flor Juárez de Somosalvajes",
+      "author_rss": "Fundación Weston A. Price con Alberto Medina y Anette Ruiz",
+      "publication_date_rss": "Wed, 09 Sep 2026 09:00:00 +0000",
+      "language_catalog": "es",
+      "language_observed_in_saved_text": "Spanish",
+      "page_url": "https://sabiastradiciones.libsyn.com/178-el-vinagre-alimento-milenario-multiusos-que-aporta-grandes-beneficios-a-tu-salud-con-flor-jurez-de-somosalvajes",
+      "media_url": "https://traffic.libsyn.com/secure/sabiastradiciones/Ep._178_-_Flor_Vinagre.mp3?dest-id=863873",
+      "page_url_sha256_utf8_exact": "3cd29589e32c29cc43988eddb54510c431b8be10df13507bc584a6448c9e3da1",
+      "media_url_sha256_utf8_exact": "aff7c8f0b7625a75d5a05d92a01c522d427577c37c3524e372bccf6a8e70e8c4",
+      "original4": {
+        "txt": {
+          "sha256": "1cdcec098534423a2f59b16c2d494310284851dee70ba2530f5b49659361fc8f",
+          "bytes": 50724
+        },
+        "mp3": {
+          "sha256": "370944c45740a8cbb136b6260b156d7b5caa5183026336332abd59750688f736",
+          "bytes": 43081066
+        },
+        "log": {
+          "sha256": "97d96913552d1eec3bbd7b2249bb4d0136ddba46cbf9c21d012298a427f03631",
+          "bytes": 893
+        },
+        "verified": {
+          "sha256": "f39c601e995304d95e8d964d7f20c6a3c8a8387d054889fe7b9b2f38eee86d1a",
+          "bytes": 490
+        }
+      },
+      "txt_lines": 337,
+      "txt_chars": 49986,
+      "whole_available_original_v3_txt_read_by_delegated_agent": true,
+      "read_ranges_inclusive": [
+        [
+          1,
+          337
+        ]
+      ],
+      "display_units": [
+        {
+          "local_label": "ES15A08-U1",
+          "range_inclusive": [
+            1,
+            104
+          ],
+          "first_timestamp_text": "00:00:04",
+          "last_timestamp_text": "00:15:09",
+          "numbered_payload_sha256_utf8": "4a96d1244c187109142ae6a8ccacf88dc37e28dd4e0b6150e2e65f8464889b61",
+          "actually_displayed_untruncated_and_read": true,
+          "provider_chunk_id": "66ef56"
+        },
+        {
+          "local_label": "ES15A08-U2",
+          "range_inclusive": [
+            105,
+            199
+          ],
+          "first_timestamp_text": "00:15:28",
+          "last_timestamp_text": "00:30:36",
+          "numbered_payload_sha256_utf8": "cef701cf58c2f9b671318f5cba5d2b86842223d7e56ba19dc6173621cc916a5b",
+          "actually_displayed_untruncated_and_read": true,
+          "provider_chunk_id": "d1698d"
+        },
+        {
+          "local_label": "ES15A08-U3",
+          "range_inclusive": [
+            200,
+            293
+          ],
+          "first_timestamp_text": "00:30:40",
+          "last_timestamp_text": "00:45:27",
+          "numbered_payload_sha256_utf8": "4dc147c9fa7fbab4b5dae1bae5a121c153169129d22d1728f0c9b3c1e2b3c983",
+          "actually_displayed_untruncated_and_read": true,
+          "provider_chunk_id": "4fbdce"
+        },
+        {
+          "local_label": "ES15A08-U4",
+          "range_inclusive": [
+            294,
+            337
+          ],
+          "first_timestamp_text": "00:45:29",
+          "last_timestamp_text": "00:49:27",
+          "numbered_payload_sha256_utf8": "c0df5478d95725c59157fdbdac0d882eae27ed4ad9abad612e2064aa26aef6dc",
+          "actually_displayed_untruncated_and_read": true,
+          "provider_chunk_id": "dc675e"
+        }
+      ],
+      "private_reading_record_sha256": "875596fbc08a1534207e0f6582bcffed6ba1e501aae88058d6469f82cb13bdbb",
+      "selection_catalog_sha256": "d16de80bc4063d0ae5f81eccd62d22568faaa96340e278cc6e3fb53f9104a3e6",
+      "selection_table_sha256": "2fb53262bfe139d837a10ddeb741895d49d045a411592ea70c7143cc1f5f209e",
+      "prior_exact_proof_in_selection_snapshot": "False",
+      "rss_duration": "49:36",
+      "verified_duration_seconds": 2975.968958,
+      "verified_first_timestamp": "00:00:04",
+      "verified_last_timestamp": "00:49:27",
+      "verified_status_historical": "verified",
+      "whole_audio_listened": false,
+      "new_ASR_in_this_reading_batch": false,
+      "historical_literal_ASR_argv": "Not preserved; not reconstructed as fact."
+    },
+    {
+      "item_id": "ES15A09",
+      "guid": "1f62dc71-a5dc-46bd-ae24-d99a529093fd",
+      "episode": 177,
+      "version": "original_v3",
+      "title": "177: El potencial de la industria restaurantera para transformar positivamente el sistema alimentario, con Pablo Usobiaga de Arca Tierra y Restaurante Baldío",
+      "author_rss": "Fundación Weston A. Price con Alberto Medina y Anette Ruiz",
+      "publication_date_rss": "Wed, 02 Sep 2026 09:00:00 +0000",
+      "language_catalog": "es",
+      "language_observed_in_saved_text": "Spanish/English mixed",
+      "page_url": "https://sabiastradiciones.libsyn.com/177-el-potencial-de-la-industria-restaurantera-para-cambiar-el-sistema-alimentario-con-pablo-usobiaga-de-arca-tierra-y-baldo",
+      "media_url": "https://traffic.libsyn.com/secure/sabiastradiciones/Ep._177_Pablo_Baldio.mp3?dest-id=863873",
+      "page_url_sha256_utf8_exact": "a5c10650fb260d38329a5db846eb46d4a55aab94c7735d61174fe7915a65f31e",
+      "media_url_sha256_utf8_exact": "e53854fef369cf4774f6d47aa253189ecd32731b99f265dbdd6121f3351f767e",
+      "original4": {
+        "txt": {
+          "sha256": "46ed946ac659e6a740dbf3ab1f9a115b3b89d1df9d02a56ce43a924c6f73d62a",
+          "bytes": 38449
+        },
+        "mp3": {
+          "sha256": "56c8d91b7202e108829666d840ad8fd3fc9d3ce0976c5d30444687111982b655",
+          "bytes": 51440386
+        },
+        "log": {
+          "sha256": "ed21bf0ea8c9d7b15bfad34c9e81961a73d362e0c8ff4c3727502e8650fc18b1",
+          "bytes": 992
+        },
+        "verified": {
+          "sha256": "2936606a2941994a257a9809535b72dc1fee55209ac7658731701c1c2939c76e",
+          "bytes": 580
+        }
+      },
+      "txt_lines": 262,
+      "txt_chars": 38077,
+      "whole_available_original_v3_txt_read_by_delegated_agent": true,
+      "read_ranges_inclusive": [
+        [
+          1,
+          262
+        ]
+      ],
+      "display_units": [
+        {
+          "local_label": "ES15A09-U1",
+          "range_inclusive": [
+            1,
+            97
+          ],
+          "first_timestamp_text": "00:00:02",
+          "last_timestamp_text": "00:24:52",
+          "numbered_payload_sha256_utf8": "55e4c3c357ece8d8c578dc4acf83d5386475dbb5ded675b0feb0005df3415a22",
+          "actually_displayed_untruncated_and_read": true,
+          "provider_chunk_id": "a2fe7d"
+        },
+        {
+          "local_label": "ES15A09-U2",
+          "range_inclusive": [
+            98,
+            207
+          ],
+          "first_timestamp_text": "00:25:34",
+          "last_timestamp_text": "00:46:05",
+          "numbered_payload_sha256_utf8": "4fdcaed66edd26a056285e1b14dbb0e55e13dc009f11e5bd6df7dd04fe294e7a",
+          "actually_displayed_untruncated_and_read": true,
+          "provider_chunk_id": "03bc27"
+        },
+        {
+          "local_label": "ES15A09-U3",
+          "range_inclusive": [
+            208,
+            262
+          ],
+          "first_timestamp_text": "00:46:28",
+          "last_timestamp_text": "00:58:36",
+          "numbered_payload_sha256_utf8": "0e063f94ca8e1ba3bea4d8126732212e9b859e6a62536ecd16d4fce4294e1453",
+          "actually_displayed_untruncated_and_read": true,
+          "provider_chunk_id": "5d86cd"
+        }
+      ],
+      "private_reading_record_sha256": "6215f7ffeb8c9967397c83ed644b4e6e13b6121fd5c2eb41f4177e3cd1827044",
+      "selection_catalog_sha256": "d16de80bc4063d0ae5f81eccd62d22568faaa96340e278cc6e3fb53f9104a3e6",
+      "selection_table_sha256": "2fb53262bfe139d837a10ddeb741895d49d045a411592ea70c7143cc1f5f209e",
+      "prior_exact_proof_in_selection_snapshot": "False",
+      "rss_duration": "58:45",
+      "verified_duration_seconds": 3524.911854,
+      "verified_first_timestamp": "00:00:02",
+      "verified_last_timestamp": "00:58:36",
+      "verified_status_historical": "verified",
+      "whole_audio_listened": false,
+      "new_ASR_in_this_reading_batch": false,
+      "historical_literal_ASR_argv": "Not preserved; not reconstructed as fact."
+    },
+    {
+      "item_id": "ES15A10",
+      "guid": "56d1bec1-5764-40aa-bdb7-fbeddc77c239",
+      "episode": 176,
+      "version": "original_v3",
+      "title": "176: ¿Sabes qué sistema de producción de alimentos apoyas cuando comes en un restaurante?, con Pablo Usobiaga de Arca Tierra y Baldío",
+      "author_rss": "Fundación Weston A. Price con Alberto Medina y Anette Ruiz",
+      "publication_date_rss": "Wed, 26 Aug 2026 09:00:00 +0000",
+      "language_catalog": "es",
+      "language_observed_in_saved_text": "Spanish/English mixed",
+      "page_url": "https://sabiastradiciones.libsyn.com/176-lo-que-la-industria-de-restaurantes-practica-usualmente-y-por-qu-es-tan-problemtico-con-pablo-usobiaga-de-arca-tierra-y-baldo",
+      "media_url": "https://traffic.libsyn.com/secure/sabiastradiciones/Ep._176-_Pablo_Baldio1.mp3?dest-id=863873",
+      "page_url_sha256_utf8_exact": "862fbfdf3ff8f40d9dfdc4f341f9e4375646aebf91e7cb004d303cbfa6a887a6",
+      "media_url_sha256_utf8_exact": "cf68f86980f7017c017a581da722bff6cf5c93a1cd784a5020f8f333895f5ea9",
+      "original4": {
+        "txt": {
+          "sha256": "d748e9612ceed1c691e5f94262f6ae4bc71971aa0ff7b9aa27cf79d071105dde",
+          "bytes": 34706
+        },
+        "mp3": {
+          "sha256": "3a9ec6b840dbbd21d991248125126b448b052e837475cddb25676ff674336e0c",
+          "bytes": 44453314
+        },
+        "log": {
+          "sha256": "5f4d8895cdbe64b7c3984959be8b05d1848f75fa9c3709237a5d26f388a7b4c5",
+          "bytes": 917
+        },
+        "verified": {
+          "sha256": "89deaff58a5c5055c70d4d031bbb0609447c8c46ec120346c6807299f87a591b",
+          "bytes": 564
+        }
+      },
+      "txt_lines": 252,
+      "txt_chars": 34340,
+      "whole_available_original_v3_txt_read_by_delegated_agent": true,
+      "read_ranges_inclusive": [
+        [
+          1,
+          252
+        ]
+      ],
+      "display_units": [
+        {
+          "local_label": "ES15A10-U1",
+          "range_inclusive": [
+            1,
+            93
+          ],
+          "first_timestamp_text": "00:00:02",
+          "last_timestamp_text": "00:23:36",
+          "numbered_payload_sha256_utf8": "ab0f821576a5ed97f967569ba413d9ac0b99af0bbf1d92a439caa5ede23a6478",
+          "actually_displayed_untruncated_and_read": true,
+          "provider_chunk_id": "01184d"
+        },
+        {
+          "local_label": "ES15A10-U2",
+          "range_inclusive": [
+            94,
+            211
+          ],
+          "first_timestamp_text": "00:23:52",
+          "last_timestamp_text": "00:46:40",
+          "numbered_payload_sha256_utf8": "95860f578e4418677ddfe78e03f9d6308e2a29fcb56643a9ef7c348c626a5da9",
+          "actually_displayed_untruncated_and_read": true,
+          "provider_chunk_id": "fb012c"
+        },
+        {
+          "local_label": "ES15A10-U3",
+          "range_inclusive": [
+            212,
+            252
+          ],
+          "first_timestamp_text": "00:46:43",
+          "last_timestamp_text": "00:51:48",
+          "numbered_payload_sha256_utf8": "9f40ac8c9f3b4548249636a741606a9083a6e8b56f34025e825b3243b67dce90",
+          "actually_displayed_untruncated_and_read": true,
+          "provider_chunk_id": "324757"
+        }
+      ],
+      "private_reading_record_sha256": "608d6251ac75fd110601dabd5e31b2dc5b890261f7cc9cce23240efd81dd6fcc",
+      "selection_catalog_sha256": "d16de80bc4063d0ae5f81eccd62d22568faaa96340e278cc6e3fb53f9104a3e6",
+      "selection_table_sha256": "2fb53262bfe139d837a10ddeb741895d49d045a411592ea70c7143cc1f5f209e",
+      "prior_exact_proof_in_selection_snapshot": "False",
+      "rss_duration": "51:57",
+      "verified_duration_seconds": 3116.971521,
+      "verified_first_timestamp": "00:00:02",
+      "verified_last_timestamp": "00:51:48",
+      "verified_status_historical": "verified",
+      "whole_audio_listened": false,
+      "new_ASR_in_this_reading_batch": false,
+      "historical_literal_ASR_argv": "Not preserved; not reconstructed as fact."
+    },
+    {
+      "item_id": "ES15A11",
+      "guid": "5836c948-ab62-451c-90ea-e251e8c59fdf",
+      "episode": 175,
+      "version": "original_v3",
+      "title": "175: Reflexiones sobre el sistema alimentario actual, con Pablo Usobiaga de Baldío y Arca Tierra",
+      "author_rss": "Fundación Weston A. Price con Alberto Medina y Anette Ruiz",
+      "publication_date_rss": "Wed, 19 Aug 2026 09:00:00 +0000",
+      "language_catalog": "es",
+      "language_observed_in_saved_text": "Spanish/English mixed",
+      "page_url": "https://sabiastradiciones.libsyn.com/175-reflexiones-sobre-el-sistema-alimentario-actual-con-pablo-usobiaga",
+      "media_url": "https://traffic.libsyn.com/secure/sabiastradiciones/Ep._175-_Pablo_Sistema_Alimentario_FINAL.mp3?dest-id=863873",
+      "page_url_sha256_utf8_exact": "b528b5455fa1d2f863f3240f26b29b67f100de7e1bddf3f72cb71eca89a9b3b3",
+      "media_url_sha256_utf8_exact": "de2108ca24659faafe1348a0d00a6d358fc8eb2a0a2f60ca1b28a20c527307e7",
+      "original4": {
+        "txt": {
+          "sha256": "1d56a5af6cd0296c717fea343631493f19e76ab73d5035c4fc61f00c8f063140",
+          "bytes": 26065
+        },
+        "mp3": {
+          "sha256": "6ac1ae4e28ffe16f87e06bf2f77e954dad3530d2b1f73b26be8e4e35ff240f80",
+          "bytes": 45022690
+        },
+        "log": {
+          "sha256": "4060445d52150ee770dfb6e5a7e99fbf424a036def65214b47414ae23d26fd76",
+          "bytes": 943
+        },
+        "verified": {
+          "sha256": "cb0a9565ae6187d30a72aba1c7371df24f529fd3f96d55be1dccfcdf04adeb2c",
+          "bytes": 465
+        }
+      },
+      "txt_lines": 172,
+      "txt_chars": 25873,
+      "whole_available_original_v3_txt_read_by_delegated_agent": true,
+      "read_ranges_inclusive": [
+        [
+          1,
+          172
+        ]
+      ],
+      "display_units": [
+        {
+          "local_label": "ES15A11-U1",
+          "range_inclusive": [
+            1,
+            93
+          ],
+          "first_timestamp_text": "00:00:02",
+          "last_timestamp_text": "00:29:30",
+          "numbered_payload_sha256_utf8": "6ec5987909b8fd59e5321a70173eaef4d8a0b10c2f5ce5e4eddf9575f22ce892",
+          "actually_displayed_untruncated_and_read": true,
+          "provider_chunk_id": "15db55"
+        },
+        {
+          "local_label": "ES15A11-U2",
+          "range_inclusive": [
+            94,
+            172
+          ],
+          "first_timestamp_text": "00:29:50",
+          "last_timestamp_text": "00:53:34",
+          "numbered_payload_sha256_utf8": "b55c2c5b7937ce1d0774efae0a2ce5d3acb241019bc40715e85ad01de56e294d",
+          "actually_displayed_untruncated_and_read": true,
+          "provider_chunk_id": "209b41"
+        }
+      ],
+      "private_reading_record_sha256": "74af72164f76fc20dbd8574256c52d763844399dc83f2d21b2f89af3b9a0a7a0",
+      "selection_catalog_sha256": "d16de80bc4063d0ae5f81eccd62d22568faaa96340e278cc6e3fb53f9104a3e6",
+      "selection_table_sha256": "2fb53262bfe139d837a10ddeb741895d49d045a411592ea70c7143cc1f5f209e",
+      "prior_exact_proof_in_selection_snapshot": "False",
+      "rss_duration": "53:43",
+      "verified_duration_seconds": 3222.466646,
+      "verified_first_timestamp": "00:00:02",
+      "verified_last_timestamp": "00:53:34",
+      "verified_status_historical": "verified",
+      "whole_audio_listened": false,
+      "new_ASR_in_this_reading_batch": false,
+      "historical_literal_ASR_argv": "Not preserved; not reconstructed as fact."
+    },
+    {
+      "item_id": "ES15A12",
+      "guid": "b081f586-b529-4b7b-83a2-e4659a3f802a",
+      "episode": 174,
+      "version": "original_v3",
+      "title": "174: Extracciones dentales, alveolitis, cavitaciones y la conexión entre dientes y órganos, con la Dra. Mercedes Ramos Vertiz",
+      "author_rss": "Fundación Weston A. Price con Alberto Medina y Anette Ruiz",
+      "publication_date_rss": "Wed, 12 Aug 2026 09:00:00 +0000",
+      "language_catalog": "es",
+      "language_observed_in_saved_text": "Spanish",
+      "page_url": "https://sabiastradiciones.libsyn.com/174-extracciones-y-posibles-complicaciones-con-la-dra-mercedes-ramos-vertiz",
+      "media_url": "https://traffic.libsyn.com/secure/sabiastradiciones/Ep._174-_Mercedes_Exodoncia.mp3?dest-id=863873",
+      "page_url_sha256_utf8_exact": "a712131319a7d61541f7eebdb31dda5d866950754309cd400ad777a067641145",
+      "media_url_sha256_utf8_exact": "e5a5f620619e3a82eeaae5358b19de946c25593bcc9127dfd6c68bd9b8b0f098",
+      "original4": {
+        "txt": {
+          "sha256": "6843f334b1f966f1465a0e5c749d6e10f7c98e94b6ee07389c4c4f9cbfadb2c1",
+          "bytes": 45961
+        },
+        "mp3": {
+          "sha256": "040955c099c55f6d8ebb3a010b771b9aeeba35429ea4d6247a8183c86cafb954",
+          "bytes": 47462770
+        },
+        "log": {
+          "sha256": "28ad7a0e5f8efd7b5046a5f57cfb70bbcdd8ac6093008182d1ef49c359eb69ef",
+          "bytes": 1018
+        },
+        "verified": {
+          "sha256": "70bfc03cfd97fc97f0d15aa41f2c15dd4d98f7a68af7c0ea412606ec1dafec92",
+          "bytes": 500
+        }
+      },
+      "txt_lines": 204,
+      "txt_chars": 45177,
+      "whole_available_original_v3_txt_read_by_delegated_agent": true,
+      "read_ranges_inclusive": [
+        [
+          1,
+          204
+        ]
+      ],
+      "display_units": [
+        {
+          "local_label": "ES15A12-U1",
+          "range_inclusive": [
+            1,
+            70
+          ],
+          "first_timestamp_text": "00:00:00",
+          "last_timestamp_text": "00:19:42",
+          "numbered_payload_sha256_utf8": "bbd51441ff496c06510edf71bf83dec31aed6f15b5e17eb78ac78c0a69f39328",
+          "actually_displayed_untruncated_and_read": true,
+          "provider_chunk_id": "2b5f47"
+        },
+        {
+          "local_label": "ES15A12-U2",
+          "range_inclusive": [
+            71,
+            119
+          ],
+          "first_timestamp_text": "00:20:29",
+          "last_timestamp_text": "00:41:18",
+          "numbered_payload_sha256_utf8": "e8c8e61fbd9005e95ccba7010a63ae024ff29278d56816913b88ac6fdd48fb7b",
+          "actually_displayed_untruncated_and_read": true,
+          "provider_chunk_id": "7e2351"
+        },
+        {
+          "local_label": "ES15A12-U3",
+          "range_inclusive": [
+            120,
+            204
+          ],
+          "first_timestamp_text": "00:41:28",
+          "last_timestamp_text": "00:59:28",
+          "numbered_payload_sha256_utf8": "f8de4542847ffca17d789ec93b24c1203d142975fc0ac5c23c29a9cd65413205",
+          "actually_displayed_untruncated_and_read": true,
+          "provider_chunk_id": "43ce17"
+        }
+      ],
+      "private_reading_record_sha256": "141e593f1ffbcfc401a1d298cf7016278c0f1e3d45e6431bb296b4716e40b94b",
+      "selection_catalog_sha256": "d16de80bc4063d0ae5f81eccd62d22568faaa96340e278cc6e3fb53f9104a3e6",
+      "selection_table_sha256": "2fb53262bfe139d837a10ddeb741895d49d045a411592ea70c7143cc1f5f209e",
+      "prior_exact_proof_in_selection_snapshot": "False",
+      "rss_duration": "59:37",
+      "verified_duration_seconds": 3576.468354,
+      "verified_first_timestamp": "00:00:00",
+      "verified_last_timestamp": "00:59:28",
+      "verified_status_historical": "verified",
+      "whole_audio_listened": false,
+      "new_ASR_in_this_reading_batch": false,
+      "historical_literal_ASR_argv": "Not preserved; not reconstructed as fact."
+    },
+    {
+      "item_id": "ES15A13",
+      "guid": "bd8a90c3-499f-4f2c-a356-ca1722cad74f",
+      "episode": 173,
+      "version": "original_v3",
+      "title": "173: Endodoncias, ¿promesa de la odontología o una bomba de tiempo en tu boca?, con la Dra. Mercedes Ramos Vertiz",
+      "author_rss": "Fundación Weston A. Price con Alberto Medina y Anette Ruiz",
+      "publication_date_rss": "Wed, 05 Aug 2026 09:00:00 +0000",
+      "language_catalog": "es",
+      "language_observed_in_saved_text": "Spanish",
+      "page_url": "https://sabiastradiciones.libsyn.com/173-tratamiento-dental-comn-pero-posiblemente-txico-con-la-dra-mercedes-ramos-verti",
+      "media_url": "https://traffic.libsyn.com/secure/sabiastradiciones/EP._173-_Mercedes_Endodoncias.mp3?dest-id=863873",
+      "page_url_sha256_utf8_exact": "fb82c5b21f5f206fecf4edb811776904f6e29fa62529a8c54dff9476bfcf325b",
+      "media_url_sha256_utf8_exact": "c9d734438daddf2778374679b6a76801da222853b19c3654ef87ab59221c4256",
+      "original4": {
+        "txt": {
+          "sha256": "53d550d5eb78058bb0707d0b961fa46f0ecf314f8fc717b0ce45738b7b615afa",
+          "bytes": 47039
+        },
+        "mp3": {
+          "sha256": "61c2fde5b856c3109a94dd5315bcbf7da0c3f7f3205d77255461b270b0f8201b",
+          "bytes": 48982378
+        },
+        "log": {
+          "sha256": "aea60fb2cf32525c3235a3f4840e9d23db99dfd7e51baac3ad247a8af19dc4c5",
+          "bytes": 993
+        },
+        "verified": {
+          "sha256": "5351cea5a6920474f07d6ffca350a2af9361a6db473caf2a60927205a84443d9",
+          "bytes": 496
+        }
+      },
+      "txt_lines": 284,
+      "txt_chars": 46287,
+      "whole_available_original_v3_txt_read_by_delegated_agent": true,
+      "read_ranges_inclusive": [
+        [
+          1,
+          284
+        ]
+      ],
+      "display_units": [
+        {
+          "local_label": "ES15A13-U1",
+          "range_inclusive": [
+            1,
+            84
+          ],
+          "first_timestamp_text": "00:00:00",
+          "last_timestamp_text": "00:18:52",
+          "numbered_payload_sha256_utf8": "355c8b8ede90bceab9e4875dbec3941d7274855b2ec087c3f315088c8ce3b2b3",
+          "actually_displayed_untruncated_and_read": true,
+          "provider_chunk_id": "134a0a"
+        },
+        {
+          "local_label": "ES15A13-U2",
+          "range_inclusive": [
+            85,
+            204
+          ],
+          "first_timestamp_text": "00:19:16",
+          "last_timestamp_text": "00:36:57",
+          "numbered_payload_sha256_utf8": "59d568d397e3215d4237741d0568da7dcd8a4319096028757c1adf857e0e1744",
+          "actually_displayed_untruncated_and_read": true,
+          "provider_chunk_id": "520d44"
+        },
+        {
+          "local_label": "ES15A13-U3",
+          "range_inclusive": [
+            205,
+            280
+          ],
+          "first_timestamp_text": "00:37:14",
+          "last_timestamp_text": "00:57:03",
+          "numbered_payload_sha256_utf8": "02e5d966137044cfab76c815706aa7a86662384b37d91abc8e7c082e91362b4c",
+          "actually_displayed_untruncated_and_read": true,
+          "provider_chunk_id": "f0d0ce"
+        },
+        {
+          "local_label": "ES15A13-U4",
+          "range_inclusive": [
+            281,
+            284
+          ],
+          "first_timestamp_text": "00:57:12",
+          "last_timestamp_text": "00:57:25",
+          "numbered_payload_sha256_utf8": "04ce947ad3d132899091e647164496c39fc2d26f97f0d232e72f27a53230e58f",
+          "actually_displayed_untruncated_and_read": true,
+          "provider_chunk_id": "cff0d2"
+        }
+      ],
+      "private_reading_record_sha256": "b4910c76f41e807794c62a42887331b3fa1b958d2cafca56568af0b970a8d8d7",
+      "selection_catalog_sha256": "d16de80bc4063d0ae5f81eccd62d22568faaa96340e278cc6e3fb53f9104a3e6",
+      "selection_table_sha256": "2fb53262bfe139d837a10ddeb741895d49d045a411592ea70c7143cc1f5f209e",
+      "prior_exact_proof_in_selection_snapshot": "False",
+      "rss_duration": "57:34",
+      "verified_duration_seconds": 3453.506771,
+      "verified_first_timestamp": "00:00:00",
+      "verified_last_timestamp": "00:57:25",
+      "verified_status_historical": "verified",
+      "whole_audio_listened": false,
+      "new_ASR_in_this_reading_batch": false,
+      "historical_literal_ASR_argv": "Not preserved; not reconstructed as fact."
+    },
+    {
+      "item_id": "ES15A14",
+      "guid": "ca56d6c0-8eee-4624-ad47-6977dce87e3e",
+      "episode": 172,
+      "version": "original_v3",
+      "title": "172: Esfuerzos para revalorizar la agricultura campesina, con Lucio Usobiaga de Arca Tierra",
+      "author_rss": "Fundación Weston A. Price con Alberto Medina y Anette Ruiz",
+      "publication_date_rss": "Wed, 29 Jul 2026 09:00:00 +0000",
+      "language_catalog": "es",
+      "language_observed_in_saved_text": "Spanish/English mixed",
+      "page_url": "https://sabiastradiciones.libsyn.com/172-rescate-de-saberes-campesinos-mercado-consciente-y-buena-alimentacin-con-lucio-usobiaga-de-arca-tierra",
+      "media_url": "https://traffic.libsyn.com/secure/sabiastradiciones/EP._172_-_Lucio_Arca_Tierra.mp3?dest-id=863873",
+      "page_url_sha256_utf8_exact": "782a5414bf9a3137cd9b1469f4726ceb71bb026d2e047d9d3cbffc8607e1dea6",
+      "media_url_sha256_utf8_exact": "72046454e23bb2fa027ddafdaf586772c784c391daa38ca558762ee1a7744692",
+      "original4": {
+        "txt": {
+          "sha256": "1223729bf285cf4d1962a68d24474608e9f33fe50c36d660242bf2a793a59555",
+          "bytes": 40817
+        },
+        "mp3": {
+          "sha256": "5647517501d9a14740795595556eac9307289726e2817ed76d339f5e0c4f52f5",
+          "bytes": 42603346
+        },
+        "log": {
+          "sha256": "35fa3bf5c9d44efe6ad7767552a357f7d0f9d25b280307648a130d47f4a0808f",
+          "bytes": 868
+        },
+        "verified": {
+          "sha256": "df1c90dc5a01897eb4d83f4dead1dbf0c7cefbbe5db957408b3c3da3fa2957c9",
+          "bytes": 495
+        }
+      },
+      "txt_lines": 291,
+      "txt_chars": 40183,
+      "whole_available_original_v3_txt_read_by_delegated_agent": true,
+      "read_ranges_inclusive": [
+        [
+          1,
+          291
+        ]
+      ],
+      "display_units": [
+        {
+          "local_label": "ES15A14-U1",
+          "range_inclusive": [
+            1,
+            101
+          ],
+          "first_timestamp_text": "00:00:00",
+          "last_timestamp_text": "00:16:46",
+          "numbered_payload_sha256_utf8": "9495a3a89dc57174d6af4d60d5cb586e0bd39ed91621ac7dbb5729ff8c4cc05d",
+          "actually_displayed_untruncated_and_read": true,
+          "provider_chunk_id": "83b2cb"
+        },
+        {
+          "local_label": "ES15A14-U2",
+          "range_inclusive": [
+            102,
+            211
+          ],
+          "first_timestamp_text": "00:17:04",
+          "last_timestamp_text": "00:37:15",
+          "numbered_payload_sha256_utf8": "2990763c7d8a07752ea419cb1e9e0becb1cb88c8b379bcbc1a528bd8698de7c3",
+          "actually_displayed_untruncated_and_read": true,
+          "provider_chunk_id": "b12e3a"
+        },
+        {
+          "local_label": "ES15A14-U3",
+          "range_inclusive": [
+            212,
+            291
+          ],
+          "first_timestamp_text": "00:37:22",
+          "last_timestamp_text": "00:48:31",
+          "numbered_payload_sha256_utf8": "d32995023c1741a4da92bfc036ae7459af5ac16ac66babee67f75f88dcc9d46a",
+          "actually_displayed_untruncated_and_read": true,
+          "provider_chunk_id": "226819"
+        }
+      ],
+      "private_reading_record_sha256": "b4503ad3256276b53178900cade68c5885261015e55d266e16a72f8f900b44ea",
+      "selection_catalog_sha256": "d16de80bc4063d0ae5f81eccd62d22568faaa96340e278cc6e3fb53f9104a3e6",
+      "selection_table_sha256": "2fb53262bfe139d837a10ddeb741895d49d045a411592ea70c7143cc1f5f209e",
+      "prior_exact_proof_in_selection_snapshot": "False",
+      "rss_duration": "48:41",
+      "verified_duration_seconds": 2920.361271,
+      "verified_first_timestamp": "00:00:00",
+      "verified_last_timestamp": "00:48:31",
+      "verified_status_historical": "verified",
+      "whole_audio_listened": false,
+      "new_ASR_in_this_reading_batch": false,
+      "historical_literal_ASR_argv": "Not preserved; not reconstructed as fact."
+    }
+  ],
+  "totals": {
+    "versions": 15,
+    "unique_GUIDs": 15,
+    "lines": 4282,
+    "chars": 658470,
+    "display_units": 52
+  },
+  "root_review": {
+    "package": "leitura-es-proximos15-A-2026-12-08",
+    "versions": 15,
+    "unique_guids_in_batch": 15,
+    "global_guid_increment_after_preceding_published_batches": 15,
+    "global_read_guid_count_after_batch": 122,
+    "lines": 4282,
+    "chars": 658470,
+    "display_units_ranges_payloads_checked": 52,
+    "original_file_hashes_checked": 60,
+    "frozen_manifest_files_checked": 65,
+    "frozen_manifest_sha256": "9c9aecbc345288cdf88b48c0d465d58e2851ab08cca6102a3fcd8b3a40543b4a",
+    "root_full_derivatives_read": true,
+    "root_all_ASR_originals_reread": false,
+    "root_original_focal_ranges": {
+      "ES178": [
+        [
+          99,
+          114
+        ],
+        [
+          267,
+          282
+        ]
+      ],
+      "ES176": [
+        [
+          177,
+          201
+        ]
+      ]
+    },
+    "root_original_focal_tool_chunks": [
+      "1dd680",
+      "285ddc"
+    ],
+    "consulted_derivatives_fully_read": [
+      "source note",
+      "culinary notebook",
+      "inventory",
+      "QA final summary",
+      "frozen delivery instructions"
+    ],
+    "root_all_original_ASRs_reread": false
+  },
+  "frozen_delivery_manifest_sha256": "9c9aecbc345288cdf88b48c0d465d58e2851ab08cca6102a3fcd8b3a40543b4a",
+  "private_metadata_inventory_sha256": "7678e45be8dfbb16b7c8cf07e356380ab6e6dd415371af856fbfb6d963a70bef",
+  "private_QA_sha256": "b495e648915cf09561355f7ee06ab900ae2fcd104a1c16cfdc0235f69a111092",
+  "selected_RSS_metadata_source_sha256": "35b873badf5f5eb6a311b5f6d04c68e995066b99af3515fec0dc346c59f0efd5",
+  "fixed_base_counts_after": {
+    "total_GUIDs": 426,
+    "total_ASR_versions": 435,
+    "GUIDs_with_exact_full_text_proof": 122,
+    "versions_with_exact_full_text_proof": 125,
+    "GUIDs_without_located_exact_proof": 304,
+    "versions_without_located_exact_proof": 310
+  },
+  "new_GUIDs_in_union_of_exact_proofs_for_fixed_base": 15,
+  "new_media_GUIDs_created": 0,
+  "extra_repair_versions_already_published_outside435": 2,
+  "limits": [
+    "Complete saved-text reading does not prove acoustic coverage or human transcription accuracy.",
+    "Historical commands not reconstructed. No reading transferred across versions, translations or linked objects.",
+    "Protected complete transcripts, private paths and details of private health anecdotes not published.",
+    "New culinary ASR repairs for ES176/177/166/159 have separate proofs when available, without retroactively changing V3."
+  ]
+}

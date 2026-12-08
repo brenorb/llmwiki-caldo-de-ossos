@@ -8,6 +8,8 @@
 
 ### Cozinha
 
+- [Caderno quinze textos ES186–172: caldo, vinagres e aproveitamentos](wiki/temas/receitas-wapf-audio-es15.md)
+
 - [Feijão com orelha ou jarrete e menções de caldo nos vinte ASRs WAPF20c](wiki/temas/receitas-wapf-audio-en20c.md)
 
 - [Quatro bowls com colágeno, vegetais assados e usos de especiarias MDA](wiki/temas/receitas-mark-bowls14.md)
@@ -62,6 +64,8 @@
 - [Seis novas leituras de textos ASR da WAPF](raw/wapf-leitura-integral-6-2026-11-25.json), com [revisão integral ES144](raw/wapf-revisao-es144-2026-11-25.json) e [conferência localizada EN165](raw/wapf-revisao-en165-2026-11-25.json)
 
 ## Notas de fonte
+
+- [WAPF: leitura integral de quinze textos ES186–172](wiki/fontes/wapf-audio-es15-leituras.md)
 
 - [WAPF: vinte textos ASR completos, lote20c](wiki/fontes/wapf-audio-en20c-leituras.md) e [reparo EN189/193 com fscript, sem corte](wiki/fontes/wapf-audio-reparo-en189193.md)
 

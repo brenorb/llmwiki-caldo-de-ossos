@@ -1,0 +1,80 @@
+{
+  "guid": "c980802e-a705-4ba5-89cd-3e17f8803ea4",
+  "episode": 245,
+  "title": "245: Raw vs. cooked",
+  "page": "https://wisetraditions.libsyn.com/245-raw-vs-cooked",
+  "media": "https://traffic.libsyn.com/secure/wisetraditions/Raw_vs_cooked.mp3?dest-id=323969",
+  "date": "2026-12-08",
+  "language": "en",
+  "version": "original_v3",
+  "proof_kind": "root_agent_semantic_reading",
+  "full_available_asr_text_read": true,
+  "lines": 484,
+  "characters": 37076,
+  "read_ranges_inclusive": [
+    [
+      1,
+      140
+    ],
+    [
+      141,
+      280
+    ],
+    [
+      281,
+      420
+    ],
+    [
+      421,
+      484
+    ]
+  ],
+  "hashes_revalidated": {
+    "mp3": "dbb756da0822f4c9c48ee0cd208728486ac736e3c6d31c1d7ee5da371fd9a26d",
+    "txt": "b1c4c6b66a3ecdba5b25f4ec79f6ab59c26c1b801f2e9c221a35ceb9963c04a9",
+    "log": "e08a647433697696d308b437e05c9c8e2a4b5494d2fb90622c91d020c7d2f5ee",
+    "verified.json": "04f019dcc5e895d026dd358631d09cfa8d8ddb5ecbb7c71a836019756c05ce7d"
+  },
+  "duration_seconds_from_prior_media_audit": 1950.607551,
+  "new_whole_asr": false,
+  "new_full_audio_listening": false,
+  "private_fixed_catalog_sha256": "096e3e9e8a1380f08ddcd80f3a751f2d8612c9cf3d57392c6c408760e34cc00b",
+  "focal_asr_comparison": {
+    "engine": "fscript",
+    "model": "parakeet-ultra",
+    "flags": [
+      "--text",
+      "--raw",
+      "--local",
+      "--start",
+      "00:23:35",
+      "--end",
+      "00:24:10"
+    ],
+    "source_range_seconds": [
+      1415,
+      1450
+    ],
+    "command_private_record_sha256": "ab5fe346d904daf9b22e3e34131dc2986f2c39f8b403fbb0fe80083be5ca7589",
+    "result_private_record_sha256": "dca9a9b6a290e7aa95f6e752d55563b8f528dd924f482fc9ee6a609273497127",
+    "output_sha256": "9bc8fbf6c95375bd6b7e6add556fa5633e5438394ab12f95101e345724fb0cbc",
+    "chunks_completed": 1,
+    "output_lines_read": 9,
+    "timestamps_observed": "Original recording timestamps retained, first23:35,last24:08.",
+    "outcome": "Both models render the same ambiguous expression at23:52. Meaning unresolved; no confident broth identification. Focal derivative excluded from435 whole-ASR versions.",
+    "failed_attempt": "First actual fscript run exited1 on sandbox cache lock; preserved separately. Retry2 completed0."
+  },
+  "semantic_summary": {
+    "culinary": "Raw yolk with rice, yogurt/cream/yolk/fruit smoothie, tartare and sourdough/butter, stewed fruit with cream; no complete broth or gelatin formula identified. Unresolved23:52 phrase prevents confident lexical exclusion of broth. Generic soups have no specified base.",
+    "nutrition": "B6/B12/A discussed in foods; no measured B9/K/Cu/collagen-type composition of broth or hair repigmentation.",
+    "anecdote": "Closing letter claims ulcer improved with raw cow/goat milk; self-report, not broth intervention or controlled evidence. Personal tolerance reports are not population effects.",
+    "safety": "Guest raw-food/freezing/contamination claims are not independently validated sanitary protocols; unnamed FDA conversation not treated as regulation.",
+    "advertising": "Journal and supplement promotions separated from clinical data."
+  },
+  "limits": [
+    "Full text read by agent, not full audio listening or word-for-word accuracy check.",
+    "Historical complete ASR command not preserved in these four original artifacts; not reconstructed.",
+    "External books and studies mentioned not read by citation.",
+    "No proof of complete whole-site coverage."
+  ]
+}

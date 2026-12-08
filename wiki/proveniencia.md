@@ -299,3 +299,7 @@ O [C173](fontes/wapf-health-sem-hits-c173.md) acrescenta173corpos completos com3
 ## Leitura integral EN247
 
 O [EN247](fontes/wapf-audio-en247-leitura.md) cobre428linhas/35.685caracteres, anúncios/final e quatro hashes originais reconferidos. Ossos/pele fermentados são etnografia sem receita, sabor de kombucha não vira dosagem e chucrute não se confunde com suplemento ou caldo. Delta56GUIDs/59versões, sem novaASR/escuta nem leitura de livro/estudo por citação.
+
+## Leitura integral EN245 e comparação focal
+
+O [EN245](fontes/wapf-audio-en245-leitura.md) tem484linhas/37.076caracteres lidos pelo principal e quatro hashes originais reconferidos. Fscript/Ultra reviu23:35–24:10, sem resolver expressão de23:52; comando real, saída e falha anterior de cache preservados privadamente, com hashes públicos. Derivação focal não soma versão integral à base435. Preparações incompletas, relatos de leite cru e falas sanitárias mantêm seus limites. Delta57GUIDs/60versões; sem escuta ou novaASR integral.

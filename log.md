@@ -1334,3 +1334,7 @@ Publicado [C173](wiki/fontes/wapf-health-sem-hits-c173.md), com346hashes/faixas 
 ## [2026-12-08] ingestão | EN247, fermentação e açúcar residual
 
 Lido o [EN247](wiki/fontes/wapf-audio-en247-leitura.md) inteiro,428linhas/35.685caracteres, incluindo anúncios/final. Menções de osso/pele não viraram receita; sabor azedo não foi usado como análise de carboidratos. Relatos, suplemento e atribuição de medicina chinesa mantêm escopos próprios.56GUIDs/59versões com prova após quatro hashes conferidos, sem retranscrição ou escuta integral.
+
+## [2026-12-08] ingestão | EN245 e revisão focal com fscript
+
+Lido o [EN245](wiki/fontes/wapf-audio-en245-leitura.md) inteiro,484linhas/37.076caracteres, com anúncios/carta/final. Quatro originais reconferidos. Comparação focal23:35–24:10 via fscript/Ultra terminou após repetir fora do sandbox a falha de cache; não resolveu expressão ambígua e não recontou ASR integral. Preparações, relatos e publicidade separados; remetente privado omitido.57GUIDs/60versões com prova integral localizada.

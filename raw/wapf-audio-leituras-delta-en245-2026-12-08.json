@@ -1,0 +1,19 @@
+{
+  "date": "2026-12-08",
+  "previous_delta": "raw/wapf-audio-leituras-delta-en247-2026-12-08.json",
+  "previous_delta_sha256": "f77b6aee3ee072d58e9a6386783c97a076419de78972aae85d4ea2ea9d1d2508",
+  "previous_full435_table_sha256": "e3ef3bfe8db3cde1c9b932d20a5f6d6946207b0373565cafcc1cd5ad37aa1d50",
+  "new_proof": "raw/wapf-audio-en245-leitura-2026-12-08.json",
+  "added_guid": "c980802e-a705-4ba5-89cd-3e17f8803ea4",
+  "added_version_sha256": "b1c4c6b66a3ecdba5b25f4ec79f6ab59c26c1b801f2e9c221a35ceb9963c04a9",
+  "selected_guids": 426,
+  "whole_asr_versions": 435,
+  "guids_with_some_full_version_read": 57,
+  "en_guids_with_full_version_read": 47,
+  "es_guids_with_full_version_read": 10,
+  "versions_with_exact_full_reading": 60,
+  "guids_without_full_proof_located": 369,
+  "versions_without_exact_full_proof": 375,
+  "all435_versions_newly_rehashed": false,
+  "limits": "One exact full-text reading delta; four EN245 originals rehashed. One focal new ASR, no new whole ASR/listening or whole435 reread."
+}

@@ -385,3 +385,5 @@
 - [Molho marroquino de assado e outros usos de caldo: caderno C173](wiki/temas/receitas-wapf-sem-hits-c173.md)
 
 - [Wise Traditions247:fermentação de ossos/pele, carboidratos e relatos separados](wiki/fontes/wapf-audio-en247-leitura.md)
+
+- [Wise Traditions245: preparações parciais e frase ambígua revista com fscript](wiki/fontes/wapf-audio-en245-leitura.md)

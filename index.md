@@ -8,6 +8,9 @@
 
 ### Cozinha
 
+- [Galinha velha para caldo, ovos e fermentados nos quinze textos ES15c](wiki/temas/receitas-wapf-audio-es15c.md)
+- [Reparos155/136: usos incompletos e separação de compostagem/combustível](wiki/temas/receitas-wapf-reparo-es155136.md)
+
 - [Gelatina de fruta, cordeiro com tutano e outros usos em quinze PDFs WAPF](wiki/temas/receitas-wapf-pdfs15.md)
 
 - [Geleia (300 g de mel/1 kg de fruta), sorvete de maple e tepache: medidas recuperadas](wiki/temas/receitas-wapf-reparo-culinario-es4.md)
@@ -73,6 +76,9 @@
 - [Seis novas leituras de textos ASR da WAPF](raw/wapf-leitura-integral-6-2026-11-25.json), com [revisão integral ES144](raw/wapf-revisao-es144-2026-11-25.json) e [conferência localizada EN165](raw/wapf-revisao-en165-2026-11-25.json)
 
 ## Notas de fonte
+
+- [Quinze V3 ES15c: inventário, cobertura e limites](wiki/fontes/wapf-audio-es15c-leituras.md)
+- [Dois reparos integrais com fscript, ES155/136](wiki/fontes/wapf-audio-reparo-es155136.md)
 
 - [HYCOS: colágeno com antioxidantes versus placebo](wiki/fontes/wisutthathum-2026-hycos.md)
 - [Thompson: tópicos e colágeno oral, braço único](wiki/fontes/thompson-2026-pele-ai-colageno.md)

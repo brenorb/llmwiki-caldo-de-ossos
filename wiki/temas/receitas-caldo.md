@@ -304,3 +304,10 @@ O [EP178](receitas-wapf-audio-es15.md#ep178--caldo-com-limão) sugere caldo de o
 ## Ab-goosht com tutano e ovos pochê no caldo
 
 O [ab-goosht/dizi do periódico WAPF](receitas-wapf-pdfs15.md#ab-goosht--dizi-ensopado-de-cordeiro) preserva2lamb shanks/4lamb necks, leguminosas/batata e9cups de água,2h+1h; tutano entra no caldoOUna carne, conforme a fonte. Pão na sopa é opcional, e os sólidos são servidos separadamente. A [mesma leitura](receitas-wapf-pdfs15.md) registra ovos pochê com ghee/alho/cúrcuma/gengibre/tamari e coco opcional, sem doses; arroz com caldo e coco tem medidas próprias. Campos ausentes não foram completados ou classificados como keto.
+
+
+## Galinha velha e usos incompletos no lote ES15c
+
+O [caderno ES15c](receitas-wapf-audio-es15c.md) registra galinha velha destinada a caldo, com muitas horas de cocção sem duração numérica; ovos/tomate/cúrcuma e fermentados lácteos têm parâmetros e lacunas próprios. Não há nova fórmula completa de caldo/gelatina. A alegação de quase0% de lactose após24h não é análise ou garantia low carb. [Fontes](../fontes/wapf-audio-es15c-leituras.md).
+
+Os [reparos155/136](receitas-wapf-reparo-es155136.md) tornam passagens mais legíveis, mas compostagem e óleo combustível permanecem contextos agrícolas/energéticos, sem fórmula humana ou laudo nutricional.

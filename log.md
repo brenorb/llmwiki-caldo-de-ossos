@@ -1433,3 +1433,12 @@ A [comparação](wiki/temas/comparacao-estudos-pele-2026-12-08.md) distingue van
 A [busca dirigida atualizada](wiki/temas/atualizacao-cientifica-2026-12-08.md) tem oito consultas PubMed/85 PMIDs distintos e quatro CT/267 NCTIDs distintos; não 352 íntegras. Não localizou novo ensaio/resultado humano de caldo para os alvos descritos, sem conclusão universal. Nenhum resultado dos dois suplementos/programas foi atribuído ao caldo ou à reversão de fios brancos.
 
 Revisão independente focal de B confirmou os três refinamentos finais (participantes PRIMOS, data/conflitos nos metadados do caso e alcance da leitura pelo principal). O alinhamento adicional de um campo PRIMOS foi conferido nos mesmos bytes finais; zero achado pendente no alcance. O registro principal preserva os dez hashes do estado revisado antes deste adendo de proveniência e os manifestos, sem alegar nova íntegra pelo revisor.
+
+
+## [2026-12-08] ingestão | Quinze V3 ES15c, galinha velha e dois reparos integrais
+
+Publicadas [quinze leituras integrais por agente](wiki/fontes/wapf-audio-es15c-leituras.md),3925 linhas/522.322 caracteres/41 unidades. Principal leu derivados e narrativas,136 linhas focais e conferiu103 arquivos congelados/18 derivados/68 eventos sobre60 originais/49 payloads, metadados literais no RSS e o delta435. [Revisão](raw/wapf-audio-es15c-revisao-2026-12-08.json). Não segunda íntegra dos15 V3.
+
+O [caderno](wiki/temas/receitas-wapf-audio-es15c.md) preserva galinha velha em caldo sem duração numérica, ovos/tomate/cúrcuma sem doses e parâmetros/limites dos fermentados. Classificação qualitativa de carboidratos é nossa, sem macros ou proporção substituta de adoçante. Alegações de gestação, pele, lactose, indústria e leite terapêutico histórico não foram adotadas como evidência ou protocolos.
+
+Os [reparos com fscript155/136](wiki/fontes/wapf-audio-reparo-es155136.md) processaram arquivos inteiros, sem teto de duração,28/28 e30/30 blocos, retorno0;681 linhas/101.589 caracteres lidos pelo agente, mesmas identidades. Compostagem/combustível e números minerais não viraram receitas ou análise de alimento. Base435 agora152 GUIDs/158 versões provadas;274 GUIDs/277 versões sem prova localizada. Com dez reparos externos,168 versões documentadas. B QA29 focais/500 linhas/11 versões, zero erro material; congelados preservados.

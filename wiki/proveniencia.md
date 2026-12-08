@@ -386,3 +386,10 @@ C e B leram as duas íntegras independentemente; o agente principal também leu 
 A [estratégia até 08/12](temas/atualizacao-cientifica-2026-12-08.md) preserva consultas/datas/traduções/avisos, 85 PMIDs e 267 NCTIDs nas uniões. Retorno de busca não recebe leitura integral por associação. Protocolos citados, referências e relatórios anteriores mantêm alcance próprio; shell TCTR não comprova data ou registro prospectivo. A conclusão negativa vale para a estratégia, sem alegação universal de ausência de estudos.
 
 Revisão independente focal de B confirmou os três refinamentos finais (participantes PRIMOS, data/conflitos nos metadados do caso e alcance da leitura pelo principal). O alinhamento adicional de um campo PRIMOS foi conferido nos mesmos bytes finais; zero achado pendente no alcance. O registro principal preserva os dez hashes do estado revisado antes deste adendo de proveniência e os manifestos, sem alegar nova íntegra pelo revisor.
+
+
+## Quinze V3 ES15c e dois reparos semânticos
+
+[Inventário15c](../raw/wapf-audio-es15c-leituras-2026-12-08.json):3925 linhas/522.322 caracteres/41 unidades integrais por agente. [Reparos155/136](../raw/wapf-audio-reparo-es155136-2026-12-08.json):681 linhas/101.589 caracteres/oito unidades, MP3s inteiros processados com fscript,28/28 e30/30 blocos, sem cortes ou escuta. [Revisão](../raw/wapf-audio-es15c-revisao-2026-12-08.json) distingue103 arquivos congelados/18 derivados/68 eventos sobre60 originais distintos/49 payloads conferidos pelo principal de sua leitura de derivados e136 linhas focais; não nova íntegra dos17 ASRs.
+
+B conferiu29 passagens/500 linhas/11 versões, sem erro material; o único detalhe menor era um nome de JSON no README privado. Correspondência numérica não prova por si só completude. Não houve edição dos congelados nem transferência entre V3/Ultra/reparos. A tabela435 altera quinze flags/localizadores e acrescenta12 GUIDs com alguma prova:152/158. As dez versões externas levam a168 versões, sem novo episódio adquirido. Menções culinárias, processos industriais, relatos clínicos, manejo animal e propaganda ficam separados; nenhum laudo ou ensaio de caldo foi acrescentado.

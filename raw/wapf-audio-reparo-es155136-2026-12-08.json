@@ -1,0 +1,621 @@
+{
+  "scope": "agent reading of exact saved ASR versions; not listening or certification of speech accuracy",
+  "URL_key_rule": "SHA-256 of literal UTF-8 URL bytes, no normalization",
+  "privacy": "No absolute paths, contacts, ASR copies, or private-case/minor identities. RSS public author/date retained.",
+  "numeric_rule": "Ambiguous notation such as3,4 remains literal; decimal/range/enumeration not resolved without identified new evidence.",
+  "primary_studies_examined": false,
+  "publication_performed": false,
+  "versions": 2,
+  "existing_GUIDs": 2,
+  "new_GUIDs": 0,
+  "outside_base435": true,
+  "items": [
+    {
+      "episode": 155,
+      "guid": "025c0bdb-6206-45ae-a50e-efbdb3b3b3d0",
+      "page_url_literal": "https://sabiastradiciones.libsyn.com/155-los-mtiples-beneficios-que-nos-brinda-un-huerto-adems-de-alimentos-sanos-con-tati",
+      "page_url_sha256_utf8_literal": "ba3aae1407273beed9fa4f35e4232e077c4daae711b105c2ec8559b33d6c1cb9",
+      "media_url_literal": "https://traffic.libsyn.com/secure/sabiastradiciones/Ep.155_-_TatiJoao_Huerto1.mp3?dest-id=863873",
+      "media_url_sha256_utf8_literal": "ff6e72b4b9716ad32f65904e02f0cea39b02df46452ac3893cdfe1ef22690c9d",
+      "rss": {
+        "title": "155: Los múltiples beneficios que nos brinda un huerto además de alimentos frescos, con Tatiana Cavaçana y João Rockett de Escuela Rama e Instituto de Permacultura de La Pampa",
+        "author_itunes_literal": "Fundación Weston A. Price con Alberto Medina y Anette Ruiz",
+        "publication_date_literal": "Wed, 25 Mar 2026 09:00:00 +0000",
+        "duration_literal": "54:54",
+        "enclosure_length_literal": "48681850",
+        "rss_sha256": "35b873badf5f5eb6a311b5f6d04c68e995066b99af3515fec0dc346c59f0efd5"
+      },
+      "new_GUID": false,
+      "version": "repair_semantic15c_redux_raw_120s_2s_2026-12-08",
+      "original_source_files": {
+        "txt": {
+          "file_basename": "es-155.txt",
+          "sha256": "eb0a7ab7e1a2c677520007af9c353972f2aab0cb679d47e5e6a24c8d7ca6528a",
+          "bytes": 19570
+        },
+        "mp3": {
+          "file_basename": "es-155.mp3",
+          "sha256": "10d25e493820e5a25682c5a333c5608f06c738d005c3abb2c0df5cec78b5a158",
+          "bytes": 48681850
+        },
+        "log": {
+          "file_basename": "es-155.log",
+          "sha256": "b37e1f626e06de5032c4042155e09c1bfd6e0de7a5c79687b8c2aa6ef2d5d85c",
+          "bytes": 943
+        },
+        "verified": {
+          "file_basename": "es-155.verified.json",
+          "sha256": "4f401658f54bde8509428e9595897cb4eec8a8433c0f7d7d309ff72dae5eadfe",
+          "bytes": 560
+        }
+      },
+      "new_text": {
+        "file": "es-155-redux-raw.txt",
+        "sha256": "a223c25efcf9694e6405b29805226c19ad318586d1d7058cc52e19b0652aace9",
+        "bytes": 50591,
+        "lines": 334,
+        "chars": 49828
+      },
+      "observed_language": "Spanish/Portuguese mixed, predominantly Spanish",
+      "observed_language_notes": "Desenvolvimento muito mais legível em espanhol com léxico/sintaxe portugueses e passagens portuguesas explícitas L227–231. Nomes variáveis e palavras huerto/muerto, grãos/plantas e alguns termos técnicos continuam ruidosos. Não classificar por feed nem alegar escuta.",
+      "reading_proof": {
+        "reader_kind": "agent",
+        "agent_task": "retomar_a4",
+        "available_text_read_in_full": true,
+        "proof_file_basename": "EP155-redux.json",
+        "proof_file_sha256": "e31d44ab761075598c21a3551371ae14831871ef95e7f53eba94933900b1ab5b",
+        "source_package_manifest_sha256": "fa9b83dcbb4e63ba85da3e347236eccdaf3ff019cbe6e4a12462d2bf4ab7af1e",
+        "ranges_inclusive": [
+          [
+            1,
+            334
+          ]
+        ],
+        "units": [
+          {
+            "local_label": "EP155-REDUX-U1",
+            "range_inclusive": [
+              1,
+              113
+            ],
+            "numbered_payload_sha256_utf8": "279603cadc7147d0bbd30e1b40e5a67683aea80e70a5c5284a22938099b19176",
+            "provider_chunk_id": "dc473d",
+            "actually_displayed_untruncated_and_read": true
+          },
+          {
+            "local_label": "EP155-REDUX-U2",
+            "range_inclusive": [
+              114,
+              202
+            ],
+            "numbered_payload_sha256_utf8": "43f664a053b77e24de4e257487029076e2b116cd388ba2e95619ba84275ce515",
+            "provider_chunk_id": "820546",
+            "actually_displayed_untruncated_and_read": true
+          },
+          {
+            "local_label": "EP155-REDUX-U3",
+            "range_inclusive": [
+              203,
+              305
+            ],
+            "numbered_payload_sha256_utf8": "46d66eacba2562146eaf6362aacc62f410aa36b578ad5332fe31b9c6806c7171",
+            "provider_chunk_id": "bf5be2",
+            "actually_displayed_untruncated_and_read": true
+          },
+          {
+            "local_label": "EP155-REDUX-U4",
+            "range_inclusive": [
+              306,
+              334
+            ],
+            "numbered_payload_sha256_utf8": "560f9af321c5b6d8645008d5280d4958d6e53be93bc22749b7a6a87e73e7df81",
+            "provider_chunk_id": "d0a636",
+            "actually_displayed_untruncated_and_read": true
+          }
+        ],
+        "listening_performed": false,
+        "proof_transferred_between_versions": false
+      },
+      "execution": {
+        "command_executable_token_actual": "fscript",
+        "positional_arguments_sanitized": [
+          {
+            "argv_index": 1,
+            "role": "input_MP3",
+            "actual_basename": "es-155.mp3",
+            "sha256": "10d25e493820e5a25682c5a333c5608f06c738d005c3abb2c0df5cec78b5a158"
+          },
+          {
+            "argv_index": 2,
+            "role": "output_TXT",
+            "actual_basename": "es-155-redux-raw.txt",
+            "sha256": "a223c25efcf9694e6405b29805226c19ad318586d1d7058cc52e19b0652aace9"
+          }
+        ],
+        "flags_actual_in_order": [
+          "--text",
+          "--raw",
+          "--local",
+          "--model",
+          "parakeet-redux",
+          "--device",
+          "auto",
+          "--chunk",
+          "120",
+          "--overlap",
+          "2"
+        ],
+        "absolute_argument_paths_removed": true,
+        "execution_record_basename": "es-155.run.json",
+        "execution_record_sha256": "caede945e56e611cc9f1b206b9b4ddef12b4fb3da2e2ef940df0740cfd6f00cc",
+        "actual_argv_json_compact_utf8_sha256": "ead3b479fe04e060e5b08455f1f9d97be56c508af33e724c48721f86bda9da7d",
+        "start_utc": "2026-12-08T21:12:24.898367+00:00",
+        "end_utc": "2026-12-08T21:14:32.144053+00:00",
+        "wall_seconds": 127.24530950002372,
+        "input_ffprobe_duration_seconds": 3293.9095,
+        "declared_chunks": [
+          "28"
+        ],
+        "completed_chunk_messages": [
+          [
+            "1",
+            "28"
+          ],
+          [
+            "2",
+            "28"
+          ],
+          [
+            "3",
+            "28"
+          ],
+          [
+            "4",
+            "28"
+          ],
+          [
+            "5",
+            "28"
+          ],
+          [
+            "6",
+            "28"
+          ],
+          [
+            "7",
+            "28"
+          ],
+          [
+            "8",
+            "28"
+          ],
+          [
+            "9",
+            "28"
+          ],
+          [
+            "10",
+            "28"
+          ],
+          [
+            "11",
+            "28"
+          ],
+          [
+            "12",
+            "28"
+          ],
+          [
+            "13",
+            "28"
+          ],
+          [
+            "14",
+            "28"
+          ],
+          [
+            "15",
+            "28"
+          ],
+          [
+            "16",
+            "28"
+          ],
+          [
+            "17",
+            "28"
+          ],
+          [
+            "18",
+            "28"
+          ],
+          [
+            "19",
+            "28"
+          ],
+          [
+            "20",
+            "28"
+          ],
+          [
+            "21",
+            "28"
+          ],
+          [
+            "22",
+            "28"
+          ],
+          [
+            "23",
+            "28"
+          ],
+          [
+            "24",
+            "28"
+          ],
+          [
+            "25",
+            "28"
+          ],
+          [
+            "26",
+            "28"
+          ],
+          [
+            "27",
+            "28"
+          ],
+          [
+            "28",
+            "28"
+          ]
+        ],
+        "completion_messages": [
+          "28"
+        ],
+        "returncode": 0,
+        "whole_file": true,
+        "cuts_or_duration_limit": false,
+        "restarts": 0,
+        "explicit_environment_overrides_actual": {
+          "HF_HUB_OFFLINE": "1",
+          "TRANSFORMERS_OFFLINE": "1",
+          "UV_OFFLINE": "1"
+        },
+        "stdout_log": {
+          "file": "es-155.stdout.log",
+          "sha256": "4b5b81421d60f14cde72ebf789ff83eaa04bb0549cee55368634ed1d228933f8",
+          "bytes": 153
+        },
+        "stderr_log": {
+          "file": "es-155.stderr.log",
+          "sha256": "9b3374532ca35579b046609105d94cf25e0ca47df2e0946e3cce3d95f8b847d4",
+          "bytes": 1124
+        }
+      },
+      "new_ASR_generated": true,
+      "summary_agent_own_words": "Conversa sobre horta doméstica, autonomia frente a crises, transporte, maturação e sabor, economia, movimento/saúde, compostagem, microclima, sementes, polinizadores e vínculos familiares. Nova ASR recupera relações antes perdidas e relatos educativos do final. Afirmações de cura, redução de medicamentos, alergia/pesticidas, superioridade nutricional, memória de sementes e aterramento são alegações dos participantes, sem estudo/laudo primário examinado.",
+      "culinary_agent_own_words": "Salada de tomate maduro e colher/lavar/picar/comer seguem sem ingredientes de molho, doses ou método completo. Excedentes podem virar conservas, mas nenhuma fórmula/processo é dado. Não há receita de caldo, gelatina, adoçante ou preparo operacional. As duas técnicas mais claras recuperadas são compostagem agrícola, não comida humana.",
+      "preparations": [],
+      "comparison_with_frozen_original": "Em relação à original_v3 integralmente lida e congelada, a nova recupera pergunta/resposta sobre interrupção de abastecimento e hortas da vitória (L26–54), antes frases inglesas quase sem nexo. A comparação mineral antes sem referente ganha números e alimentos (L103–108), mas são alegações não verificadas: tomate1900partes por milhão de ferro versus10; depois planta ASR espinafro com mais de700partes versus uma ou duas, unidade não repetida claramente. O antigo fragmento bone→fertilidade agora se torna abono/orgânico em L188–200, esclarecendo que é compostagem e não osso ou caldo. Final L250–313 torna legíveis integração de gerações, aprendizado e iniciar pequeno. Há ganhos semânticos materiais, não somente troca de rótulo linguístico; não certificam a fala, os dados ou segurança.",
+      "uncertainties": [
+        "Sem receita de caldo/gelatina ou conservas, nutrientes medidos, doses culinárias ou açúcar residual.",
+        "Salada de tomate L71–82 e maturação L113–123 não especificam temperos, quantidade ou processo seguro de higiene; não criar ficha por conhecimento culinário.",
+        "Compostagem L188–200: balde sem fundo cravado na horta recebe resíduos e é tampado; alternativa é espalhar resíduos da cozinha no canteiro e cobrir com serragem/serrim/palha, sem doses/tempos. São técnicas agrícolas, não ingestão humana ou fórmula validada.",
+        "1900ppm/10 e mais de700partes/uma ou duas são valores falados sem laudo; não confirmar, converter unidades ausentes ou calcular composição de alimento.",
+        "Alegações sobre intolerância a trigo/frutas, suspender medicamentos e recuperação de doenças são relatos sem validação e não orientação clínica.",
+        "Resistência no trabalho rural, aterramento/energia e efeito de sementes são opiniões/alegações, não experimento primário.",
+        "Continua ruído localizado em nomes e palavras técnicas; sem escuta humana, tradução externa ou transferência de prova para a original."
+      ],
+      "gaps_over120s_between_start_markers": [],
+      "timestamp_regressions": 0
+    },
+    {
+      "episode": 136,
+      "guid": "280019c5-c73e-4fec-882a-3c1fcb9fe805",
+      "page_url_literal": "https://sabiastradiciones.libsyn.com/136-permacultura-y-vida-natural-desde-la-pampa-en-brasil-con-tatiana-cavaana-y-joo-rockett",
+      "page_url_sha256_utf8_literal": "620dcc4d8b6880e287e087fb1204946f8bbafe97e974e9790ddbbed18c957e10",
+      "media_url_literal": "https://traffic.libsyn.com/secure/sabiastradiciones/Ep._136_-_Tati_y_Joao.mp3?dest-id=863873",
+      "media_url_sha256_utf8_literal": "559b74085eb54b6a7a35b89f517a773ec0d15aaef153a60e5ce61f2c58001448",
+      "rss": {
+        "title": "136: ¿Es posible acercarnos a una vida más natural?, con Tatiana Cavaçana y João Rockett de Escuela Rama e Instituto de Permacultura de La Pampa",
+        "author_itunes_literal": "Fundación Weston A. Price con Alberto Medina y Anette Ruiz",
+        "publication_date_literal": "Wed, 26 Nov 2025 23:00:00 +0000",
+        "duration_literal": "58:31",
+        "enclosure_length_literal": "51815879",
+        "rss_sha256": "35b873badf5f5eb6a311b5f6d04c68e995066b99af3515fec0dc346c59f0efd5"
+      },
+      "new_GUID": false,
+      "version": "repair_semantic15c_redux_raw_120s_2s_2026-12-08",
+      "original_source_files": {
+        "txt": {
+          "file_basename": "es-136.txt",
+          "sha256": "d9c09cbae3c46d96e000ba985d556fe51f9f8b0c4dba0843caee81172633b5bc",
+          "bytes": 22536
+        },
+        "mp3": {
+          "file_basename": "es-136.mp3",
+          "sha256": "03adde028eff0069dbe0d49bad3840eaa88d3882428ce2668384e6e5f3234431",
+          "bytes": 51815879
+        },
+        "log": {
+          "file_basename": "es-136.log",
+          "sha256": "d8290e93b959378d74557f1f71697025c4759563c2ca4bcf4a6a28f5b86be528",
+          "bytes": 993
+        },
+        "verified": {
+          "file_basename": "es-136.verified.json",
+          "sha256": "71ff0d7e290734ceae27cac465b48e655b677aea9cbe8505c799a61074b9eb75",
+          "bytes": 536
+        }
+      },
+      "new_text": {
+        "file": "es-136-redux-raw.txt",
+        "sha256": "8348ed2436ba6c4141a26409f3de1594ec94cf42715aed8cc779278ed85a051d",
+        "bytes": 52698,
+        "lines": 347,
+        "chars": 51761
+      },
+      "observed_language": "Spanish/Portuguese mixed",
+      "observed_language_notes": "Espanhol com sintaxe/léxico portugueses e passagens longas em português, especialmente sobre formação, permacultura, investimentos e linguagem. A nova saída não é inglês dominante, mas também não é espanhol integral. Há ruído em nomes e termos técnicos, que permanece sem correção por escuta.",
+      "reading_proof": {
+        "reader_kind": "agent",
+        "agent_task": "retomar_a4",
+        "available_text_read_in_full": true,
+        "proof_file_basename": "EP136-redux.json",
+        "proof_file_sha256": "9bdb90805f449b015503cfa3d5acf1e2e374694364467665cb2a60351301994a",
+        "source_package_manifest_sha256": "fa9b83dcbb4e63ba85da3e347236eccdaf3ff019cbe6e4a12462d2bf4ab7af1e",
+        "ranges_inclusive": [
+          [
+            1,
+            347
+          ]
+        ],
+        "units": [
+          {
+            "local_label": "EP136-REDUX-U1",
+            "range_inclusive": [
+              1,
+              100
+            ],
+            "numbered_payload_sha256_utf8": "74fb616f1ae132fae6b649df290e3cc23f20a21f3c1eea1607c2b9f08b579471",
+            "provider_chunk_id": "74b3af",
+            "actually_displayed_untruncated_and_read": true
+          },
+          {
+            "local_label": "EP136-REDUX-U2",
+            "range_inclusive": [
+              101,
+              194
+            ],
+            "numbered_payload_sha256_utf8": "4b258c4fb8ecce86273be16c03d56702fd371ab9fbd818033b0414881b349eeb",
+            "provider_chunk_id": "b3e5ed",
+            "actually_displayed_untruncated_and_read": true
+          },
+          {
+            "local_label": "EP136-REDUX-U3",
+            "range_inclusive": [
+              195,
+              302
+            ],
+            "numbered_payload_sha256_utf8": "ede696369b06480aff540c8e4df444ea72f9a4101632311136469fe854375d30",
+            "provider_chunk_id": "2f78fa",
+            "actually_displayed_untruncated_and_read": true
+          },
+          {
+            "local_label": "EP136-REDUX-U4",
+            "range_inclusive": [
+              303,
+              347
+            ],
+            "numbered_payload_sha256_utf8": "99c56a50a8a8137da24ab045b381d843607fca7b2e09bbbf3fa0acdb99982956",
+            "provider_chunk_id": "466947",
+            "actually_displayed_untruncated_and_read": true
+          }
+        ],
+        "listening_performed": false,
+        "proof_transferred_between_versions": false
+      },
+      "execution": {
+        "command_executable_token_actual": "fscript",
+        "positional_arguments_sanitized": [
+          {
+            "argv_index": 1,
+            "role": "input_MP3",
+            "actual_basename": "es-136.mp3",
+            "sha256": "03adde028eff0069dbe0d49bad3840eaa88d3882428ce2668384e6e5f3234431"
+          },
+          {
+            "argv_index": 2,
+            "role": "output_TXT",
+            "actual_basename": "es-136-redux-raw.txt",
+            "sha256": "8348ed2436ba6c4141a26409f3de1594ec94cf42715aed8cc779278ed85a051d"
+          }
+        ],
+        "flags_actual_in_order": [
+          "--text",
+          "--raw",
+          "--local",
+          "--model",
+          "parakeet-redux",
+          "--device",
+          "auto",
+          "--chunk",
+          "120",
+          "--overlap",
+          "2"
+        ],
+        "absolute_argument_paths_removed": true,
+        "execution_record_basename": "es-136.run.json",
+        "execution_record_sha256": "ae3615947f2090e9d7a4ebaf58736d73376e105b802bbbd28464c2776d53b39e",
+        "actual_argv_json_compact_utf8_sha256": "315aedea09d6f818d075af02b25eca08d0ebc93c029d6707cc8e6fa822050828",
+        "start_utc": "2026-12-08T21:14:39.212259+00:00",
+        "end_utc": "2026-12-08T21:17:28.289912+00:00",
+        "wall_seconds": 169.0771429168526,
+        "input_ffprobe_duration_seconds": 3510.766009,
+        "declared_chunks": [
+          "30"
+        ],
+        "completed_chunk_messages": [
+          [
+            "1",
+            "30"
+          ],
+          [
+            "2",
+            "30"
+          ],
+          [
+            "3",
+            "30"
+          ],
+          [
+            "4",
+            "30"
+          ],
+          [
+            "5",
+            "30"
+          ],
+          [
+            "6",
+            "30"
+          ],
+          [
+            "7",
+            "30"
+          ],
+          [
+            "8",
+            "30"
+          ],
+          [
+            "9",
+            "30"
+          ],
+          [
+            "10",
+            "30"
+          ],
+          [
+            "11",
+            "30"
+          ],
+          [
+            "12",
+            "30"
+          ],
+          [
+            "13",
+            "30"
+          ],
+          [
+            "14",
+            "30"
+          ],
+          [
+            "15",
+            "30"
+          ],
+          [
+            "16",
+            "30"
+          ],
+          [
+            "17",
+            "30"
+          ],
+          [
+            "18",
+            "30"
+          ],
+          [
+            "19",
+            "30"
+          ],
+          [
+            "20",
+            "30"
+          ],
+          [
+            "21",
+            "30"
+          ],
+          [
+            "22",
+            "30"
+          ],
+          [
+            "23",
+            "30"
+          ],
+          [
+            "24",
+            "30"
+          ],
+          [
+            "25",
+            "30"
+          ],
+          [
+            "26",
+            "30"
+          ],
+          [
+            "27",
+            "30"
+          ],
+          [
+            "28",
+            "30"
+          ],
+          [
+            "29",
+            "30"
+          ],
+          [
+            "30",
+            "30"
+          ]
+        ],
+        "completion_messages": [
+          "30"
+        ],
+        "returncode": 0,
+        "whole_file": true,
+        "cuts_or_duration_limit": false,
+        "restarts": 0,
+        "explicit_environment_overrides_actual": {
+          "HF_HUB_OFFLINE": "1",
+          "TRANSFORMERS_OFFLINE": "1",
+          "UV_OFFLINE": "1"
+        },
+        "stdout_log": {
+          "file": "es-136.stdout.log",
+          "sha256": "16ca6470bfd184ad6725a66269e809c195319d003c8191ab7d5123bec55a8b22",
+          "bytes": 153
+        },
+        "stderr_log": {
+          "file": "es-136.stderr.log",
+          "sha256": "b94e8ff44524e3114c293a3638b00cd363e0da0f4e1ecb64600c9a58d44028c3",
+          "bytes": 1174
+        }
+      },
+      "new_ASR_generated": true,
+      "summary_agent_own_words": "Histórias de mudança cidade/campo, produção de sementes, criação de instituto e escola de permacultura, cursos de infraestrutura comunitária, água/energia/bioconstrução, desenvolvimento humano e críticas ao modelo agrícola/pesquisa. Nova ASR recupera cronologia, cinco eixos e conselho final antes fragmentados. São relatos dos projetos e opiniões sobre educação, política e agricultura, sem auditoria documental independente ou pesquisa primária examinada.",
+      "culinary_agent_own_words": "Não foi recuperada receita humana de caldo, gelatina, adoçante ou conservas. Cultivos de cenoura, cebola, abóbora e sementes são produção agrícola. Composto/biofertilizante são capacidades ensinadas, sem doses ou fórmula. Galinha→ovo/esterco exemplifica integração de sistemas; óleo residual para caminhonete é energia, não ingrediente alimentar.",
+      "preparations": [],
+      "comparison_with_frozen_original": "Original_v3 congelada tinha grandes blocos em inglês sem relações claras. A nova L35–70 recupera trabalho de sementes, projeto desde1996 e instituto desde2000; L108–144 esclarece bioconstrução, formação prática de oito meses e cinco eixos de atuação. Em L215 reaparece mais de10mil alunos em28países, consistente com introduçãoL7; a original desse bloco dizia10million/28years. Isso resolve divergência textual específica, sem confirmar a contagem institucional. A nova L306–321 recupera conselho de centramento, natureza e autenticidade; não apenas rótulo linguístico. Óleo usado em veículo fica legível como energia (L166–175), sem virar comida. Nova versão dos mesmos GUID/MP3, não escuta, fidelidade certificada ou prova transferida à original.",
+      "uncertainties": [
+        "Nenhum preparo humano com medidas, receita de caldo/gelatina, nutriente medido ou protocolo culinário foi recuperado.",
+        "Composto e biofertilizante são citados em formação (L113) sem ingredientes, doses ou processamento; permanecem agrícolas.",
+        "Óleo residual e óleos vegetais da Amazônia (L166–175) são combustível; não promover a ingrediente humano nem instrução mecânica validada.",
+        "Números de alunos, história, estudos/estatísticas militares e episódio de política agrícola de outro país são relatos sem documentos primários examinados.",
+        "Falas sobre comida versus hortaliças L263–265 continuam lexicalmente estranhas; não harmonizar como afirmativa nutricional.",
+        "Nomes, algumas técnicas de bioconstrução e transições mantêm ruído; nada foi preenchido por tradução de outra edição, escuta ou busca externa."
+      ],
+      "gaps_over120s_between_start_markers": [],
+      "timestamp_regressions": 0
+    }
+  ]
+}

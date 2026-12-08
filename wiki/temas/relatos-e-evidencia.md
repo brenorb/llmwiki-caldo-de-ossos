@@ -88,3 +88,8 @@ O artigo Fueling the Modern Athlete relata caldo em triatlo, descreve digestibil
 A [busca atualizada](atualizacao-cientifica-2026-12-08.md) não localizou novo ensaio humano de caldo para pele, intestino ou repigmentação nas consultas declaradas. A [comparação dos dois estudos de pele](comparacao-estudos-pele-2026-12-08.md) distingue fórmula oral com antioxidantes versus placebo de programa com cinco tópicos e colágeno sem controle. Resultados instrumentais pontuais e mudanças pré–pós desses produtos não confirmam que o caldo explique os depoimentos. Nenhum mediu a reversão da cor de fios brancos.
 
 O [caso forense com gelatina](../fontes/caso-gelatina-2026-resumo.md), lido apenas no resumo, tem contexto de disfagia/doença neuromuscular. Um relato sem comparador não fornece incidência ou risco relativo geral e não testa benefício do caldo. Cópias e detalhes pessoais desnecessários não foram reproduzidos.
+
+
+## Relatos de gestação e pele nos quinze textos ES15c
+
+O EP156 associa caldo a elasticidade na gestação em testemunho que também admite múltiplos fatores; não apresenta formulação, dose, comparação ou medida de colágeno. O EP135 recomenda pele/tecidos e menciona caldo num trecho ruidoso, sem medir benefício cutâneo. [Contextos e limites](receitas-wapf-audio-es15c.md#contextos-críticos-sem-ficha-operacional). Nenhum desses relatos demonstra causalidade ou constitui ensaio de caldo; os [estudos de pele](comparacao-estudos-pele-2026-12-08.md) mantêm seus objetos e limites próprios.

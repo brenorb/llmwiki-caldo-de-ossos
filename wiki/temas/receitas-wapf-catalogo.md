@@ -593,3 +593,10 @@ O [caderno atualizado deEP176/177/166/159](receitas-wapf-reparo-culinario-es4.md
 ## Gelatina de fruta, ab-goosht e refeições com caldo no periódico
 
 O [caderno de quinze PDFs](receitas-wapf-pdfs15.md) acrescenta gelatina com2cups de suco/1cup de fruta/½cup de gelatina/¼cup de mel, ensopado de cordeiro com tutano/9cups de água/2h+1h, arroz com caldo/coco, ovos pochê e reaproveitamento da carne do caldo. Originais com suco, mel, arroz, leguminosas, batata, tâmaras e açúcar de cura continuam identificados. Adaptações com menos carboidratos são propostas nossas não testadas. Prazos de guarda e transporte não são protocolos validados.
+
+
+## Quinze textos ES15c e dois reparos
+
+O [caderno ES15c](receitas-wapf-audio-es15c.md) registra galinha velha destinada a caldo, com muitas horas de cocção sem duração numérica; ovos/tomate/cúrcuma e fermentados lácteos têm parâmetros e lacunas próprios. Não há nova fórmula completa de caldo/gelatina. A alegação de quase0% de lactose após24h não é análise ou garantia low carb. [Fontes](../fontes/wapf-audio-es15c-leituras.md).
+
+Os [reparos155/136](receitas-wapf-reparo-es155136.md) tornam passagens mais legíveis, mas compostagem e óleo combustível permanecem contextos agrícolas/energéticos, sem fórmula humana ou laudo nutricional.

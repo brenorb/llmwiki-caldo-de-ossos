@@ -1274,3 +1274,7 @@ Concluída [leitura de349 linhas/35.160 caracteres](wiki/fontes/wapf-audio-en254
 ## [2026-12-08] ingestão |42 comentários A:usos culinários e relatos sem controle
 
 Incorporados [42 comentários integrais](wiki/fontes/wapf-health-comentarios-a42.md),39.355 caracteres/24ocorrências de ancestrais. [Caderno de42 entradas](wiki/temas/receitas-wapf-comentarios-a42.md) mantém autoria/fontes, tutano assado, caldo com pés, reaquecimento e sopas com carne≈10h, sem completar medidas. Revisor conferiu hashes/faixas e cinco originais focais. Não se presumiu a carcaça do frango semanal no caldo; mantido relato de problema dentário persistente, sem atribuir efeito causal ou receita terapêutica.
+
+## [2026-12-08] ingestão |EN253:454linhas integrais e métodos de aproveitamento
+
+Concluída [íntegra deMonica Ford](wiki/fontes/wapf-audio-en253-leitura.md),37.448 caracteres/quatro hashes. O [caderno](wiki/temas/receitas-wapf-audio-en253.md) preserva ossos/aparas/cebola, misturas, slow cooker, peixe/limão/coco, molho e noodles, sem completar medidas ou rendimento. Convites, preços e receitas prometidas não são atuais/completos por inferência; “detox” e efeitos digestivos foram classificados como alegações. Base426 atualizada por novo delta para53GUIDs/56versões; snapshots anteriores preservados.

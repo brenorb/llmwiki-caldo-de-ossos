@@ -345,3 +345,6 @@
 
 - [WAPF:42 comentários A — leitura integral, contextos e ausência de fórmula completa](wiki/fontes/wapf-health-comentarios-a42.md)
 - [Pés de frango, tutano assado, reaquecimento e sopas10h:42 entradas atribuídas](wiki/temas/receitas-wapf-comentarios-a42.md)
+
+- [Wise Traditions253:íntegra lida, métodos econômicos e limites das alegações](wiki/fontes/wapf-audio-en253-leitura.md)
+- [Monica Ford:frango, peixe/limão/coco, misturas de ossos e slow cooker](wiki/temas/receitas-wapf-audio-en253.md)

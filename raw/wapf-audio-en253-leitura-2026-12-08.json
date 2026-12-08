@@ -1,0 +1,51 @@
+{
+  "date": "2026-12-08",
+  "guid": "55bd4a3a-17ff-44eb-b195-c397b4cde51c",
+  "language": "en",
+  "episode": 253,
+  "title": "253: Eating healthy on a budget",
+  "page": "https://wisetraditions.libsyn.com/253-eating-healthy-on-a-budget",
+  "media": "https://traffic.libsyn.com/secure/wisetraditions/Eating_healthy_on_a_budget.mp3?dest-id=323969",
+  "version": "original_v3",
+  "proof_kind": "root_agent_semantic_reading",
+  "full_available_asr_text_read": true,
+  "lines": 454,
+  "characters": 37448,
+  "read_ranges_inclusive": [
+    [
+      1,
+      150
+    ],
+    [
+      151,
+      300
+    ],
+    [
+      301,
+      454
+    ]
+  ],
+  "hashes_revalidated": {
+    "mp3": "69c3efe58a9105516a3b3dabaf804245e38d33e20cc77642152c78c91f88a72f",
+    "txt": "8018ddec65bb1a0b7b770fd6c8c82c4830f270b8095ad9df19a0cbb4d57af3f9",
+    "log": "a6a7609a84902f96c875aeab1176f1feb89708bde5ce4d15dfbe925eb4713e49",
+    "verified.json": "89d345483d7094ba61a6c2869d7bc82bb29bb1d152ee75d0492314150beb133f"
+  },
+  "duration_seconds_from_prior_media_audit": 1912.058776,
+  "new_asr": false,
+  "new_full_audio_listening": false,
+  "private_fixed_catalog_sha256": "b40846942e7b776757dd8993b8a7ce64df77913c008aa518e3eba8ba5c77106b",
+  "semantic_summary": {
+    "speakers": "Hilda interviewsMonicaFord; MarkSissonisnotaspeaker.",
+    "culinary": "Chickenbones+vegetabletrimmings/onionskins,frozenreservation,mixedspeciesbones,slowcooker;fishheads/bonesofnonoilyfish,optionalcitrus/coconutmilk;roastchicken+braising/drippings,addingbrothtonoodles. Nonehascompletequantities/T/yield.",
+    "claims": "Detox,skin/hair/nails/joints/gut/digestion/inflammationclaimswithoutbrothcomparativeexperimentorcompositionassayintheepisode.",
+    "recipe_promises": "Sauce/pâtérecipestobegiveninshownotes;notfullrecipesinASR;bookmentionednotread.",
+    "B9_K_Cu_or_hair_repigmentation_trial_identified": false
+  },
+  "limits": [
+    "Fulltextincludingads/review/outroread;ASRerrorsremainpossible,noaudio/slideverification.",
+    "Historicalprice/freefishboneclaimsnotverifiedascurrentmarketfacts.",
+    "Promisedrecipes,externalbook/products/studiesnotautomaticallyread.",
+    "Clinicalclaimsandtheexplainedhydrophilicmechanismnotprovenbrotheffectsfromthisinterview."
+  ]
+}

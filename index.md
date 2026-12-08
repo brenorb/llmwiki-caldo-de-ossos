@@ -363,3 +363,5 @@
 
 - [WAPF:ganso — caldo4–24h, rendimentos separados e salame descartado](wiki/fontes/wapf-goose-stock.md)
 - [Ficha de caldo de ganso, gordura fundida e pele crocante](wiki/temas/receita-wapf-goose-stock.md)
+
+- [Wise Traditions250:castanhas, grãos e separação entre relatos, vitaminas e publicidade](wiki/fontes/wapf-audio-en250-leitura.md)

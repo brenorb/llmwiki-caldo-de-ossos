@@ -1,0 +1,19 @@
+{
+  "date": "2026-12-08",
+  "previous_delta": "raw/wapf-audio-leituras-delta-en253-2026-12-08.json",
+  "previous_delta_sha256": "941faaa221134994a5ebd8ccaef2fd9b2e3490b4ad2d25a37e855b9a68d176d4",
+  "previous_full435_table_sha256": "3d81200972b594d614d0e4073b0fef77712ed86ab6e5480233a45ecaa14eaf8c",
+  "new_proof": "raw/wapf-audio-en250-leitura-2026-12-08.json",
+  "added_guid": "8b92eeec-c566-41e8-8e1f-e7c03d72c44c",
+  "added_version_sha256": "f30d2c52d8d9845a75b600915528dd90684babbf21a41176abe1a3ef6b589ded",
+  "selected_guids": 426,
+  "whole_asr_versions": 435,
+  "guids_with_some_full_version_read": 54,
+  "en_guids_with_full_version_read": 44,
+  "es_guids_with_full_version_read": 10,
+  "versions_with_exact_full_reading": 57,
+  "guids_without_full_proof_located": 372,
+  "versions_without_exact_full_proof": 378,
+  "all435_versions_newly_rehashed": false,
+  "limits": "One exact semantic-reading delta; four original EN250 files rehashed. No new ASR, full listening or claim of entire archive read."
+}

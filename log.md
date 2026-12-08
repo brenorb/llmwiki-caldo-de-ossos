@@ -1298,3 +1298,7 @@ Lidas [22linhas do artigo](wiki/fontes/wapf-goose-stock.md),5.871caracteres, doi
 ## [2026-12-08] ingestão | Medidas de castanhas e chá com stevia
 
 Acrescentadas [duas fichas culinárias](wiki/temas/receitas-wapf-stevia.md), corrigindo uma omissão de extração: as medidas estavam no artigo. Conferidos o trecho97–111 e a página59 do PDF oficial; a escala de “300 graus” continua ausente. Mantidos stevia verde, variantes e rendimentos desconhecidos. O registro não declara leitura integral da revista nem incrementa a cobertura de artigos. A instrução de ingestão agora exige distinguir medidas não extraídas de medidas ausentes.
+
+## [2026-12-08] ingestão | Leitura integral EN250 e castanhas adjacentes
+
+Lidas386linhas/34.281caracteres do [episódio250](wiki/fontes/wapf-audio-en250-leitura.md), com publicidade/carta/encerramento. Preservados método parcial de castanhas6–8h e preparos de grãos, sem classificá-los como keto. Alegações de vitaminasB/K em grãos, cápsulas de gelatina patrocinadas e perda de peso de segunda mão foram separadas de análises/benefícios do caldo. Quatro hashes verificados e cobertura atualizada a54GUIDs/57versões, sem nova transcrição.

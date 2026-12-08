@@ -380,3 +380,7 @@ A nova leitura da [canjica](https://www.instagram.com/cozinhadepedra/p/CBxgKWiKP
 ### Revalidação das duas íntegras em26/11/2026
 
 Conferidos novamente [39/39 e48/48 textos de trechos](revalidacao-duas-lives-2026-11-26.json), nomes/ordem, término nos logs e remontagem byte a byte dos consolidados, com os mesmos hashes da auditoria anterior. O script de recuperação inteiro foi lido: sem timeout deASR/ffmpeg ou corte de duração. Não houve novaASR, nova medição das mídias já ausentes ou revisão de acurácia por escuta nesta conferência. [Tabela das duas lives](../wiki/fontes/cozinha-de-pedra-caldo.md#transcrição-integral-das-duas-lives-inicialmente-interrompidas)
+
+## 2026-12-08 · Leitura integral EN250 após EN253
+
+A [íntegra textual EN250](../wiki/fontes/wapf-audio-en250-leitura.md) acrescenta umGUID/uma versão com prova localizada:54GUIDs/57versões no universo426/435, restando372GUIDs/378versões sem prova integral localizada. Quatro hashes conferidos; áudio já processado em16blocos, sem novaASR. Método parcial de castanhas6–8h foi ligado à página de alternativas com stevia; anúncios e alegações sobre vitaminas não viraram composição de caldo. [Delta](wapf-audio-leituras-delta-en250-2026-12-08.json).

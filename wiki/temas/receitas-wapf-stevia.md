@@ -28,3 +28,7 @@ Não há açúcar ou farinha na lista. A composição depende das castanhas e da
 Para evitar açúcar adicional, a própria alternativa de diluir com água é a mais simples. Nas variantes fermentadas, o açúcar residual depende da bebida; “fermentada” não comprova ausência de carboidratos.
 
 O chá pode inspirar outra gelatina de hibisco, mas **a fonte não fornece uma fórmula de gelatina**. Veja as [opções de gelatina da wiki](receitas-gelatina.md) para distinguir propostas de adaptação das receitas originais. Nenhuma adaptação desta página foi testada em cozinha pela wiki.
+
+## Outra descrição do pré-preparo das castanhas
+
+No [episódio250](../fontes/wapf-audio-en250-leitura.md), a entrevistada descreve castanhas de molho em água salgada por6–8h, depois desidratadas. Não informa proporções, temperatura ou tempo de secagem. É uma fonte distinta, sem substituir o método remetido ao livro ou completar a temperatura ausente das castanhas com canela.

@@ -267,3 +267,7 @@ O [caldo de ganso](fontes/wapf-goose-stock.md) teve22linhas inteiras lidas pelo 
 ## Conferência focal de receitas com stevia
 
 A [nota de Allbritton](fontes/wapf-zapping-sugar-receitas.md) corrige a extração de duas receitas adjacentes e separa releitura focal do HTML, exame visual da página59 e extração mecânica das116 páginas do PDF. “300 graus” permanece sem escala. Esta conferência não aumenta a contagem de corpos integralmente lidos.
+
+## Leitura integral EN250
+
+A [nota do episódio250](fontes/wapf-audio-en250-leitura.md) cobre386linhas/34.281caracteres, inclusive anúncios e carta final. Quatro hashes originais reconferidos, sem novaASR/escuta. Aumento deB/K é alegado para grãos, publicidade de gelatina é suplemento e perda de peso é carta sem caldo; nenhum desses objetos foi promovido a análise ou benefício do caldo. Delta54GUIDs/57versões com prova integral localizada no universo426/435.

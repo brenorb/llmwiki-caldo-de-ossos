@@ -1,0 +1,52 @@
+{
+  "date": "2026-12-08",
+  "guid": "8b92eeec-c566-41e8-8e1f-e7c03d72c44c",
+  "episode": 250,
+  "title": "250: Neutralize anti-nutrients",
+  "page": "https://wisetraditions.libsyn.com/250-neutralize-anti-nutrients",
+  "media": "https://traffic.libsyn.com/secure/wisetraditions/Neutralize_anti-nutrients.mp3?dest-id=323969",
+  "language": "en",
+  "version": "original_v3",
+  "proof_kind": "root_agent_semantic_reading",
+  "full_available_asr_text_read": true,
+  "lines": 386,
+  "characters": 34281,
+  "read_ranges_inclusive": [
+    [
+      1,
+      130
+    ],
+    [
+      131,
+      260
+    ],
+    [
+      261,
+      386
+    ]
+  ],
+  "hashes_revalidated": {
+    "mp3": "9fb415df9651e2eb3a494e62b9568ecf31268ac1c6a37f5cbda67794033614de",
+    "txt": "f30d2c52d8d9845a75b600915528dd90684babbf21a41176abe1a3ef6b589ded",
+    "log": "c43e2ae1ad89ed79168162966844c0ea55fa9e3fef0a52dbf5c5111088fb8f76",
+    "verified.json": "efd84f0cbf9f207bacc7d592d71c0cb17594c6e3abae7f7e27dff8afe5334cc7"
+  },
+  "duration_seconds_from_prior_media_audit": 1857.378186,
+  "logged_chunks_from_prior_processing": 16,
+  "new_asr": false,
+  "new_full_audio_listening": false,
+  "private_fixed_catalog_sha256": "10b2bef544c4177988cdfea91d10716fbaeea5a6526d7497012bb6533169cb8e",
+  "semantic_summary": {
+    "culinary": "Adjacent oats, sourdough/pancakes and crispy nuts. Nuts soaked in salt water 6–8h then dehydrated; no quantities, salt concentration, drying temperature/time or final yield. No broth or gelatin dessert formulation.",
+    "vitamins": "Claims that grain soaking increases B vitamins and produces K; no B9-specific or broth assay.",
+    "sponsor": "Marrow, gelatin capsules and undenatured collagen are advertisements for supplements, not broth composition or efficacy.",
+    "anecdotes": "Personal digestive symptoms after granola/oats, other-person tolerance reports and closing second-hand lard/weight/cholesterol story; no isolated broth intervention.",
+    "clinical_context": "Gluten/celiac and infant-feeding claims retained as unvalidated interview claims, not operational advice or studies read."
+  },
+  "limits": [
+    "Whole386-line ASR including advertising, letter and outro read by agent; no new audio listening or ASR accuracy validation.",
+    "Books, shopping guides, claimed studies and websites only mentioned were not read by this step.",
+    "Historical customs and claimed benefits do not supply validated food-safety protocols.",
+    "All435 versions were not reread or rehashed in this delta."
+  ]
+}

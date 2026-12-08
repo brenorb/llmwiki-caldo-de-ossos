@@ -368,3 +368,6 @@
 
 - [WAPF B123:leitura integral, inventário e limites](wiki/fontes/wapf-health-corpos-b123.md)
 - [Carne gelificada, folhas/jarretes, feijão/rabos e outros usos: medidas B123](wiki/temas/receitas-wapf-corpos-b123.md)
+
+- [WAPF A124:leitura integral, versões e correções de extração](wiki/fontes/wapf-health-a124.md)
+- [Bases de sopa, ervas, molhos e alternativas com adoçantes: A124](wiki/temas/receitas-wapf-a124.md)

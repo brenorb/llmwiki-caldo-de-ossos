@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-08",
+  "bodies": 124,
+  "editorial": 96,
+  "secondary": 28,
+  "reading_by": "agents, not human reading/listening",
+  "source_partition_metadata_sha256": [
+    "803a43db175aaa84f2e3f5b9fc1b6d9fe9dc5ba8662121a280f8a1e4c3ab5ed7",
+    "3b7b16cf8267045727024564c70936002c71992addb076662d247d858cac8d7a"
+  ],
+  "private_final_manifest_sha256": "ff896ab67f1f2af50859ddf4fb8d0b970abf85ec0696ad7e968d13ac50713b31",
+  "private_ledger_sha256": "dbaf87c0393abc30e7c4de86c9ada701f17b76204250fdc3c8d1fa10c6057d32",
+  "public_inventory": "raw/wapf-health-a124-2026-12-08.jsonl",
+  "public_inventory_sha256": "6bfc4932a8f12c43f244a7236931d702c4af661500e1fd1b44a620716c28ccc8",
+  "root_checks": {
+    "all_original_TXT_HTML_files_rehashed": 248,
+    "all_read_ranges_cover_full_available_bodies": true,
+    "exact_fixed_partition_url_union": true,
+    "concise_notebook_and_source_note_read_completely": true,
+    "all124_bodies_reread_by_root": false,
+    "prior_root_E045_focal_and_PDF_page59": "raw/wapf-zapping-sugar-receitas-2026-12-08.json"
+  },
+  "private_concise_derivative_sha256_before_editorial_additions": "ac89b880c71b239c328db5394634a724c487094b7f05fba0b9200108c01d2803",
+  "comments42_newly_published": false,
+  "limits": [
+    "Exact A124 saved-body scope, not whole site.",
+    "Proofs and original bodies remain private; public inventory is metadata.",
+    "Chemical/supplement/clinical and infant contexts are not isolated adult broth evidence.",
+    "External studies/books/linked resources/images/audio are not automatically read."
+  ]
+}

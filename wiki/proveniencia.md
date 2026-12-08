@@ -275,3 +275,7 @@ A [nota do episódio250](fontes/wapf-audio-en250-leitura.md) cobre386linhas/34.2
 ## Fechamento B123 e união257
 
 O [lote B123](fontes/wapf-health-corpos-b123.md) reconcilia95editoriais/28secundários com o catálogo,246hashes físicos e faixas1–fim, preservando leitura por agentes e revisão principal do caderno/focalE125. Comentários42 já publicados não são novos. A união exata adiciona123URLs disjuntas às134:257/1022neste corte,765fora da prova pública; não se promove índice/alias a artigo independente ou bibliografia a estudo lido.
+
+## Fechamento A124 e união381
+
+O [A124](fontes/wapf-health-a124.md) completa96editoriais/28secundários, com inventário individual,248hashes físicos reconferidos e faixas1–fim conciliadas às partições originais. Revisão principal da derivação completa e adendos focais não são nova leitura dos124corpos. As omissões culinárias corrigidas eram de extração; unidades desconhecidas/divergentes permanecem explícitas. União381/1022após124URLs novas disjuntas de257; comentários42 já publicados não são novos.

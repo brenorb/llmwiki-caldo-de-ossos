@@ -563,3 +563,7 @@ As [castanhas com canela e o chá de hibisco](receitas-wapf-stevia.md) têm medi
 ## Carne gelificada e partes suínas do loteB123
 
 O [caderno B123](receitas-wapf-corpos-b123.md) acrescenta carne suína gelificada sem gelatina em pó, folhas com jarretes e crowder peas com rabos. Açúcar e acompanhamentos de milho/pão ficam explícitos; propostas de omitir açúcar/acompanhamentos são da wiki, sem teste ou macros. Inclui água de caranguejo usada como stock e preparos parciais sem completar medidas ausentes.
+
+## Bases vegetais e alternativas com adoçantes do loteA124
+
+O [caderno A124](receitas-wapf-a124.md) organiza bases de abobrinha, cubos de ervas e folhas para sopa, molhos/pasta de tomate e preparações de viagem. Bananas, maçãs, frutas secas e mel permanecem identificados no original; versões com menos açúcar são propostas separadas, sem teste. As medidas de alimentação infantil e relatos históricos mantêm seu contexto, sem transferir nutrientes da refeição inteira ao caldo.

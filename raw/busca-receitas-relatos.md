@@ -388,3 +388,7 @@ A [íntegra textual EN250](../wiki/fontes/wapf-audio-en250-leitura.md) acrescent
 ## 2026-12-08 · Corpos integrais B123 e união257
 
 A [nota B123](../wiki/fontes/wapf-health-corpos-b123.md) publica prova por objeto e [caderno culinário](../wiki/temas/receitas-wapf-corpos-b123.md), com3formulações, usos parciais, menções e índice123. Catálogo/246hashes/faixas conferidos;42comentários são remissão. A [união257](wapf-health-negativos-provas257-2026-12-08.json) contém134anteriores+123novasURLs sem sobreposição;765das1022permanecem fora da união pública neste corte. A124/C123 e fila519 têm etapas próprias, sem inclusão antecipada.
+
+## 2026-12-08 · Corpos integrais A124 e união381
+
+A [nota A124](../wiki/fontes/wapf-health-a124.md) e o [caderno de preparações](../wiki/temas/receitas-wapf-a124.md) publicam96editoriais/28secundários, com248hashes e faixas reconferidos. Os42comentários têm nota anterior. A [união381](wapf-health-negativos-provas381-2026-12-08.json) adiciona124URLs disjuntas às257;641das1022ficam fora da prova pública neste corte. C123 e fila519 não são incluídos antecipadamente.

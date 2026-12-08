@@ -1306,3 +1306,7 @@ Lidas386linhas/34.281caracteres do [episódio250](wiki/fontes/wapf-audio-en250-l
 ## [2026-12-08] ingestão | B123, carne gelificada e usos de partes suínas
 
 Publicado [B123](wiki/fontes/wapf-health-corpos-b123.md), com246hashes e faixas integrais conciliadas ao catálogo. Revisão principal do caderno completo e focal E125 confirma3formulações, medidas, discrepâncias e carboidratos originais. Comentários42 continuam na nota já publicada. [União negativa257](raw/wapf-health-negativos-provas257-2026-12-08.json) sem sobreposição com134; sem declarar site ou demais filas concluídos.
+
+## [2026-12-08] ingestão | A124, bases de sopa e alternativas com adoçantes
+
+Publicado [A124](wiki/fontes/wapf-health-a124.md), com248hashes/faixas conferidos e [caderno conciso](wiki/temas/receitas-wapf-a124.md). Preservados métodos/medidas, três preparos alemães em contexto infantil, divergência44/51g de açúcar e lacunas de escala térmica. Acrescentadas propostas adultas de redução de açúcar separadas dos originais, sem teste. [União381](raw/wapf-health-negativos-provas381-2026-12-08.json) sem sobreposição com257, mantendo pendências.

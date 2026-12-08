@@ -1,0 +1,15 @@
+# WAPF — leitura integral dos 124 corpos da partição A
+
+Foram lidos **124/124 corpos**: 96 editoriais e 28 secundários do catálogo A166. As provas se conciliam em 14 leituras anteriores, 58 da retomada, 38 de A3 e 14 de A4, sem faltas, extras ou duplicações. Os **42 comentários e seus ancestrais disponíveis** têm [nota e caderno próprios](wapf-health-comentarios-a42.md); não foram republicados como texto editorial. A leitura foi feita por agentes, incluindo referências, quadros, traduções presentes e finais. [Inventário de versões e provas](../../raw/wapf-health-a124-2026-12-08.jsonl).
+
+O [caderno culinário](../temas/receitas-wapf-a124.md) reúne métodos de sopa para viagem, bases vegetais, ervas congeladas, usos de caldo e preparações adjacentes. Ingredientes, medidas e tempos ficam junto à preparação correspondente. As [duas receitas com stevia](../temas/receitas-wapf-stevia.md) já possuem fichas próprias. Relatos históricos, alimentação infantil, fermentações descritas sem validação e produtos industriais ficam em contexto crítico; não são adaptações adultas da wiki.
+
+Os focais E039/E042/E044/E045 corrigiram **omissões de extração das sínteses anteriores**, sem recontar os corpos ou alterar as provas congeladas. E092 conserva as três preparações do alemão e seu adendo de campo estruturado. E069 mantém a divergência entre **44 g de açúcar publicados e 51 g na soma dos itens**. E045 preserva **“300 graus”, sem escala**; a conferência do PDF está na [nota específica](wapf-zapping-sugar-receitas.md).
+
+Este lote não contém ensaio que isole efeito clínico de caldo nem medição que permita transportar B9/K/cobre, glicina, GAG, colágeno ou outros nutrientes de leite, óleo, suplemento ou refeição inteira para uma porção de caldo. Folato/B12 em texto sobre cabelo não demonstram repigmentação por caldo. Opinião, publicidade, relato e estudo apenas citado conservam essas classificações.
+
+Os 110 corpos anteriores foram remetidos por identidade física, hash e faixas; A4 leu os 14 secundários restantes. Conferências mecânicas de arquivos não foram contadas como leitura. Imagens, áudio, referências vinculadas, livros e traduções externas não foram abertos por associação. Este fechamento cobre o catálogo A166, **não todo o site**: a fila independente de 173 corpos sem hits continua com checkpoint próprio. Originais completos e localizadores privados permanecem no acervo; hashes e faixas ficam no inventário bruto, sem sobrecarregar cada receita.
+
+[Cobertura](../cobertura.md) · [Proveniência](../proveniencia.md) · [Aquisição dos 921 alvos](wapf-health-aquisicao921.md).
+
+O agente principal leu a derivação concisa inteira, reconferiu248arquivos HTML/TXT e as faixas integrais, e conciliou as URLs com as duas partições originais. [Registro dessa revisão](../../raw/wapf-health-a124-revisao-2026-12-08.json). Não houve releitura principal dos124corpos. A [união381](../../raw/wapf-health-negativos-provas381-2026-12-08.json) adiciona124URLs às257anteriores sem sobreposição:381/1022neste corte,641fora da união pública.

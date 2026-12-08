@@ -1,0 +1,55 @@
+{
+  "date": "2026-12-08",
+  "guid": "609da225-4444-459f-8638-64b3bf92d4d3",
+  "episode": 247,
+  "title": "247: What's so good about fermented foods?",
+  "page": "https://wisetraditions.libsyn.com/247-whats-so-good-about-fermented-foods",
+  "media": "https://traffic.libsyn.com/secure/wisetraditions/Whats_so_good_about_fermented_foods.mp3?dest-id=323969",
+  "language": "en",
+  "version": "original_v3",
+  "proof_kind": "root_agent_semantic_reading",
+  "full_available_asr_text_read": true,
+  "lines": 428,
+  "characters": 35685,
+  "read_ranges_inclusive": [
+    [
+      1,
+      140
+    ],
+    [
+      141,
+      280
+    ],
+    [
+      281,
+      428
+    ]
+  ],
+  "hashes_revalidated": {
+    "mp3": "2b4c29516efe192c8bd0875506400a5bb05aa7fa7b234ba1e553b4f0431f3bb7",
+    "txt": "a2095a348042aaa3f971e725c5b9fd643b20922da91b9a3d9792c48b74186711",
+    "log": "c0a22fcb8225d111a5dfac4c5533805cf949e915a0278b69ae1eb98aae095f1c",
+    "verified.json": "0d9d3973355e79c7f6396cd08aee7a638ddcd04cb676aac10e133e24801b8225"
+  },
+  "duration_seconds_from_prior_media_audit": 1949.532132,
+  "logged_chunks_from_prior_processing": 17,
+  "new_asr": false,
+  "new_full_audio_listening": false,
+  "private_fixed_catalog_sha256": "2db982efec56f54fea6537fb3e289ea36469e060cf4c4fe8c2b4922ca37bd60b",
+  "semantic_summary": {
+    "target": "Fermented bones,skin andmeat in Sudan are mentioned ethnographically without species/quantities/salt/culture/temperature/time/yield or broth-making formula. Referenced400page book not read.",
+    "adjacent": "Sauerkraut/cabbage,saltedvegetables;about2tablespoonswheyperjarwithoutjarsize;fermentedcornmeal/drinks,kvass,kefir,kombucha named without completeformula. No gelatin dessert recipe.",
+    "carbohydrate_claim": "Guest treats sourkombuchataste as indication sugarconverted;not measured sugar concentration or evidence of zero carbs.",
+    "anecdotes": "Secondhand IBS remission after sauerkraut; constipation in probiotic-supplement user; historicalsleddogstamina. No isolated broth intervention/comparator.",
+    "TCM": "Guest calls sauerkraut coldfood inChineseMedicine, without specificsource or broth attribution.",
+    "sponsorship": "Oils/tallow/lung/thymus/colostrum product claims are advertising, not brothdata.",
+    "composition": "No B9/K/Cu/collagentype percentage assay or hairrepigmentation measure in broth."
+  },
+  "limits": [
+    "WholeASRincludingads/letter/outroreadbyagent;noaudioaccuracyverification.",
+    "HistoricalrecorddoesnotpreservefullASRcommandinthesefourartifacts;notreconstructed.",
+    "Digestion70%,vitaminC10fold,microbiota/immunepercentagesandcancerprotectionclaimsnotvalidatedbythisinterviewreading.",
+    "Fermentationandhistoricalpreservationperiodsarenotsanitaryprotocolsorbrothcookingtimes.",
+    "Childfeeding/substitutionofcareclaimsnottransposedintooperationaladvice;externalstudies/booksnotautomaticallyread."
+  ]
+}

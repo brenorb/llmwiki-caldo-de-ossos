@@ -282,3 +282,5 @@ O [cadernoB42](receitas-wapf-comentarios-b42.md#sorvete-de-cranberry-gelatina-é
 ## Carne suína que firma sem gelatina em pó
 
 A [souse de partes suínas e ossos de pescoço bovino](receitas-wapf-corpos-b123.md#carne-suína-gelificada-hogs-head-souse-meat) usa pés, orelhas, focinhos e rabos, depois refrigeração. O original drena a água da cocção; não é uma dose conhecida de gelatina dissolvida no caldo. A ficha preserva medidas e divergências, com pão/crackers como acompanhamentos separados.
+
+O [episódio247](../fontes/wapf-audio-en247-leitura.md) não mede açúcar residual da kombucha: a avaliação de sabor narrada não estabelece carboidratos zero nas balas. Também não fornece equivalência para substituir o açúcar de uma fermentação por adoçante.

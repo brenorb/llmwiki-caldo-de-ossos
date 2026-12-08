@@ -295,3 +295,7 @@ A [nota do catálogo8](fontes/mark-instantpot-receitas8.md) registra aquisição
 ## C173 sem hits e união676
 
 O [C173](fontes/wapf-health-sem-hits-c173.md) acrescenta173corpos completos com346hashes físicos, faixas1–fim, identidades da fila e173bylines/datas reconferidos. Revisor leu nota/caderno/crítico autorais e focaisC482/C518; não releu173originais inteiros.171hashes TXT representam173identidades, dois pares coincidentes mantidos. A [união676](../raw/wapf-health-negativos-provas676-2026-12-08.json) é disjunta de503, restando346fora das provas públicas. Um slug sensível usa WPID/hash da URL original; o localizador não é outra identidade. Imagens/anexos/mídias/destinos permanecem separados.
+
+## Leitura integral EN247
+
+O [EN247](fontes/wapf-audio-en247-leitura.md) cobre428linhas/35.685caracteres, anúncios/final e quatro hashes originais reconferidos. Ossos/pele fermentados são etnografia sem receita, sabor de kombucha não vira dosagem e chucrute não se confunde com suplemento ou caldo. Delta56GUIDs/59versões, sem novaASR/escuta nem leitura de livro/estudo por citação.

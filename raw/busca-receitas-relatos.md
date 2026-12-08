@@ -408,3 +408,7 @@ Consultas porgelatin/bonebroth/recipes em MDA, Mark Sisson e WAPF voltaram a loc
 ## 2026-12-08 · C173 antes sem hits e união676
 
 O [lote C173](../wiki/fontes/wapf-health-sem-hits-c173.md) fecha173textos disponíveis por agente:8876linhas/2.396.328caracteres,171hashes TXT distintos.346arquivos originais, faixas, fila e173datas/bylines conferidos. [Caderno12entradas](../wiki/temas/receitas-wapf-sem-hits-c173.md), sem promover todas a receitas completas. A [união676](wapf-health-negativos-provas676-2026-12-08.json) acrescenta173identidades disjuntas a503;346fora da prova pública. Chave SHA256 preserva umaURL cujo slug foi omitido por privacidade, com WPID alternativo sem nova soma. As filasA/B continuam em etapas próprias.
+
+## 2026-12-08 · Leitura integral EN247
+
+A [notaEN247](../wiki/fontes/wapf-audio-en247-leitura.md) acrescenta umGUID/uma versão:56GUIDs/59versões com prova,370GUIDs/376versões sem prova localizada na base426/435.428linhas/35.685caracteres lidos inteiros, quatro hashes reconferidos; sem novaASR. Osso/pele fermentados, soro por pote, sabor de kombucha e relatos foram classificados sem criar fórmula ou benefício de caldo. [Delta](wapf-audio-leituras-delta-en247-2026-12-08.json).

@@ -1,0 +1,19 @@
+{
+  "date": "2026-12-08",
+  "previous_delta": "raw/wapf-audio-leituras-delta-en249-2026-12-08.json",
+  "previous_delta_sha256": "04f1774d8b73fcbe2b68d4478c51915351c109fd4f0e1166cc33daf641ee81ab",
+  "previous_full435_table_sha256": "6a2490313049a356fd26f99666041496e01a51847e5030db4063f71fcbfdd188",
+  "new_proof": "raw/wapf-audio-en247-leitura-2026-12-08.json",
+  "added_guid": "609da225-4444-459f-8638-64b3bf92d4d3",
+  "added_version_sha256": "a2095a348042aaa3f971e725c5b9fd643b20922da91b9a3d9792c48b74186711",
+  "selected_guids": 426,
+  "whole_asr_versions": 435,
+  "guids_with_some_full_version_read": 56,
+  "en_guids_with_full_version_read": 46,
+  "es_guids_with_full_version_read": 10,
+  "versions_with_exact_full_reading": 59,
+  "guids_without_full_proof_located": 370,
+  "versions_without_exact_full_proof": 376,
+  "all435_versions_newly_rehashed": false,
+  "limits": "Oneexactreadingdelta;fourEN247originalsrehashed.No newASR/listeningorwhole435reread."
+}

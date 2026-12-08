@@ -1330,3 +1330,7 @@ Lidos oito corpos completos do [catálogo oficial](wiki/fontes/mark-instantpot-r
 ## [2026-12-08] ingestão | C173, molho de assado e textos antes sem hits
 
 Publicado [C173](wiki/fontes/wapf-health-sem-hits-c173.md), com346hashes/faixas e173bylines/datas conferidos. O [caderno](wiki/temas/receitas-wapf-sem-hits-c173.md) preserva medidas, amido/açúcar, traduções e contexto infantil, sem efeito isolado ou composição de caldo inferidos. FonteC482conferida sobre secagem a150graus sem escala e alternativas do molho. [União676](raw/wapf-health-negativos-provas676-2026-12-08.json),346fora da prova pública; um slug identificável foi omitido com rastreabilidade porhash/WPID. Não conclui A/B, destinos externos ou site inteiro.
+
+## [2026-12-08] ingestão | EN247, fermentação e açúcar residual
+
+Lido o [EN247](wiki/fontes/wapf-audio-en247-leitura.md) inteiro,428linhas/35.685caracteres, incluindo anúncios/final. Menções de osso/pele não viraram receita; sabor azedo não foi usado como análise de carboidratos. Relatos, suplemento e atribuição de medicina chinesa mantêm escopos próprios.56GUIDs/59versões com prova após quatro hashes conferidos, sem retranscrição ou escuta integral.

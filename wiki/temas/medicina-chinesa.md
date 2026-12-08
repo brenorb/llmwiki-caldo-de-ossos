@@ -74,3 +74,5 @@ A página [Nourishing the Postpartum Mom](https://www.westonaprice.org/podcast/2
 ## Tradução chinesa não é atribuição à tradição médica
 
 A leitura do [C173](../fontes/wapf-health-sem-hits-c173.md) inclui uma tradução em chinês tradicional das diretrizes WAPF. Ela recomenda caldo caseiro, mas o idioma não transforma o texto em fonte de medicina tradicional chinesa. A página checa de refluxo menciona um princípio geral dessa medicina sem atribuir a sopa a uma fórmula específica. Essas duas fontes ficam separadas das tradições e estudos discutidos acima; não acrescentam ensaio ou dosagem de componentes do caldo.
+
+No [EN247](../fontes/wapf-audio-en247-leitura.md), Fallon chama chucrute de alimento frio na medicina chinesa, sem tratado identificado ou fórmula de caldo. A fala foi registrada como atribuição da entrevistada, sem ampliar a evidência de uma preparação de caldo.

@@ -1338,3 +1338,7 @@ Lido o [EN247](wiki/fontes/wapf-audio-en247-leitura.md) inteiro,428linhas/35.685
 ## [2026-12-08] ingestão | EN245 e revisão focal com fscript
 
 Lido o [EN245](wiki/fontes/wapf-audio-en245-leitura.md) inteiro,484linhas/37.076caracteres, com anúncios/carta/final. Quatro originais reconferidos. Comparação focal23:35–24:10 via fscript/Ultra terminou após repetir fora do sandbox a falha de cache; não resolveu expressão ambígua e não recontou ASR integral. Preparações, relatos e publicidade separados; remetente privado omitido.57GUIDs/60versões com prova integral localizada.
+
+## [2026-12-08] ingestão | B173, caldo em traduções e chá com estévia
+
+Publicado [B173](wiki/fontes/wapf-health-sem-hits-b173.md),173corpos/8572linhas/2.484.355caracteres, com346hashes/faixas e173bylines/datas conferidos. [Caderno](wiki/temas/receitas-wapf-sem-hits-b173.md) preserva cinco menções incompletas, três limites, ingredientes de ficção e adjacentes; chá com pitada de estévia não estabelece macro ou troca na fermentação.29idiomas complementados com prova focal, sem recontar leitura. Slug/título de caso omitidos. União849/1022,173Afora da prova pública; não conclui todo o site.

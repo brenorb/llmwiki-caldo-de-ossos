@@ -32,3 +32,7 @@ O chá pode inspirar outra gelatina de hibisco, mas **a fonte não fornece uma f
 ## Outra descrição do pré-preparo das castanhas
 
 No [episódio250](../fontes/wapf-audio-en250-leitura.md), a entrevistada descreve castanhas de molho em água salgada por6–8h, depois desidratadas. Não informa proporções, temperatura ou tempo de secagem. É uma fonte distinta, sem substituir o método remetido ao livro ou completar a temperatura ausente das castanhas com canela.
+
+## Chá gelado com uma pitada de estévia
+
+Outra [página WAPF, B296](receitas-wapf-sem-hits-b173.md), sugere chá de ervas resfriado com **uma pitada de estévia**. Não informa erva, volume de água, temperatura/tempo de infusão ou rendimento. É uma menção incompleta, sem caldo ou gelatina. Os outros adoçantes citados ali — maple, melaço, Rapadura e mel — contêm açúcares; a denominação “natural” não demonstra adequação keto. Não se transportou a pitada para as doses das receitas acima.

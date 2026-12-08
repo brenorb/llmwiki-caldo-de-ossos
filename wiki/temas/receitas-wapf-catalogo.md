@@ -575,3 +575,5 @@ O [caderno C123](receitas-wapf-corpos-c123.md) preserva as duas extrações de l
 ## Molho marroquino e usos de caldo do loteC173
 
 O [caderno C173](receitas-wapf-sem-hits-c173.md) documenta galetos com molho de laranja/amêndoas,2xícaras de jus e kuzu/farinha. O molho original tem mel, licor, fruta e amido; propostas de redução desses ingredientes ficam separadas. Receitas adjacentes de fígado, limão e cenoura preservam medidas e variantes. Menções de caldo em traduções e orientação infantil histórica conservam seus contextos, sem virar evidência clínica ou receita de produção do caldo.
+
+O [caderno B173](receitas-wapf-sem-hits-b173.md) diferencia caldo de ossos nas traduções croata/holandesa de sopa de carne na dinamarquesa, sem medidas ou laudo de minerais. Acrescenta pele suína em diálogo de filme e chá com uma pitada de estévia como menções incompletas, sem criar receitas a partir de alegações clínicas ou ficção.

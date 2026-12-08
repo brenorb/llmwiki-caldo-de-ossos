@@ -387,3 +387,6 @@
 - [Wise Traditions247:fermentação de ossos/pele, carboidratos e relatos separados](wiki/fontes/wapf-audio-en247-leitura.md)
 
 - [Wise Traditions245: preparações parciais e frase ambígua revista com fscript](wiki/fontes/wapf-audio-en245-leitura.md)
+
+- [WAPF B173: textos completos, traduções e limites](wiki/fontes/wapf-health-sem-hits-b173.md)
+- [Caldo nas traduções, pele suína e chá com estévia: caderno B173](wiki/temas/receitas-wapf-sem-hits-b173.md)

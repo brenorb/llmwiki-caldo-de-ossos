@@ -303,3 +303,7 @@ O [EN247](fontes/wapf-audio-en247-leitura.md) cobre428linhas/35.685caracteres, a
 ## Leitura integral EN245 e comparação focal
 
 O [EN245](fontes/wapf-audio-en245-leitura.md) tem484linhas/37.076caracteres lidos pelo principal e quatro hashes originais reconferidos. Fscript/Ultra reviu23:35–24:10, sem resolver expressão de23:52; comando real, saída e falha anterior de cache preservados privadamente, com hashes públicos. Derivação focal não soma versão integral à base435. Preparações incompletas, relatos de leite cru e falas sanitárias mantêm seus limites. Delta57GUIDs/60versões; sem escuta ou novaASR integral.
+
+## B173 sem hits e união849
+
+O [B173](fontes/wapf-health-sem-hits-b173.md) reúne173corpos completos,8572linhas/2.484.355caracteres, com346hashes e173bylines/datas reconferidos. Principal leu as derivações completas, inclusive tabela168/registro crítico, e focais culinários; não segunda íntegra dos173originais.29idiomas suplementados por conferência focal com hashes, sem recontar corpos. A [união849](../raw/wapf-health-negativos-provas849-2026-12-08.json) é disjunta da676, restando173Afora da prova pública. Segundo slug sensível omitido; identidade exata por SHA da URL, WPID não é outra URL. Traduções não compartilham automaticamente formulação ou prova; minerais narrados não são ensaio do caldo.

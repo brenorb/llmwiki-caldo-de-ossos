@@ -1,0 +1,55 @@
+{
+  "date_started": "2026-11-26",
+  "date_completed": "2026-12-08",
+  "episode": 254,
+  "guid": "68c51e4d-8edc-4b94-a3c0-3cadd8c51fcf",
+  "language": "en",
+  "title": "254: Slow living",
+  "page": "https://wisetraditions.libsyn.com/254-slow-living",
+  "media": "https://traffic.libsyn.com/secure/wisetraditions/Slow_living.mp3?dest-id=323969",
+  "version": "original_v3",
+  "proof_kind": "root_agent_semantic_reading",
+  "full_available_asr_text_read": true,
+  "lines": 349,
+  "characters": 35160,
+  "read_ranges_inclusive": [
+    [
+      1,
+      120
+    ],
+    [
+      121,
+      240
+    ],
+    [
+      241,
+      349
+    ]
+  ],
+  "hashes_revalidated": {
+    "mp3": "b6024b70fe8f0d6b0eaf24af00d9efa4552fff1ea873144395d809bcce7e3948",
+    "txt": "5b330c227061bda93b7d7347fa31f2fca1c6ec708b449a0cf45e37d6b4113d5e",
+    "log": "8649d2d63244e41c84d5c497ffe62846e32c6b44b97f328db56703a1b69ca7c1",
+    "verified.json": "70fbf248af5220ac55de7d3e9d14ad97247df0ee9a0972debe76dfc3f1b06cc7"
+  },
+  "private_fixed_catalog_sha256": "0d6a86e9a12db314bb79eab56f2c8ef5ed7a1bd1f223706a8319345ec2a1a8c3",
+  "prior_processing_audit": "raw/wapf-audio-en-237-processamento-2026-11-26.json",
+  "duration_seconds_from_prior_media_audit": 1912.240522,
+  "duration_remeasured_now": false,
+  "new_asr": false,
+  "new_full_audio_listening": false,
+  "semantic_summary": {
+    "main_interview": "Hilda speakswithMaryandEmmaKingsley,foundersofLadyFarmer,aboutslowliving,mindfulness,clothingandconsumerhabits; notabrothtrial.",
+    "commercial_mentions": "Marrow,gelatincapsules,connectivetissue/collagen inAncestralSupplementsads at02:30–02:56and18:42–19:32; notbrothrecipeorcompositionassay.",
+    "nonculinary_soup": "Chemical soup at09:53–10:09 isametaphorforbody/emotions.",
+    "closing_letter": "At30:03–30:38,listenerletterdescribeswhatitsaysisascenefromGranHotelwithmeat,eggsandbrothafterchildbirthbloodloss. FictionalTVnarrativenotasobservedpatientoutcome;seriesnotconsulted.",
+    "complete_broth_or_gelatin_recipe_identified": false,
+    "broth_B9_K_Cu_or_repigmentation_trial_identified": false
+  },
+  "limits": [
+    "WholeavailableASRtextreadincludingintro,ads,closingletterandnotices; noperfectwordrecognitionclaim.",
+    "Noformulaforbrothorquantities,method,timing,yield,macros; nocompletionfromotherrecipes.",
+    "Referencedbook,film,series,studies,productsanddestinationsnotopenedbythisreading.",
+    "Historical17chunkprocessingproofseparatefromthenewsemanticreading; noASRrestart."
+  ]
+}

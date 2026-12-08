@@ -1,0 +1,19 @@
+{
+  "date": "2026-12-08",
+  "base_snapshot": "raw/wapf-audio-leituras-conciliacao426-2026-11-26.json",
+  "base_snapshot_sha256": "f1e5efb43b05139c7e11e296b6449cf84fa4c5ebc5dbc724f99935d7d0806130",
+  "new_proof": "raw/wapf-audio-en254-leitura-2026-12-08.json",
+  "added_guid": "68c51e4d-8edc-4b94-a3c0-3cadd8c51fcf",
+  "added_version_sha256": "5b330c227061bda93b7d7347fa31f2fca1c6ec708b449a0cf45e37d6b4113d5e",
+  "selected_guids": 426,
+  "whole_asr_versions": 435,
+  "guids_with_some_full_version_read": 52,
+  "en_guids_with_full_version_read": 42,
+  "es_guids_with_full_version_read": 10,
+  "versions_with_exact_full_reading": 55,
+  "guids_without_full_proof_located": 374,
+  "versions_without_exact_full_proof": 380,
+  "all435_versions_newly_rehashed": false,
+  "scope": "Oneexactsemanticreadingdelta; priorproofsandsupplementdeclarationspreserved,notreadagainorrehashedasawhole.",
+  "outside_base_video_2YLfm8iJZV8_not_added": true
+}

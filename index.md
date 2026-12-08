@@ -340,3 +340,5 @@
 
 - [The Oiling of America:vídeo1h16min28s transcrito eTXT integralmente lido](wiki/fontes/wapf-oiling-america-video.md)
 - [Scrapple de cabeça suína:descrição histórica, ingredientes e lacunas](wiki/temas/receitas-wapf-oiling-video.md)
+
+- [Wise Traditions254:íntegra lida, publicidade e cena ficcional de caldo](wiki/fontes/wapf-audio-en254-leitura.md)

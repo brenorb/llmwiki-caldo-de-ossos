@@ -1266,3 +1266,7 @@ Transcrito [vídeo1h16min28s](wiki/fontes/wapf-oiling-america-video.md),39/39 bl
 ## [2026-11-26] revisão |Completude multilíngue e remissão de relato existente
 
 [Instruções dawiki](AGENTS.md#pedidos-de-cobertura-completa) reforçam inventário exato e leitura de todos oscorpos pedidos: contexto lexical não exclui preparo fora do trecho ou emoutroidioma. As filas editoriais/secundárias passam a exigir íntegras antes dafila semhits, preservando etapas já congeladas. A [matriz](wiki/temas/relatos-e-evidencia.md) liga a íntegraEN258 ao relato deeczema anterior, sem novo caso independente. Processamento, autoria poragente, versões e privacidade mantêm controles separados.
+
+## [2026-12-08] ingestão |EN254:íntegra concluída e carta ficcional identificada
+
+Concluída [leitura de349 linhas/35.160 caracteres](wiki/fontes/wapf-audio-en254-leitura.md), iniciada em26/11. Conferidos quatro hashes originais; sem novaASR ou escuta. Publicidade de órgãos/gelatina e metáfora de sopa não são receitas; carta final descreve cena deGran Hotel, sem paciente observado ou efeito de caldo. [Base426](wiki/fontes/wapf-audio-leituras426.md) atualizada por delta para52GUIDs/55 versões com prova exata; tabela completa435 preserva snapshot anterior.

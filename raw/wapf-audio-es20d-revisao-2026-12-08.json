@@ -1,0 +1,763 @@
+{
+  "date": "2026-12-08",
+  "scope": "Public integration of twenty existing ASR texts, not newly transcribed or listened audio",
+  "source_manifest_SHA256": "3fff53647171d7f0e427514b13c0168af03d2d542f387c82e5267cbf5493edbc",
+  "B_QA_manifest_SHA256": "a5facbe0ded6a6eb4c18aca49194c286f46f45800f60f1d9e3dbd2a63a89a4bd",
+  "root_verification": {
+    "status": "PASS",
+    "manifest_files": 102,
+    "original_files": 80,
+    "delegated_units_recomputed": [
+      {
+        "episode": 134,
+        "range": [
+          1,
+          112
+        ],
+        "sha256": "1aa533f13b659884ff45574c8b1422372458ac8fa6d44cad2389c9f53760e9f8",
+        "delegated_reading_only": true
+      },
+      {
+        "episode": 134,
+        "range": [
+          113,
+          252
+        ],
+        "sha256": "95fa7df617d02214afc69b5c16951347326007565897caea703856e8158a7bd2",
+        "delegated_reading_only": true
+      },
+      {
+        "episode": 134,
+        "range": [
+          253,
+          389
+        ],
+        "sha256": "5d7591c9516b7139afc700dae18d8c46323440a2950741e560dfa6a1de051c93",
+        "delegated_reading_only": true
+      },
+      {
+        "episode": 134,
+        "range": [
+          390,
+          456
+        ],
+        "sha256": "53b4fda6d611df5c6c9ef0b4f30594b1960954f25477d9fac3eb6457ddf71fbb",
+        "delegated_reading_only": true
+      },
+      {
+        "episode": 133,
+        "range": [
+          1,
+          120
+        ],
+        "sha256": "13f7aa8c6a13c7b79f588c8f576435e07bb1cb7c9807f9d6a3c8a3505b9be776",
+        "delegated_reading_only": true
+      },
+      {
+        "episode": 133,
+        "range": [
+          121,
+          240
+        ],
+        "sha256": "f036942ab291b9dcfc13df476a9a4a2f25f3a4b9680d97792f0ea6b813ebb26e",
+        "delegated_reading_only": true
+      },
+      {
+        "episode": 133,
+        "range": [
+          241,
+          376
+        ],
+        "sha256": "b005244b5bd7d6d1d0b3beb74b27781d7dfbf87b045d1896e829477fab94d067",
+        "delegated_reading_only": true
+      },
+      {
+        "episode": 133,
+        "range": [
+          377,
+          408
+        ],
+        "sha256": "3c79a63e4ac58ea1c9e03422bee91a0b540f31171a1b04ce020b540f450a4867",
+        "delegated_reading_only": true
+      },
+      {
+        "episode": 132,
+        "range": [
+          1,
+          123
+        ],
+        "sha256": "160ae9e3a7fad469142ed96f07c84c05627c88c41fa92789ca4ebb7956fb00ed",
+        "delegated_reading_only": true
+      },
+      {
+        "episode": 132,
+        "range": [
+          124,
+          203
+        ],
+        "sha256": "32033cefb3364019339f9a4609573f5ddfdc8167a8ce9b674f07b7264cc5262f",
+        "delegated_reading_only": true
+      },
+      {
+        "episode": 131,
+        "range": [
+          1,
+          137
+        ],
+        "sha256": "191a0cde9bf85f219bf4d00ddc283f552de2977143cc05bca4cccdc3232dd87e",
+        "delegated_reading_only": true
+      },
+      {
+        "episode": 131,
+        "range": [
+          138,
+          225
+        ],
+        "sha256": "631cf57f83ca8cc04e95ddc9c7d9e6f4484e6838904f7702044d267f5e62e7da",
+        "delegated_reading_only": true
+      },
+      {
+        "episode": 131,
+        "range": [
+          226,
+          352
+        ],
+        "sha256": "3397bb13b6f3e361eb9869752237fedc25581d9eed3fb2bce488e4ce2ccb8851",
+        "delegated_reading_only": true
+      },
+      {
+        "episode": 130,
+        "range": [
+          1,
+          114
+        ],
+        "sha256": "2d52072f0f5a1f53e0b783cb68c3f48128f8082a6c77cc9c6823c8a992314d44",
+        "delegated_reading_only": true
+      },
+      {
+        "episode": 130,
+        "range": [
+          115,
+          242
+        ],
+        "sha256": "eb1086b32b119f3fd93b52d53f21a5fefeec82825f6adbd2a664f34f5c4e92cf",
+        "delegated_reading_only": true
+      },
+      {
+        "episode": 130,
+        "range": [
+          243,
+          313
+        ],
+        "sha256": "d0bd59976bfaf7346f8ff03ef3160d576fed06f14362f92bb2fcc4f563a4a10c",
+        "delegated_reading_only": true
+      },
+      {
+        "episode": 129,
+        "range": [
+          1,
+          127
+        ],
+        "sha256": "d5b5806061cc176210423a400b26179f72782860ff10f81093aa0de068a838f8",
+        "delegated_reading_only": true
+      },
+      {
+        "episode": 129,
+        "range": [
+          128,
+          252
+        ],
+        "sha256": "4b6dbefde2e3a343a9a133c69b61beda3c032ff1da34af9c03fbbc45eca53e20",
+        "delegated_reading_only": true
+      },
+      {
+        "episode": 128,
+        "range": [
+          1,
+          112
+        ],
+        "sha256": "68dafa21ee0a8f1c1f7ebf00ba4123234077899b15df7f6a48fba994be548b90",
+        "delegated_reading_only": true
+      },
+      {
+        "episode": 128,
+        "range": [
+          113,
+          232
+        ],
+        "sha256": "f18b1e3b4d90dccea6064d77b167b81974e52a1854aa9677b694f7cc1a7f172e",
+        "delegated_reading_only": true
+      },
+      {
+        "episode": 128,
+        "range": [
+          233,
+          322
+        ],
+        "sha256": "89871390f853cf497f36fac4a14b209a4588007aa3f73fd5c880002115074ad3",
+        "delegated_reading_only": true
+      },
+      {
+        "episode": 127,
+        "range": [
+          1,
+          105
+        ],
+        "sha256": "ca0a18b151c6d8fb8c59073230e76d87bb1492236967dafa14f5fb5f2d5579a4",
+        "delegated_reading_only": true
+      },
+      {
+        "episode": 127,
+        "range": [
+          106,
+          225
+        ],
+        "sha256": "39c19fe9b1fa7ff56ece014b18be859e71803f4f063967be2e234e8c6ba0a449",
+        "delegated_reading_only": true
+      },
+      {
+        "episode": 127,
+        "range": [
+          226,
+          292
+        ],
+        "sha256": "03ca178bce6c1ac52d9232b062053ea4b431f6dd3571f8303dabacb06408c71a",
+        "delegated_reading_only": true
+      },
+      {
+        "episode": 126,
+        "range": [
+          1,
+          121
+        ],
+        "sha256": "6a9eb7c6e8f8fba76affbf5c039ed7e28b942d8aa226c2a72caa7bb260f83d0a",
+        "delegated_reading_only": true
+      },
+      {
+        "episode": 126,
+        "range": [
+          122,
+          256
+        ],
+        "sha256": "42a65b0df8c8827c3706f84197feca4b3ee808f0be47d1f8e0f6872b93110277",
+        "delegated_reading_only": true
+      },
+      {
+        "episode": 126,
+        "range": [
+          257,
+          377
+        ],
+        "sha256": "0c4cff08738402e8b32feabce387d1d35a3b2150a10d8956310a31700470c607",
+        "delegated_reading_only": true
+      },
+      {
+        "episode": 125,
+        "range": [
+          1,
+          106
+        ],
+        "sha256": "d324a0c34771df3344d0e83396d4601714d127cb7b0835a47f2cf2b90c5984a7",
+        "delegated_reading_only": true
+      },
+      {
+        "episode": 125,
+        "range": [
+          107,
+          220
+        ],
+        "sha256": "dfbda91a4197f0a5cb70692f8ceaa03df3907369e01f040a91e51d4b1060f584",
+        "delegated_reading_only": true
+      },
+      {
+        "episode": 125,
+        "range": [
+          221,
+          336
+        ],
+        "sha256": "b2a53442a0a4a390f0c85859aaa94d389678d9ab6c6d7ffb365d76aa915a3a7a",
+        "delegated_reading_only": true
+      },
+      {
+        "episode": 125,
+        "range": [
+          337,
+          401
+        ],
+        "sha256": "98da509f40964ebd9b6a6e927bb501ee560600423d1910ebdd535af8f6502e7d",
+        "delegated_reading_only": true
+      },
+      {
+        "episode": 124,
+        "range": [
+          1,
+          110
+        ],
+        "sha256": "0376fae3870718f2610087519ff3c3e03416f363e01d5f7aff49c0c03ec93254",
+        "delegated_reading_only": true
+      },
+      {
+        "episode": 124,
+        "range": [
+          111,
+          234
+        ],
+        "sha256": "755d9b7a989d0002af88eceb06f2f531cb4523968f4041fdd9b9e81bb9ca4f95",
+        "delegated_reading_only": true
+      },
+      {
+        "episode": 124,
+        "range": [
+          235,
+          352
+        ],
+        "sha256": "5dbbdaa37d61822d7c229d32d25efef0efa9baebc58a267d88d11b903b5836a0",
+        "delegated_reading_only": true
+      },
+      {
+        "episode": 124,
+        "range": [
+          353,
+          385
+        ],
+        "sha256": "a99878199f4b731d95def072a741f7f53f80978077ce7da9e18f4249bf640102",
+        "delegated_reading_only": true
+      },
+      {
+        "episode": 123,
+        "range": [
+          1,
+          96
+        ],
+        "sha256": "b43c9be6d12b10c82c08b0570c00554a7aeee303560edd4738640982c16fe8bd",
+        "delegated_reading_only": true
+      },
+      {
+        "episode": 123,
+        "range": [
+          97,
+          242
+        ],
+        "sha256": "ca5d4afe0d7ffaecbc77addb3f3c0ca20e9b384e69a582fa9304c28e6c7f58c0",
+        "delegated_reading_only": true
+      },
+      {
+        "episode": 123,
+        "range": [
+          243,
+          375
+        ],
+        "sha256": "17b8e4416ecf83e103233067623aa512e081cec6dc0611c12a3d7fe6b30661aa",
+        "delegated_reading_only": true
+      },
+      {
+        "episode": 123,
+        "range": [
+          376,
+          376
+        ],
+        "sha256": "6d2ca80cf4dc6dfc7bed7c391f1ab1f576b8adc3848a5c35f15bbf78c9a25fb6",
+        "delegated_reading_only": true
+      },
+      {
+        "episode": 122,
+        "range": [
+          1,
+          124
+        ],
+        "sha256": "4870354af74968cb621147ae32ade6fc3fee74e2b782e5ee968f9da32d93e51b",
+        "delegated_reading_only": true
+      },
+      {
+        "episode": 122,
+        "range": [
+          125,
+          254
+        ],
+        "sha256": "367e10e11fe6c2bf3c3291c0efe75bb8da474b74cf696219be33c21334ac0304",
+        "delegated_reading_only": true
+      },
+      {
+        "episode": 122,
+        "range": [
+          255,
+          284
+        ],
+        "sha256": "44dc558d041546a325b93005408faf3e6f48453093215cbc514fd32f92899b33",
+        "delegated_reading_only": true
+      },
+      {
+        "episode": 121,
+        "range": [
+          1,
+          85
+        ],
+        "sha256": "6879144647696a96727fe957d3d63ac480a812563b3fc003ad0760f907a7d856",
+        "delegated_reading_only": true
+      },
+      {
+        "episode": 121,
+        "range": [
+          86,
+          170
+        ],
+        "sha256": "353df7fb20560b2b2f058a566348448f4bb6dfe6e0061b467cbe0123b6944eec",
+        "delegated_reading_only": true
+      },
+      {
+        "episode": 121,
+        "range": [
+          171,
+          257
+        ],
+        "sha256": "c08085289cbc1cada9488c00d7e5e4f7403dabe9f0ac2b03dd01c56aa31bb9e8",
+        "delegated_reading_only": true
+      },
+      {
+        "episode": 120,
+        "range": [
+          1,
+          124
+        ],
+        "sha256": "1a922986a0bfbca16912e94aa3f584ba1b81302c5cd005366ddedfb68bee2239",
+        "delegated_reading_only": true
+      },
+      {
+        "episode": 120,
+        "range": [
+          125,
+          261
+        ],
+        "sha256": "28e7fe767c38b864dc1908f629a87c9ddc121d3226c6c492efa1c79e95279f47",
+        "delegated_reading_only": true
+      },
+      {
+        "episode": 120,
+        "range": [
+          262,
+          308
+        ],
+        "sha256": "cf66eb33fd1d6155638b938564df59e638a1707cdfafadbac3329d0cad2fa3ec",
+        "delegated_reading_only": true
+      },
+      {
+        "episode": 119,
+        "range": [
+          1,
+          79
+        ],
+        "sha256": "205614e5d4079daf1dab2e0e6fc6c9f3cdab814e60429ed0dcd14b71dd5d9dd6",
+        "delegated_reading_only": true
+      },
+      {
+        "episode": 119,
+        "range": [
+          80,
+          195
+        ],
+        "sha256": "d8d3281b644ba180d43f6645b0615720c615072134aea9866ba37f926528881d",
+        "delegated_reading_only": true
+      },
+      {
+        "episode": 119,
+        "range": [
+          196,
+          204
+        ],
+        "sha256": "cdfe348ea9e36c2459599a3a3c0dd91fb225d96f6ea2fd6b782d4105c331876d",
+        "delegated_reading_only": true
+      },
+      {
+        "episode": 118,
+        "range": [
+          1,
+          95
+        ],
+        "sha256": "39461deaf4f5c98267077d19cd2d4d7acd75455e2a8f174a17f47a5e3a248633",
+        "delegated_reading_only": true
+      },
+      {
+        "episode": 118,
+        "range": [
+          96,
+          143
+        ],
+        "sha256": "53449dbc63eb797f403820fe43a6bf2c19b6e3135a6f5701e93fad8ff9175d96",
+        "delegated_reading_only": true
+      },
+      {
+        "episode": 117,
+        "range": [
+          1,
+          122
+        ],
+        "sha256": "e1d770c33b5d358e97691855fc6eb5a30d0fd415bc1e78b6a3585a73cef5c394",
+        "delegated_reading_only": true
+      },
+      {
+        "episode": 117,
+        "range": [
+          123,
+          224
+        ],
+        "sha256": "22705ddeb213e04d470692534db6c00b89068ecf15f3a51d22756285928f6ddb",
+        "delegated_reading_only": true
+      },
+      {
+        "episode": 117,
+        "range": [
+          225,
+          316
+        ],
+        "sha256": "1a9e0309e5042d2003f6067821e1a6ac4324268d590f5a79d72febe3c3d1ffaa",
+        "delegated_reading_only": true
+      },
+      {
+        "episode": 116,
+        "range": [
+          1,
+          139
+        ],
+        "sha256": "93e7075e1ca3111e8147400b3782094b09336e42e57733b7688d208b27adae03",
+        "delegated_reading_only": true
+      },
+      {
+        "episode": 116,
+        "range": [
+          140,
+          144
+        ],
+        "sha256": "73112cd769be82573a839b6f76f5a5390cb8e2e0fd6377bef3901e9cf440fddf",
+        "delegated_reading_only": true
+      },
+      {
+        "episode": 115,
+        "range": [
+          1,
+          110
+        ],
+        "sha256": "099369acf21982e23b05902ab0667e7ac678f5dd7ed99fc59ef4aaf10debf557",
+        "delegated_reading_only": true
+      }
+    ],
+    "lines": 5903,
+    "chars": 736161,
+    "RSS_identities_verified": 20,
+    "root_whole_original_reading": false,
+    "root_semantic_reading": {
+      "Markdown_derivatives": 3,
+      "structured_preparations": 13,
+      "primary_focal_lines": 109,
+      "primary_focal_versions": 4,
+      "outputs": [
+        "2ceb33",
+        "c2c6b3",
+        "8a17bf",
+        "b434e0",
+        "fddfe3"
+      ]
+    },
+    "corrections_planned": [
+      "B locator EP121L123–126",
+      "Root precise original EP133L155: fat from other cows, not generic other animals"
+    ],
+    "limits": "Integrity and delegated-proof reconstruction are not new semantic reading or listening."
+  },
+  "raw_original_SHA256": "97e44daea1267cc2f53e4b27c93848be7996fdad2033af0c86885ea54cae375b",
+  "raw_public_SHA256": "2654aa9590dfbb9ce1d01d904bd6369fc42de70a0a0f0115d410a3f6b99173df",
+  "refinements": [
+    {
+      "episode": 121,
+      "before": "L37–51, 00:05:41–00:08:39; L202–205 e229–234",
+      "after": "L37–51, 00:05:41–00:08:39; L202–205 e229–234; L123–126, 00:26:39–00:27:37",
+      "reason": "B locator correction, independently confirmed by root EP121L120–128"
+    },
+    {
+      "episode": 133,
+      "before": "Não inserir salga, corte fino, cura, forno ou desidratador por prática conhecida. Gordura de outros animais oferecida por processador é relato de preferência/sabor, não proporção ou fórmula.",
+      "after": "Não inserir salga, corte fino, cura, forno ou desidratador por prática conhecida. Gordura de outras vacas oferecida por processador é relato de preferência/sabor, não proporção ou fórmula.",
+      "reason": "Root original EP133L155 specifies other cows; does not determine species of all dry meat"
+    }
+  ],
+  "baseline_public_SHA256": "c2a005df218d05c381ecea28d611d866f3edb69dc952987a01bd2ab8c5bc8e3d",
+  "table_after_SHA256": "9ea5a5c6183152846d9c581b79979afaa0b52d2b03e73d4d3b4be93ff1a90982",
+  "before": {
+    "versions": 158,
+    "GUIDs": 152
+  },
+  "after": {
+    "versions": 178,
+    "GUIDs": 172
+  },
+  "changes": [
+    {
+      "guid": "c09b0a61-9356-4bd7-b00e-cec56f1f8713",
+      "episode": 134,
+      "version": "original_v3",
+      "txt_sha256": "70fa270bc7ecc43eceb150ba0e0bbbcc6c7de84a9f98544e91892ac8371c3541",
+      "pointer": "$.items[0]"
+    },
+    {
+      "guid": "13d856fb-1e06-4b91-b9b9-4234d4371d5e",
+      "episode": 133,
+      "version": "original_v3",
+      "txt_sha256": "aeda34e703170d4b95d1b8ea7fa82b9b2b98a939a172c1ad1cee6b4e26f487ea",
+      "pointer": "$.items[1]"
+    },
+    {
+      "guid": "7dfd8d12-288d-47dd-8830-4efdfbcfc1cf",
+      "episode": 132,
+      "version": "original_v3",
+      "txt_sha256": "e64bfa3d0da4c0dc2fcf065dcdf781fad125257562e3535dc6211c8f90d5160b",
+      "pointer": "$.items[2]"
+    },
+    {
+      "guid": "3e826ff7-4247-4e1b-8b4b-d18d14feae04",
+      "episode": 131,
+      "version": "original_v3",
+      "txt_sha256": "2293c9639b3def7c2bb687461f1da97f69508566185b35649fd7fdf25b8c5ddc",
+      "pointer": "$.items[3]"
+    },
+    {
+      "guid": "b0b7ac4b-bf2d-4743-bcc5-d480ff773222",
+      "episode": 130,
+      "version": "original_v3",
+      "txt_sha256": "09c9a3c4f8d3e949537a8331846388acad57316a614b7f57700d177dcb057e31",
+      "pointer": "$.items[4]"
+    },
+    {
+      "guid": "baf80492-95fe-4b9f-860a-ff4cc41b0d32",
+      "episode": 129,
+      "version": "original_v3",
+      "txt_sha256": "b7e7946c4e6c7fee5d4fd3fb5b5dbf25b80b1a8519cbe6e97342e62ba8de1ae2",
+      "pointer": "$.items[5]"
+    },
+    {
+      "guid": "d2508799-0f2b-4039-b198-4eb42a31d7bf",
+      "episode": 128,
+      "version": "original_v3",
+      "txt_sha256": "9f906a054d6312c1da900ac84e2e45c46eba193a1b924e840d1cdb4f6d8b0330",
+      "pointer": "$.items[6]"
+    },
+    {
+      "guid": "c304cb82-1bbe-43f8-81d5-e19be71bf143",
+      "episode": 127,
+      "version": "original_v3",
+      "txt_sha256": "6421f330ac8565f62aea313391426caf46e809248e31ad56b6c6b15ea556ebf2",
+      "pointer": "$.items[7]"
+    },
+    {
+      "guid": "1108e22f-817e-46ea-930d-09cd956e882a",
+      "episode": 126,
+      "version": "original_v3",
+      "txt_sha256": "34ca69919fea1d5cf616130ba515248732ae9de0ff282c782f3aa0bcefbc4eda",
+      "pointer": "$.items[8]"
+    },
+    {
+      "guid": "f721cdd9-367e-4446-9138-bb3bbd7d5b91",
+      "episode": 125,
+      "version": "original_v3",
+      "txt_sha256": "cd13965dc8e083fc291a102127d29b49d5bc4ba0e3e42d89e94f879374b9af2b",
+      "pointer": "$.items[9]"
+    },
+    {
+      "guid": "d10ab292-d8ef-4471-b321-ad9cf1211911",
+      "episode": 124,
+      "version": "original_v3",
+      "txt_sha256": "5694397374b19f40fba99e9546f12e0cbca145d9680e19453aedb6801a6d1873",
+      "pointer": "$.items[10]"
+    },
+    {
+      "guid": "39b1faed-e6aa-4b43-af6f-097af225ca42",
+      "episode": 123,
+      "version": "original_v3",
+      "txt_sha256": "db0d1d62d3b57b0bd9ed88c10228021371d8b6f091be05784bbfaeffc9001de6",
+      "pointer": "$.items[11]"
+    },
+    {
+      "guid": "4005de91-f06b-4fbc-9c7a-089df291bf59",
+      "episode": 122,
+      "version": "original_v3",
+      "txt_sha256": "b7f4eb04ca7ebaae89e838d01a6727c482d2118bcac34a3818c348c6ed611a3a",
+      "pointer": "$.items[12]"
+    },
+    {
+      "guid": "ca64638b-b1a1-4680-9b80-8b23f0032e81",
+      "episode": 121,
+      "version": "original_v3",
+      "txt_sha256": "a7e7243f1d86dd62622d198011eb5ee317d06d0301463c9179d8d190136e6700",
+      "pointer": "$.items[13]"
+    },
+    {
+      "guid": "5fe8f1b9-4b14-4698-a3ac-c6ffbe5d313d",
+      "episode": 120,
+      "version": "original_v3",
+      "txt_sha256": "5cd3e5d5dc3e5b8ca544590a993195a46bea0f80716c679fa798b6330062ea27",
+      "pointer": "$.items[14]"
+    },
+    {
+      "guid": "f20f09e9-f5e9-4916-a8a0-ad1dcdd89fae",
+      "episode": 119,
+      "version": "original_v3",
+      "txt_sha256": "6ea6211c44baa7f7b3f90ba7573bfc25ff055471f1b645d76556eeb1575cdf43",
+      "pointer": "$.items[15]"
+    },
+    {
+      "guid": "de1a5790-5951-4d58-ba9f-f8c6f0dbc186",
+      "episode": 118,
+      "version": "original_v3",
+      "txt_sha256": "f4e7aae8c67dcc82cbaac9decc4d0d3110e41aa564a88826e8150c00c0304bf2",
+      "pointer": "$.items[16]"
+    },
+    {
+      "guid": "90834b65-4190-44c3-a511-b8df5c0878ab",
+      "episode": 117,
+      "version": "original_v3",
+      "txt_sha256": "d6e2020b57dbcce1c7d30b0eb0596d72b842f079a3030dc2d174b9dee3c76a8d",
+      "pointer": "$.items[17]"
+    },
+    {
+      "guid": "48fc5fe2-fae1-424d-b2c2-0951e4aec134",
+      "episode": 116,
+      "version": "original_v3",
+      "txt_sha256": "0ad3efce72470bbc44fa785acd610948bd13230244d44cb4751396f2df89c372",
+      "pointer": "$.items[18]"
+    },
+    {
+      "guid": "5f6d9de1-ca98-4e05-8c96-ec9e6880c85c",
+      "episode": 115,
+      "version": "original_v3",
+      "txt_sha256": "3c0bbab54d156ee7163833f8801f49cf1c159a2a975447587431939c6b37d821",
+      "pointer": "$.items[19]"
+    }
+  ],
+  "unchanged_rows": 415,
+  "only_changed_columns": [
+    "exact_full_reading_proof",
+    "reading_proof_locators"
+  ],
+  "preserved_public15c_locators": true,
+  "extra_repairs_outside435": 10,
+  "versions_including_extras": 188,
+  "new_GUIDs_acquired": 0,
+  "new_ASR": 0,
+  "listening": false,
+  "limits": "Agent reading proof is not fidelity, clinical efficacy, food safety or complete-site coverage. B QA has its declared focal scope; root did not reread all narrative fields.",
+  "public_projection_checks": {
+    "structured_preparations": 13,
+    "raw_refinements_verified": 2,
+    "version_locators_checked": 20,
+    "Markdown_files": 315,
+    "local_links": 3623,
+    "broken_links": 0,
+    "privacy_checked_files": 14,
+    "privacy_pattern_findings": 0
+  },
+  "public_files_SHA256": {
+    "raw/wapf-audio-es20d-leituras-2026-12-08.json": "2654aa9590dfbb9ce1d01d904bd6369fc42de70a0a0f0115d410a3f6b99173df",
+    "raw/wapf-audio-versoes435-es20d-2026-12-08.tsv": "9ea5a5c6183152846d9c581b79979afaa0b52d2b03e73d4d3b4be93ff1a90982",
+    "wiki/fontes/wapf-audio-es20d-leituras.md": "e244b1427b611daa550f72de204312cd73b964839731faa6f55e3b41ae2638af",
+    "wiki/fontes/wapf-audio-es20d-inventario.md": "38fd5e50cd054caa316d5483e642246d6d77b2fba4917a0b9d2fa23c089860e2",
+    "wiki/temas/receitas-wapf-audio-es20d.md": "78ca5dd36b5083aaa637d82a1b26ee9736337f6d066740cd5a11ba8e03336cca"
+  }
+}

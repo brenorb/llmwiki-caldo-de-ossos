@@ -8,6 +8,8 @@
 
 ### Cozinha
 
+- [Banha, biscuits, batatas e proteína de caldo: vinte episódios ES20d](wiki/temas/receitas-wapf-audio-es20d.md)
+
 - [Molho, mingau, smoothie e menções de caldo nos dez PDFs PDF10b](wiki/temas/receitas-wapf-pdf10b.md)
 
 - [Galinha velha para caldo, ovos e fermentados nos quinze textos ES15c](wiki/temas/receitas-wapf-audio-es15c.md)
@@ -450,3 +452,5 @@
 - [Caldo, fermentados e receitas adjacentes, originais e carboidratos: cadernoA173](wiki/temas/receitas-wapf-sem-hits-a173.md)
 
 - [Dez PDFs WAPF: Spring 2010, pareceres e limites do lote10b](wiki/fontes/wapf-pdf10b-leitura.md)
+
+- [Vinte ASRs ES20d: versões, autoria, inventário e limites](wiki/fontes/wapf-audio-es20d-leituras.md)

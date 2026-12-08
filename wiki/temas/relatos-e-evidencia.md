@@ -1,5 +1,7 @@
 # Caldo de ossos · Relatos e evidência por desfecho
 
+As alegações sobre banha, vitaminas e suplementos no [lote ES20d](../fontes/wapf-audio-es20d-leituras.md) pertencem às entrevistas. Não houve exame de laudo/rótulo ou estudo primário nesse lote; números de vitamina D por colher não são composição confirmada de banha ou caldo.
+
 O [lote PDF10b](../fontes/wapf-pdf10b-leitura.md) separa recomendação editorial, relato etnográfico secundário, resenha terapêutica e publicidade de medidas de caldo ou ensaios humanos. A resenha do GAPS e elogios ao tutano não demonstram causalidade; percentuais de fitato de grãos e estudos de soja não são resultados de consumo de caldo.
 
 Os depoimentos do [destaque Sucessos, do Cozinha de Pedra](https://www.instagram.com/stories/highlights/18120103564175023/), registram mudanças percebidas por quem escreveu ou por familiares. A conferência visual dos 65 cartões identificou republicações e atualizações de casos já divulgados. As mensagens não informam o total de consumidores, incluem pouco contexto sobre dieta, exercício ou tratamentos concomitantes e selecionam quem resolveu relatar uma melhora. Cada linha compara a alegação com a intervenção que foi realmente estudada. [Índice de relatos por cartão](../fontes/cozinha-de-pedra-caldo.md#destaque-sucessos)

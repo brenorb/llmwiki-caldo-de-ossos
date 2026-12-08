@@ -1,5 +1,7 @@
 # Receitas de caldo de ossos
 
+No [lote ES20d](receitas-wapf-audio-es20d.md), proteína de caldo é um produto citado em conversa sobre suplementos. Não há fórmula de produção, dose de gelatina ou diluição; a lista comercial contraditória foi preservada e não virou receita.
+
 O [lote PDF10b](receitas-wapf-pdf10b.md) descreve arroz cozido em caldo com manteiga, sem proporções do caldo, e recomendações culturais/comerciais sem fórmula. O preparo do arroz que conserva líquido é distinto do método de escorrer e enxaguar; nenhum fornece composição medida ou receita completa de produção do caldo.
 
 A [página de preparo](preparo.md) já reunia técnicas e referências para caldos de frango, bovino e tonkotsu. As fichas abaixo dão quantidades e tempos para cozinhar em casa. Quando quiser usar o caldo em bebidas ou [sobremesas](receitas-gelatina.md), separe uma parte antes de adicionar sal e aromáticos fortes.

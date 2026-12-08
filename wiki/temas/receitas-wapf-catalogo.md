@@ -1,5 +1,7 @@
 # Weston A. Price Foundation · Catálogo de receitas com caldo ou gelatina
 
+O [lote ES20d](receitas-wapf-audio-es20d.md) preserva biscuits (2 tazas de farinha, 6 cucharadas de banha e1 taza de leite ou leite/kefir), derretimento/coagem de gordura e duas frituras de batata. São preparos adjacentes com lacunas explícitas; proteína de caldo aparece como produto, sem fórmula doméstica. Opções de adoçantes não receberam doses ou equivalências inventadas.
+
 O [lote PDF10b](receitas-wapf-pdf10b.md) acrescenta molho de mostarda, mingau, smoothie, uso incompleto de caldo no arroz e menções de tutano. As 43 fichas incluem métodos adjacentes e publicidade; não são 43 receitas de caldo. Medidas, variantes, carboidratos e propostas não testadas estão lado a lado.
 
 Os cadernos finais de [miúdos, Bacon Soup e caldos tradicionais](receitas-wapf-medidas-health7b.md) e [sopas escocesas, pele e pés suínos](receitas-wapf-medidas-health8.md) preservam as fórmulas completas disponíveis e as descrições incompletas, com adaptações de carboidratos e versões diferenciadas.

@@ -1,13 +1,13 @@
 # Wise Traditions — conciliação de leituras de426 GUIDs
 
-O universo é a seleção fixa **237EN +189ES**, dentro dos RSS608EN/189ES. Há **435 versões ASR integrais** locais:426 originais, seis Ultra, duas V3chunk32 e uma execução isolada nova deEN181. A montagem corrigida de181 é derivação separada, sem nova passagem ASR integral. [Tabela atual de todas as435 versões](../../raw/wapf-audio-versoes435-es15c-2026-12-08.tsv) · [Provas e estados por versão](../../raw/wapf-audio-leituras-conciliacao426-2026-11-26.json).
+O universo é a seleção fixa **237EN +189ES**, dentro dos RSS608EN/189ES. Há **435 versões ASR integrais** locais:426 originais, seis Ultra, duas V3chunk32 e uma execução isolada nova deEN181. A montagem corrigida de181 é derivação separada, sem nova passagem ASR integral. [Tabela atual de todas as435 versões](../../raw/wapf-audio-versoes435-es20d-2026-12-08.tsv) · [Provas e estados por versão](../../raw/wapf-audio-leituras-conciliacao426-2026-11-26.json).
 
-| Controle | Base conciliada26/11 | Após181 e11novos,26/11 | Estado08/12,após ES15c |
+| Controle | Base conciliada26/11 | Após181 e11novos,26/11 | Estado08/12,após ES20d |
 |---|---:|---:|---:|
-| GUIDs com alguma versão integral e prova exata |39 (29EN/10ES)|51 (41EN/10ES)|**152 (97EN/55ES)**|
-| Versões ASR com prova exata de íntegra |42|54|**158**|
-| GUIDs sem declaração/prova integral localizada nesta base |387|375|**274**|
-| Versões sem prova exata integral localizada |393|381|**277**|
+| GUIDs com alguma versão integral e prova exata |39 (29EN/10ES)|51 (41EN/10ES)|**172 (97EN/75ES)**|
+| Versões ASR com prova exata de íntegra |42|54|**178**|
+| GUIDs sem declaração/prova integral localizada nesta base |387|375|**254**|
+| Versões sem prova exata integral localizada |393|381|**257**|
 
 Os [11 novos](wapf-audio-leitura11.md) somam4.171 linhas/402.467 caracteres; o revisor leu [181 integral](wapf-audio-en-181-leitura.md),332 linhas. Os12 GUIDs são distintos entre si e das39 provas anteriores. Nenhuma versão foi somada como episódio extra; o catálogo antigo permanece congelado e a atualização acrescenta deltas identificados porGUID/SHA. O revisor leu o parecer de conciliação completo e reconferiu todas as435 versões físicas e os entregáveis congelados; isso não é releitura de todas elas.
 
@@ -52,4 +52,6 @@ O [reparo ES161/160](wapf-audio-reparo-es161160.md) acrescenta duas versões for
 O [reparo culinário ES4](wapf-audio-reparo-culinario-es4.md) acrescenta quatro versões dos mesmosGUIDs,1390linhas/194.273caracteres lidos pelo agente;16hashes originais e14payloads/faixas reconferidos pelo principal.27/30/23/25blocos concluídos em arquivos inteiros, sem corte de duração. Base435inalterada:140GUIDs/143versões; com2reparosEN+6ESfora435,são **151versões documentadas**, oito adicionais, semnovoGUID. Os ruídos resolvidos são comparação de texto, sem escuta/fidelidade garantida ou validação da conserva.
 
 
-O [lote ES15c](wapf-audio-es15c-leituras.md) acrescenta15 versões V3 provadas,3925 linhas/522.322 caracteres. Como151/153/154 já tinham Ultra, são12 GUIDs que passam a ter alguma prova exata, chegando a152 GUIDs/158 versões na base435. [Tabela atual](../../raw/wapf-audio-versoes435-es15c-2026-12-08.tsv). Os dez reparos fora435, incluindo os [dois novos155/136](wapf-audio-reparo-es155136.md), elevam o total documentado a168 versões ao incluí-los, sem novo GUID. Leituras históricas e seus estados intermediários acima permanecem preservados.
+O [lote ES15c](wapf-audio-es15c-leituras.md) acrescenta15 versões V3 provadas,3925 linhas/522.322 caracteres. Como151/153/154 já tinham Ultra, são12 GUIDs que passam a ter alguma prova exata, chegando a152 GUIDs/158 versões na base435. [Tabela após ES15c](../../raw/wapf-audio-versoes435-es15c-2026-12-08.tsv). Os dez reparos fora435, incluindo os [dois novos155/136](wapf-audio-reparo-es155136.md), elevam o total documentado a168 versões ao incluí-los, sem novo GUID. Leituras históricas e seus estados intermediários acima permanecem preservados.
+
+O [lote ES20d](wapf-audio-es20d-leituras.md) acrescenta20versões/20GUIDs que passam a ter alguma prova na base435, após5.903linhas/736.161caracteres lidos integralmente por agente. Estado172GUIDs/178versões; com os dez reparos extras já publicados,188versões. Principal reconferiu80originais/59payloads/vinteidentidadesRSS e leu3MD/13preparos/109linhas focais, sem novaASR ou escuta. [Tabela atual](../../raw/wapf-audio-versoes435-es20d-2026-12-08.tsv) · [Deltas e refinamentos](../../raw/wapf-audio-es20d-revisao-2026-12-08.json). Os vinte deltas foram aplicados ao estado público, preservando quinze localizadores15c; nenhum snapshot privado substituiu a tabela inteira.

@@ -559,3 +559,7 @@ O [caderno textual de50 páginas de podcasts](receitas-wapf-podcast-lote1.md) ac
 ## Alternativas adjacentes com stevia
 
 As [castanhas com canela e o chá de hibisco](receitas-wapf-stevia.md) têm medidas completas de ingredientes e usam stevia verde em pó. Não levam caldo/gelatina; a temperatura das castanhas permanece sem escala no HTML e no PDF conferido. Sem macros ou classificação keto estabelecida.
+
+## Carne gelificada e partes suínas do loteB123
+
+O [caderno B123](receitas-wapf-corpos-b123.md) acrescenta carne suína gelificada sem gelatina em pó, folhas com jarretes e crowder peas com rabos. Açúcar e acompanhamentos de milho/pão ficam explícitos; propostas de omitir açúcar/acompanhamentos são da wiki, sem teste ou macros. Inclui água de caranguejo usada como stock e preparos parciais sem completar medidas ausentes.

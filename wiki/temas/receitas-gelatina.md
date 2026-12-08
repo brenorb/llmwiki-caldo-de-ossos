@@ -278,3 +278,7 @@ As [fichas de potted head e meat jelly do lote8](receitas-wapf-medidas-health8.m
 ## Sorvete decranberry de um leitor daWAPF
 
 O [cadernoB42](receitas-wapf-comentarios-b42.md#sorvete-de-cranberry-gelatina-é-opcional) preserva compota com2sacos decranberry sempeso,2maçãs, passas,½lata deconcentrado laranja-abacaxi semvolume, especiarias e1cup deágua. O leitor mistura a compota a creme/leite de coco/iogurte/sour cream para2quarts nominais; gelatina, rum com especiarias ou glicerina são alternativas sem dose. Não é receita completa ou keto: faltam proporções, dose/hidratação de gelatina e congelamento. A possibilidade editorial de retirar parte dosingredientes açucarados está identificada como não testada, sem completar a formulação original.
+
+## Carne suína que firma sem gelatina em pó
+
+A [souse de partes suínas e ossos de pescoço bovino](receitas-wapf-corpos-b123.md#carne-suína-gelificada-hogs-head-souse-meat) usa pés, orelhas, focinhos e rabos, depois refrigeração. O original drena a água da cocção; não é uma dose conhecida de gelatina dissolvida no caldo. A ficha preserva medidas e divergências, com pão/crackers como acompanhamentos separados.

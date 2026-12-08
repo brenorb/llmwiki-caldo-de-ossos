@@ -1302,3 +1302,7 @@ Acrescentadas [duas fichas culinárias](wiki/temas/receitas-wapf-stevia.md), cor
 ## [2026-12-08] ingestão | Leitura integral EN250 e castanhas adjacentes
 
 Lidas386linhas/34.281caracteres do [episódio250](wiki/fontes/wapf-audio-en250-leitura.md), com publicidade/carta/encerramento. Preservados método parcial de castanhas6–8h e preparos de grãos, sem classificá-los como keto. Alegações de vitaminasB/K em grãos, cápsulas de gelatina patrocinadas e perda de peso de segunda mão foram separadas de análises/benefícios do caldo. Quatro hashes verificados e cobertura atualizada a54GUIDs/57versões, sem nova transcrição.
+
+## [2026-12-08] ingestão | B123, carne gelificada e usos de partes suínas
+
+Publicado [B123](wiki/fontes/wapf-health-corpos-b123.md), com246hashes e faixas integrais conciliadas ao catálogo. Revisão principal do caderno completo e focal E125 confirma3formulações, medidas, discrepâncias e carboidratos originais. Comentários42 continuam na nota já publicada. [União negativa257](raw/wapf-health-negativos-provas257-2026-12-08.json) sem sobreposição com134; sem declarar site ou demais filas concluídos.

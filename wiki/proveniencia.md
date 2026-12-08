@@ -271,3 +271,7 @@ A [nota de Allbritton](fontes/wapf-zapping-sugar-receitas.md) corrige a extraç�
 ## Leitura integral EN250
 
 A [nota do episódio250](fontes/wapf-audio-en250-leitura.md) cobre386linhas/34.281caracteres, inclusive anúncios e carta final. Quatro hashes originais reconferidos, sem novaASR/escuta. Aumento deB/K é alegado para grãos, publicidade de gelatina é suplemento e perda de peso é carta sem caldo; nenhum desses objetos foi promovido a análise ou benefício do caldo. Delta54GUIDs/57versões com prova integral localizada no universo426/435.
+
+## Fechamento B123 e união257
+
+O [lote B123](fontes/wapf-health-corpos-b123.md) reconcilia95editoriais/28secundários com o catálogo,246hashes físicos e faixas1–fim, preservando leitura por agentes e revisão principal do caderno/focalE125. Comentários42 já publicados não são novos. A união exata adiciona123URLs disjuntas às134:257/1022neste corte,765fora da prova pública; não se promove índice/alias a artigo independente ou bibliografia a estudo lido.

@@ -384,3 +384,7 @@ Conferidos novamente [39/39 e48/48 textos de trechos](revalidacao-duas-lives-202
 ## 2026-12-08 · Leitura integral EN250 após EN253
 
 A [íntegra textual EN250](../wiki/fontes/wapf-audio-en250-leitura.md) acrescenta umGUID/uma versão com prova localizada:54GUIDs/57versões no universo426/435, restando372GUIDs/378versões sem prova integral localizada. Quatro hashes conferidos; áudio já processado em16blocos, sem novaASR. Método parcial de castanhas6–8h foi ligado à página de alternativas com stevia; anúncios e alegações sobre vitaminas não viraram composição de caldo. [Delta](wapf-audio-leituras-delta-en250-2026-12-08.json).
+
+## 2026-12-08 · Corpos integrais B123 e união257
+
+A [nota B123](../wiki/fontes/wapf-health-corpos-b123.md) publica prova por objeto e [caderno culinário](../wiki/temas/receitas-wapf-corpos-b123.md), com3formulações, usos parciais, menções e índice123. Catálogo/246hashes/faixas conferidos;42comentários são remissão. A [união257](wapf-health-negativos-provas257-2026-12-08.json) contém134anteriores+123novasURLs sem sobreposição;765das1022permanecem fora da união pública neste corte. A124/C123 e fila519 têm etapas próprias, sem inclusão antecipada.

@@ -34,21 +34,21 @@ Cada faixa cobre todas as linhas do ASR original_v3. Idioma observado no texto; 
 
 | Episódio/fonte | GUID | Idioma observado | Faixa integral |
 |---|---|---|---|
-|[EP186](https://sabiastradiciones.libsyn.com/186-podemos-restaurar-ecosistemas-mientras-producimos-alimentos-con-raimundo-labbe)|d 82120bd-e 7ef-4cb 9-8265-c 6cdc 3845de 5|Spanish|L1–244|
-|[EP185](https://sabiastradiciones.libsyn.com/185-el-rol-vital-del-suelo-en-la-restauracin-agroecosistmica-con-raimundo-labbe)|c 3cada 06-7532-45e 2-96c 4-6e 5e 28435f 93|Spanish|L1–219|
-|[EP184](https://sabiastradiciones.libsyn.com/184-qu-pas-en-la-gira-tradiciones-sabias-2026-con-alberto-medina-y-anette-ruiz)|c 1d 53e 40-9d 90-4933-8e 76-31ff 08aabee 3|Spanish|L1–324|
-|[EP183](https://sabiastradiciones.libsyn.com/183-por-qu-recetar-alimentos-de-proyectos-de-agricultura-regenerativa-con-el-dr-diego-martnez-conde)|e 7b 1563e-0e 55-49f 4-81e 6-e 524921ef 0a 5|Spanish|L1–379|
-|[EP182](https://sabiastradiciones.libsyn.com/182-conocer-los-productores-de-nuestros-alimentos-con-el-dr-diego-martnez-conde)|2ff 04dda-b 11d-4a 47-9eea-01f 2ab 34222c|Spanish|L1–340|
-|[EP181](https://sabiastradiciones.libsyn.com/181-consecuencias-de-la-agroindustria-para-las-personas-y-los-ecosistemas-con-raimundo-labbe)|b 6244389-1041-469e-89b 2-1f 8bc 666c 035|Spanish|L1–279|
-|[EP180](https://sabiastradiciones.libsyn.com/180-mitos-y-promesas-de-la-agricultora-industrial-con-raimundo-labbe-de-rehidrata)|52aca 813-ba 71-4eb 0-8168-53ba 9fd 20f 68|Spanish|L1–318|
-|[EP179](https://sabiastradiciones.libsyn.com/179-los-problemas-no-incluir-alimentos-en-formacin-mdica-con-el-dr-diego-martnez-conde)|a 61972ae-efe 8-44fa-a 773-b 193f 0dbd 229|Spanish|L1–377|
-|[EP178](https://sabiastradiciones.libsyn.com/178-el-vinagre-alimento-milenario-multiusos-que-aporta-grandes-beneficios-a-tu-salud-con-flor-jurez-de-somosalvajes)|e 5196928-e 7e 5-4d 44-9c 30-45c 5c 33e 30a 4|Spanish|L1–337|
-|[EP177](https://sabiastradiciones.libsyn.com/177-el-potencial-de-la-industria-restaurantera-para-cambiar-el-sistema-alimentario-con-pablo-usobiaga-de-arca-tierra-y-baldo)|1f 62dc 71-a 5dc-46bd-ae 24-d 99a 529093fd|Spanish/English mixed|L1–262|
-|[EP176](https://sabiastradiciones.libsyn.com/176-lo-que-la-industria-de-restaurantes-practica-usualmente-y-por-qu-es-tan-problemtico-con-pablo-usobiaga-de-arca-tierra-y-baldo)|56d 1bec 1-5764-40aa-bdb 7-fbeddc 77c 239|Spanish/English mixed|L1–252|
-|[EP175](https://sabiastradiciones.libsyn.com/175-reflexiones-sobre-el-sistema-alimentario-actual-con-pablo-usobiaga)|5836c 948-ab 62-451c-90ea-e 251e 8c 59fdf|Spanish/English mixed|L1–172|
-|[EP174](https://sabiastradiciones.libsyn.com/174-extracciones-y-posibles-complicaciones-con-la-dra-mercedes-ramos-vertiz)|b 081f 586-b 529-4b 7b-83a 2-e 4659a 3f 802a|Spanish|L1–204|
-|[EP173](https://sabiastradiciones.libsyn.com/173-tratamiento-dental-comn-pero-posiblemente-txico-con-la-dra-mercedes-ramos-verti)|bd 8a 90c 3-499f-4f 2c-a 356-ca 1722cad 74f|Spanish|L1–284|
-|[EP172](https://sabiastradiciones.libsyn.com/172-rescate-de-saberes-campesinos-mercado-consciente-y-buena-alimentacin-con-lucio-usobiaga-de-arca-tierra)|ca 56d 6c 0-8eee-4624-ad 47-6977dce 87e 3e|Spanish/English mixed|L1–291|
+|[EP186](https://sabiastradiciones.libsyn.com/186-podemos-restaurar-ecosistemas-mientras-producimos-alimentos-con-raimundo-labbe)|d82120bd-e7ef-4cb9-8265-c6cdc3845de5|Spanish|L1–244|
+|[EP185](https://sabiastradiciones.libsyn.com/185-el-rol-vital-del-suelo-en-la-restauracin-agroecosistmica-con-raimundo-labbe)|c3cada06-7532-45e2-96c4-6e5e28435f93|Spanish|L1–219|
+|[EP184](https://sabiastradiciones.libsyn.com/184-qu-pas-en-la-gira-tradiciones-sabias-2026-con-alberto-medina-y-anette-ruiz)|c1d53e40-9d90-4933-8e76-31ff08aabee3|Spanish|L1–324|
+|[EP183](https://sabiastradiciones.libsyn.com/183-por-qu-recetar-alimentos-de-proyectos-de-agricultura-regenerativa-con-el-dr-diego-martnez-conde)|e7b1563e-0e55-49f4-81e6-e524921ef0a5|Spanish|L1–379|
+|[EP182](https://sabiastradiciones.libsyn.com/182-conocer-los-productores-de-nuestros-alimentos-con-el-dr-diego-martnez-conde)|2ff04dda-b11d-4a47-9eea-01f2ab34222c|Spanish|L1–340|
+|[EP181](https://sabiastradiciones.libsyn.com/181-consecuencias-de-la-agroindustria-para-las-personas-y-los-ecosistemas-con-raimundo-labbe)|b6244389-1041-469e-89b2-1f8bc666c035|Spanish|L1–279|
+|[EP180](https://sabiastradiciones.libsyn.com/180-mitos-y-promesas-de-la-agricultora-industrial-con-raimundo-labbe-de-rehidrata)|52aca813-ba71-4eb0-8168-53ba9fd20f68|Spanish|L1–318|
+|[EP179](https://sabiastradiciones.libsyn.com/179-los-problemas-no-incluir-alimentos-en-formacin-mdica-con-el-dr-diego-martnez-conde)|a61972ae-efe8-44fa-a773-b193f0dbd229|Spanish|L1–377|
+|[EP178](https://sabiastradiciones.libsyn.com/178-el-vinagre-alimento-milenario-multiusos-que-aporta-grandes-beneficios-a-tu-salud-con-flor-jurez-de-somosalvajes)|e5196928-e7e5-4d44-9c30-45c5c33e30a4|Spanish|L1–337|
+|[EP177](https://sabiastradiciones.libsyn.com/177-el-potencial-de-la-industria-restaurantera-para-cambiar-el-sistema-alimentario-con-pablo-usobiaga-de-arca-tierra-y-baldo)|1f62dc71-a5dc-46bd-ae24-d99a529093fd|Spanish/English mixed|L1–262|
+|[EP176](https://sabiastradiciones.libsyn.com/176-lo-que-la-industria-de-restaurantes-practica-usualmente-y-por-qu-es-tan-problemtico-con-pablo-usobiaga-de-arca-tierra-y-baldo)|56d1bec1-5764-40aa-bdb7-fbeddc77c239|Spanish/English mixed|L1–252|
+|[EP175](https://sabiastradiciones.libsyn.com/175-reflexiones-sobre-el-sistema-alimentario-actual-con-pablo-usobiaga)|5836c948-ab62-451c-90ea-e251e8c59fdf|Spanish/English mixed|L1–172|
+|[EP174](https://sabiastradiciones.libsyn.com/174-extracciones-y-posibles-complicaciones-con-la-dra-mercedes-ramos-vertiz)|b081f586-b529-4b7b-83a2-e4659a3f802a|Spanish|L1–204|
+|[EP173](https://sabiastradiciones.libsyn.com/173-tratamiento-dental-comn-pero-posiblemente-txico-con-la-dra-mercedes-ramos-verti)|bd8a90c3-499f-4f2c-a356-ca1722cad74f|Spanish|L1–284|
+|[EP172](https://sabiastradiciones.libsyn.com/172-rescate-de-saberes-campesinos-mercado-consciente-y-buena-alimentacin-con-lucio-usobiaga-de-arca-tierra)|ca56d6c0-8eee-4624-ad47-6977dce87e3e|Spanish/English mixed|L1–291|
 
 ### Títulos e chaves de URL
 
@@ -69,3 +69,5 @@ Cada faixa cobre todas as linhas do ASR original_v3. Idioma observado no texto; 
 - EP172: 172: Esfuerzos para revalorizar la agricultura campesina, con Lucio Usobiaga de Arca Tierra. URL SHA-256: `782a5414bf9a3137cd9b1469f4726ceb71bb026d2e047d9d3cbffc8607e1dea6`.
 
 [Cobertura geral](../cobertura.md) · [Proveniência](../proveniencia.md)
+
+Os15GUIDs da tabela foram reconferidos literalmente contra o registroJSON após remover espaços de uma edição mecânica. [Conferência dos identificadores](../../raw/wapf-audio-es15-revisao-identificadores-2026-12-08.json).

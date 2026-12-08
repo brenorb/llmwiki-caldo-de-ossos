@@ -1,0 +1,20 @@
+{
+  "data": "2026-12-08",
+  "scope": "Exact identity strings in ES15 public Markdown; metadata JSON unchanged",
+  "issue": "A prose spacing edit inserted spaces inside15GUIDs in the displayed table. The JSON retained exact GUIDs.",
+  "resolution": "Restored every table GUID literally from public JSON; removed the broad letter-to-digit spacing rule and added a GUID equality guard.",
+  "checked_identities": 15,
+  "public_metadata_sha256_unchanged": "ea7e76b154c844f277dde562aaf8ba78b012d71b4ea0856ace8e99479dc72de4",
+  "public_source_note_sha256_after_correction": "79e59d3f3f6a82db2981a61838b46df231b3a1b3ed9791ce84ce6e1721e10b2d",
+  "reviewer": "Independent delegated reviewer found the error; root corrected and checked all15 table cells.",
+  "verification": {
+    "all15_table_GUIDs_equal_JSON": true,
+    "all15_metadata_GUIDs_unchanged": true,
+    "recipe_ingredients_methods_unchanged_by_this_correction": true
+  },
+  "preventive_controls": [
+    "No broad spacing rule between letters and digits.",
+    "Markdown targets, URLs, code, underscore identifiers, GUIDs and hashes protected.",
+    "GUID equality assertion before formatter writes."
+  ]
+}

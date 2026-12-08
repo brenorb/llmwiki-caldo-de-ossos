@@ -1314,3 +1314,7 @@ Publicado [A124](wiki/fontes/wapf-health-a124.md), com248hashes/faixas conferido
 ## [2026-12-08] ingestão | C123, encocado com coco e fechamento dos370corpos sinalizados
 
 Publicado [C123](wiki/fontes/wapf-health-corpos-c123.md):246hashes, faixas integrais e123datas/bylines conferidos;12idiomas observados separados do atributo HTML. Revisados caderno39fichas/remissões e crítico inteiro; não são39receitas independentes. [União503](raw/wapf-health-negativos-provas503-2026-12-08.json) adiciona122URLs, mantendo o ganso uma vez. A124/B123/C123fecham370corpos selecionados. A página central de cobertura agora reflete esse estado e54GUIDs/57versões ASR com prova, mantendo pendências do site/mídias/fila519.
+
+## [2026-12-08] revisão | Ferramenta e rastreabilidade das transcrições
+
+As [instruções de ingestão](AGENTS.md) agora nomeiamfscript em modo textual bruto/local e exigem registrar o comando real, duração e cobertura de blocos. Gravações permanecem integrais, sem corte de duração. Comando não preservado de execução antiga é lacuna documental, sem reconstrução retroativa. Processamento e leitura mantêm provas separadas; nenhuma gravação foi retranscrita por esta alteração de instrução.

@@ -393,3 +393,6 @@
 
 - [WAPF: seis anexos, notas de palestrante e tabela A049](wiki/fontes/wapf-anexos-a-seis.md)
 - [Caldo de frango, patê e custard de tutano dos anexos](wiki/temas/receitas-wapf-anexos-a.md)
+
+- [Wise Traditions: dez ASRs EN completos, versões 243–230 selecionadas](wiki/fontes/wapf-audio-en10b-leituras.md)
+- [Caldo na slow cooker, gravy/sopas e menções dos dez ASRs](wiki/temas/receitas-wapf-audio-en10b.md)

@@ -1346,3 +1346,7 @@ Publicado [B173](wiki/fontes/wapf-health-sem-hits-b173.md),173corpos/8572linhas/
 ## [2026-12-08] ingestão | Seis anexos, caldo nas notas e custard de tutano
 
 Publicados [seis anexos](wiki/fontes/wapf-anexos-a-seis.md),475páginas/slides lidos em texto/visual por agente, notas4PPTs e tabelaA049. Revisor conferiu hashes originais/textos/mapas/notas/475imagens e focais; [fichas](wiki/temas/receitas-wapf-anexos-a.md) preservam medidas nas notas, receitas parciais e carboidratos. BabyPDF/PPT têm103/104objetos, oculto98 separado. Fontecultural não virou medicina chinesa ou efeito clínico;20HTML conciliados sem nova contagem. Originais/cookies/contatos não publicados.
+
+## [2026-12-08] ingestão | Dez ASRs EN e método parcial na slow cooker
+
+Publicado [lote10B](wiki/fontes/wapf-audio-en10b-leituras.md),4738linhas/432.333caracteres completos por agente,40originais conferidos e derivações/focais revistos. [Caderno](wiki/temas/receitas-wapf-audio-en10b.md) preserva partes/variantes e lacunas, melaço e suplementos comerciais. Relatos e alegações de imunidade/rugas/detox não viram ensaio de caldo.67GUIDs/70versões com prova, sem retranscrição/escuta; erros do ASR registrados.

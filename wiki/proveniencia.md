@@ -311,3 +311,7 @@ O [B173](fontes/wapf-health-sem-hits-b173.md) reúne173corpos completos,8572linh
 ## Seis anexos, notas e tabela A049
 
 A [fonte dos seis anexos](fontes/wapf-anexos-a-seis.md) declara475páginas/slides em texto/visual e todas as notas dos4PPTs por agente. Principal conferiu originais/textos/mapas/notas/475imagens porhash, leu caderno/parecer/limites e focais culinários; não segunda íntegra. Baby103PDF e104PPT separados, com oculto98, sem transferência. Caldo½xícara/2–24h pertence às notas; custard300graus sem escala; contextos adicionais de ossos/cabeça/pele preservados. A049lida visualmente pelos dois agentes, sem causalidade ou teor de caldo.20HTML anteriores validados sem nova leitura/contagem; PDFs complementares e destinos externos fora desta prova.
+
+## Dez ASRs EN adicionais
+
+O [lote10B](fontes/wapf-audio-en10b-leituras.md) fixa10GUIDs/versões original_v3,4738linhas/432.333caracteres completos por subagente.40hashes e faixas/identidades conferidos pelo principal, que leu as derivações completas e focaisEN232/236; não segunda leitura integral. Salto de timestamps e erros finais preservados; logsverified não são escuta. [Delta67/70](../raw/wapf-audio-leituras-delta-en10b-2026-12-08.json), sem novaASR/escuta ou rehash das435. Tutano publicitário não é caldo; medidas ausentes da slow cooker não foram importadas de outro episódio.

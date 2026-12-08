@@ -65,3 +65,5 @@ O [EN249](../fontes/wapf-audio-en249-leitura.md) inclui relatos familiares de be
 ## Sopa em programa editorial de refluxo
 
 Na [tradução checa C369](../fontes/wapf-health-sem-hits-c173.md), o relato combina caldo/sopa, gorduras, fermentados e outros alimentos. Não há dose definida de caldo ou comparador que isole seu efeito. O texto traduzido não se torna estudo independente por outro idioma; a semana citada é duração de um programa, sem definir tempo de cocção.
+
+No [lote10B](../fontes/wapf-audio-en10b-leituras.md), EN232 atribui ao caldo proteção respiratória, “detox” e redução de rugas, sem teste clínico ou análise do alimento apresentados. EN236 propõe equilíbrio de proteínas ao combinar carne/caldo, sem medição do prato. EN243 descreve almoço histórico com várias intervenções; cartasEN241/240 têm o mesmo limite de atribuição. São alegações/relatos secundários, sem ensaios novos de caldo incorporados por esta leitura; anúncios de órgãos/tutano em cápsulas continuam publicidade.

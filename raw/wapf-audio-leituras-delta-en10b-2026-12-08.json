@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-08",
+  "previous_delta": "raw/wapf-audio-leituras-delta-en245-2026-12-08.json",
+  "previous_delta_sha256": "e41d99a754907dc6bca8227ca30ace46b9ef662b96d713482c4ab75b5c91d071",
+  "previous_full435_table_sha256": "e6cd0bb2819c80c310f2178d74c2ff2ca7c204af22b12cec0da1406b279f1720",
+  "new_proof": "raw/wapf-audio-en10b-leituras-2026-12-08.json",
+  "added_guids": [
+    "031ba6ad-85a3-4bfc-877c-e2a15a24603d",
+    "0bb6bac0-8463-4cd4-b6be-649f7f559997",
+    "0f5d5a9d-da7d-4d03-a9cb-47409d7d61d5",
+    "0fa54ea4-ab7c-4924-9753-dd2241b6098c",
+    "5551c5a6-da0a-4f20-beed-4ccdb55813f6",
+    "7143b6cb-3d55-43a9-952a-74c395eec8ca",
+    "908ace6e-dbba-484a-95b3-f7b600c12e67",
+    "c91eebd7-4422-4bee-9665-c5b1e9837059",
+    "da274d2d-d347-426e-8138-09fd3c899bcb",
+    "df27f92c-2ef8-4ff5-9871-a7a887b77a97"
+  ],
+  "added_exact_versions": 10,
+  "selected_guids": 426,
+  "whole_asr_versions": 435,
+  "guids_with_some_full_version_read": 67,
+  "en_guids_with_full_version_read": 57,
+  "es_guids_with_full_version_read": 10,
+  "versions_with_exact_full_reading": 70,
+  "guids_without_full_proof_located": 359,
+  "versions_without_exact_full_proof": 365,
+  "all435_versions_newly_rehashed": false,
+  "limits": "40 originals rehashed; delegated full saved-text reading, root derivative/focal review. No new ASR or listening; historical full commands absent, not reconstructed."
+}

@@ -331,3 +331,11 @@ O [lote20B](fontes/wapf-audio-en20b-leituras.md) reúne7279linhas/684.868caracte
 ## A173 e fechamento da seleção negativa1022
 
 A [fonteA173](fontes/wapf-health-sem-hits-a173.md) reúne7682linhas/2.378.043caracteres completos por agente,172hashesTXT/173identidades/218blocos. Principal346originais/43provas/faixas/173bylines-datas conferidos; caderno444linhas e adendoQA38 inteiros lidos,76hashes dosfocais e originaisA166/74/169 conferidos. Correções incorporadas ao derivado, sem alterar congelados. [União1022](../raw/wapf-health-negativos-provas1022-2026-12-08.json) igual ao conjunto exato term_count0 no catálogo1415: zero faltantes/excedentes, quatro slugs sensíveis omitidos.522semhits também fechados; isso não converte mains/índices/aliases em artigos completos nem conclui site/mídias/destinos.
+
+## MDA: quatorze URLs adicionais e vídeo dos bowls
+
+A [nota de14 corpos](fontes/mark-mda14-leitura.md) e o [inventário por identidade/versão](../raw/mark-mda14-leitura-2026-12-08.json) registram891linhas/132.395caracteres lidos integralmente por agente; revisão principal de derivados e passagens focais,28hashes. A união207+14 corresponde às221URLs de publicação do sitemap224, sem revalidar em dezembro os207corpos anteriores ou declarar todo o histórico lido.
+
+As [fichas culinárias](temas/receitas-mark-bowls14.md) preservam quatro bowls com peptídeos, uma receita adjacente de Priscilla Chamessian e dois usos breves de temperos. O painel de vegetais é estimativa editorial, não laudo. Conjectura de mais colágeno em animais ativos, experiência pessoal e publicidade não foram classificadas como ensaio de caldo. O [ASR PK separado](../raw/mark-pk-bowls-video-2026-12-08.json) tem comando/flags/duração/blocos e leitura integral do texto, sem escuta/visual integral, sem atribuir locutor pelo canal e sem incrementarMDA196.
+
+A [revisão independente das cinco fichas](../raw/mark-mda14-revisao-2026-12-08.json) encerrou quatro achados: estado/corte de fígado, ketchup como cobertura, uniformidade/pitada dos vegetais e sete destinos Markdown após limpeza de espaços. Todos corrigidos, hashes finais registrados; proteção de destinos no formatador local e verificador de links aplicados.

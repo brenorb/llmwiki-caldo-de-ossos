@@ -7,3 +7,7 @@ O [catálogo de receitas com peptídeos](../temas/receitas-peptideos.md) reúne 
 A descrição do refresco de manga e pitaya indica duas porções, enquanto a cartela mostra duas a três. As fichas dos congelados e as imagens divergem no tempo de congelamento em alguns casos. A página de amendoim usa a palavra *vegan* apesar do colágeno bovino. As diferenças foram preservadas nas fichas, sem transformar o erro editorial em classificação da wiki.
 
 As fontes não fixam massa universal para *scoop* ou pacote. No matcha e no cookie, não foi localizada ficha escrita correspondente. Permanecem os volumes e coberturas sem medida identificados no catálogo. As adaptações da wiki não foram testadas nem tiveram totais nutricionais calculados. [Registro de cobertura](../../raw/inventario-mark-receitas.md#retomada-em-25-de-novembro-de-2026)
+
+## Atualização separada de08/12/2026
+
+O [vídeo dos quatro bowls](mark-mda14-leitura.md#o-vídeo-incorporado-e-o-uso-de-fscript), IDL0f5uoZar78, teve áudio inteiro transcrito com fscript e texto inteiro lido, sem revisão visual ou locutor nominal estabelecido. As [quatro fichas MDA e a comparação com a fala](../temas/receitas-mark-bowls14.md) preservam unidades/variantes. Este acréscimo não revalida rótulos atuais nem reconta como novas as23fichas/quatro cocktails acima.

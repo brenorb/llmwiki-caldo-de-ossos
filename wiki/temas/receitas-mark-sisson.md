@@ -405,3 +405,7 @@ As quatro fichas usam caldo sem farinha ou massa na preparação descrita. Para 
 ## Versões e outras opções no catálogo da Instant Pot
 
 A [leitura integral das oito páginas atuais](../fontes/mark-instantpot-receitas8.md) complementa as versões de cogumelos/pho e acrescenta mexilhões com caldo, frango com nozes e caldo opcional, bowls suínos e três preparos adjacentes. As [fichas](receitas-mark-instantpot8.md) preservam todas as medidas e discrepâncias; os metadados de Sisson não apagaram o crédito original de Brad Kearns no frango. Não são oito receitas novas independentes nem macros transferidos das versões acima.
+
+## Quatro bowls com peptídeos e outros usos no MDA
+
+As [fichas adicionais](receitas-mark-bowls14.md) mantêm os quatro bowls de carne moída com peptídeos, inclusive diferenças de fígado, óleo, molhos e momento da adição entre texto e vídeo PK. A receita adjacente de vegetais assados tem crédito a Priscilla Chamessian e18g de carboidratos líquidos por porção segundo a própria fonte. O mesmo caderno registra açafrão e sementes de coentro em caldo como sugestões incompletas. [Leitura das14 novas URLs e limites de atribuição](../fontes/mark-mda14-leitura.md)

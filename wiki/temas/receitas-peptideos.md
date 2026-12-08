@@ -130,3 +130,7 @@ Em [Are Oats Healthy?](https://www.marksdailyapple.com/p/are-oats-healthy), o bl
 ## Ideias de uso na entrevista de Josh Axe
 
 A [entrevista com Brad Kearns](../fontes/mark-sisson-caldo-gelatina.md#josh-axe-com-brad-kearns-caldo-na-narrativa-e-na-cozinha) menciona aveia/berries com colágeno ou pó de caldo e smoothie de abóbora/pó de caldo, sem medidas. São ideias do convidado, não fórmulas de Sisson ou novas receitas completas da coleçãoPrimalKitchen. Aveia/fruta/abóbora contribuem carboidratos; não se conhece formulação do pó nem equivalência com caldo líquido ou gelatina que firma.
+
+## Bowls salgados de carne moída
+
+O [caderno adicional MDA/PK](receitas-mark-bowls14.md) preserva quatro variantes: básico com ovos, teriyaki, Buffalo e BBQ com bacon/cheddar. Todas usam1lb de carne e1scoop sem gramagem; os opcionais e momentos de adição diferem. O caderno é complementar às23fichas/quatro cocktails desta página, sem recontagem de receitas únicas. Molhos, arroz opcional e laticínio estão identificados; não há macros/porções declarados para os bowls.

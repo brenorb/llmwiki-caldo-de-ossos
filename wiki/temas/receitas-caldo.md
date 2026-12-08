@@ -292,3 +292,7 @@ No [episódio249 da WAPF](../fontes/wapf-audio-en249-leitura.md), o convidado de
 A [ficha das notas80–81](receitas-wapf-anexos-a.md#caldo-de-frango--parte-iii-slides-e-notas-8081) preserva frango inteiro ou pescoços/dorsos, pés/cabeças opcionais, cebola/cenoura/aipo, cerca de½xícara de vinagre e água até cobrir, com2–24h de fervura branda. Massas/volume/teor de minerais e rendimento não são informados. Essas medidas vêm das notas de palestrante, não apenas do slide visível.
 
 O [método parcial deEN232 na slow cooker](receitas-wapf-audio-en10b.md#método-incompleto-caldo-de-galinha-na-slow-cooker) cita guardar ossos de frango e usar pés/cabeças ou ambos. Não informa água, medidas, ajuste ou duração do aparelho; não foi completado com as2–24h da apresentação acima.
+
+## Açafrão e sementes de coentro
+
+O MDA sugere [uma pequena pitada de açafrão em caldo/sopa de frango e sementes secas de coentro em caldos](receitas-mark-bowls14.md#dois-usos-breves-de-especiarias-em-caldo). Não fornece volume, dose do coentro, sequência ou tempo; são variações de tempero, sem fórmula nova completa ou benefício clínico demonstrado.

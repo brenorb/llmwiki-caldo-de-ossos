@@ -1,0 +1,61 @@
+{
+  "data": "2026-12-08",
+  "review": "Independent delegated QA; final v2",
+  "status": "four findings resolved; zero open",
+  "public_files_reviewed": [
+    {
+      "file": "raw/mark-mda14-leitura-2026-12-08.json",
+      "sha256": "b7a89f7b7c0bd218247e078fde610e60e6cfdf739f5696413c5d265553cf804c"
+    },
+    {
+      "file": "raw/mark-pk-bowls-video-2026-12-08.json",
+      "sha256": "88b0c0d1eec491047270b53310ca760bebc3aaa719b8ed470609caf79545cb63"
+    },
+    {
+      "file": "wiki/fontes/mark-mda14-leitura.md",
+      "sha256": "89ce13a9dd06d735d8551f2cfde64fd28640c6ab385e1a33e6af16a5b2208a69"
+    },
+    {
+      "file": "wiki/temas/receitas-mark-bowls14.md",
+      "sha256": "b1d96c8125b45fafedc47306da8032e6c29cbc246ada60384ac9c02f7aa98b95"
+    }
+  ],
+  "originals_read_in_full": {
+    "M14-07": [
+      1,
+      73
+    ],
+    "M14-09": [
+      1,
+      42
+    ],
+    "PK_video_ASR": [
+      1,
+      82
+    ]
+  },
+  "other_originals_focal_only": [
+    "M14-02 saffron/coriander blocks",
+    "M14-11 collagen conjecture and powdered gelatin blocks"
+  ],
+  "findings_resolved": [
+    "Frozen and small-chopped liver retained in Teriyaki/Buffalo/BBQ lists.",
+    "Basic ketchup retained as topping, not mixed with collagen.",
+    "Roasted vegetables retain uniform cuts and initial pinch of salt/pepper.",
+    "Seven local Markdown destinations restored after a mechanical spacing edit."
+  ],
+  "validation": {
+    "five_recipe_ingredients_methods_units_variants_compared": true,
+    "all28_HTML_TXT_hashes_checked": true,
+    "metadata14_matches_selected_private_fields": true,
+    "private_locators_removed": 28,
+    "primary_reviewer_local_links_check": "289Markdown/3330links/zero problems",
+    "independent_reviewer_two_page_local_destinations_resolve": true,
+    "whole14_originals_second_read": false,
+    "whole_listening_or_video_watching": false
+  },
+  "frozen_private_review_manifest_sha256": "cf3f6723f9e2b55b8a391c771d61c7e8a17040db8cf5c88a76399401aa3895fe",
+  "frozen_private_QA_sha256": "37eb03ef2d52d9a2c302d1b9419c3526dd741f93eb13539a91c6f05724f7591d",
+  "frozen_private_review_archive_sha256": "fbb44e19fcd23f48de3e66fcfd2fca147bd9592691ed88c871d55758b0308699",
+  "prevention": "Local prose formatter protects every Markdown target and URL, with equality assertions before writing; repository link verifier rerun after edits."
+}

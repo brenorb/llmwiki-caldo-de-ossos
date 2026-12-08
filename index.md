@@ -8,6 +8,8 @@
 
 ### Cozinha
 
+- [Quatro bowls com colágeno, vegetais assados e usos de especiarias MDA](wiki/temas/receitas-mark-bowls14.md)
+
 - [Castanhas com canela e chá de hibisco: stevia e medidas originais](wiki/temas/receitas-wapf-stevia.md)
 
 - [Caldo na medicina chinesa, evidência e receita de costela com daikon](wiki/temas/medicina-chinesa.md)
@@ -58,6 +60,8 @@
 - [Seis novas leituras de textos ASR da WAPF](raw/wapf-leitura-integral-6-2026-11-25.json), com [revisão integral ES144](raw/wapf-revisao-es144-2026-11-25.json) e [conferência localizada EN165](raw/wapf-revisao-en165-2026-11-25.json)
 
 ## Notas de fonte
+
+- [MDA:14 corpos adicionais, vídeo PK inteiro com fscript e conciliação221URLs](wiki/fontes/mark-mda14-leitura.md)
 
 - [Allbritton · Receitas com stevia e conferência da página59](wiki/fontes/wapf-zapping-sugar-receitas.md)
 

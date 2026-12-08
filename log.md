@@ -1370,3 +1370,13 @@ Publicado [lote20B](wiki/fontes/wapf-audio-en20b-leituras.md),7279linhas/684.868
 ## [2026-12-08] ingestão | A173, revisão culinária e seleção negativa1022
 
 Publicado [A173](wiki/fontes/wapf-health-sem-hits-a173.md),7682linhas/2.378.043caracteres, com346hashes/173bylines-datas e43provas/faixas conferidos. [Caderno](wiki/temas/receitas-wapf-sem-hits-a173.md) preserva38extrações/135negativos, mais correçõesQA38 e distinções de açúcar/amido. Principal leu444linhas/adendo e focaisoriginais; não segunda íntegra de173corpos. [União1022](raw/wapf-health-negativos-provas1022-2026-12-08.json) confere exatamente ao catálogo original1415: zero faltantes/excedentes,522semhits fechados. Mais dois slugs privados omitidos; não conclui site ou objetos vinculados.
+
+## [2026-12-08] ingestão | Quatorze corpos MDA, quatro bowls e vídeo inteiro com fscript
+
+Publicada a [leitura integral por agente dos14 corpos adicionais](wiki/fontes/mark-mda14-leitura.md),891linhas/132.395caracteres, com revisão principal de derivados/focais e28hashes. Conciliação exata207+14=221URLs de publicações no sitemap224; versões antigas207 não revalidadas em dezembro. [Inventário](raw/mark-mda14-leitura-2026-12-08.json).
+
+As [quatro fichas de bowls](wiki/temas/receitas-mark-bowls14.md) preservam todas as medidas/variantes e scoop sem gramagem, além da receita adjacente de vegetais creditada a Priscilla Chamessian e sugestões incompletas de açafrão/coentro. Classificadas diferenças de carboidratos e propostas editoriais não testadas. Conjectura sobre colágeno em animais ativos permanece conjectura.
+
+O vídeo PKL0f5uoZar78 teve áudio inteiro473,001s processado por`fscript --text --raw --local`, retorno0,4/4blocos; TXT82linhas/8.297caracteres integralmente lido por agente e principal. [Prova sanitizada](raw/mark-pk-bowls-video-2026-12-08.json). Comando literal/originais protegidos ficam privados. Divergências texto/fala preservadas, locutor não identificado nominalmente, sem escuta/visual integral ou incrementoMDA196. Cinco pares históricosRSS retestados continuaram404; nenhuma dessas mídias foi recuperada.
+
+A [revisão independente das cinco fichas](raw/mark-mda14-revisao-2026-12-08.json) encerrou quatro achados: estado/corte de fígado, ketchup como cobertura, uniformidade/pitada dos vegetais e sete destinos Markdown após limpeza de espaços. Todos corrigidos, hashes finais registrados; proteção de destinos no formatador local e verificador de links aplicados.

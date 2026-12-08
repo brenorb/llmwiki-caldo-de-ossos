@@ -75,3 +75,7 @@ A tabela abaixo preserva os34 candidatos do filtro histórico, com suas lacunas 
 DoisGUIDs iniciais de Cate Shanahan (#26/#38) têm menções temáticas nas descrições, sem leitura integral da mídia nessa prova; no primeiro Sisson é entrevistador, sem assumir autoria das alegações da convidada. O inventário anterior de Primal Endurance registra258 episódios, nove fichas que creditam Sisson e três mídiasOmny já lidas, mantendo as equivalências de reedição em aberto quando necessário.
 
 A conciliação não acrescenta receitas ou eficácia clínica. As [receitas e afirmações atribuídas a Sisson/MDA](mark-sisson-caldo-gelatina.md) continuam ligadas às fontes efetivamente consultadas; nada foi transferido de suplemento, anúncio ou título para composição do caldo. [Cobertura geral](../cobertura.md) · [Inventário anterior](../../raw/mark-sisson-entrevistas.md) · [Proveniência](../proveniencia.md)
+
+## Atualização PK separada em08/12/2026
+
+O IDPK **L0f5uoZar78**, incorporado à página MDA de bowls, teve arquivo inteiro473,001s processado com`fscript --text --raw --local`,4/4blocos; TXT82linhas lido inteiro por agente e principal. [Prova e limites](mark-mda14-leitura.md#o-vídeo-incorporado-e-o-uso-de-fscript). Pertence ao catálogo PK, sem incremento da baseMDA196 ou recuperação de enclosures históricos. Os números acima continuam sendo o retrato fixado de sua conciliação, não um censo PK atualizado. Cinco pares históricos retestados no mesmo trabalho continuaram404 nas páginas e mídias.

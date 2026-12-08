@@ -1,0 +1,88 @@
+{
+  "id": "L0f5uoZar78",
+  "URL": "https://www.youtube.com/watch?v=L0f5uoZar78",
+  "origem": "M14-07 iframe youtube-nocookie; catálogo PK/ledger904 antes pendente",
+  "titulo": "Ground Beef Carnivore Diet Recipes",
+  "canal": "Primal Kitchen",
+  "channel_id": "UCuoCqAR9yuRMTSA8obY2gdw",
+  "upload_date_YouTube": "20210219",
+  "locutor": "Não identificado nominalmente pelo TXT/metadata; canal não prova participação de Mark Sisson",
+  "audio_original": {
+    "sha256": "8dab30ae1ec75359e799c8e4dc056d6a47b6fd5600b65bf28e9faa350ea8cab1",
+    "bytes": 7349826,
+    "duracao_ffprobe_segundos": "473.001000",
+    "duracao_metadata_segundos": 473,
+    "stored_privately": true
+  },
+  "ASR": {
+    "start_utc": "2026-12-08T19:46:28.474980+00:00",
+    "end_utc": "2026-12-08T19:47:05.882716+00:00",
+    "exit_code": 0,
+    "audio_sha256": "8dab30ae1ec75359e799c8e4dc056d6a47b6fd5600b65bf28e9faa350ea8cab1",
+    "audio_bytes": 7349826,
+    "duration_ffprobe_json": {
+      "format": {
+        "duration": "473.001000"
+      }
+    },
+    "log_sha256": "070743eaee71e18d92107e8dfaf6c40201b1dfe7100a7514be67f8d86cc7378c",
+    "txt_sha256": "4aaa0c18de895240360cd63287219d2bb50bb056d7af55e0bd540e6b607d02ce",
+    "actual_flags": [
+      "--text",
+      "--raw",
+      "--local"
+    ],
+    "literal_argv_preserved_privately": true,
+    "public_template_not_literal_argv": "fscript <arquivo-inteiro.webm> <nova-transcricao.txt> --text --raw --local",
+    "template_notice": "Os dois caminhos privados foram substituídos por marcadores; os flags e a ferramenta são os efetivamente executados."
+  },
+  "blocos": {
+    "execucao_integral": true,
+    "start_end_last_flags_usados": false,
+    "log_reporta": "transcribing4chunks; chunk1/4,2/4,3/4,4/4; done transcribing4chunks",
+    "concluidos": 4,
+    "total": 4,
+    "intervalos_internos_exatos": "Não emitidos no log; não reconstruídos como prova de execução",
+    "help_local_observado": "Default120s/chunk, overlap2s; informação do help, não registro dos limites efetivamente usados por bloco",
+    "ultimo_bloco_incluido": "4/4 concluído, sobre o arquivo de473.001s inteiro; nenhum corte de entrada",
+    "ultimo_timestamp_de_inicio_TXT": "00:07:29",
+    "fim_do_ultimo_segmento_TXT": "Formato texto não informa; não afirmar silêncio entre último início e fim da gravação"
+  },
+  "TXT": {
+    "sha256": "4aaa0c18de895240360cd63287219d2bb50bb056d7af55e0bd540e6b607d02ce",
+    "linhas": 82,
+    "caracteres": 8297,
+    "faixa_integral_lida": [
+      1,
+      82
+    ],
+    "tool_output_chunk": "3bbf27",
+    "leitura_por_agente": true,
+    "stored_privately": true
+  },
+  "limites": [
+    "Leitura integral do ASR não é escuta humana ou inspeção visual integral do vídeo.",
+    "ASR pode ter erros de reconhecimento; não corrigido silenciosamente.",
+    "Recuperação deste ID não recupera nenhum dos5enclosures históricos404.",
+    "Sem fonte nominal de locutor, receitas e opiniões ficam atribuídas ao vídeo PK.",
+    "Nenhuma dosagem clínica derivada de relato pessoal do locutor."
+  ],
+  "private_proof_sha256": "0917e7d2b13eb01ed593b8ba2b24d98e74348ae2fad889f64e932b300c5f0b02",
+  "private_comparison_sha256": "1b97a5a943e68681f6c001883292b8d1d4cddceb2a8b2d04d9d21cf2b8475020",
+  "root_review": {
+    "whole_TXT_range": [
+      1,
+      82
+    ],
+    "whole_TXT_read": true,
+    "audio_and_TXT_hashes_checked": true,
+    "video_watched_or_whole_audio_listened": false,
+    "liver_wording_ambiguity": "A narração diz totalmente descongelado ao adicionar e volta a chamá-lo congelado depois; não harmonizada com o corpo."
+  },
+  "scope_delta": {
+    "PK_ID": "L0f5uoZar78",
+    "MDA196_increment": 0,
+    "historical_RSS_enclosures_recovered": 0,
+    "video_speaker_nominally_identified": false
+  }
+}

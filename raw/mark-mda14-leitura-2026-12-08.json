@@ -1,0 +1,1724 @@
+{
+  "data": "2026-12-08",
+  "escopo": "14 novas URLs exatas em relação ao inventário207; corpos disponíveis, sem revalidação atual dos207 anteriores",
+  "totais": {
+    "corpos": 14,
+    "linhas": 891,
+    "caracteres": 132395,
+    "pendentes_corpos": 0
+  },
+  "items": [
+    {
+      "id": "M14-01",
+      "url": "https://www.marksdailyapple.com/p/plant-protein-vs-animal-protein",
+      "titulo": "Plant Protein vs. Animal Protein | Mark's Daily Apple",
+      "html_sha256": "51bbc223fd220dc445b4c732461849555bdc7efc4bcbba4d568dfc99db5d798b",
+      "txt_sha256": "8a498822a535003913417fcfb3c7e660260ed25e2fc4fa0118c94025bd2db5c1",
+      "faixa_lida": [
+        1,
+        47
+      ],
+      "linhas": 47,
+      "caracteres": 8243,
+      "leitura_integral_disponivel_por_agente": true,
+      "leitura_humana": false,
+      "inclui": "Corpo markup/body completo em ordem DOM, referências/finais/assinaturas quando presentes; não comentários/imagens/destinos de links",
+      "prova_tool_output_chunk": "95627b",
+      "idioma_observado": "inglês, observado durante leitura integral",
+      "autor_meta_e_schema": "Mark's Daily Apple",
+      "credito_especifico_no_corpo": "Sem assinatura pessoal adicional; voz em primeira pessoa não substitui crédito do cabeçalho",
+      "data_exibida": "May 15, 2024",
+      "datePublished_schema": "2024-05-15T12:00:00+00:00",
+      "dateModified_schema": "2024-05-15T12:00:00+00:00",
+      "article_modified_time_meta": "2026-11-30T22:05:05.414Z",
+      "limite_datas": "Datas históricas exibidas/schema não provam identidade com versão antiga; metadado de modificação2026 separado da aquisição2026-12-08",
+      "isAccessibleForFree_schema": true,
+      "resumo_decisao": "Comparação editorial de proteínas animais/vegetais, com menção a teste in vitro e estudo em porcos. Sem preparo de caldo, gelatina, colágeno ou tutano no corpo inteiro.",
+      "decisao": "Sem preparação alvo; exemplos de pratos são genéricos e não têm fórmula.",
+      "url_final": "https://www.marksdailyapple.com/p/plant-protein-vs-animal-protein",
+      "HTTP_status": 200,
+      "imagens_nao_examinadas_visualmente": 2,
+      "links_referencias_nao_abertos": 7
+    },
+    {
+      "id": "M14-02",
+      "url": "https://www.marksdailyapple.com/p/spices-you-should-be-using",
+      "titulo": "10 Spices You Should Be Using | Mark's Daily Apple",
+      "html_sha256": "1c25fcfe01a0a013f73d547c868bf4b80561efabbfda28feef737ae870bef861",
+      "txt_sha256": "d81797a6a87a39c209cb7452a38fc384959be74aecc0d6674b578e6935c05ee7",
+      "faixa_lida": [
+        1,
+        106
+      ],
+      "linhas": 106,
+      "caracteres": 11361,
+      "leitura_integral_disponivel_por_agente": true,
+      "leitura_humana": false,
+      "inclui": "Corpo markup/body completo em ordem DOM, referências/finais/assinaturas quando presentes; não comentários/imagens/destinos de links",
+      "prova_tool_output_chunk": "95627b",
+      "idioma_observado": "inglês, observado durante leitura integral",
+      "autor_meta_e_schema": "Mark's Daily Apple",
+      "credito_especifico_no_corpo": "Sem assinatura pessoal adicional; voz em primeira pessoa não substitui crédito do cabeçalho",
+      "data_exibida": "Sep 25, 2023",
+      "datePublished_schema": "2023-09-25T12:00:00+00:00",
+      "dateModified_schema": "2023-09-25T12:00:00+00:00",
+      "article_modified_time_meta": "2026-11-17T03:59:03.930Z",
+      "limite_datas": "Datas históricas exibidas/schema não provam identidade com versão antiga; metadado de modificação2026 separado da aquisição2026-12-08",
+      "isAccessibleForFree_schema": true,
+      "resumo_decisao": "Artigo culinário/editorial sobre dez especiarias, com alegações de saúde de tipos diversos. Açafrão é sugerido em caldo/sopa de frango; coentro em semente é citado para caldos. Referências listadas não foram abertas.",
+      "decisao": "Duas aplicações alvo sem fórmula completa; especiarias não tornam o caldo clinicamente testado.",
+      "url_final": "https://www.marksdailyapple.com/p/spices-you-should-be-using",
+      "HTTP_status": 200,
+      "imagens_nao_examinadas_visualmente": 2,
+      "links_referencias_nao_abertos": 3
+    },
+    {
+      "id": "M14-03",
+      "url": "https://www.marksdailyapple.com/p/what-is-whey-protein",
+      "titulo": "Whey Protein: What It Is and Why You Need It | Mark's Daily Apple",
+      "html_sha256": "2aa80882329166349bfc3cf86f86649114cc471cf49040ce97d05d2383e61faa",
+      "txt_sha256": "539a1e9e0ff05c060ede71dd8c33cf91c4c2bd1c255eb31bed30d264f797e96e",
+      "faixa_lida": [
+        1,
+        104
+      ],
+      "linhas": 104,
+      "caracteres": 12326,
+      "leitura_integral_disponivel_por_agente": true,
+      "leitura_humana": false,
+      "inclui": "Corpo markup/body completo em ordem DOM, referências/finais/assinaturas quando presentes; não comentários/imagens/destinos de links",
+      "prova_tool_output_chunk": "71d37c",
+      "idioma_observado": "inglês, observado durante leitura integral",
+      "autor_meta_e_schema": "Mark's Daily Apple",
+      "credito_especifico_no_corpo": "Sem assinatura pessoal adicional; voz em primeira pessoa não substitui crédito do cabeçalho",
+      "data_exibida": "Mar 08, 2023",
+      "datePublished_schema": "2023-03-08T12:00:00+00:00",
+      "dateModified_schema": "2023-03-08T12:00:00+00:00",
+      "article_modified_time_meta": "2026-11-30T22:03:53.470Z",
+      "limite_datas": "Datas históricas exibidas/schema não provam identidade com versão antiga; metadado de modificação2026 separado da aquisição2026-12-08",
+      "isAccessibleForFree_schema": true,
+      "resumo_decisao": "Revisão editorial sobre whey e componentes bioativos, incluindo animais, estudos humanos e anedota familiar de recuperação com shakes. Whey não foi tratado como colágeno.",
+      "decisao": "Sem preparo alvo; relato clínico adjacente não virou receita/protocolo.",
+      "url_final": "https://www.marksdailyapple.com/p/what-is-whey-protein",
+      "HTTP_status": 200,
+      "imagens_nao_examinadas_visualmente": 1,
+      "links_referencias_nao_abertos": 5
+    },
+    {
+      "id": "M14-04",
+      "url": "https://www.marksdailyapple.com/p/10-productivity-hacks-that-really-work",
+      "titulo": "10 Productivity Hacks That Really Work | Mark's Daily Apple",
+      "html_sha256": "9f46f140a097ccf193099a6fb7cbc05a07e8d1057117d4924e21ab3f1167fd03",
+      "txt_sha256": "90509def505fe1e4779d579be971f48a6f2a848eccc6420fdd93da6a6243e56d",
+      "faixa_lida": [
+        1,
+        67
+      ],
+      "linhas": 67,
+      "caracteres": 8641,
+      "leitura_integral_disponivel_por_agente": true,
+      "leitura_humana": false,
+      "inclui": "Corpo markup/body completo em ordem DOM, referências/finais/assinaturas quando presentes; não comentários/imagens/destinos de links",
+      "prova_tool_output_chunk": "71d37c",
+      "idioma_observado": "inglês, observado durante leitura integral",
+      "autor_meta_e_schema": "Mark's Daily Apple",
+      "credito_especifico_no_corpo": "Sem assinatura pessoal adicional; voz em primeira pessoa não substitui crédito do cabeçalho",
+      "data_exibida": "Jan 19, 2022",
+      "datePublished_schema": "2022-01-19T12:00:00+00:00",
+      "dateModified_schema": "2022-01-19T12:00:00+00:00",
+      "article_modified_time_meta": "2026-11-17T03:32:21.194Z",
+      "limite_datas": "Datas históricas exibidas/schema não provam identidade com versão antiga; metadado de modificação2026 separado da aquisição2026-12-08",
+      "isAccessibleForFree_schema": true,
+      "resumo_decisao": "Produtividade, pausas, movimentos e organização. Expressão simmer é metafórica; chá/café aparecem em pausa.",
+      "decisao": "Sem preparação alvo no texto inteiro.",
+      "url_final": "https://www.marksdailyapple.com/p/10-productivity-hacks-that-really-work",
+      "HTTP_status": 200,
+      "imagens_nao_examinadas_visualmente": 2,
+      "links_referencias_nao_abertos": 13
+    },
+    {
+      "id": "M14-05",
+      "url": "https://www.marksdailyapple.com/p/protein-amounts-in-food",
+      "titulo": "How to Eat Enough Protein | Mark's Daily Apple",
+      "html_sha256": "c84d916972d1444db605138b72b620ab20cc3efb7a21effc67f06d73fd548d89",
+      "txt_sha256": "eda4425ea76c72501b6972f6516e2154e7902da5a99bbd7e4a74f91deec2ddc1",
+      "faixa_lida": [
+        1,
+        108
+      ],
+      "linhas": 108,
+      "caracteres": 7977,
+      "leitura_integral_disponivel_por_agente": true,
+      "leitura_humana": false,
+      "inclui": "Corpo markup/body completo em ordem DOM, referências/finais/assinaturas quando presentes; não comentários/imagens/destinos de links",
+      "prova_tool_output_chunk": "11b24a",
+      "idioma_observado": "inglês, observado durante leitura integral",
+      "autor_meta_e_schema": "Mark's Daily Apple",
+      "credito_especifico_no_corpo": "Sem assinatura pessoal adicional; voz em primeira pessoa não substitui crédito do cabeçalho",
+      "data_exibida": "Oct 12, 2021",
+      "datePublished_schema": "2021-10-12T12:00:00+00:00",
+      "dateModified_schema": "2021-10-12T12:00:00+00:00",
+      "article_modified_time_meta": "2026-12-01T05:48:49.243Z",
+      "limite_datas": "Datas históricas exibidas/schema não provam identidade com versão antiga; metadado de modificação2026 separado da aquisição2026-12-08",
+      "isAccessibleForFree_schema": true,
+      "resumo_decisao": "Tabela editorial de proteína total em alimentos, creditada ao Cronometer como estimativa. Carne crua e algumas porções vegetais cozidas permanecem distintas.",
+      "decisao": "Nenhum valor da tabela foi convertido em colágeno ou teor de caldo; sem preparo alvo.",
+      "url_final": "https://www.marksdailyapple.com/p/protein-amounts-in-food",
+      "HTTP_status": 200,
+      "imagens_nao_examinadas_visualmente": 2,
+      "links_referencias_nao_abertos": 9
+    },
+    {
+      "id": "M14-06",
+      "url": "https://www.marksdailyapple.com/p/thank-goodness-for-failure",
+      "titulo": "Thank Goodness for Failure! | Mark's Daily Apple",
+      "html_sha256": "b80114e6fcd4ba1fd2c081096b44db9fec5902b0b5b85383fe11221e6fada111",
+      "txt_sha256": "cad8785afb33d4b8abc8007f98a09cf63d74dc7d64c41984bca847e8364291da",
+      "faixa_lida": [
+        1,
+        50
+      ],
+      "linhas": 50,
+      "caracteres": 12544,
+      "leitura_integral_disponivel_por_agente": true,
+      "leitura_humana": false,
+      "inclui": "Corpo markup/body completo em ordem DOM, referências/finais/assinaturas quando presentes; não comentários/imagens/destinos de links",
+      "prova_tool_output_chunk": "11b24a",
+      "idioma_observado": "inglês, observado durante leitura integral",
+      "autor_meta_e_schema": "Mark's Daily Apple",
+      "credito_especifico_no_corpo": "Sem assinatura pessoal adicional; voz em primeira pessoa não substitui crédito do cabeçalho",
+      "data_exibida": "Apr 27, 2021",
+      "datePublished_schema": "2021-04-27T12:00:00+00:00",
+      "dateModified_schema": "2021-04-27T12:00:00+00:00",
+      "article_modified_time_meta": "2026-11-19T03:44:11.684Z",
+      "limite_datas": "Datas históricas exibidas/schema não provam identidade com versão antiga; metadado de modificação2026 separado da aquisição2026-12-08",
+      "isAccessibleForFree_schema": true,
+      "resumo_decisao": "Ensaio pessoal sobre fracasso, negócios e adaptação; stockpiling significa estocagem. Produtos/condimentos aparecem como história empresarial.",
+      "decisao": "Sem preparo alvo; história empresarial não é evidência alimentar.",
+      "url_final": "https://www.marksdailyapple.com/p/thank-goodness-for-failure",
+      "HTTP_status": 200,
+      "imagens_nao_examinadas_visualmente": 2,
+      "links_referencias_nao_abertos": 7
+    },
+    {
+      "id": "M14-07",
+      "url": "https://www.marksdailyapple.com/p/carnivore-diet-budget",
+      "titulo": "Cost-effective Ground Beef Bowls for the Carnivore Diet | Mark's Daily Apple",
+      "html_sha256": "9924fa0c5c8cc48d8863eee22b57d71764bd5f54ae09d34520b6ba5b44d029e0",
+      "txt_sha256": "23aae84058f169f6398299be19dbcea1815d45228249e482f70e118aeccd5966",
+      "faixa_lida": [
+        1,
+        73
+      ],
+      "linhas": 73,
+      "caracteres": 6409,
+      "leitura_integral_disponivel_por_agente": true,
+      "leitura_humana": false,
+      "inclui": "Corpo markup/body completo em ordem DOM, referências/finais/assinaturas quando presentes; não comentários/imagens/destinos de links",
+      "prova_tool_output_chunk": "469071",
+      "idioma_observado": "inglês, observado durante leitura integral",
+      "autor_meta_e_schema": "Mark's Daily Apple",
+      "credito_especifico_no_corpo": "Sem assinatura pessoal adicional; voz em primeira pessoa não substitui crédito do cabeçalho",
+      "data_exibida": "Mar 13, 2021",
+      "datePublished_schema": "2021-03-13T12:00:00+00:00",
+      "dateModified_schema": "2021-03-13T12:00:00+00:00",
+      "article_modified_time_meta": "2026-11-21T15:59:46.065Z",
+      "limite_datas": "Datas históricas exibidas/schema não provam identidade com versão antiga; metadado de modificação2026 separado da aquisição2026-12-08",
+      "isAccessibleForFree_schema": true,
+      "resumo_decisao": "Quatro bowls de carne moída com peptídeos de colágeno; medidas e diferenças preservadas no caderno. Introdução descreve experiência pessoal e flexibilidade dietética, sem ensaio clínico.",
+      "decisao": "Quatro preparações alvo. Vídeo incorporado é objeto separado, não visto pela leitura do HTML.",
+      "url_final": "https://www.marksdailyapple.com/p/carnivore-diet-budget",
+      "HTTP_status": 200,
+      "imagens_nao_examinadas_visualmente": 7,
+      "links_referencias_nao_abertos": 17
+    },
+    {
+      "id": "M14-08",
+      "url": "https://www.marksdailyapple.com/p/whey-isolate-concentrate-hydrolysate",
+      "titulo": "Whey Protein vs Isolate and Hydrolysate: Which Is Best? | Mark's Daily Apple",
+      "html_sha256": "5d9ee02a6a8ab379f12afea1e23a288a219072dae1b2787a835b9f802beb55b5",
+      "txt_sha256": "396a15dc77ee404cf8eda2388cdd1584a0aa56c7d2ba109e3cc5a1b72f585736",
+      "faixa_lida": [
+        1,
+        41
+      ],
+      "linhas": 41,
+      "caracteres": 7293,
+      "leitura_integral_disponivel_por_agente": true,
+      "leitura_humana": false,
+      "inclui": "Corpo markup/body completo em ordem DOM, referências/finais/assinaturas quando presentes; não comentários/imagens/destinos de links",
+      "prova_tool_output_chunk": "469071",
+      "idioma_observado": "inglês, observado durante leitura integral",
+      "autor_meta_e_schema": "Mark's Daily Apple",
+      "credito_especifico_no_corpo": "Sem assinatura pessoal adicional; voz em primeira pessoa não substitui crédito do cabeçalho",
+      "data_exibida": "Oct 05, 2020",
+      "datePublished_schema": "2020-10-05T12:00:00+00:00",
+      "dateModified_schema": "2020-10-05T12:00:00+00:00",
+      "article_modified_time_meta": "2026-11-30T22:06:18.949Z",
+      "limite_datas": "Datas históricas exibidas/schema não provam identidade com versão antiga; metadado de modificação2026 separado da aquisição2026-12-08",
+      "isAccessibleForFree_schema": true,
+      "resumo_decisao": "Comparação editorial de concentrado, isolado e hidrolisado de whey, com promoção de Primal Fuel. Hidrolisado aqui não significa colágeno.",
+      "decisao": "Sem preparo alvo; números de whey/açúcar não transferidos para peptídeos de colágeno ou caldo.",
+      "url_final": "https://www.marksdailyapple.com/p/whey-isolate-concentrate-hydrolysate",
+      "HTTP_status": 200,
+      "imagens_nao_examinadas_visualmente": 2,
+      "links_referencias_nao_abertos": 7
+    },
+    {
+      "id": "M14-09",
+      "url": "https://www.marksdailyapple.com/p/easy-roasted-winter-vegetables",
+      "titulo": "Easy Roasted Winter Vegetables Recipe | Mark's Daily Apple",
+      "html_sha256": "92f5d1c6ef1c0609cc34c3701fe2bf853afc4b4280de7c3388b47db1aa422688",
+      "txt_sha256": "3788fd904b5d046d921ac449bec14ec9dff2d32a22179c81eb2b385b3e367e92",
+      "faixa_lida": [
+        1,
+        42
+      ],
+      "linhas": 42,
+      "caracteres": 3169,
+      "leitura_integral_disponivel_por_agente": true,
+      "leitura_humana": false,
+      "inclui": "Corpo markup/body completo em ordem DOM, referências/finais/assinaturas quando presentes; não comentários/imagens/destinos de links",
+      "prova_tool_output_chunk": "df9b42",
+      "idioma_observado": "inglês, observado durante leitura integral",
+      "autor_meta_e_schema": "Mark's Daily Apple",
+      "credito_especifico_no_corpo": "Priscilla Chamessian, criadora da receita",
+      "data_exibida": "Feb 22, 2020",
+      "datePublished_schema": "2020-02-22T12:00:00+00:00",
+      "dateModified_schema": "2020-02-22T12:00:00+00:00",
+      "article_modified_time_meta": "2026-11-21T16:15:18.491Z",
+      "limite_datas": "Datas históricas exibidas/schema não provam identidade com versão antiga; metadado de modificação2026 separado da aquisição2026-12-08",
+      "isAccessibleForFree_schema": true,
+      "resumo_decisao": "Receita completa de vegetais assados, com crédito explícito a Priscilla Chamessian. Não usa caldo/gelatina/colágeno/tutano.",
+      "decisao": "Receita adjacente extraída integralmente para preservar medidas/tempo/rendimento/crédito, identificada como fora do alvo.",
+      "url_final": "https://www.marksdailyapple.com/p/easy-roasted-winter-vegetables",
+      "HTTP_status": 200,
+      "imagens_nao_examinadas_visualmente": 6,
+      "links_referencias_nao_abertos": 11
+    },
+    {
+      "id": "M14-10",
+      "url": "https://www.marksdailyapple.com/p/10-actions-for-an-anti-stress-protocol",
+      "titulo": "10 Actions for an Anti-Stress Protocol",
+      "html_sha256": "70da01c6da31f7452f4c34294aed9490a30d407dfeeebbe0e725f4571724a45d",
+      "txt_sha256": "c0270b1de166c670ebbfcaebe445f385a81cb1daecf7f6a1f503c13dfc14b15b",
+      "faixa_lida": [
+        1,
+        62
+      ],
+      "linhas": 62,
+      "caracteres": 11320,
+      "leitura_integral_disponivel_por_agente": true,
+      "leitura_humana": false,
+      "inclui": "Corpo markup/body completo em ordem DOM, referências/finais/assinaturas quando presentes; não comentários/imagens/destinos de links",
+      "prova_tool_output_chunk": "df9b42",
+      "idioma_observado": "inglês, observado durante leitura integral",
+      "autor_meta_e_schema": "Mark's Daily Apple",
+      "credito_especifico_no_corpo": "Sem assinatura pessoal adicional; voz em primeira pessoa não substitui crédito do cabeçalho",
+      "data_exibida": "May 09, 2017",
+      "datePublished_schema": "2017-05-09T12:00:00+00:00",
+      "dateModified_schema": "2017-05-09T12:00:00+00:00",
+      "article_modified_time_meta": "2026-11-16T21:37:20.026Z",
+      "limite_datas": "Datas históricas exibidas/schema não provam identidade com versão antiga; metadado de modificação2026 separado da aquisição2026-12-08",
+      "isAccessibleForFree_schema": true,
+      "resumo_decisao": "Texto de manejo de estresse, incluindo promoção de suplemento próprio. Taking stock é avaliação da vida, não fundo culinário.",
+      "decisao": "Sem preparo alvo; orientação de suplementos não foi reproduzida como protocolo.",
+      "url_final": "https://www.marksdailyapple.com/p/10-actions-for-an-anti-stress-protocol",
+      "HTTP_status": 200,
+      "imagens_nao_examinadas_visualmente": 2,
+      "links_referencias_nao_abertos": 14
+    },
+    {
+      "id": "M14-11",
+      "url": "https://www.marksdailyapple.com/p/grass-fed-vs-conventional-when-does-it-matter",
+      "titulo": "Grass-fed Vs. Conventional: When Does It Matter Most? | Mark's Daily Apple",
+      "html_sha256": "e8b870fa3923b9baaa9612a4deb213e4fe65a07d9438c4878f3df5e3569dd8f7",
+      "txt_sha256": "97d5c053785ccd9eb31354c04de7e68fdb777ee56b232bca1118bc646b74524f",
+      "faixa_lida": [
+        1,
+        62
+      ],
+      "linhas": 62,
+      "caracteres": 9977,
+      "leitura_integral_disponivel_por_agente": true,
+      "leitura_humana": false,
+      "inclui": "Corpo markup/body completo em ordem DOM, referências/finais/assinaturas quando presentes; não comentários/imagens/destinos de links",
+      "prova_tool_output_chunk": "65d6ca",
+      "idioma_observado": "inglês, observado durante leitura integral",
+      "autor_meta_e_schema": "Mark's Daily Apple",
+      "credito_especifico_no_corpo": "Sem assinatura pessoal adicional; voz em primeira pessoa não substitui crédito do cabeçalho",
+      "data_exibida": "Feb 23, 2016",
+      "datePublished_schema": "2016-02-23T12:00:00+00:00",
+      "dateModified_schema": "2016-02-23T12:00:00+00:00",
+      "article_modified_time_meta": "2026-11-30T22:02:25.496Z",
+      "limite_datas": "Datas históricas exibidas/schema não provam identidade com versão antiga; metadado de modificação2026 separado da aquisição2026-12-08",
+      "isAccessibleForFree_schema": true,
+      "resumo_decisao": "Alega vantagens de manejo a pasto. Mais colágeno em animais ativos é explicitamente conjectura; separa essa hipótese da afirmação sobre composição proteica da gelatina em pó.",
+      "decisao": "Crítica temática sem receita, medição de colágeno ou caldo pronto.",
+      "url_final": "https://www.marksdailyapple.com/p/grass-fed-vs-conventional-when-does-it-matter",
+      "HTTP_status": 200,
+      "imagens_nao_examinadas_visualmente": 2,
+      "links_referencias_nao_abertos": 20
+    },
+    {
+      "id": "M14-12",
+      "url": "https://www.marksdailyapple.com/p/5-things-people-assume-about-mark-sisson-that",
+      "titulo": "5 Things People Assume About Me That Are Wrong",
+      "html_sha256": "f68fedc84d608a330ee52f2b8f1da3b23edc805c1771e314d17a8bf29f835781",
+      "txt_sha256": "91a37096787084a1031b4e5f79bdce46959c9120a3fbc5ab46181db9e79d1b60",
+      "faixa_lida": [
+        1,
+        43
+      ],
+      "linhas": 43,
+      "caracteres": 11072,
+      "leitura_integral_disponivel_por_agente": true,
+      "leitura_humana": false,
+      "inclui": "Corpo markup/body completo em ordem DOM, referências/finais/assinaturas quando presentes; não comentários/imagens/destinos de links",
+      "prova_tool_output_chunk": "65d6ca",
+      "idioma_observado": "inglês, observado durante leitura integral",
+      "autor_meta_e_schema": "Mark's Daily Apple",
+      "credito_especifico_no_corpo": "Sem assinatura pessoal adicional; voz em primeira pessoa não substitui crédito do cabeçalho",
+      "data_exibida": "Feb 13, 2013",
+      "datePublished_schema": "2013-02-13T12:00:00+00:00",
+      "dateModified_schema": "2013-02-13T12:00:00+00:00",
+      "article_modified_time_meta": "2026-11-16T19:38:03.117Z",
+      "limite_datas": "Datas históricas exibidas/schema não provam identidade com versão antiga; metadado de modificação2026 separado da aquisição2026-12-08",
+      "isAccessibleForFree_schema": true,
+      "resumo_decisao": "Esclarecimentos pessoais sobre calorias, carboidratos, exercício e ancestralidade. Não apresenta preparo alvo.",
+      "decisao": "Sem receita alvo; exemplos de alimentos sem fórmula.",
+      "url_final": "https://www.marksdailyapple.com/p/5-things-people-assume-about-mark-sisson-that",
+      "HTTP_status": 200,
+      "imagens_nao_examinadas_visualmente": 2,
+      "links_referencias_nao_abertos": 14
+    },
+    {
+      "id": "M14-13",
+      "url": "https://www.marksdailyapple.com/p/10-ways-to-make-workplace-healthier-productive",
+      "titulo": "10 Ways to Make Your Workplace Healthier and More Productive",
+      "html_sha256": "a9693c06f9782c6fb5efd41e3925b2d6c6c01c95975e48bf376c7e635e385598",
+      "txt_sha256": "120ed66df3376a5c5a206c6ca42f6b380c35c6526dd2999e8f1e43cff1dada72",
+      "faixa_lida": [
+        1,
+        67
+      ],
+      "linhas": 67,
+      "caracteres": 15717,
+      "leitura_integral_disponivel_por_agente": true,
+      "leitura_humana": false,
+      "inclui": "Corpo markup/body completo em ordem DOM, referências/finais/assinaturas quando presentes; não comentários/imagens/destinos de links",
+      "prova_tool_output_chunk": "06c3f7",
+      "idioma_observado": "inglês, observado durante leitura integral",
+      "autor_meta_e_schema": "Mark's Daily Apple",
+      "credito_especifico_no_corpo": "Sem assinatura pessoal adicional; voz em primeira pessoa não substitui crédito do cabeçalho",
+      "data_exibida": "Jan 30, 2013",
+      "datePublished_schema": "2013-01-30T12:00:00+00:00",
+      "dateModified_schema": "2013-01-30T12:00:00+00:00",
+      "article_modified_time_meta": "2026-11-17T03:16:54.742Z",
+      "limite_datas": "Datas históricas exibidas/schema não provam identidade com versão antiga; metadado de modificação2026 separado da aquisição2026-12-08",
+      "isAccessibleForFree_schema": true,
+      "resumo_decisao": "Sugestões para ambiente de trabalho, refeições coletivas e movimento. Ovos, bacon, frutas e hash são ideias de café da manhã sem fórmula.",
+      "decisao": "Sem preparo alvo; ideias adjacentes indexadas sem inventar medidas.",
+      "url_final": "https://www.marksdailyapple.com/p/10-ways-to-make-workplace-healthier-productive",
+      "HTTP_status": 200,
+      "imagens_nao_examinadas_visualmente": 2,
+      "links_referencias_nao_abertos": 15
+    },
+    {
+      "id": "M14-14",
+      "url": "https://www.marksdailyapple.com/p/spiritual-encounters-in-nature",
+      "titulo": "Spiritual Encounters in Nature | Mark's Daily Apple",
+      "html_sha256": "7dba97cbfa9cf60d96443777c1c71b8e3ef33249c3c4928afa73af3d9bce9687",
+      "txt_sha256": "c276bcc78182c1825545060c2e7b7c571050988da71aa6cc78c4e1108a988809",
+      "faixa_lida": [
+        1,
+        19
+      ],
+      "linhas": 19,
+      "caracteres": 6346,
+      "leitura_integral_disponivel_por_agente": true,
+      "leitura_humana": false,
+      "inclui": "Corpo markup/body completo em ordem DOM, referências/finais/assinaturas quando presentes; não comentários/imagens/destinos de links",
+      "prova_tool_output_chunk": "06c3f7",
+      "idioma_observado": "inglês, observado durante leitura integral",
+      "autor_meta_e_schema": "Mark's Daily Apple",
+      "credito_especifico_no_corpo": "Sem assinatura pessoal adicional; voz em primeira pessoa não substitui crédito do cabeçalho",
+      "data_exibida": "Oct 27, 2011",
+      "datePublished_schema": "2011-10-27T12:00:00+00:00",
+      "dateModified_schema": "2011-10-27T12:00:00+00:00",
+      "article_modified_time_meta": "2026-11-13T02:05:46.797Z",
+      "limite_datas": "Datas históricas exibidas/schema não provam identidade com versão antiga; metadado de modificação2026 separado da aquisição2026-12-08",
+      "isAccessibleForFree_schema": true,
+      "resumo_decisao": "Ensaio sobre vivências espirituais na natureza, autores e literatura; sem preparação alvo.",
+      "decisao": "Sem receita alvo; menção de livros não constitui leitura dos livros.",
+      "url_final": "https://www.marksdailyapple.com/p/spiritual-encounters-in-nature",
+      "HTTP_status": 200,
+      "imagens_nao_examinadas_visualmente": 2,
+      "links_referencias_nao_abertos": 6
+    }
+  ],
+  "conciliacao207_14": {
+    "inventario207_sha256": "32334803e7547c7f87f1ae7107963adfb7e2323cb753ae04b5fac5c0cfefcf2e",
+    "sitemap224_sha256": "1b0990cb50958d5e391cd83684c85b708eca6ebec4991ec6fcc4083e0cb135b9",
+    "anteriores207": [
+      {
+        "url": "https://www.marksdailyapple.com/p/advice-for-glp-1-users",
+        "html_sha256": "5f6b2f1fd95a9d05228d94fcadfb480b9fffb9781dfb5d9d9f04e5b3511405f0",
+        "body_space_normalized_sha256": "2d267b3e9e576bf5e277ccb1ea8318f881a7ee0172685e924fee017f4623bc9b"
+      },
+      {
+        "url": "https://www.marksdailyapple.com/p/colostrum-vs-collagen-which-one-should",
+        "html_sha256": "c1b41a13f4bf33a5704b659ba5d88f4d0e24f37d9522eec1e5a119e85b8fd66b",
+        "body_space_normalized_sha256": "27568046777a82566e706ef45e5a7eae90aa3620e55b2ff616d90a1dde214396"
+      },
+      {
+        "url": "https://www.marksdailyapple.com/p/the-tech-i-do-use",
+        "html_sha256": "05c36c5dd1b22c914aea8b89fe881c3a4bec66b43465c4361ad1bd3adef52668",
+        "body_space_normalized_sha256": "93c3f7c942c1fe95c4f5bf38afd4f69283de5d5a879cb38c5ceb53ad0f13bc13"
+      },
+      {
+        "url": "https://www.marksdailyapple.com/p/exercise-tech-to-really-get-you-moving",
+        "html_sha256": "7fd393e57af840199b835b09cb61ef7fc1176334dce567a3c03364f5d8a5636d",
+        "body_space_normalized_sha256": "df1314c2fbd6d6c110f54aa70e75e4053c7cff0f618afbd8e18a9c99bdcf086a"
+      },
+      {
+        "url": "https://www.marksdailyapple.com/p/is-keto-dead",
+        "html_sha256": "e01b4aedc5b5894113e787d9420d5f7506eb9146ffd1e547914f2260b580e16c",
+        "body_space_normalized_sha256": "3773552821103beb577ec3c3dddbc59096ae76a6247a8e2a1057b50f7cbcf802"
+      },
+      {
+        "url": "https://www.marksdailyapple.com/p/a-new-strike-against-high-protein",
+        "html_sha256": "7ddb71acce78e832ac7797f8e4d35ff1ce82b556650ba8bd4ed3b948afdc24e7",
+        "body_space_normalized_sha256": "7725b8c6d1eadb34be1a42c809a42b8c7881a17b65150f0ed572ddf04288e710"
+      },
+      {
+        "url": "https://www.marksdailyapple.com/p/protein-intake-vs-intermittent-fasting",
+        "html_sha256": "878b425920c6c43b63910c9ff6477b633e439510e99936c18475f0b2be51e094",
+        "body_space_normalized_sha256": "86a6f4fe7f61aad10956ba087f23e130f918d837a566136c0f388c7c0fc72eaf"
+      },
+      {
+        "url": "https://www.marksdailyapple.com/p/mda-start-here",
+        "html_sha256": "68303db06597a9364b21927010b73d18493cbabab6f4db72d3bd9e58cb5a4388",
+        "body_space_normalized_sha256": "692a52cbf43fd9b68b01f7ae91887f52ddd56072762e1840918ee3c1b33e595b"
+      },
+      {
+        "url": "https://www.marksdailyapple.com/p/definitive-guide-the-primal-blueprint",
+        "html_sha256": "cbc244f0061de661b4b7737064061d0f4f5d90bf47e2ba232294804c46512bef",
+        "body_space_normalized_sha256": "2f87cd75a979f450e9802fc3474886fed2eaf3bc86de2ba1a009ae7b2bf56149"
+      },
+      {
+        "url": "https://www.marksdailyapple.com/p/zone-fun-training",
+        "html_sha256": "5e6d58ecd1d6fadeabbb45d98777f1f6624b5331c9996fadacb0b7dcc8465cd1",
+        "body_space_normalized_sha256": "05a1c7b38592ce803c1d387893331ebdc6b4bd7f92850d686097523cbdc83c1c"
+      },
+      {
+        "url": "https://www.marksdailyapple.com/p/primal-macronutrients",
+        "html_sha256": "e572191dd8f941034ea8545cfe360690cfa7c57a5e72956663b9089c41dfc781",
+        "body_space_normalized_sha256": "972c7b41a5a338859659c4d0c4b42b2fcfbc2e09cd84c1b341b7bfa61a3d4dad"
+      },
+      {
+        "url": "https://www.marksdailyapple.com/p/primal-lifestyle-laws",
+        "html_sha256": "0dca92ff76d16accdd97d0589f53cd213c79862b3531e3ac1db00687c010bfb3",
+        "body_space_normalized_sha256": "db16399f6367e327778a74b33e149c5f1099b85941c40b3d2ac5001e3f925dcd"
+      },
+      {
+        "url": "https://www.marksdailyapple.com/p/primal-movement-laws",
+        "html_sha256": "28f1eeb6c085b80bb59a4e94ab76b36e559e82e98e35d9069881530036244f52",
+        "body_space_normalized_sha256": "05980f8f7f0934bc9904e9db5ff544572554a48c3c813c9c218f4edcdf383872"
+      },
+      {
+        "url": "https://www.marksdailyapple.com/p/primal-diet-laws",
+        "html_sha256": "47242875b1a95f84a75e00f5a95d6abe93d7923fecb2b61c2367ee25712a2b47",
+        "body_space_normalized_sha256": "037171a0b4538f82d35a9a86c2eceb43f2539f6b6cf69e47b87535eb37264180"
+      },
+      {
+        "url": "https://www.marksdailyapple.com/p/primal-grandparenting",
+        "html_sha256": "3ff1102e0ddd63b69d1134712153543f5e8396d1fae5f01a0011dfac116c60e6",
+        "body_space_normalized_sha256": "cce17190050138a007730ef678f5ceb427ae360525aa7c9bb5579d0ea088d3b2"
+      },
+      {
+        "url": "https://www.marksdailyapple.com/p/animal-exercises-for-kids",
+        "html_sha256": "56e79826645721e1ec0add3f9ffb4aae5037127f878fd24188789f94d9ab25a8",
+        "body_space_normalized_sha256": "9eca33d0b3bb8a3e86ceb8677a3f45325f7602e9444707a7778c211741004a0a"
+      },
+      {
+        "url": "https://www.marksdailyapple.com/p/high-antioxidant-foods",
+        "html_sha256": "2947f4736385bce93cebf5306c58fa3d3e7004581f4d6d2f386208b945c6d888",
+        "body_space_normalized_sha256": "fa92cc695af9ce0def614858fb44200142389cc30c7cad2031791e44209c00b6"
+      },
+      {
+        "url": "https://www.marksdailyapple.com/p/summer-fitness-advice",
+        "html_sha256": "26ba16819ee459670b2710a7187e4b25bcca3d85c290a5f3aad2fc2c8c5f5d6a",
+        "body_space_normalized_sha256": "3df9f155699371ea05c98260360c4c24bac6c7a7af4af66613aa5c51a30bf449"
+      },
+      {
+        "url": "https://www.marksdailyapple.com/p/what-are-antioxidants",
+        "html_sha256": "051c59f6eb2648662d8f75fbecfda04adbca84f0a4e3b1ac8f1ade33c6630580",
+        "body_space_normalized_sha256": "03e03afbe0def8b0b45ac42b9e7cf611b1300ccbdfdf3cfc3f0aee5a04f18e2b"
+      },
+      {
+        "url": "https://www.marksdailyapple.com/p/primal-blueprint-law-10-use-your-brain",
+        "html_sha256": "66699d2f5619804360783751229a7b6144051386223d3017b9fd708fc6820682",
+        "body_space_normalized_sha256": "db7e4df300fe9c95c183acd713e2301f0ddcdc1bdd12f202ab1c435b02c00464"
+      },
+      {
+        "url": "https://www.marksdailyapple.com/p/primal-blueprint-law-9-avoid-stupid-mistakes",
+        "html_sha256": "b9879fe26b2a2ff9076a25a4f0a72f498963ce65c2ca40ac6cc5657fc100c8f0",
+        "body_space_normalized_sha256": "140768eb57ed6a89b02bc7bd150e5c0992ef731a8b1d65030e3ad0afcf1283a3"
+      },
+      {
+        "url": "https://www.marksdailyapple.com/p/primal-blueprint-law-8-get-plenty-of-sunlight",
+        "html_sha256": "4e13bd5ac2d8b702592fce428daefe197b5f98d3d054a4079c06b85e1ab15613",
+        "body_space_normalized_sha256": "8baffff8fd09e746fb0f010793d0c1cc0e75f79ca264dbb1200e822ca491dfbd"
+      },
+      {
+        "url": "https://www.marksdailyapple.com/p/primal-blueprint-law-7-play",
+        "html_sha256": "0f53d67b0ee86f2e0feece4b8d48fd8d6dd491f70decab13575f284f3a456517",
+        "body_space_normalized_sha256": "b9c35db1589d2574be4b355b1bbe2a7f474c705856cf9f7a3cb9959d95d1ca38"
+      },
+      {
+        "url": "https://www.marksdailyapple.com/p/primal-blueprint-law-6-get-plenty-of-sleep",
+        "html_sha256": "1501c2865b8145c26701c65d7cf68416eb84c43036a2b08a2db40ab6346da61d",
+        "body_space_normalized_sha256": "9bd422ed39716183cab980cf182a8bad862daf760885826a64f6862731804a35"
+      },
+      {
+        "url": "https://www.marksdailyapple.com/p/primal-blueprint-law-5-sprint-once-in-a-while",
+        "html_sha256": "600d14293ec1505eb1e4f494e167884a1a58689de3edc6fc8ed5e1b4a708b7b1",
+        "body_space_normalized_sha256": "fcb7fb789ced0a4ae3eff0b324ad1155fb7b504fe375c954c9ec79eb0ca6a06c"
+      },
+      {
+        "url": "https://www.marksdailyapple.com/p/primal-blueprint-law-4-lift-heavy-things",
+        "html_sha256": "7c3e4cdc408841ee254e5c0b5f230d8c0dcfd0805257d58fe2cbe5e1bb009c42",
+        "body_space_normalized_sha256": "54d5d3f4570f6c7faee5c4465f1c837fa109f56c05bdde75feef05a72d747700"
+      },
+      {
+        "url": "https://www.marksdailyapple.com/p/primal-blueprint-law-3-move-frequently",
+        "html_sha256": "ee83b5b361f3f9ade33b0f508f64b7f73724271afe48cb64b78cb9b297e26d8a",
+        "body_space_normalized_sha256": "22328a19627d3eb8f8cb3176114b0dd171de8c822ac7f1520aee10ea5aa21eda"
+      },
+      {
+        "url": "https://www.marksdailyapple.com/p/primal-blueprint-law-2-avoid-poisonous-things",
+        "html_sha256": "59966bc003e59ae728d2e02f4a4aed31d2ad67a8015e50994f421ee028271d4d",
+        "body_space_normalized_sha256": "c04771b0d2a8840a1bf54fdf156496fc32dc27fc359a36143265ffda11d20c8f"
+      },
+      {
+        "url": "https://www.marksdailyapple.com/p/primal-blueprint-law-1-eats-lots-of-plants-and",
+        "html_sha256": "3c7fb3991335e8480b71d5206ef68fe96d2f94051ba2c9fd2af47f77ec56525a",
+        "body_space_normalized_sha256": "6b1bedf5fe46ee57bd3e508a95d39493ceb2f1207d119e4b5cfa9e6090a43629"
+      },
+      {
+        "url": "https://www.marksdailyapple.com/p/plank-exercises",
+        "html_sha256": "676e1706ed6bc77334b8d7b2aec51fae5f69ef701a9fddd1564676c566f74aa1",
+        "body_space_normalized_sha256": "60422f8c2e22f5186d960b049d32d53dd985fe93f1690b35b8ad73cf88115b3a"
+      },
+      {
+        "url": "https://www.marksdailyapple.com/p/low-carb-fruits",
+        "html_sha256": "36e3e0095241e1c883142a69afe1da66aa4adfcb7ac986cfe24ac05d05f43883",
+        "body_space_normalized_sha256": "fc16781780ce1af1ea2fdb2bf1b2549a72cfe547d933c05acdf0da9427dc85a7"
+      },
+      {
+        "url": "https://www.marksdailyapple.com/p/how-to-do-a-plank",
+        "html_sha256": "fa066f503af1493200d98dd6311746bb20922e7659b026e2f68c2ee5d7a9ade6",
+        "body_space_normalized_sha256": "c147dcc1ab32f8cf318cbdc8ccd27a2d5d9ce531f0d9a966968e1c9303cdfdfd"
+      },
+      {
+        "url": "https://www.marksdailyapple.com/p/what-to-eat-keto",
+        "html_sha256": "1a1aeead7c7e01a07c02a12df85dd7b55d1648890170cbf4553298f6126be307",
+        "body_space_normalized_sha256": "3bca7aa387d7cd80ea8ed6734212d639e2263be001fda0abf785299ab27599e3"
+      },
+      {
+        "url": "https://www.marksdailyapple.com/p/what-is-autophagy",
+        "html_sha256": "af66254e7a0255be081111dc634fc133fc4ea4a6a97d00973f6aafa2ee1763f6",
+        "body_space_normalized_sha256": "120ffb6c55fc073da1d57cf5edc98d94a5b76fb3d3588b3ca4a5fb724378759f"
+      },
+      {
+        "url": "https://www.marksdailyapple.com/p/types-of-protein-powder",
+        "html_sha256": "8d724a4fc2bc7fd80f9963a1a60d6c5588c72c09e11ece9b3ce0df980243d88f",
+        "body_space_normalized_sha256": "50a4ba0f785c0cdaa069e4d2692e8f041822a13e5b300c4b49486ec9cd2248fd"
+      },
+      {
+        "url": "https://www.marksdailyapple.com/p/potatoes-primal-diet",
+        "html_sha256": "f7bc46a484e3ef3f6610710c4c4973c69c23cedff821de5fb86730b70b74fc1d",
+        "body_space_normalized_sha256": "b1784bdcfbd995185d8854cfb43cc04768001f67aebcd021d283a1d8493fde2d"
+      },
+      {
+        "url": "https://www.marksdailyapple.com/p/keto-vegetables",
+        "html_sha256": "798da14dfc95739f419fb8a1275ce7183bab4d83602a7abfdd85a3b29b8025b3",
+        "body_space_normalized_sha256": "cc6cf4982cc806019ed26cf325ad6a62f877b68c187dce2a50fa9b89e58bb63c"
+      },
+      {
+        "url": "https://www.marksdailyapple.com/p/exercises-for-knee-pain",
+        "html_sha256": "9d5980560962f5780377b97c3fc206410797412e468d73ab6d29f45bf4c9571b",
+        "body_space_normalized_sha256": "e2b842e19ace50dabf32081903cef2160f0e5669b52e01a83ff69d5a61d027b4"
+      },
+      {
+        "url": "https://www.marksdailyapple.com/p/how-to-get-motivated-to-work-out",
+        "html_sha256": "5ac760a6a5535a45138b52186f60d50a7358ad58bef2dcb3fdaa6b53ed07956f",
+        "body_space_normalized_sha256": "76fb36a126820886ad548e4d8f277f08b9704be45927371e5a75308121b28525"
+      },
+      {
+        "url": "https://www.marksdailyapple.com/p/early-morning-routine",
+        "html_sha256": "45bf57a2e61b6f55c08a858a604203fe8907ceef8badab6f170c45367ddf61ac",
+        "body_space_normalized_sha256": "609f7cdabf4a7aaf5bd506dbbc6af90574f1aec9c5162d9a1b94b3f930fcdfe4"
+      },
+      {
+        "url": "https://www.marksdailyapple.com/p/cold-therapy",
+        "html_sha256": "8f5ca384fe1c60dfdbc6599b946aca8ca18ebe5e01776c4f9d8bbc33b51961af",
+        "body_space_normalized_sha256": "69f51cd04de7db6f65879ed82223e7a078497cf1fa78535f45fcfb08eaabb019"
+      },
+      {
+        "url": "https://www.marksdailyapple.com/p/80-20-principle",
+        "html_sha256": "08fe598ebc3360cd80c5fb6b203e632ad698ebaf127a10f1b37b42d4f2fb080a",
+        "body_space_normalized_sha256": "57cb894a2982fdf7f93d8c9b490f913aea4cdffc9be41219affb60ad42da9ffe"
+      },
+      {
+        "url": "https://www.marksdailyapple.com/p/protein-sparing-modified-fast-diet",
+        "html_sha256": "306e3043433837cb86046ff3d6abc86b6397ef9e54b31b264e85740d22827ee8",
+        "body_space_normalized_sha256": "36a621d4ee5c08e748cb4029b2f5a416c95984b3fe432235889970c67d5f98d5"
+      },
+      {
+        "url": "https://www.marksdailyapple.com/p/how-to-build-an-adult-obstacle-course",
+        "html_sha256": "39846cd284e511b1b43818eae36a3dee961f9518368a028f43286f8dd27e1e6f",
+        "body_space_normalized_sha256": "aa0874f0bcf37d4694b5c4c2de93f2100b035c5956f4364548160a072d9f0829"
+      },
+      {
+        "url": "https://www.marksdailyapple.com/p/easy-camping-meals-you-can-prepare-at-home",
+        "html_sha256": "901d7331c4a16b7f0a12141df7304355e8881d337677b60decff1fac61ab47b4",
+        "body_space_normalized_sha256": "8e4d53e36991e8d6a14dddc1d4464b6c0c72e02c0261c986a85c89ce320cea0d"
+      },
+      {
+        "url": "https://www.marksdailyapple.com/p/10-tips-for-making-the-best-coconut-butter-ever",
+        "html_sha256": "01f7a92aec3a749050311bc4f445cdcb9e8464a7f1ec3014bbda54e9a1448468",
+        "body_space_normalized_sha256": "2a78c2b966d47517d06a9770533cdd9ce1bf8fb640ffd348f176b95c5834638c"
+      },
+      {
+        "url": "https://www.marksdailyapple.com/p/are-there-any-good-carbs",
+        "html_sha256": "a0d348d857d154a05e2920d38f35a0f5de0a5e389957f48298a24aab867de54e",
+        "body_space_normalized_sha256": "e3028fdaeb926c9f0b3af591ce7bc94ff89987a3027a87900b772f7f46fd304d"
+      },
+      {
+        "url": "https://www.marksdailyapple.com/p/definitive-guide-grains",
+        "html_sha256": "6196f8352a8fdc904dd7f26d3c35b0fd37f1f6aa2f9ae1f1a6d5b10ece933cbb",
+        "body_space_normalized_sha256": "5a5f3dbb88fd4f8f13163c7e4b2537b369aefd769bb21bc0cb84cd901b4c82ad"
+      },
+      {
+        "url": "https://www.marksdailyapple.com/p/go-to-bed-surprising-effects-of-sleep",
+        "html_sha256": "3a14346ebac70475ad90fca219021c20bb40b582657fc7c148609c4374831f4b",
+        "body_space_normalized_sha256": "b36a2bd95f169f0eb052ae9767c92660befa663e02fb75d3d335557d87957c39"
+      },
+      {
+        "url": "https://www.marksdailyapple.com/p/ginger-turmeric-chicken-soup-recipe",
+        "html_sha256": "c86727aac512ce8da8cfc65e82ef5aa459a071384c1f9864990f7e4599613aeb",
+        "body_space_normalized_sha256": "f9e9791f0a0f14bb77bb5cec4e0f36f4646acedeaed13d2314069e72dcb662d5"
+      },
+      {
+        "url": "https://www.marksdailyapple.com/p/friends-health-and-longevity-live-longer-with-a",
+        "html_sha256": "b1a0945125882e6a9bb336f199cf06e3722eb852ff9cb306d563d4e960ddc8a8",
+        "body_space_normalized_sha256": "6d978a4aac4327d11ae276e62b295a2f80951220f8a715a55ffe27907e7d69a7"
+      },
+      {
+        "url": "https://www.marksdailyapple.com/p/the-definitive-guide-to-sleep",
+        "html_sha256": "9170d6761a45b2d3325d45b34323a4b57c7f0bbb3577ae5f44a0ffba5b604f75",
+        "body_space_normalized_sha256": "61fa5cc63605aaafe5d973e2678e47d94932cf56c66a5e978f9afd3c847b5143"
+      },
+      {
+        "url": "https://www.marksdailyapple.com/p/guide-to-blood-sugar",
+        "html_sha256": "3db5080a065e30260db8534e0d6106467d91e01f78d8f6a216d065eab1b31093",
+        "body_space_normalized_sha256": "cb37e8f175f6b93acd1289f6e219ea0954cf07b0a5a799b684d2e95d850f4e2a"
+      },
+      {
+        "url": "https://www.marksdailyapple.com/p/how-to-tell-friends-about-the-primal-lifestyle",
+        "html_sha256": "bfec97d44facaf1d2ac28443cf9978d1714f3228d7f6f488a56723b022441e18",
+        "body_space_normalized_sha256": "7d6bd3b1aea73b23230de7798a3abc8105d742fdb08df0a599bb797712cd7084"
+      },
+      {
+        "url": "https://www.marksdailyapple.com/p/primal-blueprint-misconceptions",
+        "html_sha256": "daf2a43a8f48f75b7079b910277b830900f25ac6847dd71d74cfe2196b29c96f",
+        "body_space_normalized_sha256": "924bbfcd20cb6a996326aff94d63419f3aa4b610f254ac1a6b7282acb60282d3"
+      },
+      {
+        "url": "https://www.marksdailyapple.com/p/nuts-omega-6-fats",
+        "html_sha256": "67af08483692a88b879a64ac31d334a63cab9862ad0f2bb40f684fa91080e02b",
+        "body_space_normalized_sha256": "cc2e7f9d7ee0efc1b596e2787cfadcb2a93e87fe2e534f4bd66dc99c38f7a929"
+      },
+      {
+        "url": "https://www.marksdailyapple.com/p/why-do-i-get-a-gluten-reaction-from-american",
+        "html_sha256": "43e641bc2558599f7eba95e215aacb1406f3fea8a305e4858c4f4b9e1f69e1b0",
+        "body_space_normalized_sha256": "ed3fcd39a9bcc2ab4af50c0ca2bcad1f22c05b2401c2521ec8c2048a70ce3b04"
+      },
+      {
+        "url": "https://www.marksdailyapple.com/p/the-definitive-guide-to-keto",
+        "html_sha256": "18e571343556143089a2506dc851fb1f892480347b21e1e18b47422b587d3184",
+        "body_space_normalized_sha256": "5d5ba6215c39ec12501e4ca99cb7de1b7797b678b2cd99b153f47d1bd60b5310"
+      },
+      {
+        "url": "https://www.marksdailyapple.com/p/what-we-can-learn-from-kids",
+        "html_sha256": "6394815cc72f07b1b32af1939b114a1d0df54595a86a679b345a1e8592016c38",
+        "body_space_normalized_sha256": "15ac9b59b823bcc72337fed61e293dab46dcaf2068c6250f73408674cab64533"
+      },
+      {
+        "url": "https://www.marksdailyapple.com/p/beginners-walking-routine",
+        "html_sha256": "3a465be5ed4a21b56d93a5c24ecd81270b7eb38fe371b2e92853554082472a61",
+        "body_space_normalized_sha256": "1eaaff55cb25771737ae4112efb3f924aaa73035c0532c3b7111f3c348594138"
+      },
+      {
+        "url": "https://www.marksdailyapple.com/p/questions-about-collagen-supplements",
+        "html_sha256": "d6f3e1b7997756dc7e5463cb8453707f877cda1e21eabce37c04ff9c695022e3",
+        "body_space_normalized_sha256": "42c367d838486d47654f3d0b7053292e92c4c99c896556c3070e98de2a9e5cab"
+      },
+      {
+        "url": "https://www.marksdailyapple.com/p/the-incredible-benefits-of-barefoot-workouts",
+        "html_sha256": "7f46422953a4737985e570385a61d27086623aa20355a6779e737ddc90593c17",
+        "body_space_normalized_sha256": "cceeb2d5d0a31875a170d31ba9b8d0868811b7ec0ce06f65195b4af06b90c4e0"
+      },
+      {
+        "url": "https://www.marksdailyapple.com/p/fodmaps",
+        "html_sha256": "a30b64d82cdb682f54a69d6a139138ecb30d486c7177602b35125644679e0c9f",
+        "body_space_normalized_sha256": "7eee1ecbe1defe5d5a47918f17099e80b291450b0688bb4deee7b57ad73fb281"
+      },
+      {
+        "url": "https://www.marksdailyapple.com/p/a-fresh-look-at-high-protein",
+        "html_sha256": "88a920c52225af58dfb0d5f9a928f4e916e6b2a93f3fa1c5065a14b761612375",
+        "body_space_normalized_sha256": "256fc6f4b3b08e8a41ef64e0f18c8867988526d6d6aa073a82476d0c902e5b09"
+      },
+      {
+        "url": "https://www.marksdailyapple.com/p/ways-to-get-your-electrolytes-that-arent-sports",
+        "html_sha256": "80506274c64701b74e1d5c0cd2274fae111a40965b1769458e171cf56f29975c",
+        "body_space_normalized_sha256": "a6ae8419ddfb84e6eaaea4ea9c52dda701bb28b0690515d1c4baf77642278db1"
+      },
+      {
+        "url": "https://www.marksdailyapple.com/p/how-to-properly-hydrate",
+        "html_sha256": "4d440099cfcb181750daa8edf3f94a3c2b920f30a4e6fcfe584b9cf8e4dc5377",
+        "body_space_normalized_sha256": "7517bfc3af4cfef73ea921ae671c519fd428045263f19708a2482e2a6bd8d12e"
+      },
+      {
+        "url": "https://www.marksdailyapple.com/p/are-oats-healthy",
+        "html_sha256": "d22b559d5a9ef05d48771fb432e4782bb7b82b1ccf7be84ef918c5d16aa577e0",
+        "body_space_normalized_sha256": "1efe501d7755ae8b30d1619a13b7939eee997fa2d8e7bf1ba426a4b7ef7d745d"
+      },
+      {
+        "url": "https://www.marksdailyapple.com/p/how-to-proper-pushup-technique",
+        "html_sha256": "290a5a364acf4f3d0cd4a2ae3f4fe79e14d2250ae65719c7967582b887f250f1",
+        "body_space_normalized_sha256": "443a5e1179a3801b5003b089c2903b522bf44944b86701c54142e90fbf66cd52"
+      },
+      {
+        "url": "https://www.marksdailyapple.com/p/carniflex",
+        "html_sha256": "a8c63885fdd31d5a5ca9f09459817fb76d820ec12fbb65470c9b3ebf625bbde5",
+        "body_space_normalized_sha256": "c4df5582fed49408ff6a73e98f5399cc5735adb12f3f2313972dbc673aee7c45"
+      },
+      {
+        "url": "https://www.marksdailyapple.com/p/the-definitive-guide-to-the-carnivore-diet",
+        "html_sha256": "c3f672abc8b2dfb10ea5571afb78b20859049162979fe3dd34d24de624d87c32",
+        "body_space_normalized_sha256": "149fa56a13b271a1b5f65857ac9e5d513c9df45608e150147bde62f56b66b368"
+      },
+      {
+        "url": "https://www.marksdailyapple.com/p/the-definitive-guide-to-saturated-fatty-acids",
+        "html_sha256": "ecaf7368ab712343b7cbc67741e91af9a8755a2946bfafc6ef1a7d4cf6d6fdc8",
+        "body_space_normalized_sha256": "cfc3961b73e0925cedceb8e6510f32e128167ad447636caa4bb3b8a64c5dec87"
+      },
+      {
+        "url": "https://www.marksdailyapple.com/p/kettlebellin-for-strength",
+        "html_sha256": "bb8c4cd8ee0e21a10f7521428a1529e3ef99fbf157cf15ccbaf99eeed841b418",
+        "body_space_normalized_sha256": "b04d3bf1665f1909673f942bb7b5634f552672220b1dcd6972f1df825a92c7b1"
+      },
+      {
+        "url": "https://www.marksdailyapple.com/p/how-id-change-school",
+        "html_sha256": "bfc897a43b79981d8da1faec4dc1f5ca49a8b11272d16c3ab162997d32bd9a02",
+        "body_space_normalized_sha256": "17c898d929fc8d1c73276d93b74ad3a6739ea25f871cdbb0e66cdd839360971f"
+      },
+      {
+        "url": "https://www.marksdailyapple.com/p/how-to-measure-ketones",
+        "html_sha256": "13b1050d59db2bf2a2c54a5b1f7e067c3d981fb7af72c65274d23b34eab5a338",
+        "body_space_normalized_sha256": "23d086c51c9dfdbb226bec435b45d71733efbfba77bdfa369fd49ed65c74aeb7"
+      },
+      {
+        "url": "https://www.marksdailyapple.com/p/how-to-intermittent-fasting",
+        "html_sha256": "b251c1f8346c1375947d2d835e1681a982a9ff8d421cd863b5271b7557f6d10c",
+        "body_space_normalized_sha256": "fe7f0a43b8890624c0544b86c0c913b4315a6589d46712c8879b74ca1968523e"
+      },
+      {
+        "url": "https://www.marksdailyapple.com/p/what-do-electrolytes-do",
+        "html_sha256": "e0395322181cbac6887bfb0286755c76671b394cf7e5e4cc72caf1a671ea7556",
+        "body_space_normalized_sha256": "d0523b38cd9eab757a6f0473b254ee5d63687c7ea0598b851233bf9084a13a45"
+      },
+      {
+        "url": "https://www.marksdailyapple.com/p/the-definitive-guide-to-protein",
+        "html_sha256": "3eedac45288138f7eaaf4a979fc36ab6269f4c59af934087d819a95be1ca6802",
+        "body_space_normalized_sha256": "8f29a4c50f638b53ad493bf9e7aa2a6b56db25046f30891fb65d8325dfe8cb5d"
+      },
+      {
+        "url": "https://www.marksdailyapple.com/p/what-does-it-mean-to-be-fat-adapted",
+        "html_sha256": "637f3792199072523dad07779271460ecec74d9f964df416cd3e2fc7655c6d3f",
+        "body_space_normalized_sha256": "f2ce955f4848a41f3dca5ceb6c6bd9157abb257481481b965a513f2712244279"
+      },
+      {
+        "url": "https://www.marksdailyapple.com/p/carb-timing-carb-cycling",
+        "html_sha256": "f1e9461a0f7795053488655ff9393eb054c15c567171f4e4cb4a119f0c333725",
+        "body_space_normalized_sha256": "5ca93007ddc8d9adc91fcc78453278f9021727e4aad8aa15f652d4a257524cbc"
+      },
+      {
+        "url": "https://www.marksdailyapple.com/p/fats",
+        "html_sha256": "53326f6b97b171cac53fb8d93c4cf840ece28b109625348657d6d8802e27fc86",
+        "body_space_normalized_sha256": "eca926d73b83b46fd8c5d5272028add2a1bb572ee94dc119d43f125e71df47e8"
+      },
+      {
+        "url": "https://www.marksdailyapple.com/p/sun",
+        "html_sha256": "0be52ab82758ac5b90014e395c32b03ec0763bdbb3c73ee60c6df1e96e381c57",
+        "body_space_normalized_sha256": "f25b8a1014367552b85d479b0ee0e5151eb59222b0457c3d1f1a30a04f4da6ce"
+      },
+      {
+        "url": "https://www.marksdailyapple.com/p/15-alternatives-to-burpees",
+        "html_sha256": "de8d44813b44124cf6b0458d2ee7ef4bd38db9da711d4f14bf76f7df066713ac",
+        "body_space_normalized_sha256": "3572565ccaefb6d32254d129db2a72664fec51f8070438aa7abf464c07c5be0b"
+      },
+      {
+        "url": "https://www.marksdailyapple.com/p/9-worthy-alternatives-to-the-back-squat",
+        "html_sha256": "936c6d8d6603618d54d554b44598166b88f6218e673df88caceef8f7c26a20b7",
+        "body_space_normalized_sha256": "20cd6373fc3fcb54342d2a5dd34f1010e0e53685aefaad2b1b5bb3dcbe8f1449"
+      },
+      {
+        "url": "https://www.marksdailyapple.com/p/definitive-guide-to-collagen-peptides-protein",
+        "html_sha256": "484b124d0f6b899afbd150078896e2b8a5e488696800897421f24a752f3cc6f0",
+        "body_space_normalized_sha256": "ca492a417a9b18e06f6d3ad58e40649691eb6ceb7c18d6c49c9731816e29ddba"
+      },
+      {
+        "url": "https://www.marksdailyapple.com/p/why-am-i-getting-low-ketone-readings-on-a",
+        "html_sha256": "c2bb417d00ea462a6f5d2a6e9eac60b0a8ed067e7873c3cafe2b5d0707ff8445",
+        "body_space_normalized_sha256": "26c8bfb44e38f888f7dedf2d98ece3dba0bd3e91e2e6c0cf7e47f6018e069321"
+      },
+      {
+        "url": "https://www.marksdailyapple.com/p/why-training-your-tendons-is-important-and-11",
+        "html_sha256": "b41d7540a011d297f238e12e35cee5ab3ebcb7d87733b681302965212719374e",
+        "body_space_normalized_sha256": "5923f53491000b4f1cb7e0d65279903369ad8166a8393b3994821b83fb9842a4"
+      },
+      {
+        "url": "https://www.marksdailyapple.com/p/microworkouts-at-home-workouts",
+        "html_sha256": "337c975dc2548fbc98f62ff2d430520d1ca8f4a57d75c25a91771f290014ec8e",
+        "body_space_normalized_sha256": "b8bfb9d5b65031863063ae6d1f56fda8ced35502e7b156f776cac8d908122f0b"
+      },
+      {
+        "url": "https://www.marksdailyapple.com/p/should-you-track-sleep",
+        "html_sha256": "bbab0b0f6b11cd6d5fe74f2fa312cb67217acb5e8be341db5640035bc321a7b1",
+        "body_space_normalized_sha256": "592902ce247b6e1b2d36efb95726bb6159cd6e92fceb29548fe90e16234a3a55"
+      },
+      {
+        "url": "https://www.marksdailyapple.com/p/how-to-exercise-while-fasting",
+        "html_sha256": "d2f3e4eef651242a2ce294e703bc28b84d3a2be6e89c77f53610b682aec8b993",
+        "body_space_normalized_sha256": "a4687c11c3cc207500f2ecb189a2b2c4de92415ecc561a217027523471d0e93e"
+      },
+      {
+        "url": "https://www.marksdailyapple.com/p/keto-meal-prep",
+        "html_sha256": "b0ed416a85371b8b833e325aea1be8a92b3d9b80d7998e45c9200ed1fc86a599",
+        "body_space_normalized_sha256": "f11b0f0f7b3805b31d0090e775c60a5b6836fdb15339127664f8e52f389e86cd"
+      },
+      {
+        "url": "https://www.marksdailyapple.com/p/5-biggest-longevity-myths",
+        "html_sha256": "7d4baf50e682f17f23cd24d3c2499d8b862a00e56675606168c583fa0a24b99c",
+        "body_space_normalized_sha256": "d03051b90c523adfe13036f9ebb6dea125a7c48742e4f6a2aadbbbc4a0cbabb6"
+      },
+      {
+        "url": "https://www.marksdailyapple.com/p/benefits-of-microworkouts",
+        "html_sha256": "33b421c888ca9579f28d724d896e845c058033d1ee036e0b865ee1ec6bc17970",
+        "body_space_normalized_sha256": "36f7186d518fab81fcea55bba1424931caa218f928987c9a75fc18aac4c3adbe"
+      },
+      {
+        "url": "https://www.marksdailyapple.com/p/collagen-vs-whey-follow-up",
+        "html_sha256": "e39f354030797c0b8e27bf59df7ac47f12036c840a8959fbf92d82837f9af8da",
+        "body_space_normalized_sha256": "e3ec4dd6eb8da882f6c1bf3e57bf3400f664c4d3956ff96a94bfd7ab8ac5bbfc"
+      },
+      {
+        "url": "https://www.marksdailyapple.com/p/collagen-vs-whey-comparison",
+        "html_sha256": "d5538b13b6fe9e9f71d4673fd39638a612eba0fe011a59929f58395afc2d95bf",
+        "body_space_normalized_sha256": "927f46ccd51c7633d0aef8b8edffba650aca5798c7faf3854731a70ccbc0b21f"
+      },
+      {
+        "url": "https://www.marksdailyapple.com/p/benefits-of-sprinting",
+        "html_sha256": "698173481f2be06ad2b184249f264393b80bb732919717db023f7c5ddfa0dcd7",
+        "body_space_normalized_sha256": "4dccb93b15f9a4b319a3d12dad472ad6b19b6a7813690f976d43019e79c37288"
+      },
+      {
+        "url": "https://www.marksdailyapple.com/p/sprinting-workouts",
+        "html_sha256": "78491c93101915631b55b3b5bb6e1d18edd771c32db4c223b74ebc37bd2c0896",
+        "body_space_normalized_sha256": "cf6ffb4eb7014e260a9f9b50f415f9555db745cde27f8b5cea816bba251ecd34"
+      },
+      {
+        "url": "https://www.marksdailyapple.com/p/keto-reset-carbs",
+        "html_sha256": "3e700ca0c155297d8df4144aed7133b219c605f0fa012c8660e8a0e30403a8f9",
+        "body_space_normalized_sha256": "94b8db82f92ce408137f5a45824af5d0bf257724c69683db3baba768f6fc09aa"
+      },
+      {
+        "url": "https://www.marksdailyapple.com/p/electrolytes-keto",
+        "html_sha256": "cb1a82338e04b2027a87d38f8f922ce98cb49d0512e018812f111e2ba91af8f1",
+        "body_space_normalized_sha256": "73a4a3e17927b0eba74a245829d105a0dd922085d9756be349b5017dce56c8b3"
+      },
+      {
+        "url": "https://www.marksdailyapple.com/p/marks-grilled-steak",
+        "html_sha256": "fcbb8c0f23be16481376d30edd47c0f176e6d8da4e98fee013cf83e4dabe32ae",
+        "body_space_normalized_sha256": "38276ff2bae73d6d8849de8b9924cb5b040c7d3d961c916f9659e2a5052c6809"
+      },
+      {
+        "url": "https://www.marksdailyapple.com/p/10-natural-sleep-aids-what-works-and-why",
+        "html_sha256": "9c2701b2edcb6e2106ebc3aa74746a862eeae539b2543a7324115c8c979b983a",
+        "body_space_normalized_sha256": "449816999b016cbbb94b0e947e0911198c11e13824dd592a4a33d4595e79faea"
+      },
+      {
+        "url": "https://www.marksdailyapple.com/p/do-supplements-break-a-fast",
+        "html_sha256": "8813d38dec56f3d03244972803e5db04bd7a91c602235b63e93fa971b1cfef8c",
+        "body_space_normalized_sha256": "751ddd317a67936cbde0ec6560fbb63d10c2e56f20c7fa8367e8ebb2d432d54e"
+      },
+      {
+        "url": "https://www.marksdailyapple.com/p/the-definitive-guide-to-what-breaks-a-fast",
+        "html_sha256": "0d6b77ab6a7642898997f79dd6c989662d277f45422e0acefba2286f4aa79f52",
+        "body_space_normalized_sha256": "75bab19a0dd591c448b298e2dbaae3350f8b3a41567a20e39a3d68236e52c9c5"
+      },
+      {
+        "url": "https://www.marksdailyapple.com/p/how-to-induce-autophagy",
+        "html_sha256": "2cd1343ba7496025e6b895b6faee817e6f260b717fb0ba936bded3a17dc98efa",
+        "body_space_normalized_sha256": "8130cba83c6ed8759f336d385da9be64241f0663b2b9672c39d15b052a308f62"
+      },
+      {
+        "url": "https://www.marksdailyapple.com/p/fruit-keto",
+        "html_sha256": "35fd986818cce2329813b70b0b303f21292bde6d5648c9c13ef1f04d73e32b15",
+        "body_space_normalized_sha256": "b53d139dcdeacdcb63aa840a9a2f15210b193fe1b9d398dd800e6e9b27e141e2"
+      },
+      {
+        "url": "https://www.marksdailyapple.com/p/vegetarian-collagen",
+        "html_sha256": "3c4c2abfbe1b2aa416cdf20c66bd10860161b472b95a5cb850c7f86058ebc487",
+        "body_space_normalized_sha256": "2b48349a67fe23d513715f698d924b071945663490b76dcfe4683b72e6d15141"
+      },
+      {
+        "url": "https://www.marksdailyapple.com/p/is-it-keto",
+        "html_sha256": "df7927f53d538173d7dfccf7b3d9ac24e0a5a6dd571947dcdf72bda59149bfd6",
+        "body_space_normalized_sha256": "7fb167a3e988c96c89ba6d43ef14948412480ed772da4c7bd7aa32bea732ab77"
+      },
+      {
+        "url": "https://www.marksdailyapple.com/p/definitive-guide-to-metabolic-flexibility",
+        "html_sha256": "470673148632ccd4fd4709ade309513395b90a0f3b2eecfddcf700ceda278be0",
+        "body_space_normalized_sha256": "e6f7b699f6c41999cf5d251baf280e31b3235f658a4fa1d76ca7fe001e74dc94"
+      },
+      {
+        "url": "https://www.marksdailyapple.com/p/sleep-hacking",
+        "html_sha256": "1ef86c9e23b587bb3ddbc2eb8b5144588a4a3c1c1b77af5d65b9a01feacc5e06",
+        "body_space_normalized_sha256": "1b631c656c20d4387854675055bcf49153c274b232cb05dcd6f2f93bd36b39a1"
+      },
+      {
+        "url": "https://www.marksdailyapple.com/p/how-i-manage-stress",
+        "html_sha256": "7db0e9c02c98dd1f7146f1ac5e3218898760414d9eb177303d427ac5181e2fab",
+        "body_space_normalized_sha256": "6ee1b4e16c3195cfb331f5ffd299daca02d15a7cbedd7d52b47bab113a27ce9b"
+      },
+      {
+        "url": "https://www.marksdailyapple.com/p/women-and-intermittent-fasting",
+        "html_sha256": "ae5823c8895a154cca30e62ca1eda4c605c370dd16bfec509234f9b7f1ef050c",
+        "body_space_normalized_sha256": "2105c9f267f1a82502b6d2d64e78064e0c3ddc3d9502af6f398f2a25d52e0e56"
+      },
+      {
+        "url": "https://www.marksdailyapple.com/p/coconut-flour-benefits-and-uses",
+        "html_sha256": "9c6b398aef8fb9ad55603e41a6956155c7ed047401178075ea1f1ab166ada8a2",
+        "body_space_normalized_sha256": "fe92845d7914f0df70b536e2ab613c0f0e1621da38522b6c0f5891d0cd8a78bb"
+      },
+      {
+        "url": "https://www.marksdailyapple.com/p/does-coffee-break-a-fast",
+        "html_sha256": "20b575d83ea148bd3b7da93c85dc6f83342631635b110fa72decbea23ccc7d5d",
+        "body_space_normalized_sha256": "d6cd7a0915ce91f914e73155240cd1d367e7f556fcf3ec272f5b88e58ee0aad2"
+      },
+      {
+        "url": "https://www.marksdailyapple.com/p/daylight-savings-transition",
+        "html_sha256": "c3142e121f8f2a7167d529529b0b67f7b95959559cd0586b0cfc0ce4a194e829",
+        "body_space_normalized_sha256": "5e4a4b2e274c981879326d5b0a89dbfa1dfb9201f50566a197901c0fb8be0f82"
+      },
+      {
+        "url": "https://www.marksdailyapple.com/p/the-definitive-guide-to-chocolate",
+        "html_sha256": "f530c0468edb52789c9821011fede535ac44083754a80138d579350fd01302f8",
+        "body_space_normalized_sha256": "a912f35f9d33b06992c8a4829c5720235a92e658db6d6b8d7acd5af1727854d3"
+      },
+      {
+        "url": "https://www.marksdailyapple.com/p/definitive-guide-to-supplementation",
+        "html_sha256": "12ed3d1452c1610fb3115b8d88f62e8b00a0edb1352d24fe3fabafa31a6eed31",
+        "body_space_normalized_sha256": "6cdb3b4f041549ae12c21133250ce4c53124ae3e83defb37560cecfdf7619b7a"
+      },
+      {
+        "url": "https://www.marksdailyapple.com/p/primal-challenge-point-master-the-primal",
+        "html_sha256": "490eff606a35a973d22b05f1a7f5795fe8dab2c80b7453dca37eeedc4d6e9d15",
+        "body_space_normalized_sha256": "56a06f9d8fc94c9e775a28cf78f9482496c8f6db2fb1fd21dbd4ef7cd6735247"
+      },
+      {
+        "url": "https://www.marksdailyapple.com/p/7-subjective-longevity-markers-to-track-and-fix",
+        "html_sha256": "d54e3df5c351ca50bd84f92e3e094d5bc2719ff0f771032d0666b1c1fa9d4aae",
+        "body_space_normalized_sha256": "3cf85b844df70400ac2afbbafe4785c03dce732516d43ad4c345705a196806df"
+      },
+      {
+        "url": "https://www.marksdailyapple.com/p/how-does-the-keto-reset-fit-into-the-primal",
+        "html_sha256": "8e83c63dd9862df8b8b394e4c937bd9432710b995cea8e61e1e4cf4572fc17e8",
+        "body_space_normalized_sha256": "ff062d606b51d0d4aa2d646f85d3ad4d0acf010c3b9b763cb827114bea1cf103"
+      },
+      {
+        "url": "https://www.marksdailyapple.com/p/7-longevity-biomarkers-to-track",
+        "html_sha256": "c0aed94e052da020f00883f6cd985dfc8a7d3496e448ec2c92e7e267802455c0",
+        "body_space_normalized_sha256": "8c78610f03e7ee3d3348fe4725b96bb55b8d546ea71e80ec3799ba3f94bbc6a7"
+      },
+      {
+        "url": "https://www.marksdailyapple.com/p/where-i-part-ways-with-the-popular-keto-movement",
+        "html_sha256": "5de4f0941b0f48f66d4b3e1b2a4e8595d7e00f2eb40b4ae2e0c42bf5bf5dc02a",
+        "body_space_normalized_sha256": "2eadfc25b6d447278b0ca90c6351ee958d51b997adc1f3ecbcadcd806ff392b4"
+      },
+      {
+        "url": "https://www.marksdailyapple.com/p/is-constant-ketosis-necessary-or-even-desirable",
+        "html_sha256": "f68a9b2fde2798ea3a01fe5b15fed9a5b0aa33f20b7f91c69897bb7095904fe1",
+        "body_space_normalized_sha256": "882263b076ef443b865220a8649d2fc216c8b731a9793f8ee76792f6436096ae"
+      },
+      {
+        "url": "https://www.marksdailyapple.com/p/8-primal-grilling-tips-and-techniques",
+        "html_sha256": "3337562af0abe29e3534527e03ded369a9fb299f08feedae765480625300f03a",
+        "body_space_normalized_sha256": "3df3044bcd099fceb60898764d6309d7190a94041ebfff29fb690f13fd5cc141"
+      },
+      {
+        "url": "https://www.marksdailyapple.com/p/8-primal-friendly-flours",
+        "html_sha256": "13fe252edc4931521f803c38b8841a1d50642eb4b93357f5896deb1990a92a6b",
+        "body_space_normalized_sha256": "bd17f5164a28014c3d9d81c399b4e8ebf74abd4ed6410dea603e9c5f875444f9"
+      },
+      {
+        "url": "https://www.marksdailyapple.com/p/whats-the-difference-between-primal-and-paleo",
+        "html_sha256": "891c2825f662b650292e9eda0158926d4f13f6454ba76336f3b788ee03af14c3",
+        "body_space_normalized_sha256": "50191de13f1caa6fabe746d0b4af83d226a99cec3bcd481236ec1410c9083403"
+      },
+      {
+        "url": "https://www.marksdailyapple.com/p/5-unconventional-ways-to-extend-your-life",
+        "html_sha256": "64f51bb04b5def12f6f82000c034667fd3fed3ec31f3b4b0e6ae274153fa6a23",
+        "body_space_normalized_sha256": "487d86c600c2e23f632a615a9d0762e77e2f6442427e23c7cc3cc99ad67a1fee"
+      },
+      {
+        "url": "https://www.marksdailyapple.com/p/7-primal-mantras-to-drive-your-success",
+        "html_sha256": "8a9e82a9100f403362fa61bbdb6341d33b4bd76fe5fdf295ffd29500e76e1d16",
+        "body_space_normalized_sha256": "f3d7d098d89e01ee61dfed781a6c5d9a342718ca18a85dd1d4c750df471bfe94"
+      },
+      {
+        "url": "https://www.marksdailyapple.com/p/14-primal-tips-for-better-hiking",
+        "html_sha256": "f12a69da5069d5f76746b5b3293c3a64978d62805d7285d55732df8356467a2e",
+        "body_space_normalized_sha256": "5a5b4c50f9a1ac55dc473fb0952705f757a8714d3a6d180c08ca6fc94db51e7f"
+      },
+      {
+        "url": "https://www.marksdailyapple.com/p/41-primal-action-items-and-individual",
+        "html_sha256": "1221e9f3ffb726b14a25edfc9f69b5e9b39cd026cfcb3054a565e00f0763ba14",
+        "body_space_normalized_sha256": "190cabb834aa1bf9b6325c5d4d7474edca562f242c063121ba634aa720f6c86d"
+      },
+      {
+        "url": "https://www.marksdailyapple.com/p/can-you-harness-the-placebo-effect-for-yourself",
+        "html_sha256": "d976d225a463981b6e74a42673dff2b9c508b2542a24ae05bec75c574838a550",
+        "body_space_normalized_sha256": "208c9b93b12f132951ab583f55bb6abad497e1f151c0390cc95e3919bfe75c4c"
+      },
+      {
+        "url": "https://www.marksdailyapple.com/p/my-7-favorite-practices-for-engineering-the",
+        "html_sha256": "dc4581b78504f56f4024f06b33bffe00b2966372fac54ee6ab7c7e026467be05",
+        "body_space_normalized_sha256": "d83615c815896fb00a8b73f4374bb15636b7aa0760d3e17925c7b6f4474bcb9f"
+      },
+      {
+        "url": "https://www.marksdailyapple.com/p/16-ways-to-increase-neuroplasticity-and-why",
+        "html_sha256": "a8326be8d28506299f3f7a851d2190abce0ca7382f638cd45e16812da6045682",
+        "body_space_normalized_sha256": "1a282582affa8780fe6d5fe7efac60ce733685cf7d66f931706180b93ed4daad"
+      },
+      {
+        "url": "https://www.marksdailyapple.com/p/can-endurance-training-ever-really-be-primal",
+        "html_sha256": "9feb0cce73508f9d038a15e59c509486187795b02a5489c9ed123e083f6eae98",
+        "body_space_normalized_sha256": "075f2c47122b8c87684ced417a0f74769a37cfb44ffbd95eff752fc762022f62"
+      },
+      {
+        "url": "https://www.marksdailyapple.com/p/the-definitive-guide-to-wine",
+        "html_sha256": "4c7cfd67c76b6b2b21c88ba3b6106d90ffab43073cdc0c4755fbd9edc8251493",
+        "body_space_normalized_sha256": "c3f7f1b8ca7f1339f64311d89c55fbb3b0562f69056a09bc300d04454c5d64e4"
+      },
+      {
+        "url": "https://www.marksdailyapple.com/p/10-ways-to-optimize-your-meat-consumption",
+        "html_sha256": "01401980338b24637012c23a4df7e1520c7ee21763de2490ce3c185376fae7b9",
+        "body_space_normalized_sha256": "930dcc3d4bf99e2dc6ab6cfed3634f70aa4409cb60bdee79fa604b3d8320cc35"
+      },
+      {
+        "url": "https://www.marksdailyapple.com/p/where-do-legumes-belong-in-the-primal-eating",
+        "html_sha256": "075a4475e2c7ad4e7bef65f9bb4593639b9a67495396a463ccd9f6f22a5d73d5",
+        "body_space_normalized_sha256": "ad8884555e9c403f8bcd93c6524ac953a3e3d2b9dc0bf05db637b9c7c98b0d09"
+      },
+      {
+        "url": "https://www.marksdailyapple.com/p/should-you-wear-a-fitness-tracker",
+        "html_sha256": "2d1490ed1d5c960309a3e42959d0507c02eb4719fe3dcfd086cdebfd20e89a39",
+        "body_space_normalized_sha256": "d69e205341a5011fda21e24b9ab863d45d5f0be3696214407a77144358888332"
+      },
+      {
+        "url": "https://www.marksdailyapple.com/p/7-habits-of-highly-successful-primal-endurance",
+        "html_sha256": "3292d80471ba4f4306b08c8c0847d9bea2b28aa90d401a39a9cd24ffa3b0f0ce",
+        "body_space_normalized_sha256": "b97a6c97a039ed2f7df7cc2e0b655b1e5dde985bc148c9cf5ec63c8771c05d51"
+      },
+      {
+        "url": "https://www.marksdailyapple.com/p/the-definitive-guide-to-coffee",
+        "html_sha256": "11f6bfacd03d5e4f21b08964b7778a157cbb806c64fe70f31351dd732e2c4ae8",
+        "body_space_normalized_sha256": "50dfb1c73026bdfa53576436c8a5a6626c8d1ade98aff97d79c93bc30ccf0b8e"
+      },
+      {
+        "url": "https://www.marksdailyapple.com/p/what-is-the-experience-of-awe-and-why-does-it",
+        "html_sha256": "c992077ccc5ae798614397b17049023900ca2c28af80f7e0a77db9fb25928d2a",
+        "body_space_normalized_sha256": "c10446627b10d6343085cc9cd7205c57ff3781a8dd54e7a4e88f6885ca40b40e"
+      },
+      {
+        "url": "https://www.marksdailyapple.com/p/13-worthy-alternatives-to-traditional-sprinting",
+        "html_sha256": "519e9e62b3f56437e67ac199c1acd4c32a0b63f6e8369a22ba5ee439da5df4cf",
+        "body_space_normalized_sha256": "e8241d289f0ce02544f65700a73748e2e37c7cdbe3e1116a408e34c86c4f9223"
+      },
+      {
+        "url": "https://www.marksdailyapple.com/p/10-common-primal-mistakes-you-might-be-making",
+        "html_sha256": "eef3a4369bcc575a75391efdcc27b2c5d2c321f2684c22f78fded14a743b163f",
+        "body_space_normalized_sha256": "af2dc4373cdedbb35500fbc871de3b30ba378dea41c7888e07557d37da6a6a89"
+      },
+      {
+        "url": "https://www.marksdailyapple.com/p/why-hobbies-are-an-important-part-of-primal",
+        "html_sha256": "8c641ad3bf83f0d952357526f0b9d47f5f811065c31f316a353e24fb438b7fc9",
+        "body_space_normalized_sha256": "c8ab9b0a6431f8a33c33123872f195a74173eae4819c5ee70d43f96097be3c86"
+      },
+      {
+        "url": "https://www.marksdailyapple.com/p/10-interesting-predictors-of-longevity",
+        "html_sha256": "c05f45ec9dd81d8cbabc949f9234ccd21dbef70a3d702da4569427edaf5d6c5f",
+        "body_space_normalized_sha256": "fa3b639eaaa420a0b7f840700d3d5879b11bef930747fb81e315b0e92fe8bd1e"
+      },
+      {
+        "url": "https://www.marksdailyapple.com/p/10-reasons-to-eat-more-collagen",
+        "html_sha256": "de87ed58fee942f0eab1b22b3fafcddd5b13d6f1e72ccd9afefbeddba3ebe37c",
+        "body_space_normalized_sha256": "1c51ab33010d40d1f32f5f682d1b5da491f129c7ffd7a90f6232b8b7da5a4b53"
+      },
+      {
+        "url": "https://www.marksdailyapple.com/p/the-definitive-guide-to-using-your-recent",
+        "html_sha256": "a3ef6815e6b5919c49859499831dbe2c6a7a4140edec52d08183db4b94f937a5",
+        "body_space_normalized_sha256": "09bd4195ef605c164d11de0a4d412925af0f49ac4a3b0de78955b76cc4fae8ab"
+      },
+      {
+        "url": "https://www.marksdailyapple.com/p/7-ways-to-slow-down-your-perception-of-time",
+        "html_sha256": "2d8f94839301fd67a070b3fd3c0ebd7b92b4ad94731d36fd36dbb5a68ef7102b",
+        "body_space_normalized_sha256": "a407404c5de00abe5cae3770e200218b34b4e6949e6ab9c6173a063ba9634941"
+      },
+      {
+        "url": "https://www.marksdailyapple.com/p/15-alternatives-to-sitting-meditation",
+        "html_sha256": "7de0d68a1e204842b4081069f70b9495761e06b1b1d6a165bc9b9496ffa102d9",
+        "body_space_normalized_sha256": "4ae4d285beb08f28c3c24310662efe9f8f7a751b573001574dd616a8113295f3"
+      },
+      {
+        "url": "https://www.marksdailyapple.com/p/why-camping-is-so-great-the-benefits-of",
+        "html_sha256": "cfa7501036ff99db13f83ddb363226bf918ec9340db2280a53bdeeb20ded7fd2",
+        "body_space_normalized_sha256": "8f0da2467df1a4915e31e0c5502a35bd05390d8e847fcd355fc748465c82bb7d"
+      },
+      {
+        "url": "https://www.marksdailyapple.com/p/the-definitive-guide-to-napping",
+        "html_sha256": "318b3fc2a52f8be8acf8b466d4e3ed20ae92e5698dfb3b573613097cfdf8fe90",
+        "body_space_normalized_sha256": "8e33e287259fe2c6e9a0580c2935d28dddcd8c939a4cd1a4274599b4857504ce"
+      },
+      {
+        "url": "https://www.marksdailyapple.com/p/5-reasons-to-run-outside-instead-of-on-a",
+        "html_sha256": "279602a1ca7cef6c34079144c78558a3405f38bf9c352086232b5efd22958f92",
+        "body_space_normalized_sha256": "87716430e6495141a70a5cbb29bf12c5018f5da3e84d830470fceee97686128d"
+      },
+      {
+        "url": "https://www.marksdailyapple.com/p/the-myth-of-perfect-conditions-9-common-excuses",
+        "html_sha256": "a97826539593c6b7712a419e24b865fbc96d0c298b7a9aea2a7fc6fe74a48344",
+        "body_space_normalized_sha256": "85d01a06cd164c5f0b1caddcecfad56a92f5b86a041f21cfb687778497324e82"
+      },
+      {
+        "url": "https://www.marksdailyapple.com/p/the-definitive-guide-to-overcoming",
+        "html_sha256": "f2254c95c71cf61932c5e11a37129eeed043d3681e3bf6b7dc43bbde17592064",
+        "body_space_normalized_sha256": "1cc3f38c54d02d3b3b9fb22fd171b2a99a36746c2995848329370eab2b595f53"
+      },
+      {
+        "url": "https://www.marksdailyapple.com/p/why-you-should-have-a-morning-routine",
+        "html_sha256": "88460f114dc289fe4015f9a239580f9d80ea07d9acc18d8d87493180f5afb232",
+        "body_space_normalized_sha256": "81c4305bf71e4e44933b34bfd761b092406c0c2e44945ae0e5354a4025d95755"
+      },
+      {
+        "url": "https://www.marksdailyapple.com/p/8-signs-you-probably-dont-need-more-protein",
+        "html_sha256": "841936e938f51914c0f1e54a3184df58ffc1c9903d14c6c6e47417ec92bb6f72",
+        "body_space_normalized_sha256": "97a4ed53ced6a523fae14a3dc4aa0ef9d34b352b1f41cbd68ca243bc08475fa2"
+      },
+      {
+        "url": "https://www.marksdailyapple.com/p/how-to-leverage-the-minimum-effective-dose-in",
+        "html_sha256": "47c51a5809abf84c4cd30b34f1a6b4f1e74fc12e04d5f8413fee5d3ff8486ebc",
+        "body_space_normalized_sha256": "869516bba42833949f258197c8ebfd319430a3180ccdd19dbf3ba4877ec765bd"
+      },
+      {
+        "url": "https://www.marksdailyapple.com/p/the-10-rules-of-successful-exercise",
+        "html_sha256": "8335ee6e53f949ea942403540ac79d989358bc79d515f1d8a890b6f14abffb92",
+        "body_space_normalized_sha256": "85cd4575f7155b873c86e908bb619dd4408b87a7d4e2d3163709da10f6bb3964"
+      },
+      {
+        "url": "https://www.marksdailyapple.com/p/better-than-a-marathon-the-1-mile-challenge",
+        "html_sha256": "999dd01e9c5d12969671ca795de102f844269a600bd6abef47b9d76bedaad9c5",
+        "body_space_normalized_sha256": "70a20ef05410a13df8e42e9fe4b6e98149ad7cef0e45338824807c9309dbdbd9"
+      },
+      {
+        "url": "https://www.marksdailyapple.com/p/are-elite-athletes-inadvertently-training-like",
+        "html_sha256": "efbac30ea75013f612309cac6ea52f0fba6f99b8d28907749c69f3663a99aac5",
+        "body_space_normalized_sha256": "6b01a541a099d2f551af55c6d7ee6e8188279ee219a1701a6e1ab8e5eb4514cc"
+      },
+      {
+        "url": "https://www.marksdailyapple.com/p/how-your-primal-connection-to-water-runs-deeper",
+        "html_sha256": "5e32cbea94472d6bf2b2aa142ddbe888f044f5e75de5aa6c00cf0d0fd239c34e",
+        "body_space_normalized_sha256": "ae2e0a8b56957c4e283f856e81413b455c3ec0de142d023883befae4abeb3c3b"
+      },
+      {
+        "url": "https://www.marksdailyapple.com/p/green-space-improves-your-life",
+        "html_sha256": "282f87a1d7802688bfbd07bc2095a797be778bf3fd4408ba1bb81c3a0bf79cde",
+        "body_space_normalized_sha256": "154c7ce3f8aa30208e9690d288c7922d60d8effc3260bb7f4bfbe8de10e790eb"
+      },
+      {
+        "url": "https://www.marksdailyapple.com/p/walking-the-human-condition",
+        "html_sha256": "f1188175e3644807b3594cf813b54e41a9f66c9565348feff0a012f2a37dd12c",
+        "body_space_normalized_sha256": "5a8b6156c6f70109d5d9e0f0a269acae88d5b816f98aba964c22422cd03acd46"
+      },
+      {
+        "url": "https://www.marksdailyapple.com/p/12-signs-you-need-to-eat-more-protein",
+        "html_sha256": "72d41db8e5d6cfebd063647743c0fda3669a8ac45e4f44ede9d1c846e04bcb81",
+        "body_space_normalized_sha256": "8f543b296b081372c44f5f5dd4c0fc7827c37fcd9544845e84e89bfba8ef3555"
+      },
+      {
+        "url": "https://www.marksdailyapple.com/p/7-nighttime-rituals-to-help-you-unwind-relax",
+        "html_sha256": "ec6cda9215783312b6632cadf800e32dfdb175200404b3a10dc8fda84583e208",
+        "body_space_normalized_sha256": "c6ca2b1a04f6188ddf5a609baaa6dcb4b9ce38fca3c6250434400eacdd349606"
+      },
+      {
+        "url": "https://www.marksdailyapple.com/p/11-surprisingly-effective-exercises-you-can-do",
+        "html_sha256": "1ebf5fd69ae503288b4559e97d9cd8cf79529d520082c54b8a9f981e059f80e3",
+        "body_space_normalized_sha256": "0eb295fc5b5cd3a1dd089f22eb9240f61d2da84d235573f83ea8b63eecb2687b"
+      },
+      {
+        "url": "https://www.marksdailyapple.com/p/when-all-you-want-to-do-is-sit-on-the-couch",
+        "html_sha256": "f7f0f08327b6531a7363c20f22daa5fd1eabdf851e5a7427ab870e08d2a206fe",
+        "body_space_normalized_sha256": "912f6c8347e37c58d6af32a1f64394cc810de33f430975c0f3c5bc008c512712"
+      },
+      {
+        "url": "https://www.marksdailyapple.com/p/are-bodyweight-exercises-alone-enough",
+        "html_sha256": "a1077657846caaa1269abc473d6b968487abf4a05b0588c4bdecb5179395d7e3",
+        "body_space_normalized_sha256": "263a96c17abe2a8d2d0a3b7b9458cdca131e9cd104b7d084135ed6364b4ec2e7"
+      },
+      {
+        "url": "https://www.marksdailyapple.com/p/the-best-exercise-there-is-hands-down",
+        "html_sha256": "9b42b1808dc9e86006aec17c7d2d2e2cf2c46e22a8738522ebab2ee48978365b",
+        "body_space_normalized_sha256": "b448cbab5b3b74a45cc998f121e92f3d8ca6888cbc3b161f1231c05f0d46726a"
+      },
+      {
+        "url": "https://www.marksdailyapple.com/p/do-you-really-need-to-eat-vegetables-to-be",
+        "html_sha256": "18a85e36f4a6a8a04bb47761b18d830dcb7d9805e28840a41e370379f3306b8c",
+        "body_space_normalized_sha256": "383854bb454909d2c4114e3684b1abf93573926ad9f44ec8b4eee3a397cd4ded"
+      },
+      {
+        "url": "https://www.marksdailyapple.com/p/15-reasons-to-sprint-more-this-year",
+        "html_sha256": "eae0044117986d1372541b616f947ff420640a41a5c6f6456fd78f4e1e977228",
+        "body_space_normalized_sha256": "64c13b0c05107fc57282c02e40dfe28a301d895e791b844d0be912c11cbff8a2"
+      },
+      {
+        "url": "https://www.marksdailyapple.com/p/walking-health-benefits",
+        "html_sha256": "dd2790a6876445972c9eae773327d9bffb6376af7987c255c6dd5e595f734e72",
+        "body_space_normalized_sha256": "812524d3adead7001c3bd1733c5bd1285a60fb5060e0ac0747f38545ad135626"
+      },
+      {
+        "url": "https://www.marksdailyapple.com/p/nature-deficit",
+        "html_sha256": "2b632c6a89ffb7c221913ac609404dd6276a8d872b2d10b0cc2a60ee05ff3475",
+        "body_space_normalized_sha256": "9e8c1992435db85569aaecf04fdd593350cebaa0743061da8b3ce616aad31c27"
+      },
+      {
+        "url": "https://www.marksdailyapple.com/p/the-evidence-continues-to-mount-against-chronic",
+        "html_sha256": "ba7d7013e51ad60c1559b546e4a5b26bb9a864a2317abc28f966842737c1fda4",
+        "body_space_normalized_sha256": "5de0328454993094d2a4a4aa6ca79f621f9f9abb5fe856cc8f49da21e811490d"
+      },
+      {
+        "url": "https://www.marksdailyapple.com/p/10-full-body-workouts-you-can-do-in-10-minutes",
+        "html_sha256": "16e6fe12f104803e08e86dd290150f7f6ed57619cd70b66e4c3ba4982ccb8d0e",
+        "body_space_normalized_sha256": "9ddcd3b04cce59401a1118c099218260a7dd1a6976d588eacac0a8eb35f729d3"
+      },
+      {
+        "url": "https://www.marksdailyapple.com/p/icing-injuries",
+        "html_sha256": "4252ef88597fc2a32cb3c61ab645a8952e40ce50b3036ec83402ee56f47706dc",
+        "body_space_normalized_sha256": "4a72a1074e10b5e8937d8d95155a5580ff49c3eac60dc510840268008bc0c7c4"
+      },
+      {
+        "url": "https://www.marksdailyapple.com/p/7-ways-sabotaging-good-sleep",
+        "html_sha256": "c6dac31a9257121d7f191835c18721afc296dd4ccac4dc76f562abf6ca8effe6",
+        "body_space_normalized_sha256": "eb32a610f8873f031b409641abec1b29c9c606e386ab05819abae2815f5e4e9d"
+      },
+      {
+        "url": "https://www.marksdailyapple.com/p/hormesis-how-certain-kinds-of-stress-can",
+        "html_sha256": "4ab3fa36363167b8c7786759c528c53c6be8401fe777bb26b0349712ea87e037",
+        "body_space_normalized_sha256": "1e40483ea618539c7cc2a47865e28a51b08b7b06327a4b5aadf17ed666a2eaa1"
+      },
+      {
+        "url": "https://www.marksdailyapple.com/p/the-pleasures-of-slow-living",
+        "html_sha256": "0c2bac6d6ce414df443518043316b5f37c89d9fbffd48239fcd2201cc4c3f6fc",
+        "body_space_normalized_sha256": "b846d2633214d25675a90f9175346039b322241e906107a02a6371e9428ee280"
+      },
+      {
+        "url": "https://www.marksdailyapple.com/p/why-you-should-work-outside",
+        "html_sha256": "9bcfeda155fba024572d9cc45987127c515ffed354084ad697defe162386d023",
+        "body_space_normalized_sha256": "48a47eb9709398eae1a77e4b1b92a1a533fc7d7e66374323ea5824a46447bb4b"
+      },
+      {
+        "url": "https://www.marksdailyapple.com/p/why-you-should-eat-leafy-greens",
+        "html_sha256": "86159272b10edadc3f9f3d8fb5e71c20ad13c5e8e0a6aad51699f1b89c189584",
+        "body_space_normalized_sha256": "3b956a91658b2f80686e0c34d9b951c9161dc026de00b522d342cd442f7682e3"
+      },
+      {
+        "url": "https://www.marksdailyapple.com/p/urban-hiking",
+        "html_sha256": "b3abc42fadfa65822ff9fa4a9a36c314b04530f61a909a41d8be17f7ba4fc5e5",
+        "body_space_normalized_sha256": "ddc8b43eb2ced171d3dcf665ed8c20836e1478c47faf24a611a46b740f92b0bd"
+      },
+      {
+        "url": "https://www.marksdailyapple.com/p/the-definitive-guide-to-walking",
+        "html_sha256": "77382c999e759978f8ca518362a84c6ac88c03011205be2d52e9394a469c7b26",
+        "body_space_normalized_sha256": "629ee144e9c0289ebf3cca56002109af3db66435712d2f0b3fc0fbf57dd91edd"
+      },
+      {
+        "url": "https://www.marksdailyapple.com/p/how-to-breathe-correctly",
+        "html_sha256": "379e6e02644264d733e2e4f5833d53644966b9e5adaaff017a1616dc18821099",
+        "body_space_normalized_sha256": "4e08ec3879dd74d4622dd62932e37f81f7b48355537315063e99a07b7c79759e"
+      },
+      {
+        "url": "https://www.marksdailyapple.com/p/ways-to-improve-your-sleep",
+        "html_sha256": "f111b4d8cf5fb0fbae33f0c8b87ca2bbace8a6436031733ea7b67f3c1d095f4e",
+        "body_space_normalized_sha256": "ade41079e244e807c96959ea7be5aed81fbd7a17b539b968a9b900ce1ae2488d"
+      },
+      {
+        "url": "https://www.marksdailyapple.com/p/15-ways-to-fight-stress",
+        "html_sha256": "8bac77b85cfb622bcf1b3fc5da76a2994210acb0446209aeb2954195bcb5aa6a",
+        "body_space_normalized_sha256": "6cb9025be2133c28c6d3fcf6a160bdcb5c92bf1a7c3df1db045e91c6366a5c91"
+      },
+      {
+        "url": "https://www.marksdailyapple.com/p/deep-breathing",
+        "html_sha256": "1d763c052a9d856a5124045a36e04cfe10c31c821c7e0164ed29d49d11a6f52e",
+        "body_space_normalized_sha256": "173aa5e17f9e3deb218f55403dbb4d6b1904a55ed8f643c470fa4aa2be31665b"
+      },
+      {
+        "url": "https://www.marksdailyapple.com/p/taking-fall-inventory",
+        "html_sha256": "dee6bfe222f28fee89dbba0941ae90b0bf5215025c3e1aadc95c380ee4ae0cd9",
+        "body_space_normalized_sha256": "c0a1703ffebf6736fd8d6d6cf995bed2be8c0c0678dcab923e399ca6ff97c006"
+      },
+      {
+        "url": "https://www.marksdailyapple.com/p/is-rice-unhealthy",
+        "html_sha256": "a363ba3364fe04c7cebe9e0eeb363db16ce7086066c6be5313184314f5678d2d",
+        "body_space_normalized_sha256": "89fd33a7dce1d2d553a3123ee03d9e85e27b3eef37134fc8e38a9fb816ba04ae"
+      },
+      {
+        "url": "https://www.marksdailyapple.com/p/how-to-proper-pullup-chinup-technique",
+        "html_sha256": "895d89583818eb0824f094d92722f66c4f0eeabf66d307e84537b4a8b8837443",
+        "body_space_normalized_sha256": "500faba1f854fdd28d71cb228de351fd82a9b1e8ff83eb04a241d0a5527b9c7d"
+      },
+      {
+        "url": "https://www.marksdailyapple.com/p/music-health-benefits",
+        "html_sha256": "0c17e97facf8ae4ced43ea7e5a53838cbc48f32976af37ae7b820207fb691c66",
+        "body_space_normalized_sha256": "deb4dd759d0b640f0dc331d83494099fa0aabe1c2f952aaa9bef617d8f0aea2e"
+      },
+      {
+        "url": "https://www.marksdailyapple.com/p/hunter-gatherer-leisure-time",
+        "html_sha256": "a22455f635eca7ae8b59d67402f8fecf0ce2fdc9a0f454ddc993a5a57acdaa4a",
+        "body_space_normalized_sha256": "588bc04017bf9ced416fdcc82d8b1053874ed73ece4d78b8df6443bfc3cf70b4"
+      },
+      {
+        "url": "https://www.marksdailyapple.com/p/sound-cues-and-circadian-rhythms",
+        "html_sha256": "598b8a4887dcbbe67d75da38e23a570e8499885029e33dedfc0f46338162749b",
+        "body_space_normalized_sha256": "2996bde24d0634d98dacb547ebd858a847d5e4883da93bb930fdc94512067060"
+      },
+      {
+        "url": "https://www.marksdailyapple.com/p/circadian-rhythms-zeitgebers-entrainment-and",
+        "html_sha256": "59b9254ef4655050510dbbb41affcd7d620017a3d9ea8759389d8a91656976b1",
+        "body_space_normalized_sha256": "45ad4938fa0b655a8bc101db67faf6d4575b6e627537f5ac266ae7e84706a64e"
+      },
+      {
+        "url": "https://www.marksdailyapple.com/p/forest-bathing",
+        "html_sha256": "4a613b1771d5d6f422d2857e7a2fd7b7225d5f1da5c83fd2b564841c46acce39",
+        "body_space_normalized_sha256": "3493ec94a9e6095ea08f2e824fc1166861f0eb46ab54c415d536732d1f3c7c28"
+      },
+      {
+        "url": "https://www.marksdailyapple.com/p/the-definitive-guide-to-sugar",
+        "html_sha256": "afc4d453985f9e721b9ae128e87880c386a6ad1949ddcfa2507d5de30daa09fd",
+        "body_space_normalized_sha256": "7462658eee448da56a713f01c3a43f1e806eb3d175d85bb7878ebd4546197679"
+      },
+      {
+        "url": "https://www.marksdailyapple.com/p/to-dance-is-human",
+        "html_sha256": "ef5a8c6cc679090bbab65880dad8c08b2801cdb07740864e925be835a30ac78a",
+        "body_space_normalized_sha256": "5465b3f370f23a83af164d1bf82fb393aad8978c9f96fc19eb971828c6080d1b"
+      },
+      {
+        "url": "https://www.marksdailyapple.com/p/how-light-affects-our-sleep",
+        "html_sha256": "b9873a6a5387f812a240a7f24d7619dd0431571fd623f6f64bbefc4510b84a10",
+        "body_space_normalized_sha256": "e061261975dd226248ad296e2f4fff8fce17ae59949ebf54c1919394a29cccf3"
+      },
+      {
+        "url": "https://www.marksdailyapple.com/p/the-wonderful-world-of-coconut-products",
+        "html_sha256": "7e422c7965eb869504f6ce012a8d47528eea5086a7389245cee24eff3410ba9a",
+        "body_space_normalized_sha256": "ffe42a7729441eb2f93ea5756fb7c792cade9cd3a85f5c9c62d6ec1f770f79c9"
+      },
+      {
+        "url": "https://www.marksdailyapple.com/p/how-to-squat-properly",
+        "html_sha256": "a1b27f1839d8411125dc3fd92cc130699e0e922667d254cdfd92416027b93d0f",
+        "body_space_normalized_sha256": "54193646897ee6879952d9abd6495eaad1de0989a1a8035e2924867562ab2bd8"
+      },
+      {
+        "url": "https://www.marksdailyapple.com/p/how-to-succeed-with-the-primal-blueprint",
+        "html_sha256": "37d41cfacac1ae52cf88642e498256e567dcaf4cc217be52dd062757305e1622",
+        "body_space_normalized_sha256": "ae3bbff1655e99fb28fe2acfa8f15ab1c1c22b6988417506f0f0bc74d22e868c"
+      },
+      {
+        "url": "https://www.marksdailyapple.com/p/the-definitive-guide-to-play",
+        "html_sha256": "f9e322dbfa2c9440481e1e31aafd72614f2055ba50a6c2c61d879f89fd303cf7",
+        "body_space_normalized_sha256": "98d6e0396e0ef07b9534bddd4e4704028a3dee4f3803e039c9b66cee0e1924f4"
+      },
+      {
+        "url": "https://www.marksdailyapple.com/p/the-definitive-guide-to-conventional-wisdom",
+        "html_sha256": "0ccd5b61b1507c7584414e9392d55f8228e5d5f45e0151e5aa7df59c93731354",
+        "body_space_normalized_sha256": "bfb966482830bb2222d81fc3da773b5715a735d953a88add24ab7f85a2d8ec6f"
+      },
+      {
+        "url": "https://www.marksdailyapple.com/p/coconut",
+        "html_sha256": "42d6ec0dc279653882f72f53bf25de52a3f38ca0f6b72a761d7a95821e21788f",
+        "body_space_normalized_sha256": "2f57bb7f217e615811f5a2a221057c0b3429db62252165cc6b34be83b742474f"
+      },
+      {
+        "url": "https://www.marksdailyapple.com/p/fall-vegetables",
+        "html_sha256": "c6ecd069111829bfac2c5b6a786d1f04d9d3a6b0e2d26673ad71ddb0b460ca41",
+        "body_space_normalized_sha256": "dd12669fe7ff0c7fe4c032d0e83701e4a4bc252be21f73568ec20b464756a4f3"
+      },
+      {
+        "url": "https://www.marksdailyapple.com/p/definitive-guide-to-the-primal-eating-plan",
+        "html_sha256": "957586322c9e4509e31b4642ebebab75b18483ab7a69cd92902164ff470f3cb9",
+        "body_space_normalized_sha256": "45350f55faa5e4f87623540762a50f2e9b38135f7530b7ffbaff5c08d62a82b1"
+      },
+      {
+        "url": "https://www.marksdailyapple.com/p/primal-living-transition-six-easy-steps",
+        "html_sha256": "3115857226a1f01f42bc45025a59559822de8a6df21bdecc6c6861c68694cc59",
+        "body_space_normalized_sha256": "fe92dd3967b15f93c0f2d16447ad83b88f15ef5f1ce8d3fe4378676bc75f8887"
+      },
+      {
+        "url": "https://www.marksdailyapple.com/p/definitive-guide-primal-blueprint",
+        "html_sha256": "d95148ce785212b291026de121eb90806f1d98877265ef408290d81b5efa4d89",
+        "body_space_normalized_sha256": "182a11e2794d22bbcba4dac09647e4999a9b5b4f4daf59ea3b1cf9d50afb199d"
+      },
+      {
+        "url": "https://www.marksdailyapple.com/p/case-against-cardio",
+        "html_sha256": "991bc89f858f3a06ac905b4012e4fa04d62572d352fffba3820899a3e831c5f3",
+        "body_space_normalized_sha256": "afc417ce93e127c1b346d3701527cd4d1f81cedba1317b3a22ead79d18bcc155"
+      }
+    ],
+    "novos14": [
+      {
+        "id": "M14-01",
+        "url": "https://www.marksdailyapple.com/p/plant-protein-vs-animal-protein",
+        "html_sha256": "51bbc223fd220dc445b4c732461849555bdc7efc4bcbba4d568dfc99db5d798b",
+        "txt_sha256": "8a498822a535003913417fcfb3c7e660260ed25e2fc4fa0118c94025bd2db5c1",
+        "body_space_normalized_sha256": "8865d0ac6e582d6bb1022818f668048d694084f4810d826f9aa0ee44a1c9f8bb",
+        "URL_exata_no207": false,
+        "HTML_SHA_no207": [],
+        "body_normalizado_no207": []
+      },
+      {
+        "id": "M14-02",
+        "url": "https://www.marksdailyapple.com/p/spices-you-should-be-using",
+        "html_sha256": "1c25fcfe01a0a013f73d547c868bf4b80561efabbfda28feef737ae870bef861",
+        "txt_sha256": "d81797a6a87a39c209cb7452a38fc384959be74aecc0d6674b578e6935c05ee7",
+        "body_space_normalized_sha256": "b3d3f89effee735a6abf3a05957305d9bfca88f91efa2e5f4e33ccc56f8fd0b4",
+        "URL_exata_no207": false,
+        "HTML_SHA_no207": [],
+        "body_normalizado_no207": []
+      },
+      {
+        "id": "M14-03",
+        "url": "https://www.marksdailyapple.com/p/what-is-whey-protein",
+        "html_sha256": "2aa80882329166349bfc3cf86f86649114cc471cf49040ce97d05d2383e61faa",
+        "txt_sha256": "539a1e9e0ff05c060ede71dd8c33cf91c4c2bd1c255eb31bed30d264f797e96e",
+        "body_space_normalized_sha256": "9cffd84cf005555b268690e29245657611f44583b6763c888e6409a4ec6fe8b3",
+        "URL_exata_no207": false,
+        "HTML_SHA_no207": [],
+        "body_normalizado_no207": []
+      },
+      {
+        "id": "M14-04",
+        "url": "https://www.marksdailyapple.com/p/10-productivity-hacks-that-really-work",
+        "html_sha256": "9f46f140a097ccf193099a6fb7cbc05a07e8d1057117d4924e21ab3f1167fd03",
+        "txt_sha256": "90509def505fe1e4779d579be971f48a6f2a848eccc6420fdd93da6a6243e56d",
+        "body_space_normalized_sha256": "681b94d8ea26411e6423bd13951b5ea03f428aee61e708725397d34447035426",
+        "URL_exata_no207": false,
+        "HTML_SHA_no207": [],
+        "body_normalizado_no207": []
+      },
+      {
+        "id": "M14-05",
+        "url": "https://www.marksdailyapple.com/p/protein-amounts-in-food",
+        "html_sha256": "c84d916972d1444db605138b72b620ab20cc3efb7a21effc67f06d73fd548d89",
+        "txt_sha256": "eda4425ea76c72501b6972f6516e2154e7902da5a99bbd7e4a74f91deec2ddc1",
+        "body_space_normalized_sha256": "79dd1cf7f126ef913d6c226e69f757f83b8e0ab68ef86484a6c42aa0185fc3ce",
+        "URL_exata_no207": false,
+        "HTML_SHA_no207": [],
+        "body_normalizado_no207": []
+      },
+      {
+        "id": "M14-06",
+        "url": "https://www.marksdailyapple.com/p/thank-goodness-for-failure",
+        "html_sha256": "b80114e6fcd4ba1fd2c081096b44db9fec5902b0b5b85383fe11221e6fada111",
+        "txt_sha256": "cad8785afb33d4b8abc8007f98a09cf63d74dc7d64c41984bca847e8364291da",
+        "body_space_normalized_sha256": "4b2cb1a0b582b2a20e0b18547f0944857218db44c817ac8a8a9d3dd50ed79f34",
+        "URL_exata_no207": false,
+        "HTML_SHA_no207": [],
+        "body_normalizado_no207": []
+      },
+      {
+        "id": "M14-07",
+        "url": "https://www.marksdailyapple.com/p/carnivore-diet-budget",
+        "html_sha256": "9924fa0c5c8cc48d8863eee22b57d71764bd5f54ae09d34520b6ba5b44d029e0",
+        "txt_sha256": "23aae84058f169f6398299be19dbcea1815d45228249e482f70e118aeccd5966",
+        "body_space_normalized_sha256": "67a60034cde37a3e955442ab9b9c013841181dd1993d79fbe8e401416a2b430a",
+        "URL_exata_no207": false,
+        "HTML_SHA_no207": [],
+        "body_normalizado_no207": []
+      },
+      {
+        "id": "M14-08",
+        "url": "https://www.marksdailyapple.com/p/whey-isolate-concentrate-hydrolysate",
+        "html_sha256": "5d9ee02a6a8ab379f12afea1e23a288a219072dae1b2787a835b9f802beb55b5",
+        "txt_sha256": "396a15dc77ee404cf8eda2388cdd1584a0aa56c7d2ba109e3cc5a1b72f585736",
+        "body_space_normalized_sha256": "1e63149890c8425f195a64f3a09cf8f8c4d386c6644a31b8873cfd904eef4801",
+        "URL_exata_no207": false,
+        "HTML_SHA_no207": [],
+        "body_normalizado_no207": []
+      },
+      {
+        "id": "M14-09",
+        "url": "https://www.marksdailyapple.com/p/easy-roasted-winter-vegetables",
+        "html_sha256": "92f5d1c6ef1c0609cc34c3701fe2bf853afc4b4280de7c3388b47db1aa422688",
+        "txt_sha256": "3788fd904b5d046d921ac449bec14ec9dff2d32a22179c81eb2b385b3e367e92",
+        "body_space_normalized_sha256": "176bc58c806835e8da98873c51f4d41dc1fb246d0d176e66f2dae1fbc2727218",
+        "URL_exata_no207": false,
+        "HTML_SHA_no207": [],
+        "body_normalizado_no207": []
+      },
+      {
+        "id": "M14-10",
+        "url": "https://www.marksdailyapple.com/p/10-actions-for-an-anti-stress-protocol",
+        "html_sha256": "70da01c6da31f7452f4c34294aed9490a30d407dfeeebbe0e725f4571724a45d",
+        "txt_sha256": "c0270b1de166c670ebbfcaebe445f385a81cb1daecf7f6a1f503c13dfc14b15b",
+        "body_space_normalized_sha256": "c7b79165dd0d8b1016fd266b254c21f5def84de9ca72ec407bef85733b91dbed",
+        "URL_exata_no207": false,
+        "HTML_SHA_no207": [],
+        "body_normalizado_no207": []
+      },
+      {
+        "id": "M14-11",
+        "url": "https://www.marksdailyapple.com/p/grass-fed-vs-conventional-when-does-it-matter",
+        "html_sha256": "e8b870fa3923b9baaa9612a4deb213e4fe65a07d9438c4878f3df5e3569dd8f7",
+        "txt_sha256": "97d5c053785ccd9eb31354c04de7e68fdb777ee56b232bca1118bc646b74524f",
+        "body_space_normalized_sha256": "b2f4f00a92f2e24529cf49fef7e97f7a4997a4be9482e23f68cc35052d23a6bd",
+        "URL_exata_no207": false,
+        "HTML_SHA_no207": [],
+        "body_normalizado_no207": []
+      },
+      {
+        "id": "M14-12",
+        "url": "https://www.marksdailyapple.com/p/5-things-people-assume-about-mark-sisson-that",
+        "html_sha256": "f68fedc84d608a330ee52f2b8f1da3b23edc805c1771e314d17a8bf29f835781",
+        "txt_sha256": "91a37096787084a1031b4e5f79bdce46959c9120a3fbc5ab46181db9e79d1b60",
+        "body_space_normalized_sha256": "3ef2eb4c03823d84d83c37af5fbfc2e03dde345c4ddd3a379ff66673ef4c925a",
+        "URL_exata_no207": false,
+        "HTML_SHA_no207": [],
+        "body_normalizado_no207": []
+      },
+      {
+        "id": "M14-13",
+        "url": "https://www.marksdailyapple.com/p/10-ways-to-make-workplace-healthier-productive",
+        "html_sha256": "a9693c06f9782c6fb5efd41e3925b2d6c6c01c95975e48bf376c7e635e385598",
+        "txt_sha256": "120ed66df3376a5c5a206c6ca42f6b380c35c6526dd2999e8f1e43cff1dada72",
+        "body_space_normalized_sha256": "e768501b6a730cfc7c63e6777297a3b6461a6672f77f36a8b15b3ddf5f950cbb",
+        "URL_exata_no207": false,
+        "HTML_SHA_no207": [],
+        "body_normalizado_no207": []
+      },
+      {
+        "id": "M14-14",
+        "url": "https://www.marksdailyapple.com/p/spiritual-encounters-in-nature",
+        "html_sha256": "7dba97cbfa9cf60d96443777c1c71b8e3ef33249c3c4928afa73af3d9bce9687",
+        "txt_sha256": "c276bcc78182c1825545060c2e7b7c571050988da71aa6cc78c4e1108a988809",
+        "body_space_normalized_sha256": "761c59f84d5bff65d5d03858015e5cfb08f02df2a86b77a5dfaf1cde61d5cdf9",
+        "URL_exata_no207": false,
+        "HTML_SHA_no207": [],
+        "body_normalizado_no207": []
+      }
+    ],
+    "totais": {
+      "sitemap_urls": 224,
+      "sitemap_posts": 221,
+      "navegacao": 3,
+      "posts_URL_ja_no207": 207,
+      "URLs_novas": 14,
+      "novos_HTML_iguais_ao207": 0,
+      "novos_corpos_normalizados_iguais_ao207": 0
+    },
+    "limites": [
+      "Comparação mecânica, sem nova leitura semântica dos207.",
+      "Não revalida em dezembro os corpos que já tinham as mesmas207URLs; registra14versões novas e conserva a prova anterior207.",
+      "Datas exibidas/schema são históricas; meta article:modified_time2026 é preservada separadamente.",
+      "Nenhuma leitura transferida de Goodreads/Wayback/reedição por título."
+    ]
+  },
+  "root_review": {
+    "HTML_TXT_hashes_checked": 28,
+    "all14_ranges_and_ledger_identities": true,
+    "old207_inventory_sha_checked": true,
+    "sitemap224_sha_and_exact221_post_URL_union_checked": true,
+    "old207_original_bodies_reread_or_revalidated_in_December": false,
+    "source_note_culinary_critical_matrix_video_addendum_QA_fully_read": true,
+    "root_all14_originals_reread": false,
+    "root_original_focal_ranges": {
+      "M14-07": [
+        [
+          15,
+          66
+        ]
+      ],
+      "M14-09": [
+        [
+          8,
+          36
+        ]
+      ],
+      "M14-11": [
+        [
+          32,
+          39
+        ]
+      ]
+    },
+    "root_video_TXT_full_read_ranges": [
+      [
+        1,
+        82
+      ]
+    ],
+    "root_video_read_output": "8b9c34",
+    "audio_TXT_hashes_revalidated": true,
+    "video_visual_or_whole_listening_by_root": false,
+    "root_additional_whole_originals_read": {
+      "M14-07": [
+        [
+          1,
+          73
+        ]
+      ],
+      "M14-09": [
+        [
+          1,
+          42
+        ]
+      ]
+    },
+    "culinary_corrections_after_independent_QA": [
+      "Frozen, small-chopped, grass-fed beef liver retained in each variant, including optional Buffalo/BBQ.",
+      "Basic ketchup is a topping, not mixed with collagen.",
+      "Vegetables: uniform pieces and initial pinch of salt/pepper retained."
+    ]
+  },
+  "private_manifest_sha256": "b6fcb8583f3f47d47296e83b571605b46698425ffd866a8610e62560e63b0058",
+  "private_inventory_sha256": "9f2c9198052591060b7bbe9479e81a7b3ac60a6ed7f18621006d4ce548b4ec65",
+  "private_reading_ledger_sha256": "fca778609b0f5a132b7731cfc6bb200fe3ca494644cfcfd36eddce84465fb585",
+  "private_qa_sha256": "3e359f98de7cc5198ec2580cc6154d55a4a2b8a85c2942cdfd0b1ba61565402f",
+  "limits": [
+    "Originais HTML/TXT protegidos ficam privados; hashes não substituem leitura.",
+    "Leitura integral por agente delegado; principal revisou derivados e passagens focais, não releu todos os14 originais.",
+    "221URLs de posts no sitemap224 não são todo o histórico MDA; referências, imagens e mídias não herdam leitura."
+  ]
+}

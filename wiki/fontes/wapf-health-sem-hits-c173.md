@@ -1,0 +1,15 @@
+# WAPF · Leitura dos173 corpos C antes sem hits
+
+A fila fixa C346–518 contém **173 URLs solicitadas**, com173 corpos textuais disponíveis lidos integralmente por agente, incluindo traduções, quadros, referências e finais. São8876 linhas/2.396.328 caracteres, com171 hashes TXT distintos: dois pares de textos iguais permanecem identidades separadas e foram ambos lidos. O [inventário por objeto](../../raw/wapf-health-sem-hits-c173-2026-12-08.json) preserva autoria/data visíveis, idioma observado, versões, faixas e prova de leitura.
+
+O agente principal conferiu346 arquivos HTML/TXT, todas as faixas1–fim e a união com a fila fixada; também verificou173 bylines/datas nos HTMLs. Leu a nota, o caderno de12 entradas e o registro crítico completos, além de conferir diretamente C482 L102–135 e C518 L60–63/80–81/114–120. Isso não declara releitura principal de todos173 originais ou leitura humana. Há167 textos em inglês,2 checos,2 dinamarqueses,1 chinês tradicional e1 espanhol; o atributo HTML não definiu o idioma.
+
+O [caderno culinário](../temas/receitas-wapf-sem-hits-c173.md) documenta caldo nas traduções chinesa/checa, galetos com molho de sucos de assado e três usos de caldo em orientação infantil histórica. Mantém preparos adjacentes e suas medidas quando extraídas, açúcar/amido originais, lacunas e proposta adulta de outro molho com menos açúcar. Kuzu e farinha são amidos, não gelatina; jus de assado não é caldo de ossos. A escala dos150 graus na secagem de amêndoas não foi inferida a partir dos400°F das aves.
+
+A tradução chinesa de diretrizes WAPF é tradução, sem demonstrar origem na medicina chinesa. A página checa de refluxo menciona essa medicina como princípio geral, mas não atribui a sopa a uma fórmula tradicional específica. Os relatos de melhora com diversas mudanças na dieta não isolam um efeito do caldo. [Medicina chinesa e fontes próprias](../temas/medicina-chinesa.md) · [Relatos e evidência](../temas/relatos-e-evidencia.md).
+
+Nenhum objeto do lote oferece ensaio isolado de caldo, medição de B9/K/cobre ou percentuais de colágeno por tipo no líquido. Pesquisas citadas, listas de resumos, medicamentos, suplementos, ficção e meios de cultura permanecem em suas classes. Leitura das referências da página não é leitura dos estudos externos. Instruções clínicas operacionais, contatos, nomes de pacientes/menores e detalhes de casos não foram publicados. Um slug sensível foi substituído por localizador WPID e hash da URL solicitada; o original exato continua privado.
+
+C355/358/361/408/434/484/493 têm especialmente pouco texto ou são índices/localizadores. A prova cobre o TXT disponível, sem imagens, PDFs, apresentações, áudios ou destinos automaticamente lidos. Comentários não integram a fila. Assim, o lote não conclui o site inteiro.
+
+A [união676](../../raw/wapf-health-negativos-provas676-2026-12-08.json) acrescenta173 identidades disjuntas às503 anteriores: **676/1022 URLs** com provas públicas neste corte,346 fora da união. A chave por SHA256 da URL permite auditar inclusive o localizador redigido, sem contá-lo como outro endereço. As filasA/B173 continuam em consolidação própria.

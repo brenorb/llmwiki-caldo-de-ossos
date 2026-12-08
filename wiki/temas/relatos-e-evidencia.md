@@ -61,3 +61,7 @@ O [relato de eczema do EN159](../fontes/weston-price-caldo-gelatina.md#mais-doze
 ## Família paleo/keto no episódio249
 
 O [EN249](../fontes/wapf-audio-en249-leitura.md) inclui relatos familiares de bem-estar e mudanças de sintomas de pele/respiração/comportamento durante várias alterações da dieta. Caldo é um dos alimentos mencionados, sem dose, acompanhamento clínico consultado ou comparação que o isole. Esses relatos não demonstram benefício terapêutico do caldo e não são ensaio pediátrico. Nomes e detalhes clínicos identificáveis das crianças foram omitidos. Publicidade de probiótico no mesmo episódio também não é evidência sobre caldo.
+
+## Sopa em programa editorial de refluxo
+
+Na [tradução checa C369](../fontes/wapf-health-sem-hits-c173.md), o relato combina caldo/sopa, gorduras, fermentados e outros alimentos. Não há dose definida de caldo ou comparador que isole seu efeito. O texto traduzido não se torna estudo independente por outro idioma; a semana citada é duração de um programa, sem definir tempo de cocção.

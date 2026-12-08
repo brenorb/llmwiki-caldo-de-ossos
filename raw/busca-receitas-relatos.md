@@ -404,3 +404,7 @@ A [íntegra EN249](../wiki/fontes/wapf-audio-en249-leitura.md) acrescenta umGUID
 ## 2026-12-08 · Busca complementar e oito fichas Mark/Instant Pot
 
 Consultas porgelatin/bonebroth/recipes em MDA, Mark Sisson e WAPF voltaram a localizar fontes WAPF já representadas e balas de kombucha já catalogadas. O resultado oficial Instant Pot permitiu fixar um grid de oito URLs de Sisson, todas adquiridas e lidas no corpo editorial, com revisão independente. [Nota e prova](../wiki/fontes/mark-instantpot-receitas8.md). O resultado de busca e a leitura desse grid não significam que toda a web ou obra foi coberta.
+
+## 2026-12-08 · C173 antes sem hits e união676
+
+O [lote C173](../wiki/fontes/wapf-health-sem-hits-c173.md) fecha173textos disponíveis por agente:8876linhas/2.396.328caracteres,171hashes TXT distintos.346arquivos originais, faixas, fila e173datas/bylines conferidos. [Caderno12entradas](../wiki/temas/receitas-wapf-sem-hits-c173.md), sem promover todas a receitas completas. A [união676](wapf-health-negativos-provas676-2026-12-08.json) acrescenta173identidades disjuntas a503;346fora da prova pública. Chave SHA256 preserva umaURL cujo slug foi omitido por privacidade, com WPID alternativo sem nova soma. As filasA/B continuam em etapas próprias.

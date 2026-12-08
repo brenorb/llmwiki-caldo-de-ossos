@@ -380,3 +380,6 @@
 
 - [Mark Sisson na Instant Pot:catálogo fixo de oito páginas, versões e revisão](wiki/fontes/mark-instantpot-receitas8.md)
 - [Oito fichas Instant Pot:caldos, cogumelos, mexilhões, frango e outras opções keto](wiki/temas/receitas-mark-instantpot8.md)
+
+- [WAPF C173:corpos completos antes sem hits, autoria, idioma e limites](wiki/fontes/wapf-health-sem-hits-c173.md)
+- [Molho marroquino de assado e outros usos de caldo: caderno C173](wiki/temas/receitas-wapf-sem-hits-c173.md)

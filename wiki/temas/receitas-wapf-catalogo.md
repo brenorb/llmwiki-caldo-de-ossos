@@ -571,3 +571,7 @@ O [caderno A124](receitas-wapf-a124.md) organiza bases de abobrinha, cubos de er
 ## Ensopado de peixe com coco e demais menções C123
 
 O [caderno C123](receitas-wapf-corpos-c123.md) preserva as duas extrações de leite de coco do encocado, com medidas e a sugestão nossa de folhas/couve-flor no lugar do arroz. Não contém caldo-base ou ossos. Masato de banana, arroz e batatas continuam identificados como preparações com amido; fermentação não estabelece ausência de carboidratos. O caldo de ganso permanece na [ficha existente](receita-wapf-goose-stock.md).
+
+## Molho marroquino e usos de caldo do loteC173
+
+O [caderno C173](receitas-wapf-sem-hits-c173.md) documenta galetos com molho de laranja/amêndoas,2xícaras de jus e kuzu/farinha. O molho original tem mel, licor, fruta e amido; propostas de redução desses ingredientes ficam separadas. Receitas adjacentes de fígado, limão e cenoura preservam medidas e variantes. Menções de caldo em traduções e orientação infantil histórica conservam seus contextos, sem virar evidência clínica ou receita de produção do caldo.

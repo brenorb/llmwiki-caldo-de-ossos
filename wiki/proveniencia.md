@@ -291,3 +291,7 @@ A [nota EN249](fontes/wapf-audio-en249-leitura.md) cobre551linhas/47.988caracter
 ## Mark/Instant Pot: oito versões atuais
 
 A [nota do catálogo8](fontes/mark-instantpot-receitas8.md) registra aquisição dos noveHTMLs,341linhas/24.302caracteres em oito corpos completos e duas leituras por agentes.17hashes HTML/TXT conferidos pelo principal;16pelo revisor, sem catálogo relido pelo segundo. A revisão recuperou qualificadores e variantes omitidos do primeiro rascunho. Metadados de autoria/data, crédito original, macros de outra versão e unidades ausentes são objetos separados.
+
+## C173 sem hits e união676
+
+O [C173](fontes/wapf-health-sem-hits-c173.md) acrescenta173corpos completos com346hashes físicos, faixas1–fim, identidades da fila e173bylines/datas reconferidos. Revisor leu nota/caderno/crítico autorais e focaisC482/C518; não releu173originais inteiros.171hashes TXT representam173identidades, dois pares coincidentes mantidos. A [união676](../raw/wapf-health-negativos-provas676-2026-12-08.json) é disjunta de503, restando346fora das provas públicas. Um slug sensível usa WPID/hash da URL original; o localizador não é outra identidade. Imagens/anexos/mídias/destinos permanecem separados.

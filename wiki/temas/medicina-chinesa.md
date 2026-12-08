@@ -70,3 +70,7 @@ Em [Ancient Remedies,38:28–38:45](https://www.youtube.com/watch?v=FxIbJEhMrzQ)
 O [quinto lote WAPF](../fontes/wapf-other-lote5-42.md) contém anúncios/sinopses de medicina oriental, cinco elementos e alimentos que aquecem/esfriam. Foram registrados como modelos tradicionais anunciados, sem receita ou ensaio clínico do caldo fornecidos nesses trechos. MCT de óleo de coco é um tema químico distinto.
 
 A página [Nourishing the Postpartum Mom](https://www.westonaprice.org/podcast/259-nourishing-the-postpartum-mom/) foi lida integralmente no [lote de50 podcasts](../fontes/wapf-podcast-lote1-50.md). Relata pés de porco em vinagre preto, gengibre e açúcar de pedra por muitas horas, sem quantidades/método completo. Aquecimento/chi e a ideia de que comer um órgão beneficia o órgão correspondente são modelos tradicionais narrados, sem ensaio isolado do prato consultado aqui. Açúcar de pedra é original; o relato pós-parto não recebeu adaptação terapêutica/keto. ÓleoMCT discutido em outra página permanece tema distinto.
+
+## Tradução chinesa não é atribuição à tradição médica
+
+A leitura do [C173](../fontes/wapf-health-sem-hits-c173.md) inclui uma tradução em chinês tradicional das diretrizes WAPF. Ela recomenda caldo caseiro, mas o idioma não transforma o texto em fonte de medicina tradicional chinesa. A página checa de refluxo menciona um princípio geral dessa medicina sem atribuir a sopa a uma fórmula específica. Essas duas fontes ficam separadas das tradições e estudos discutidos acima; não acrescentam ensaio ou dosagem de componentes do caldo.

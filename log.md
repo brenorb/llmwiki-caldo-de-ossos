@@ -1326,3 +1326,7 @@ Lida a íntegra textual do [EN249](wiki/fontes/wapf-audio-en249-leitura.md):551l
 ## [2026-12-08] ingestão | Oito versões Mark Sisson na Instant Pot
 
 Lidos oito corpos completos do [catálogo oficial](wiki/fontes/mark-instantpot-receitas8.md),341linhas/24.302caracteres, com revisão independente. As [fichas](wiki/temas/receitas-mark-instantpot8.md) incorporam qualificadores, alternativas e medidas faltantes no rascunho, preservam o crédito Brad Kearns e as inconsistências de porco/óleo/tempos. Cogumelos/pho não são receitas novas por endereço; não houve importação de macros de outras versões.17hashes principais e16independentes conferidos; sem leitura de imagens/livros/manuais.
+
+## [2026-12-08] ingestão | C173, molho de assado e textos antes sem hits
+
+Publicado [C173](wiki/fontes/wapf-health-sem-hits-c173.md), com346hashes/faixas e173bylines/datas conferidos. O [caderno](wiki/temas/receitas-wapf-sem-hits-c173.md) preserva medidas, amido/açúcar, traduções e contexto infantil, sem efeito isolado ou composição de caldo inferidos. FonteC482conferida sobre secagem a150graus sem escala e alternativas do molho. [União676](raw/wapf-health-negativos-provas676-2026-12-08.json),346fora da prova pública; um slug identificável foi omitido com rastreabilidade porhash/WPID. Não conclui A/B, destinos externos ou site inteiro.

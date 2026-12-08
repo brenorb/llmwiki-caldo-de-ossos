@@ -585,3 +585,7 @@ O [cadernoA173](receitas-wapf-sem-hits-a173.md) preserva menções dinamarquesas
 ## Vinagres, chucrute e outras possibilidades nos ASRs espanhóis
 
 Os cadernos de [caldos, vinagres e aproveitamentos](receitas-wapf-audio-es15.md) e [chucrute, pão, stevia, sorvete e molho](receitas-wapf-audio-es18.md) preservam medidas e lacunas por versão. Há vinagreta de partes iguais, chucrute com 20 g de sal por 1 kg de repolho e um dip com cream cheese ou iogurte grego. Pão com caldo é sugestão sem proporção; não recebeu as medidas do pão de outro episódio. Mel, maple, fruta, farinha e acompanhamentos de batata/arroz permanecem identificados; propostas para reduzir açúcar/amido são nossas e não foram testadas. Os processos de conserva citados não foram adotados como protocolos sanitários.
+
+## Medidas recuperadas em quatro versões ASR novas
+
+O [caderno atualizado deEP176/177/166/159](receitas-wapf-reparo-culinario-es4.md) preserva geleia com **300g de mel/1kg de fruta**, cocção15min e banho-maria15min descritos pela fonte; prazo de despensa não adotado como seguro. Reúne sorvete com maple/leite opcional, molho com1gema/1colher de chá de mostarda/1de mel e tepache com água/3–6dias. Molhos fermentados e grãos mantêm parâmetros ausentes. Mel/fruta/maple/açúcar continuam originais; propostas com adoçantes não foram testadas. Cada textoASR mantém sua versão própria, sem apagar oV3 anterior.

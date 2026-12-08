@@ -1406,3 +1406,11 @@ Publicados [ES161/160 refeitos com fscript](wiki/fontes/wapf-audio-reparo-es1611
 MesmosGUIDs, duas novas versões fora435, originaisV3 e pacote18 intactos. Base435:140GUIDs/143versões com prova; incluindo2reparosEN+2ESfora da base,são147versões, semnovoGUID. Mais legibilidade não comprova fidelidade ou valida as alegações. Caldas/leite/esterco agrícolas não viraram receitas humanas; nenhum ensaio ou composição de caldo foi acrescentado.
 
 A [revisão culinária independente ES33](raw/wapf-audio-es33-revisao-2026-12-08.json) confrontou54entradas/menções com1397linhas únicas de18V3 em focais, sem segunda leitura integral dos33. Repolho, timestamp final, pHliteral eGUIDs tiveram quatro achados corrigidos; zero aberto no alcance. Os hashes finais e as célulasGUID foram comparados a partir dos mesmos bytes, com errata da associação anterior preservada. Congelados originais intactos.
+
+## [2026-12-08] ingestão | Quatro reparos culinários completos com fscript
+
+Publicados [novosASRs deES176/177/166/159](wiki/fontes/wapf-audio-reparo-culinario-es4.md), mesmosGUIDs/MP3s inteiros,`parakeet-redux --text --raw --local --device auto --chunk 120 --overlap 2`, sem cortes, retornos0 e27/30/23/25blocos.1390linhas/194.273caracteres/14unidades lidos pelo agente; principal derivados/focais,51arquivos/16hashes originais/argv/faixas/payloads. [Prova](raw/wapf-audio-reparo-culinario-es4-2026-12-08.json). Sem escuta ou garantia de precisão; V3preservados.
+
+O [caderno](wiki/temas/receitas-wapf-reparo-culinario-es4.md) recupera medidas da geleia(300gmel/1kgfruta;15min+15min), água/3–6dias no tepache e maple/leite opcional no sorvete. Conserva2anos na nova versus3+noV3 permanece alegação, não prazo adotado. Propostas lowcarb não testadas; camposausentes e graus/pH ambíguos preservados literalmente. Atualizada regra numérica noAGENTS. Base435:140GUIDs/143versões; oito reparos externos identificados elevam a151versões, semnovoGUID.
+
+A [revisão independente do reparo culinário4](raw/wapf-audio-reparo-es4-revisao-2026-12-08.json) confrontou25seções,579linhas novas/106V3 e12comparações. Principal aplicou pHliteral e duas precisões(açúcar/álcool jáexpressos noV3;creme sem outrosingredientes), conferindo correspondência integral do corpo culinário após essas mudanças. Sem nova íntegra por revisor, escuta, teste clínico ou validação sanitária.

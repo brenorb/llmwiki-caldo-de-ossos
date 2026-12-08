@@ -21,6 +21,8 @@ As páginas públicas apontam para as fontes externas. Cópias de trabalho e seu
 
 7. Confira tamanho e esquema de inventários/checkpoints antes de emitir a saída. Para inspeção estrutural, selecione campos e totais explícitos; para leitura de conteúdo, use faixas numeradas com volume conferido antes da chamada e continue até o fim. Registre como pendente qualquer saída truncada até recuperar sua faixa completa.
 
+8. Preserve literalmente a notação numérica ambígua do ASR (por exemplo, `3,4`) e registre a dúvida sobre decimal, intervalo ou enumeração. Normalize esses valores somente com prova adicional identificada, mantendo a versão anterior.
+
 ## Pedidos de cobertura completa
 
 - Quando a solicitação for “tudo” ou “todos”, fixe e preserve o inventário do universo solicitado antes de selecionar as provas. Concilie cada URL/identidade/versão com o que foi efetivamente lido, e declare os limites do universo. Um catálogo selecionado não equivale ao site ou histórico inteiro.

@@ -1,0 +1,47 @@
+{
+  "data": "2026-12-08",
+  "scope": "Independent focal review of25 private culinary sections and12 V3/new-version comparisons; root applied three derivative refinements",
+  "new_ASR_focal_lines": 579,
+  "old_V3_focal_lines": 106,
+  "versions_with_focals": 8,
+  "primary_reviewer_root_notes_and_findings_read": true,
+  "independent_reviewer_second_whole_ASR_reading": false,
+  "audio_listened": false,
+  "private_manifest_sha256": "d326f335b614e6eb36eaf5a3b61bea06e24f85b82df09a5494b92778b56902f2",
+  "private_findings_sha256": "c959c8f426ca81e36100a98e30441cb579685cc498c0e14b0439725bda8206c9",
+  "private_focal_ledger_sha256": "7015cd59000796bcf7c3fb10124aad86a9ece498e77859d4c2c1fd71d5d426de",
+  "findings_and_observations_root_applied": [
+    {
+      "id": "QA-R01",
+      "resolution": "Preserved literal pH3,4 with decimal/range uncertainty, no validated measured target."
+    },
+    {
+      "id": "OBS-R01",
+      "resolution": "Sugar/alcohol already named in oldV3; new syntax/substrates/miso readability distinguished."
+    },
+    {
+      "id": "OBS-R02",
+      "resolution": "Cream without emulsifiers or other ingredients retained as source criterion."
+    }
+  ],
+  "root_body_correspondence_check": "All private culinary body text matches public body exactly after two stated local text refinements; new title/editorial adaptation table/footer are separate.",
+  "public_files_after_root_refinements": [
+    {
+      "file": "raw/wapf-audio-reparo-culinario-es4-2026-12-08.json",
+      "sha256": "a41ff2b4d85a37ca77dfa09f651d62812534f5b110e659b96f41a66a534a20de"
+    },
+    {
+      "file": "wiki/fontes/wapf-audio-reparo-culinario-es4.md",
+      "sha256": "8fcc82e34be3a12dfeb77330fa2a76ed673bb3bfe7a87466c35dcfd9fa03189d"
+    },
+    {
+      "file": "wiki/temas/receitas-wapf-reparo-culinario-es4.md",
+      "sha256": "a88ee5f171a55fb4a9ec79d34386933e4ce54ef9048611167c7ac239c3ae9bb8"
+    }
+  ],
+  "limits": [
+    "Independent reviewer checked private frozen note/cookbook/inventory and focal sources; final public file refinements and editorial carbohydrate table accepted by root, not a claimed second full public review by that agent.",
+    "No measured sugar/carbohydrates, clinical efficacy or sanitary process validated.",
+    "A frozen finding left as recommendation by reviewer is recorded as applied only by root after exact body and source-focal checks."
+  ]
+}

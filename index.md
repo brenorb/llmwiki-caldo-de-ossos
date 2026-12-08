@@ -8,6 +8,8 @@
 
 ### Cozinha
 
+- [Geleia (300 g de mel/1 kg de fruta), sorvete de maple e tepache: medidas recuperadas](wiki/temas/receitas-wapf-reparo-culinario-es4.md)
+
 - [Caderno quinze textos ES171–157 e três anúncios sem número: chucrute, pão, stevia, sorvete e molho](wiki/temas/receitas-wapf-audio-es18.md)
 
 - [Caderno quinze textos ES186–172: caldo, vinagres e aproveitamentos](wiki/temas/receitas-wapf-audio-es15.md)
@@ -66,6 +68,8 @@
 - [Seis novas leituras de textos ASR da WAPF](raw/wapf-leitura-integral-6-2026-11-25.json), com [revisão integral ES144](raw/wapf-revisao-es144-2026-11-25.json) e [conferência localizada EN165](raw/wapf-revisao-en165-2026-11-25.json)
 
 ## Notas de fonte
+
+- [WAPF: quatro reparos culinários integrais com fscript e comparação comV3](wiki/fontes/wapf-audio-reparo-culinario-es4.md)
 
 - [WAPF: ES161/160 refeitos inteiros com fscript multilíngue,27/27blocos](wiki/fontes/wapf-audio-reparo-es161160.md)
 

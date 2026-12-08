@@ -1358,3 +1358,7 @@ Publicados [inventário/síntese44](wiki/fontes/wapf-laudos44-vitaminas.md) e [t
 ## [2026-12-08] ingestão | Quatro figuras A061 e crítica do picoD2
 
 Publicada [leitura visual4/8painéis](wiki/fontes/wapf-imagens-a061-quatro.md) por dois agentes, com hashes/contextoHTMLfocal conferidos. A interpretação de2015 questiona identificação do pico no óleo fermentado; não é concentração, ensaio clínico ou medição de caldo. Laudos44 mantêm resultados reportados, agora vinculados à crítica; variantes maiores e estudos citados continuam separados. Imagens completas não republicadas.
+
+## [2026-12-08] revisão | Saídas de inventários e leitura completa
+
+As [instruções de ingestão](AGENTS.md) passaram a exigir conferir tamanho/esquema antes de emitir inventários, selecionar campos na inspeção estrutural e paginar conteúdo até o fim com volume previamente conferido. Saída truncada mantém pendência até a faixa completa ser recuperada. É uma correção operacional após saídas excessivas de checkpoints; nenhuma leitura ou cobertura foi acrescentada por esta regra.

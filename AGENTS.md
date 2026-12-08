@@ -19,6 +19,8 @@ As páginas públicas apontam para as fontes externas. Cópias de trabalho e seu
 5. Na extração culinária, confira todos os blocos de receita relevantes contra o original: ingredientes, quantidades, unidades, método, tempos, temperaturas, rendimento e variantes. Distinga “não extraído” de “ausente na fonte”. Preserve escalas não declaradas e divergências de unidade; uma correção focal não reconta a leitura do corpo.
 6. Use `fscript --text --raw --local` para transcrições locais e preserve o texto bruto com tempos. Registre a linha de comando efetivamente executada, duração e cobertura de blocos; para execuções históricas sem comando preservado, declare a lacuna em vez de reconstruí-lo como fato. Transcreva a gravação inteira, independentemente da duração. Se o transcritor exigir trechos menores, divida a faixa em blocos e remonte a transcrição com os tempos da gravação original. Confira a cobertura até o último bloco e registre problemas de acesso à mídia ou trechos inaudíveis no inventário.
 
+7. Confira tamanho e esquema de inventários/checkpoints antes de emitir a saída. Para inspeção estrutural, selecione campos e totais explícitos; para leitura de conteúdo, use faixas numeradas com volume conferido antes da chamada e continue até o fim. Registre como pendente qualquer saída truncada até recuperar sua faixa completa.
+
 ## Pedidos de cobertura completa
 
 - Quando a solicitação for “tudo” ou “todos”, fixe e preserve o inventário do universo solicitado antes de selecionar as provas. Concilie cada URL/identidade/versão com o que foi efetivamente lido, e declare os limites do universo. Um catálogo selecionado não equivale ao site ou histórico inteiro.

@@ -1,0 +1,1237 @@
+{
+  "date": "2026-12-08",
+  "scope": "ES20f twenty savedASR texts and their public projection; not whole-site completion",
+  "source_manifest_SHA256": "c111476b78eb804e76facdd09f1f4d7c4a1337b53d44c10906056dae81de246e",
+  "root_integrity": {
+    "status": "PASS",
+    "scope": "Root integrity/projection check, not new full semantic reading",
+    "source_manifest_files": 94,
+    "original_files": [
+      {
+        "episode": 94,
+        "kind": "txt",
+        "SHA256": "24274a9caab9581ab7bcab414ec74cf7491524c8a5f43a8ac29866da12b5d295"
+      },
+      {
+        "episode": 94,
+        "kind": "mp3",
+        "SHA256": "9c7a7f9432a56904e6a33cb8220b255c9662281313a70478cddcacfb35e29ea2"
+      },
+      {
+        "episode": 94,
+        "kind": "log",
+        "SHA256": "9a21807b0ac1d28cbb4bb72788b8436a6f0d8163d038d9c4b4060056193e93c8"
+      },
+      {
+        "episode": 94,
+        "kind": "verified",
+        "SHA256": "cdef96c99841ec964b6f5eaafe5a052ef0ecddb24b3140cf12131efea35e7cb9"
+      },
+      {
+        "episode": 93,
+        "kind": "txt",
+        "SHA256": "513783517c22d81bf5c65d5971a3d217a9d46426fc46273f2da465f4182130d3"
+      },
+      {
+        "episode": 93,
+        "kind": "mp3",
+        "SHA256": "22331b3b9f0a2d99a59968defb981be852ad882c96c6a91ae15e6fec8ab4b3ca"
+      },
+      {
+        "episode": 93,
+        "kind": "log",
+        "SHA256": "88d254f8e48fdae340048593a00a3ff9deb4025a2e48a6311283ef54ae712abe"
+      },
+      {
+        "episode": 93,
+        "kind": "verified",
+        "SHA256": "5a52eea4da407bb47e6327f9c5f14a7efb029722163181696dddc917d8acb890"
+      },
+      {
+        "episode": 92,
+        "kind": "txt",
+        "SHA256": "37291ccac166fe240d9a5dff5500a197580169fd637af855fde950081cad4fc0"
+      },
+      {
+        "episode": 92,
+        "kind": "mp3",
+        "SHA256": "bd9c753224c6271219cd775c81d0298e6a2fefccbe635c3b44bafd338eec7c16"
+      },
+      {
+        "episode": 92,
+        "kind": "log",
+        "SHA256": "dcb182193134a30c2c1ae1dde4e1e5fddfffe2427f724c08ba296586207538d9"
+      },
+      {
+        "episode": 92,
+        "kind": "verified",
+        "SHA256": "c79b2e354873e98d5aa7f493f91095e4ee94a9f2d68b6ba704b6e6858ca7ca17"
+      },
+      {
+        "episode": 91,
+        "kind": "txt",
+        "SHA256": "32ae83ca7d0a240886c67d8e7ffc76ca1f08203713fd10703de8dc4f59676594"
+      },
+      {
+        "episode": 91,
+        "kind": "mp3",
+        "SHA256": "eb9befb756be14b3353bd4c47d022eefabc43f5b45e1309d15c5b9b4ad7c3693"
+      },
+      {
+        "episode": 91,
+        "kind": "log",
+        "SHA256": "6e4d61cb9f361fb3a342a146257199a83731b16f006b8c4ddfbdbe8d4c323aa3"
+      },
+      {
+        "episode": 91,
+        "kind": "verified",
+        "SHA256": "3590978d3041430504fe36bd2e1c9b070301d5f7721f29ef5e51af2559412995"
+      },
+      {
+        "episode": 90,
+        "kind": "txt",
+        "SHA256": "145e4f45e1e288311c5237a2a3c52305df35e2e0ab9521c946a13d9e21f0c35c"
+      },
+      {
+        "episode": 90,
+        "kind": "mp3",
+        "SHA256": "d09a731135c4421c29686d2cd60e9bb8f7cbb2915ff34678989dc766b77bd5a7"
+      },
+      {
+        "episode": 90,
+        "kind": "log",
+        "SHA256": "f4e6a10bc9cdc75a1803f051903d00fff95b1fdf17143a24556e5362bd7ffe49"
+      },
+      {
+        "episode": 90,
+        "kind": "verified",
+        "SHA256": "58caa7a7ec89e52082d173993f1e3f61c628cc81a7fa2c4d722760420369c763"
+      },
+      {
+        "episode": 89,
+        "kind": "txt",
+        "SHA256": "21b7677c040e444f82da37382088111b475d3c019c4ebd0879381d2c209f5acd"
+      },
+      {
+        "episode": 89,
+        "kind": "mp3",
+        "SHA256": "56badc8e7f772ff961935248343b9603e4201d9311a7928e9dde241b0b2b84f8"
+      },
+      {
+        "episode": 89,
+        "kind": "log",
+        "SHA256": "90c67566aba096d4c3ae6d8bf3b8f6972874d757df18d71191379a378efe65c4"
+      },
+      {
+        "episode": 89,
+        "kind": "verified",
+        "SHA256": "b0b101447c6be6c39dab25eeeed2b96d08e492d8509e2da3faa8a107af96bb36"
+      },
+      {
+        "episode": 88,
+        "kind": "txt",
+        "SHA256": "c2298ff380e70592ed55047a7947a0e59b9fdde33d566ae7e464f4a7fc4fcb76"
+      },
+      {
+        "episode": 88,
+        "kind": "mp3",
+        "SHA256": "5bce0ebc96782c11d8e32e952c132b63bee23a50e69bf092ce44e74ca2db47a7"
+      },
+      {
+        "episode": 88,
+        "kind": "log",
+        "SHA256": "ab72757bbefc15b4778d75e8628cc6cfd90c77c9012e870a94ab73e3e4045d5a"
+      },
+      {
+        "episode": 88,
+        "kind": "verified",
+        "SHA256": "22cea6dbf1058f2a0c2a3682b7bf58740aef2fdf082b7cb665d29ce7f0f167e5"
+      },
+      {
+        "episode": 87,
+        "kind": "txt",
+        "SHA256": "78eca8b672ecbf7c72924a53bc13cc2c37b58e5da56e1aac15c7cdc876b1e8d9"
+      },
+      {
+        "episode": 87,
+        "kind": "mp3",
+        "SHA256": "762bfb8545350743e87680b047f9bbacff2f1fae0a83632dab619b110fc9b58a"
+      },
+      {
+        "episode": 87,
+        "kind": "log",
+        "SHA256": "12cc9e61fdbc1d2d77d74624ec3b929c62b4d924319a1cc27a94d15064e879c8"
+      },
+      {
+        "episode": 87,
+        "kind": "verified",
+        "SHA256": "d6143cb62096a41906e8e6279034ce8af41fbca7dd54a97548e7cffb6ffb7ef7"
+      },
+      {
+        "episode": 86,
+        "kind": "txt",
+        "SHA256": "49b36398681792101bec7a6fb5db0d989cc586e553b6158175d7b0e828a71904"
+      },
+      {
+        "episode": 86,
+        "kind": "mp3",
+        "SHA256": "607dabe2cf5088b2e09d30fed44f102bf164562183ff4693857c824fcafa7730"
+      },
+      {
+        "episode": 86,
+        "kind": "log",
+        "SHA256": "30b154a0a10f559a11e2390490f8acaf173bd21cdef0a6a10410dd15b7a3a7a6"
+      },
+      {
+        "episode": 86,
+        "kind": "verified",
+        "SHA256": "bde454cf5f3f07a45f72f04ed6582e16a2eec16b40e428bea3c7765351ebb3dc"
+      },
+      {
+        "episode": 85,
+        "kind": "txt",
+        "SHA256": "d3a921c5d5fbd2fc3f7e850d0c74418b299ab34684f3a70b1ffb2de43668d798"
+      },
+      {
+        "episode": 85,
+        "kind": "mp3",
+        "SHA256": "c4aed61810a34d489c1c1b715de7f6b30bde675327ba86cd1b18e33c5a089b8b"
+      },
+      {
+        "episode": 85,
+        "kind": "log",
+        "SHA256": "9090f7fe4ed07632e8e1b986ebc1ca8f63626a14548f180bebe3836d2bb7691a"
+      },
+      {
+        "episode": 85,
+        "kind": "verified",
+        "SHA256": "cd834947bcd27099b47e8dcf6fbe4ff26fad5b5c9079e23123bcc97031b8195e"
+      },
+      {
+        "episode": 84,
+        "kind": "txt",
+        "SHA256": "493eebcca4d9c9712da94a2b3e95f3f37aa649a008bc93817a341fee5c5e4f32"
+      },
+      {
+        "episode": 84,
+        "kind": "mp3",
+        "SHA256": "979937704e64bd8a7814613159ad1254d8877237883aa49dc724dbe8300f8dc3"
+      },
+      {
+        "episode": 84,
+        "kind": "log",
+        "SHA256": "9710188d18b8e01ef57c205ce63afe0d524deab36f22e82031239064a9ea6d40"
+      },
+      {
+        "episode": 84,
+        "kind": "verified",
+        "SHA256": "5a98d5545031a088b46eb21ebc4fd266a3fadc71d0fc1a8adb0ea5716e7f31a3"
+      },
+      {
+        "episode": 83,
+        "kind": "txt",
+        "SHA256": "339616423e706daccc8a1fb518dbcb556e8510a16b17d803e582963d47bfa5ab"
+      },
+      {
+        "episode": 83,
+        "kind": "mp3",
+        "SHA256": "8763f6accf6cea916f5554b3783b75a40082779ff2d1e2960c650a52f6342812"
+      },
+      {
+        "episode": 83,
+        "kind": "log",
+        "SHA256": "06b6bb3be16010f01b42aecfa50a35cee62afd192fdf52645408e3d4fb625d35"
+      },
+      {
+        "episode": 83,
+        "kind": "verified",
+        "SHA256": "65c98300fa66b7df07585f9223b1901a3ef32e9c546a9963c5a8b87e2342275c"
+      },
+      {
+        "episode": 82,
+        "kind": "txt",
+        "SHA256": "9c002d28fd58ac60e52971da6f6bc7f09ddd687886c216f2c07a83fc583732b5"
+      },
+      {
+        "episode": 82,
+        "kind": "mp3",
+        "SHA256": "c368f2eeab26d75ceab656e49a227f357e42a91aac0071b79620f1c2389893e4"
+      },
+      {
+        "episode": 82,
+        "kind": "log",
+        "SHA256": "5746735892fcf75795c0b0720f946bf439e17ac0536b16a2d3d5f82018009b41"
+      },
+      {
+        "episode": 82,
+        "kind": "verified",
+        "SHA256": "7b43d897f60e2bb25b64349cd658c039f42119b7f1299f40cb9950aeadd1fcac"
+      },
+      {
+        "episode": 81,
+        "kind": "txt",
+        "SHA256": "893832bd52a66e4e242cd86f5b45baeaefc2d872ed3f3c940b63d89cc58ade53"
+      },
+      {
+        "episode": 81,
+        "kind": "mp3",
+        "SHA256": "590e1ea2ddaff8a9fd224941e13cdeab5e9fa0774109bcafec2b68fd5a7b3087"
+      },
+      {
+        "episode": 81,
+        "kind": "log",
+        "SHA256": "7f53a9b6a4d7b0e5bb97dd1f1b9cf7dfe6fff0f452aacf56e3d6ad662d6ca18f"
+      },
+      {
+        "episode": 81,
+        "kind": "verified",
+        "SHA256": "2fa899dc1d30af823d2f6f8fd388989453e674afb598f5c07bc8d3482ded9a3c"
+      },
+      {
+        "episode": 80,
+        "kind": "txt",
+        "SHA256": "92c506980baf04bc2c174ee5365f227954a58ee5745893fab3a369068976aea2"
+      },
+      {
+        "episode": 80,
+        "kind": "mp3",
+        "SHA256": "e9516223c7815ca1f24cab9649405988ef86803741e4d9dcbe1fdb564c21a198"
+      },
+      {
+        "episode": 80,
+        "kind": "log",
+        "SHA256": "9190b06cd565c23b147fd643c40162159ceac01ba3124019cf9c297d95c9f2b7"
+      },
+      {
+        "episode": 80,
+        "kind": "verified",
+        "SHA256": "75b0b4518573f81d8fe4b39fbd7b120f3aa5da617900ee671103e0a24a8c8d14"
+      },
+      {
+        "episode": 79,
+        "kind": "txt",
+        "SHA256": "b3af0dddfa96203b415b77c752d3bf68b7cb8066737b90c31a095439ac1cbde0"
+      },
+      {
+        "episode": 79,
+        "kind": "mp3",
+        "SHA256": "7d78e7f49130499c88eeae6af24544058fe1cc16985101d8db3db408730e89a9"
+      },
+      {
+        "episode": 79,
+        "kind": "log",
+        "SHA256": "00894d8a8d5e8fae6cd33fa77d94ae7d2bda983da4f7bcaf34ad8a7237b7b342"
+      },
+      {
+        "episode": 79,
+        "kind": "verified",
+        "SHA256": "ea36850954244076f852f5110c81c0a7b835919e72536ebb4ddbca7b95a1af3a"
+      },
+      {
+        "episode": 78,
+        "kind": "txt",
+        "SHA256": "99be4ef7098ae7120c9587e1d8678dab02da190daa08fabfa86f3465d86a594c"
+      },
+      {
+        "episode": 78,
+        "kind": "mp3",
+        "SHA256": "6b976959f9e2cc137e457a0bec02c41837cb2ab85fb87ececbd1ffcaf7cb0fe3"
+      },
+      {
+        "episode": 78,
+        "kind": "log",
+        "SHA256": "4a42aba6a88ce6868a6be865187eefa8af859cddf2405ab49ff71bba6acf3f8e"
+      },
+      {
+        "episode": 78,
+        "kind": "verified",
+        "SHA256": "a5a2a0e557d27f605bd8145a4e8220b6992f498f317815acb2015527ce624002"
+      },
+      {
+        "episode": 77,
+        "kind": "txt",
+        "SHA256": "b6f77f33553427ea7bce7b878f8b3fa49470b9f70735ad4b9d274cf8243b4665"
+      },
+      {
+        "episode": 77,
+        "kind": "mp3",
+        "SHA256": "f8dce13c2826ad0b300579bf2c699f3da9e75b07a585a32389ebf7aaa4f229a7"
+      },
+      {
+        "episode": 77,
+        "kind": "log",
+        "SHA256": "8b743a6b1d59099e69bdd43b6d3478cd665f2ce867049385fc1b0c10704e6bcf"
+      },
+      {
+        "episode": 77,
+        "kind": "verified",
+        "SHA256": "f422f52d5d6e77e47b0acd458977c6121daf462f3a17174bf0733ce1614323a7"
+      },
+      {
+        "episode": 76,
+        "kind": "txt",
+        "SHA256": "ffa9449ba53f288a368c8ab991724c6138f38f13f6b1ee5f19e8bec30a6f2c06"
+      },
+      {
+        "episode": 76,
+        "kind": "mp3",
+        "SHA256": "f17f039bf0aeff71bc07339e733a8b9d63c8f5aa343f5d51c4c83489ed0ff99b"
+      },
+      {
+        "episode": 76,
+        "kind": "log",
+        "SHA256": "faed8d8a2af811f61d25a39f43f98c77e2fd1a5d9b2a0f0e4ee1431afafa152b"
+      },
+      {
+        "episode": 76,
+        "kind": "verified",
+        "SHA256": "6c601a19ea83e81002dbad1970453fd76e9e4c74f22e47fa4a8fa7e8a1a1c665"
+      },
+      {
+        "episode": 75,
+        "kind": "txt",
+        "SHA256": "c130a39e1c2dc399d706852a2f875ac2bf3d366bc1a829c8d43c7550bed73546"
+      },
+      {
+        "episode": 75,
+        "kind": "mp3",
+        "SHA256": "0174ab2cd43df9b9d89fea29d4a4d914055054ff2b370e6fa669c8d1d30377e7"
+      },
+      {
+        "episode": 75,
+        "kind": "log",
+        "SHA256": "163909966206270c3c69b1cfb984ac96e0e38a6881cbc3b334d1fbbdc81c274c"
+      },
+      {
+        "episode": 75,
+        "kind": "verified",
+        "SHA256": "e3c385ee1432c921a4443d0e81de8f23a25249d96fc40542a429b514bf9cfc14"
+      }
+    ],
+    "delegated_payloads": [
+      {
+        "episode": 94,
+        "range": [
+          1,
+          98
+        ],
+        "SHA256": "5f23235a1ef6a8b4c20eeaca5ff3ecb9e9078401ad0242ddbaf35a04947b534a",
+        "delegated_reading_only": true
+      },
+      {
+        "episode": 94,
+        "range": [
+          99,
+          184
+        ],
+        "SHA256": "6001b822c4250957a1bdcbe4e284e3daed7f7700724f38e85fc406f5daa4195c",
+        "delegated_reading_only": true
+      },
+      {
+        "episode": 93,
+        "range": [
+          1,
+          58
+        ],
+        "SHA256": "3997df062d7ac0094ec3419782a59ae578923a9bbb3290679300a29dfc7fa2a9",
+        "delegated_reading_only": true
+      },
+      {
+        "episode": 93,
+        "range": [
+          59,
+          144
+        ],
+        "SHA256": "2d5940cf528e8cb36895fcd8cbd56e90cb71e99b06b62704b86fff5a0d2ef1cb",
+        "delegated_reading_only": true
+      },
+      {
+        "episode": 93,
+        "range": [
+          145,
+          216
+        ],
+        "SHA256": "293056a5aa5279450dcf9e4ce6bfe5027228c7102de7ad2c9f6ca420e5f81a94",
+        "delegated_reading_only": true
+      },
+      {
+        "episode": 93,
+        "range": [
+          217,
+          256
+        ],
+        "SHA256": "0f56c9b1d43f15baa9d9fb26ce37ec40f4a53ef91f263e37d5f2b97c787b90ea",
+        "delegated_reading_only": true
+      },
+      {
+        "episode": 92,
+        "range": [
+          1,
+          110
+        ],
+        "SHA256": "06b8ca203aaa460dc421ac7ec1a4f0369dfdca5452b96828f1f313202e440529",
+        "delegated_reading_only": true
+      },
+      {
+        "episode": 92,
+        "range": [
+          111,
+          212
+        ],
+        "SHA256": "0add9d1f1b2b61226e0ecd57f7dcd6ae4e635c2e7006705a2d8cde7467878da8",
+        "delegated_reading_only": true
+      },
+      {
+        "episode": 92,
+        "range": [
+          213,
+          270
+        ],
+        "SHA256": "bc38cb23199ada9e057f9027d21fcd50bab04a81f94408ffe6bc26210e0b9e26",
+        "delegated_reading_only": true
+      },
+      {
+        "episode": 91,
+        "range": [
+          1,
+          124
+        ],
+        "SHA256": "206fa3ececedc999d61710946c93b4abd2c614a538122b87cd24a80856aef2f9",
+        "delegated_reading_only": true
+      },
+      {
+        "episode": 91,
+        "range": [
+          125,
+          263
+        ],
+        "SHA256": "1ee8e6719670ad71176f091e9753666dc134354b139d8ae374ca093443d613d0",
+        "delegated_reading_only": true
+      },
+      {
+        "episode": 91,
+        "range": [
+          264,
+          285
+        ],
+        "SHA256": "5589a0c2f8b85a2481450b23f524edfa14572d7c6ed82b84b1d6b9dccf69709b",
+        "delegated_reading_only": true
+      },
+      {
+        "episode": 90,
+        "range": [
+          1,
+          97
+        ],
+        "SHA256": "c258357ab80f5dab4f991e4757d758a944e63376c56b195fa16a2125b9142693",
+        "delegated_reading_only": true
+      },
+      {
+        "episode": 90,
+        "range": [
+          98,
+          190
+        ],
+        "SHA256": "2509ece0dc800ffb8a4e3e1f0e82b75a08ac47cbf2c7d610ccf2550a11fa84c3",
+        "delegated_reading_only": true
+      },
+      {
+        "episode": 90,
+        "range": [
+          191,
+          225
+        ],
+        "SHA256": "498f4c8f400f2af2dd069c8ce8b403b61f460569046c174613fb271746f5af9d",
+        "delegated_reading_only": true
+      },
+      {
+        "episode": 89,
+        "range": [
+          1,
+          141
+        ],
+        "SHA256": "6e58b63c7066dd904389ffad5afa5dfb67df278bf8d5485c18982d1c8c369821",
+        "delegated_reading_only": true
+      },
+      {
+        "episode": 89,
+        "range": [
+          142,
+          142
+        ],
+        "SHA256": "adc4cddbf7c963591bc681be3eef8ed1caa39adb5ab70facc1792d98f1dfe4cd",
+        "delegated_reading_only": true
+      },
+      {
+        "episode": 88,
+        "range": [
+          1,
+          125
+        ],
+        "SHA256": "2a7523d6578541ec261e026ad1b343d6e13a8a2d1f7b2b02d894c2a49a1c8461",
+        "delegated_reading_only": true
+      },
+      {
+        "episode": 88,
+        "range": [
+          126,
+          178
+        ],
+        "SHA256": "97e6e177be59a89d2fa4827a00c9c975de984ecf003a4fb55fa56014574a44af",
+        "delegated_reading_only": true
+      },
+      {
+        "episode": 87,
+        "range": [
+          1,
+          104
+        ],
+        "SHA256": "f5f6f919a4511f2422ca3699ba862f8b287d262cd69c46644a0b8dfd684f3b45",
+        "delegated_reading_only": true
+      },
+      {
+        "episode": 87,
+        "range": [
+          105,
+          205
+        ],
+        "SHA256": "b9674f1b66e39bed74c48e3aeb79f308c2340eb40a5d0f58ebb662253feacdd4",
+        "delegated_reading_only": true
+      },
+      {
+        "episode": 87,
+        "range": [
+          206,
+          235
+        ],
+        "SHA256": "92a78722bb001d0524836ad664f0dd40fbe1b6ba8ded40ef1db3ea79d28626fa",
+        "delegated_reading_only": true
+      },
+      {
+        "episode": 86,
+        "range": [
+          1,
+          80
+        ],
+        "SHA256": "631e0c66866b2235912caaa36d7b6fcee707a540dcc0e1c657494e46769070d9",
+        "delegated_reading_only": true
+      },
+      {
+        "episode": 86,
+        "range": [
+          81,
+          182
+        ],
+        "SHA256": "e5aa593896465fbf207b0f245905e9a38684a5565fbe8b458398bf2c75b8389a",
+        "delegated_reading_only": true
+      },
+      {
+        "episode": 86,
+        "range": [
+          183,
+          271
+        ],
+        "SHA256": "f41c4ceb010338e350403b842aa1d4e86616c6021d96536e2475f3c1a1875ea9",
+        "delegated_reading_only": true
+      },
+      {
+        "episode": 85,
+        "range": [
+          1,
+          118
+        ],
+        "SHA256": "3e81938acc0ccd039d4ca2f9dc54a986dd1df01836a0ee282c0b1873d27eed3f",
+        "delegated_reading_only": true
+      },
+      {
+        "episode": 85,
+        "range": [
+          119,
+          187
+        ],
+        "SHA256": "0082af795611794f732dea7707e058137245209adb2bf0685697cc5c5ee65a67",
+        "delegated_reading_only": true
+      },
+      {
+        "episode": 84,
+        "range": [
+          1,
+          115
+        ],
+        "SHA256": "c1ad1a61026753e99c80992e2baf3f2236ed9a3299fe29ceef8215a4ec9584bd",
+        "delegated_reading_only": true
+      },
+      {
+        "episode": 84,
+        "range": [
+          116,
+          238
+        ],
+        "SHA256": "1434ccfc914a7d0d4fb9e7f1262db2ec9e5eaa9ffbe41a8b4e663ef56c705ad1",
+        "delegated_reading_only": true
+      },
+      {
+        "episode": 84,
+        "range": [
+          239,
+          255
+        ],
+        "SHA256": "5c4d9b0ba5b7e438685f5d5a1e4cdf2c4f43be9aab4e1bfa7eb4fcc41ad50e44",
+        "delegated_reading_only": true
+      },
+      {
+        "episode": 83,
+        "range": [
+          1,
+          99
+        ],
+        "SHA256": "ffd0c2941d01173a83b1fa724774990872ea6bb9858c2244104dc8c51f5d0be9",
+        "delegated_reading_only": true
+      },
+      {
+        "episode": 83,
+        "range": [
+          100,
+          210
+        ],
+        "SHA256": "554b8a4c77461c14d08e993b814ce4e5608fa62d9d1b73ea6231275d25918f64",
+        "delegated_reading_only": true
+      },
+      {
+        "episode": 83,
+        "range": [
+          211,
+          256
+        ],
+        "SHA256": "36cffb164121dd99a3371244b9d33e5bf63ed85e2ea6cca41fe736508c7b3969",
+        "delegated_reading_only": true
+      },
+      {
+        "episode": 82,
+        "range": [
+          1,
+          122
+        ],
+        "SHA256": "8f8735c94fe00a941fe93908a8d147445ffd9b91da18e401855dcd97a5f5cb98",
+        "delegated_reading_only": true
+      },
+      {
+        "episode": 82,
+        "range": [
+          123,
+          243
+        ],
+        "SHA256": "0d2efe624d401ea39dbeed0708accf92760455e65a55302985af198aae1eb206",
+        "delegated_reading_only": true
+      },
+      {
+        "episode": 82,
+        "range": [
+          244,
+          297
+        ],
+        "SHA256": "f566198c23407de6dcc1d90d0e70bc794a3e8ba27cec6f333846e9b957158cbe",
+        "delegated_reading_only": true
+      },
+      {
+        "episode": 81,
+        "range": [
+          1,
+          121
+        ],
+        "SHA256": "846f25b15767db8c9ec4be7d79522225f53982c55883fb8f599957310f065c9a",
+        "delegated_reading_only": true
+      },
+      {
+        "episode": 81,
+        "range": [
+          122,
+          231
+        ],
+        "SHA256": "86a464fd3a0c7be7f7e4f57ff14cbc807b96a1f2631f050548715da652b240bf",
+        "delegated_reading_only": true
+      },
+      {
+        "episode": 81,
+        "range": [
+          232,
+          265
+        ],
+        "SHA256": "d061011ae0eea4e345b323a294275b275a63130f90d396bd86f88a0889a42145",
+        "delegated_reading_only": true
+      },
+      {
+        "episode": 80,
+        "range": [
+          1,
+          118
+        ],
+        "SHA256": "97cf4b1f25bf01f2b5a239775965ea90600c05fdc3fedf2a917c5ca0c990c60e",
+        "delegated_reading_only": true
+      },
+      {
+        "episode": 80,
+        "range": [
+          119,
+          194
+        ],
+        "SHA256": "fce9c404e56ab7b69e4e483425e180d06a2d6d4228b9485fec030585eae9d863",
+        "delegated_reading_only": true
+      },
+      {
+        "episode": 79,
+        "range": [
+          1,
+          120
+        ],
+        "SHA256": "9900161e3c579048d178dcc17da06e830f35338a2bf199aee36ca7861c368063",
+        "delegated_reading_only": true
+      },
+      {
+        "episode": 79,
+        "range": [
+          121,
+          236
+        ],
+        "SHA256": "d19f5bd554bcf3b744456c68be8fcab924ac7d6c6d945461193c1c8926f7aa51",
+        "delegated_reading_only": true
+      },
+      {
+        "episode": 78,
+        "range": [
+          1,
+          110
+        ],
+        "SHA256": "18f235638d80b738eaa139340da2f6dbd95141cb9b4815aeae784c218712b90c",
+        "delegated_reading_only": true
+      },
+      {
+        "episode": 78,
+        "range": [
+          111,
+          227
+        ],
+        "SHA256": "63d9f0d717139d2743dab504c8facbb9a9641e373b2ba29297bab2fb8f7b96bf",
+        "delegated_reading_only": true
+      },
+      {
+        "episode": 78,
+        "range": [
+          228,
+          313
+        ],
+        "SHA256": "f375420c2a5dae782acee8edae866d59525a43d88521594b6fb2d0112cba8d54",
+        "delegated_reading_only": true
+      },
+      {
+        "episode": 77,
+        "range": [
+          1,
+          92
+        ],
+        "SHA256": "dc6f7776993775b824d5183843fd838f178ac12c52115b64d5131c33eb4bdfc3",
+        "delegated_reading_only": true
+      },
+      {
+        "episode": 77,
+        "range": [
+          93,
+          204
+        ],
+        "SHA256": "a2bdb9367d5bfb24e5f597f790ab3ff9adac18c07e4dce7948448ee09407c3f7",
+        "delegated_reading_only": true
+      },
+      {
+        "episode": 76,
+        "range": [
+          1,
+          111
+        ],
+        "SHA256": "9ce1fba8848d7e28b8b3b07aa8617822eef3d11b01f32502a127cbd7e71dd16f",
+        "delegated_reading_only": true
+      },
+      {
+        "episode": 76,
+        "range": [
+          112,
+          223
+        ],
+        "SHA256": "b423f91a2b1645d0edad1751183124d105e3d5f2857769df016076b8726fa842",
+        "delegated_reading_only": true
+      },
+      {
+        "episode": 76,
+        "range": [
+          224,
+          291
+        ],
+        "SHA256": "0ee66b72d8e46d5eabdc61aecb67c8f0701a0e9c1da8d01c030ca689e6bb9983",
+        "delegated_reading_only": true
+      },
+      {
+        "episode": 75,
+        "range": [
+          1,
+          47
+        ],
+        "SHA256": "9bef629b357f6afef6ecf608a96960cd917f9978fd5b71d52ae86fa6afa91ba1",
+        "delegated_reading_only": true
+      },
+      {
+        "episode": 75,
+        "range": [
+          48,
+          108
+        ],
+        "SHA256": "8b2b044d486e3037da159a88e323f13c94bf35cb2d51600668fdb7839ff5d6ed",
+        "delegated_reading_only": true
+      },
+      {
+        "episode": 75,
+        "range": [
+          109,
+          207
+        ],
+        "SHA256": "d7da96a1b81b6f0c6940e9052e8a672cc81e4dfd17d8e7fcb62c6c147242617e",
+        "delegated_reading_only": true
+      }
+    ],
+    "RSS_metadata_exact_matches": 20,
+    "RSS_SHA256": "35b873badf5f5eb6a311b5f6d04c68e995066b99af3515fec0dc346c59f0efd5",
+    "lines": 4751,
+    "chars": 670432,
+    "structured_preparation_context_entries": 55,
+    "semantic_root_review": {
+      "whole_source_Markdown": 3,
+      "whole_source_Markdown_lines": 224,
+      "outputs": [
+        "62e110",
+        "e0622b",
+        "25513c"
+      ],
+      "focal_primary_lines": 169,
+      "focal_primary_versions": 6,
+      "primary_outputs": [
+        "d77bcf",
+        "58397a"
+      ],
+      "whole_ASR_reread": false,
+      "all_raw_narratives_reread": false
+    },
+    "limits": "Identity and coverage reconstruction do not establish audio fidelity, clinical efficacy, food safety or completeness of the full site."
+  },
+  "source_ingredient_numeric_QA": {
+    "status": "PASS",
+    "all_55_entries_raw_projection_exact": true,
+    "all_55_entries_in_editorial_mapping": true,
+    "focal_checks": [
+      {
+        "episode": 84,
+        "lines": [
+          218,
+          220
+        ],
+        "source_literal": "36 horas",
+        "derivative_parameter": "36 horas como mínimo"
+      },
+      {
+        "episode": 79,
+        "lines": [
+          65,
+          69
+        ],
+        "source_literal": "24 horas,48 horas",
+        "derivative_parameter": "24 horas OU 48 horas"
+      },
+      {
+        "episode": 79,
+        "lines": [
+          67,
+          69
+        ],
+        "source_literal": "máximo tres horas",
+        "derivative_parameter": "máximo três horas"
+      },
+      {
+        "episode": 79,
+        "lines": [
+          68,
+          69
+        ],
+        "source_literal": "máximo cuatro horas",
+        "derivative_parameter": "carne máximo quatro horas"
+      },
+      {
+        "episode": 79,
+        "lines": [
+          44,
+          50
+        ],
+        "source_literal": "unos20 minutos",
+        "derivative_parameter": "cerca de 20 minutos"
+      },
+      {
+        "episode": 82,
+        "lines": [
+          104,
+          105
+        ],
+        "source_literal": "10 partes de agua",
+        "derivative_parameter": "10 partes de água"
+      },
+      {
+        "episode": 81,
+        "lines": [
+          90,
+          90
+        ],
+        "source_literal": "an hour",
+        "derivative_parameter": "cerca de uma hora"
+      },
+      {
+        "episode": 83,
+        "lines": [
+          35,
+          38
+        ],
+        "source_literal": "azúcar",
+        "derivative_parameter": "açúcar"
+      },
+      {
+        "episode": 75,
+        "lines": [
+          109,
+          113
+        ],
+        "source_literal": "dos docenas",
+        "derivative_parameter": "duas dúzias"
+      }
+    ],
+    "ambiguities": [
+      "EP79 maximum3h vs maximum4h remains",
+      "EP81 about1h cookware maintenance does not pass to broth",
+      "EP84 minimum36h only its own version",
+      "EP83 onlyintestines preserved; cremita is texture not addedcream; sugar explicit",
+      "EP75 two dozen/oneweek consumption not safe storage"
+    ],
+    "no_sweetener_alternative_recovered": true,
+    "no_infant_clinical_cosmetic_or_feed_to_adult_recipes": true,
+    "no_primary_study_examined": true
+  },
+  "source_mechanical_QA_scope": "Independent mechanical implementation by source agent, not a second semantic reading",
+  "raw_public_byte_identical": true,
+  "raw_public_SHA256": "e6aece31badb3b2f50f5466b7d99efc62082963b3e769baae9212202e231d63d",
+  "public_table_before_SHA256": "343909c11205060561d2c4f69005f449aa3856e21b56d60f307e75cb66c5fdeb",
+  "public_table_after_SHA256": "4bbde18b1bb7baf5834d819b8c8c7fa3874e88cb9ec38037ff0eae422ad08926",
+  "before": {
+    "versions": 198,
+    "GUIDs": 192
+  },
+  "after": {
+    "versions": 218,
+    "GUIDs": 212
+  },
+  "changes": [
+    {
+      "episode": 94,
+      "guid": "52a55d3f-429b-4f61-9ee6-23bd785fcc15",
+      "version": "original_v3",
+      "TXT_SHA256": "24274a9caab9581ab7bcab414ec74cf7491524c8a5f43a8ac29866da12b5d295",
+      "pointer": "$.items[0]"
+    },
+    {
+      "episode": 93,
+      "guid": "1cb56517-3421-4b48-a33a-e409b4f3807f",
+      "version": "original_v3",
+      "TXT_SHA256": "513783517c22d81bf5c65d5971a3d217a9d46426fc46273f2da465f4182130d3",
+      "pointer": "$.items[1]"
+    },
+    {
+      "episode": 92,
+      "guid": "83b3228f-f541-468c-8ee2-7854c33574ea",
+      "version": "original_v3",
+      "TXT_SHA256": "37291ccac166fe240d9a5dff5500a197580169fd637af855fde950081cad4fc0",
+      "pointer": "$.items[2]"
+    },
+    {
+      "episode": 91,
+      "guid": "832c09c8-a087-4501-ac6b-69ea2a4db8ed",
+      "version": "original_v3",
+      "TXT_SHA256": "32ae83ca7d0a240886c67d8e7ffc76ca1f08203713fd10703de8dc4f59676594",
+      "pointer": "$.items[3]"
+    },
+    {
+      "episode": 90,
+      "guid": "a3ad63ee-1311-485e-899a-8ee0d0759f72",
+      "version": "original_v3",
+      "TXT_SHA256": "145e4f45e1e288311c5237a2a3c52305df35e2e0ab9521c946a13d9e21f0c35c",
+      "pointer": "$.items[4]"
+    },
+    {
+      "episode": 89,
+      "guid": "625365cb-d30f-4ce4-a3a6-58904f42a336",
+      "version": "original_v3",
+      "TXT_SHA256": "21b7677c040e444f82da37382088111b475d3c019c4ebd0879381d2c209f5acd",
+      "pointer": "$.items[5]"
+    },
+    {
+      "episode": 88,
+      "guid": "39a47542-18bf-4350-b0bb-44aa488c2553",
+      "version": "original_v3",
+      "TXT_SHA256": "c2298ff380e70592ed55047a7947a0e59b9fdde33d566ae7e464f4a7fc4fcb76",
+      "pointer": "$.items[6]"
+    },
+    {
+      "episode": 87,
+      "guid": "2d05a457-f13f-4049-8803-fa67a3729520",
+      "version": "original_v3",
+      "TXT_SHA256": "78eca8b672ecbf7c72924a53bc13cc2c37b58e5da56e1aac15c7cdc876b1e8d9",
+      "pointer": "$.items[7]"
+    },
+    {
+      "episode": 86,
+      "guid": "75d2ad1e-0342-4254-9160-06c2991bb379",
+      "version": "original_v3",
+      "TXT_SHA256": "49b36398681792101bec7a6fb5db0d989cc586e553b6158175d7b0e828a71904",
+      "pointer": "$.items[8]"
+    },
+    {
+      "episode": 85,
+      "guid": "16753d22-9478-43a4-9211-1a45f1c2b6ce",
+      "version": "original_v3",
+      "TXT_SHA256": "d3a921c5d5fbd2fc3f7e850d0c74418b299ab34684f3a70b1ffb2de43668d798",
+      "pointer": "$.items[9]"
+    },
+    {
+      "episode": 84,
+      "guid": "d7ed504e-2cf4-40b9-888b-aed9804e8788",
+      "version": "original_v3",
+      "TXT_SHA256": "493eebcca4d9c9712da94a2b3e95f3f37aa649a008bc93817a341fee5c5e4f32",
+      "pointer": "$.items[10]"
+    },
+    {
+      "episode": 83,
+      "guid": "ab206bc2-2dac-4e30-b1f9-1d3aed0181b5",
+      "version": "original_v3",
+      "TXT_SHA256": "339616423e706daccc8a1fb518dbcb556e8510a16b17d803e582963d47bfa5ab",
+      "pointer": "$.items[11]"
+    },
+    {
+      "episode": 82,
+      "guid": "c643e3ab-5276-437e-8108-8434046fa749",
+      "version": "original_v3",
+      "TXT_SHA256": "9c002d28fd58ac60e52971da6f6bc7f09ddd687886c216f2c07a83fc583732b5",
+      "pointer": "$.items[12]"
+    },
+    {
+      "episode": 81,
+      "guid": "4023e9a9-5998-43ba-b539-599f2ef2e8de",
+      "version": "original_v3",
+      "TXT_SHA256": "893832bd52a66e4e242cd86f5b45baeaefc2d872ed3f3c940b63d89cc58ade53",
+      "pointer": "$.items[13]"
+    },
+    {
+      "episode": 80,
+      "guid": "053a5b68-cf71-4c37-b49f-4d5c17afcce0",
+      "version": "original_v3",
+      "TXT_SHA256": "92c506980baf04bc2c174ee5365f227954a58ee5745893fab3a369068976aea2",
+      "pointer": "$.items[14]"
+    },
+    {
+      "episode": 79,
+      "guid": "bced4809-399b-491d-908a-cc5e4cc50bf0",
+      "version": "original_v3",
+      "TXT_SHA256": "b3af0dddfa96203b415b77c752d3bf68b7cb8066737b90c31a095439ac1cbde0",
+      "pointer": "$.items[15]"
+    },
+    {
+      "episode": 78,
+      "guid": "a2c78b34-4a26-4c22-904b-e34ee9af9068",
+      "version": "original_v3",
+      "TXT_SHA256": "99be4ef7098ae7120c9587e1d8678dab02da190daa08fabfa86f3465d86a594c",
+      "pointer": "$.items[16]"
+    },
+    {
+      "episode": 77,
+      "guid": "c50d70ab-0247-494b-8ec4-1180466ae825",
+      "version": "original_v3",
+      "TXT_SHA256": "b6f77f33553427ea7bce7b878f8b3fa49470b9f70735ad4b9d274cf8243b4665",
+      "pointer": "$.items[17]"
+    },
+    {
+      "episode": 76,
+      "guid": "9c8f4c36-8e44-41c2-9bc3-a409f611ea41",
+      "version": "original_v3",
+      "TXT_SHA256": "ffa9449ba53f288a368c8ab991724c6138f38f13f6b1ee5f19e8bec30a6f2c06",
+      "pointer": "$.items[18]"
+    },
+    {
+      "episode": 75,
+      "guid": "4d3011f6-6c53-4a27-b195-434e5541a60a",
+      "version": "original_v3",
+      "TXT_SHA256": "c130a39e1c2dc399d706852a2f875ac2bf3d366bc1a829c8d43c7550bed73546",
+      "pointer": "$.items[19]"
+    }
+  ],
+  "unchanged_rows": 415,
+  "only_changed_columns": [
+    "exact_full_reading_proof",
+    "reading_proof_locators"
+  ],
+  "previous_public_locators_preserved": true,
+  "extra_versions_outside435": 16,
+  "versions_including_extras": 234,
+  "new_GUIDs_acquired": 0,
+  "new_ASR": 0,
+  "listening": false,
+  "public_files_SHA256": {
+    "raw/wapf-audio-es20f-leituras-2026-12-08.json": "e6aece31badb3b2f50f5466b7d99efc62082963b3e769baae9212202e231d63d",
+    "raw/wapf-audio-versoes435-es20f-2026-12-08.tsv": "4bbde18b1bb7baf5834d819b8c8c7fa3874e88cb9ec38037ff0eae422ad08926",
+    "wiki/fontes/wapf-audio-es20f-leituras.md": "89cf02d9a9eb540fc41af2a5d50b114bf43f28cb4ae0aeece028ac156cdfba8b",
+    "wiki/fontes/wapf-audio-es20f-inventario.md": "71fc11bd22c93b452877de465d3a1e9910c2e7a91abf429783d8474b1d8ecb36",
+    "wiki/temas/receitas-wapf-audio-es20f.md": "b8fbec54748ab4ba678c08a1d53fe2592f3137fbeec49c045e8924c2b6a67e42"
+  },
+  "status": "Reviewed; independent focal/projection review and root identity, privacy and link checks passed.",
+  "limits": "Complete saved-text reading is delegated to A. Root focal review and mechanical hashes do not certify whole audio, clinical efficacy, food safety or full corpus completion.",
+  "public_projection_checks": {
+    "raw_byte_identical": true,
+    "new_locators_checked": 20,
+    "unchanged_rows": 415,
+    "GUID_languages": {
+      "en": 97,
+      "es": 115
+    },
+    "source_hashes_checked": 5,
+    "privacy_checked_files": 15,
+    "privacy_findings": 0,
+    "Markdown_files": 324,
+    "local_links": 3698,
+    "broken_links": 0,
+    "outputs": [
+      "8afd5b",
+      "cf2ac5"
+    ]
+  },
+  "independent_C_review": {
+    "manifest_SHA256": "21a5549c0d3b8b1d77d3cc052e97f200a10762d4a8ef1f38ce2fb2b7e2277fe5",
+    "result": "No material error in reviewed scope",
+    "scope": {
+      "source_Markdown_lines": 224,
+      "source_Markdown_count": 3,
+      "raw_preparation_context_entries": 55,
+      "all_raw_narrative_fields_read": true,
+      "focal_unique_lines": 356,
+      "focal_versions": 11,
+      "public_Markdown_lines_at_review": 250,
+      "new_whole_ASR_readings": 0,
+      "original_source_manifest_files": 94,
+      "TXT_files_checked": 20
+    },
+    "reviewed_QA_snapshot_SHA256": "4f5afa7ad68cd6bc6896eb319094a8c6fc5a6073362816a942ef284a6ddb4e65",
+    "verification_outputs": [
+      "3a2476",
+      "e14ea4"
+    ],
+    "after_review_editorial_addition": "Applied the reviewer suggestion explicitly attributing EP79L70 nutritional superiority to the interviewee, without validating it; L72 remains corrupted. No ingredient, measure, raw or table changed."
+  }
+}

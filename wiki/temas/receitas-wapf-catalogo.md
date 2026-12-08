@@ -1,5 +1,7 @@
 # Weston A. Price Foundation · Catálogo de receitas com caldo ou gelatina
 
+O [lote ES20f](receitas-wapf-audio-es20f.md) acrescenta gelatina de pata com açúcar, caldo de galinha crioula com batata/arroz opcional, folhas com carne/gordura suína e descrições de pato. Mínimo36horas é recomendação oral de outroepisódio, sem receita dosada. Contextos infantis e tempos divergentes ficam identificados, sem adaptação adulta ou equivalências de adoçantes inventadas.
+
 O [lote ES20e](receitas-wapf-audio-es20e.md) e os [seis reparos completos](receitas-wapf-reparo-culinario-es6.md) acrescentam duas gelatinas de pata, queijo de cabeça, caldo de carcaça, tutano em canoa, caldo com chambarete e vísceras. O doce colombiano tem panela/piloncillo; a gelatina espanhola tem leite/açúcar/canela. Propostas com adoçante ficam separadas, sem equivalência dosada ou textura testada.
 
 O [lote ES20d](receitas-wapf-audio-es20d.md) preserva biscuits (2 tazas de farinha, 6 cucharadas de banha e1 taza de leite ou leite/kefir), derretimento/coagem de gordura e duas frituras de batata. São preparos adjacentes com lacunas explícitas; proteína de caldo aparece como produto, sem fórmula doméstica. Opções de adoçantes não receberam doses ou equivalências inventadas.

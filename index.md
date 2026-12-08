@@ -8,6 +8,8 @@
 
 ### Cozinha
 
+- [Caldo de 36 horas, gelatina de pata e pratos tradicionais: ES20f](wiki/temas/receitas-wapf-audio-es20f.md)
+
 - [Caldo, tutano e vísceras nos vinte episódios ES20e](wiki/temas/receitas-wapf-audio-es20e.md)
 - [Duas gelatinas de pata, queijo de cabeça e bananeira: seis reparos fscript](wiki/temas/receitas-wapf-reparo-culinario-es6.md)
 
@@ -460,3 +462,5 @@
 
 - [ES20e: versões, autoria e cobertura](wiki/fontes/wapf-audio-es20e-leituras.md)
 - [Seis retranscrições completas: execução e limites](wiki/fontes/wapf-audio-reparo-culinario-es6.md)
+
+- [ES20f: versões, créditos RSS e limites das vinte leituras](wiki/fontes/wapf-audio-es20f-leituras.md)

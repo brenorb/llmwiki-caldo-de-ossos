@@ -1,0 +1,3167 @@
+{
+  "scope": "20 exact original_v3 ASR versions; private proposal20e selection baseline, not assertion of public integration",
+  "selected_episodes": [
+    94,
+    93,
+    92,
+    91,
+    90,
+    89,
+    88,
+    87,
+    86,
+    85,
+    84,
+    83,
+    82,
+    81,
+    80,
+    79,
+    78,
+    77,
+    76,
+    75
+  ],
+  "baseline_private_file_sha256": "db1018ac7f01cc5ddf7846d91d640a8c4edb412cac9ec9356040166e0545d9f5",
+  "fixed_selection_manifest_sha256": "a2f4598a09408b209f537ebaf0ab74ad2dcb6c71a7c53df585f7bf1c6c02fc6e",
+  "counts": {
+    "GUIDs": 20,
+    "versions": 20,
+    "lines": 4751,
+    "chars": 670432,
+    "display_units": 54,
+    "original_files": 80
+  },
+  "language_label_scope": "Observed ASR text, not feed language or proof of spoken-language accuracy",
+  "primary_studies_examined": 0,
+  "listening_performed": false,
+  "new_ASR_runs": 0,
+  "historical_original_command": "Not reconstructed; logs preserved by exact hash",
+  "items": [
+    {
+      "item_id": "ES20F00",
+      "episode": 94,
+      "guid": "52a55d3f-429b-4f61-9ee6-23bd785fcc15",
+      "version": "original_v3",
+      "rss": {
+        "guid": "52a55d3f-429b-4f61-9ee6-23bd785fcc15",
+        "title": "94: Nutridos por la Tierra en la Patagonia Chilena con Anja Schencke",
+        "author": "Fundacion Weston A Price con Alberto Medina y Anette Ruiz",
+        "pubDate": "Wed, 05 Feb 2025 10:00:00 +0000",
+        "page": "https://sabiastradiciones.libsyn.com/94-vivir-en-el-campo-en-comunidad-con-anja-schencke-de-3granjeras",
+        "media": "https://traffic.libsyn.com/secure/sabiastradiciones/Ep._94_-_Anja_Testimonio.mp3?dest-id=863873",
+        "duration": "51:21",
+        "length": "39241439"
+      },
+      "identity_sha256_utf8": {
+        "guid": "9f7ee7287ca7097da65dc96faf2352bde4d12f5b1037e2ad51a3b918cca3d54e",
+        "page_url": "afb3cf899a192b2891e593440c9346c1966d78d3447c46584ffe003df9e00cc4",
+        "media_url": "3ad1b7a88e9e031517720f3612c56eff4b669028fa471aa856859676379e055a"
+      },
+      "source_metadata_sha256": {
+        "fixed_catalog": "513e646658a518feabcb5c8605d2c8beccd85e26a355647fa0f1367aec6890d0",
+        "rss_snapshot": "35b873badf5f5eb6a311b5f6d04c68e995066b99af3515fec0dc346c59f0efd5",
+        "audio_catalogue": "d16de80bc4063d0ae5f81eccd62d22568faaa96340e278cc6e3fb53f9104a3e6"
+      },
+      "originals": {
+        "txt": {
+          "file_basename": "es-94.txt",
+          "sha256": "24274a9caab9581ab7bcab414ec74cf7491524c8a5f43a8ac29866da12b5d295",
+          "bytes": 28085
+        },
+        "mp3": {
+          "file_basename": "es-94.mp3",
+          "sha256": "9c7a7f9432a56904e6a33cb8220b255c9662281313a70478cddcacfb35e29ea2",
+          "bytes": 39241439
+        },
+        "log": {
+          "file_basename": "es-94.log",
+          "sha256": "9a21807b0ac1d28cbb4bb72788b8436a6f0d8163d038d9c4b4060056193e93c8",
+          "bytes": 916
+        },
+        "verified": {
+          "file_basename": "es-94.verified.json",
+          "sha256": "cdef96c99841ec964b6f5eaafe5a052ef0ecddb24b3140cf12131efea35e7cb9",
+          "bytes": 430
+        }
+      },
+      "verified_metadata": {
+        "episode": 94,
+        "guid": "52a55d3f-429b-4f61-9ee6-23bd785fcc15",
+        "title": "94: Nutridos por la Tierra en la Patagonia Chilena con Anja Schencke",
+        "source": "https://sabiastradiciones.libsyn.com/94-vivir-en-el-campo-en-comunidad-con-anja-schencke-de-3granjeras",
+        "status": "verified",
+        "duration": 3080.665714,
+        "duration_display": "00:51:21",
+        "first": "00:00:00",
+        "last": "00:50:26",
+        "timestamp_lines": 184,
+        "media_bytes": 39241439
+      },
+      "actual_language": "English/noise dominant with Spanish passages",
+      "observed_language_notes": "Abertura/perguntas/final em espanhol; longos blocos centrais ingleses/ruidosos de criação/conservas/saúde. Não determina língua/fidelidade do áudio.",
+      "whole_available_asr_read": true,
+      "read_ranges_inclusive": [
+        [
+          1,
+          184
+        ]
+      ],
+      "display_units": [
+        {
+          "local_label": "ES20F00-U1",
+          "range_inclusive": [
+            1,
+            98
+          ],
+          "first_timestamp_text": "00:00:00",
+          "last_timestamp_text": "00:27:15",
+          "numbered_payload_sha256_utf8": "5f23235a1ef6a8b4c20eeaca5ff3ecb9e9078401ad0242ddbaf35a04947b534a",
+          "actually_displayed_untruncated_and_read": true,
+          "provider_chunk_id": "41b51c"
+        },
+        {
+          "local_label": "ES20F00-U2",
+          "range_inclusive": [
+            99,
+            184
+          ],
+          "first_timestamp_text": "00:27:22",
+          "last_timestamp_text": "00:50:26",
+          "numbered_payload_sha256_utf8": "6001b822c4250957a1bdcbe4e284e3daed7f7700724f38e85fc406f5daa4195c",
+          "actually_displayed_untruncated_and_read": true,
+          "provider_chunk_id": "2b248b"
+        }
+      ],
+      "source_lines": 184,
+      "source_chars": 27774,
+      "first_timestamp_text": "00:00:00",
+      "last_timestamp_text": "00:50:26",
+      "proof": {
+        "reader": "delegated_agent",
+        "record_basename": "ES20F00.json",
+        "record_sha256": "9ba4bbf7bcc8daac9432ae32504094afb0d96dfeb56231de1c67acbbf6de4bc2",
+        "individual_manifest_sha256": "b69355077167cc2bb2c0854804b14fcea3b9a7d0fa3622de51c6a799ce6a1549",
+        "listening_performed": false,
+        "retranscription_performed": false,
+        "historical_asr_command": "Not executed by this reader; command history not reconstructed as fact. Original log hashed and preserved.",
+        "discarded_truncated_attempts_recovered": []
+      },
+      "other_versions_in_private_baseline": [],
+      "summary_own_words": "Vida rural familiar na Patagônia, criação/alimentos/lã/mel e conservação, educação/crianças/telas e relato de pouco uso de medicamentos.",
+      "culinary_own_words": "Assado ovino, tutano em contexto familiar, mel, geleia de framboesa e maçã congelada/desidratada são usos sem fórmulas completas. Não há caldo/gelatina com parâmetros. Vinagre de maçã+bicarbonato são limpeza de cozinha, não receita alimentar.",
+      "preparations": [
+        {
+          "preparo": "Assado ovino e tutano",
+          "classe": "menções alimentares em relato familiar, sem ficha operacional",
+          "localizador": "L64–73/13:59–18:52",
+          "ingredientes_medidas": "Carne de ovelha/borrego para assado típico; medula/tutano de ossos em relato de consumo infantil. Sem massa, água, gordura ou temperos.",
+          "metodo_tempo_rendimento": "Assado e preferência por tutano são citados, sem corte/preparo, temperatura, tempo ou rendimento.",
+          "variantes_limites": "Contexto infantil/abate não vira receita adulta ou fórmula clínica; frase emL70éruidosa. Não transferir caldo/técnica de outro episódio."
+        },
+        {
+          "preparo": "Mel e geleia de framboesa",
+          "classe": "produção/consumo e conserva apenas citados",
+          "localizador": "L98–102/27:15–29:07",
+          "ingredientes_medidas": "Abelhas/mel e framboesa em geleia, sem dose, açúcar adicional ou proporção declarada.",
+          "metodo_tempo_rendimento": "Extrair somente mel é escolha produtiva narrada, com venda local/consumo; geleia citada sem cocção/envase, tempo, temperatura ou rendimento.",
+          "variantes_limites": "Venda por quilos não fornece lote/rendimento; não atribuir açúcar, adoçante ou validade por convenção de geleia."
+        },
+        {
+          "preparo": "Maçã congelada/desidratada",
+          "classe": "conservação/uso adjacente parcial em trecho ruidoso",
+          "localizador": "L104–105/29:33–30:01",
+          "ingredientes_medidas": "Maçãs e lâminas desidratadas; sem espécie, peso, água/ácido/açúcar ou dose. Cerejas são produção frustrada por clima/pássaros, não receita de conserva.",
+          "metodo_tempo_rendimento": "Congelar OU desidratar; usar como snack OU reidratar, sem corte/espessura, pré-tratamento, temperatura, tempo, acondicionamento ou rendimento recuperável.",
+          "variantes_limites": "L105tem sintaxe materialmente corrompida; não certificar outro tipo de conserva ou segurança de processo por plausibilidade."
+        }
+      ],
+      "carbohydrates": "Mel, framboesa/geleia, maçã, biscoitos, leite/chocolate/caramelos/doces são menções sem doses/macros; açúcar adicional de geleia não declarado. Sem alternativa não açucarada recuperada; dieta infantil não vira ficha adulta.",
+      "ads_and_promotions": "Abertura produção/venda de mel e livro infantil, contatos/compartilhar; podcast de finca citado sem prova transferida. L87–91 mensagem de ouvinte/narrativa promocional parcialmente corrompida; nome/localidade e contatos omitidos dos derivados. Não importar pacote/código de outro episódio porque não recuperados aqui. L120 rede/projeto; L170–184 contatos, recursos/membresia e aviso informativo/não médico.",
+      "claims_and_evidence": "Relatos/opinião familiar e alegações de saúde/educação, medicamentos/febre/vacinas sem estudo primário, composição, auditoria ou prontuário examinados. Não validar ausência de doença/necessidade de fármacos, dieta infantil ou procedimento de abate. Histórias de filhos e atendimento sem identidades privadas nos derivados.",
+      "uncertainties": [
+        "L35–39/05:50–06:43 trajetória/conservas/lugar ruidosos, não reconstruir receitas.",
+        "L64–78/13:59–21:42 criação/assado/tutano/educação/abate e lã perdem relações; sem procedimento culinário ou formulação infantil recuperável.",
+        "L100–105/27:32–30:01 mel/geleia/maçã têm ruído e nomes/ações incompletos; candidato material de conservação/culinária para futuro diagnóstico, não novaASR neste lote.",
+        "L143–156/39:31–43:17 dieta infantil e manejo de febre/ervas/fármacos estão materialmente ruidosos; não identificar erva, dose ou protocolo.",
+        "L60notação25,36,37graus é clima; menosum/cincooitograus não vira temperatura de alimento. Sem normalização numérica por plausibilidade."
+      ],
+      "decision": "Usos culinários adjacentes parciais; conservação e contextos infantis/clínicos críticos sem parâmetros operacionais. Ruído dominante preservado."
+    },
+    {
+      "item_id": "ES20F01",
+      "episode": 93,
+      "guid": "1cb56517-3421-4b48-a33a-e409b4f3807f",
+      "version": "original_v3",
+      "rss": {
+        "guid": "1cb56517-3421-4b48-a33a-e409b4f3807f",
+        "title": "93: Agendas y Narrativas para Desconectarte de la Naturaleza con Raimundo Labbe de Yo Regenero",
+        "author": "Fundación Weston A. Price con Alberto Medina y Anette Ruiz",
+        "pubDate": "Wed, 29 Jan 2025 10:00:00 +0000",
+        "page": "https://sabiastradiciones.libsyn.com/93-por-qu-estamos-desconectados-de-la-naturaleza",
+        "media": "https://traffic.libsyn.com/secure/sabiastradiciones/Ep._93_-_Raimundo_Desconexion_Naturaleza.mp3?dest-id=863873",
+        "duration": "54:01",
+        "length": "38120614"
+      },
+      "identity_sha256_utf8": {
+        "guid": "5e47107c843da3bef5a572f8a8ab7ea501de1135cf35b358016fcd5cebdfa694",
+        "page_url": "008444d79a56ecc1704f263dac0857d3808c063ba9f58698e03d0f4722420ad9",
+        "media_url": "3a817da01826d714089a8638ea4327aba4228d5ba94539d0e9045693513da243"
+      },
+      "source_metadata_sha256": {
+        "fixed_catalog": "513e646658a518feabcb5c8605d2c8beccd85e26a355647fa0f1367aec6890d0",
+        "rss_snapshot": "35b873badf5f5eb6a311b5f6d04c68e995066b99af3515fec0dc346c59f0efd5",
+        "audio_catalogue": "d16de80bc4063d0ae5f81eccd62d22568faaa96340e278cc6e3fb53f9104a3e6"
+      },
+      "originals": {
+        "txt": {
+          "file_basename": "es-93.txt",
+          "sha256": "513783517c22d81bf5c65d5971a3d217a9d46426fc46273f2da465f4182130d3",
+          "bytes": 51035
+        },
+        "mp3": {
+          "file_basename": "es-93.mp3",
+          "sha256": "22331b3b9f0a2d99a59968defb981be852ad882c96c6a91ae15e6fec8ab4b3ca",
+          "bytes": 38120614
+        },
+        "log": {
+          "file_basename": "es-93.log",
+          "sha256": "88d254f8e48fdae340048593a00a3ff9deb4025a2e48a6311283ef54ae712abe",
+          "bytes": 941
+        },
+        "verified": {
+          "file_basename": "es-93.verified.json",
+          "sha256": "5a52eea4da407bb47e6327f9c5f14a7efb029722163181696dddc917d8acb890",
+          "bytes": 439
+        }
+      },
+      "verified_metadata": {
+        "episode": 93,
+        "guid": "1cb56517-3421-4b48-a33a-e409b4f3807f",
+        "title": "93: Agendas y Narrativas para Desconectarte de la Naturaleza con Raimundo Labbe de Yo Regenero",
+        "source": "https://sabiastradiciones.libsyn.com/93-por-qu-estamos-desconectados-de-la-naturaleza",
+        "status": "verified",
+        "duration": 3240.076875,
+        "duration_display": "00:54:00",
+        "first": "00:00:00",
+        "last": "00:53:51",
+        "timestamp_lines": 256,
+        "media_bytes": 38120614
+      },
+      "actual_language": "Spanish predominant with localized mixed/noisy passages",
+      "observed_language_notes": "Espanhol predominante e bastante coerente, com palavras/nomes ruidosos, repetições e pequenas regressões de fronteira. Grandes linhas foram exibidas integralmente.",
+      "whole_available_asr_read": true,
+      "read_ranges_inclusive": [
+        [
+          1,
+          256
+        ]
+      ],
+      "display_units": [
+        {
+          "local_label": "ES20F01-U1",
+          "range_inclusive": [
+            1,
+            58
+          ],
+          "first_timestamp_text": "00:00:00",
+          "last_timestamp_text": "00:17:01",
+          "numbered_payload_sha256_utf8": "3997df062d7ac0094ec3419782a59ae578923a9bbb3290679300a29dfc7fa2a9",
+          "actually_displayed_untruncated_and_read": true,
+          "provider_chunk_id": "422d30"
+        },
+        {
+          "local_label": "ES20F01-U2",
+          "range_inclusive": [
+            59,
+            144
+          ],
+          "first_timestamp_text": "00:17:03",
+          "last_timestamp_text": "00:33:11",
+          "numbered_payload_sha256_utf8": "2d5940cf528e8cb36895fcd8cbd56e90cb71e99b06b62704b86fff5a0d2ef1cb",
+          "actually_displayed_untruncated_and_read": true,
+          "provider_chunk_id": "6ca6ee"
+        },
+        {
+          "local_label": "ES20F01-U3",
+          "range_inclusive": [
+            145,
+            216
+          ],
+          "first_timestamp_text": "00:33:26",
+          "last_timestamp_text": "00:50:24",
+          "numbered_payload_sha256_utf8": "293056a5aa5279450dcf9e4ce6bfe5027228c7102de7ad2c9f6ca420e5f81a94",
+          "actually_displayed_untruncated_and_read": true,
+          "provider_chunk_id": "81eeec"
+        },
+        {
+          "local_label": "ES20F01-U4",
+          "range_inclusive": [
+            217,
+            256
+          ],
+          "first_timestamp_text": "00:50:27",
+          "last_timestamp_text": "00:53:51",
+          "numbered_payload_sha256_utf8": "0f56c9b1d43f15baa9d9fb26ce37ec40f4a53ef91f263e37d5f2b97c787b90ea",
+          "actually_displayed_untruncated_and_read": true,
+          "provider_chunk_id": "81ed11"
+        }
+      ],
+      "source_lines": 256,
+      "source_chars": 50199,
+      "first_timestamp_text": "00:00:00",
+      "last_timestamp_text": "00:53:51",
+      "proof": {
+        "reader": "delegated_agent",
+        "record_basename": "ES20F01.json",
+        "record_sha256": "21db3126b9c47c169e229dd8413b9c920e7494ab2868a4512b7ad36c96e24bde",
+        "individual_manifest_sha256": "89cfe753c22ade7221bc3c2abc7b2f980c296434c74f74408040c127a7983351",
+        "listening_performed": false,
+        "retranscription_performed": false,
+        "historical_asr_command": "Not executed by this reader; command history not reconstructed as fact. Original log hashed and preserved.",
+        "discarded_truncated_attempts_recovered": []
+      },
+      "other_versions_in_private_baseline": [],
+      "summary_own_words": "Ser humano como espécie-chave, agricultura/domesticamento, regeneração, crítica a agendas/campanhas, consumo animal, vida/morte e reflexão ecológica/espiritual.",
+      "culinary_own_words": "Sem receita de caldo/gelatina ou preparação dosada. Carnes, piñón/pehuén de araucária, amêndoas/nozes/castanhas, trigo/lentilha/milho e pão são exemplos alimentares/ecológicos sem método de cozinha. Moer grãos é processamento genericamente citado, não fórmula. AperitivoL232émetáfora.",
+      "preparations": [],
+      "carbohydrates": "Grãos/pão/piñones/frutos secos são exemplos, sem açúcar/amido/adoçantes dosados ou macros. Dieta de lobos e ração de cães/gatos são alimentação animal, não medidas humanas.",
+      "ads_and_promotions": "Abertura credenciais/consultorias/projeto, podcast/rede e compartilhar. Trabalhos/livros WestonPrice, podcasts Rogan/Zuckerberg, livros sobre consciência de plantas atribuídos a nomes autores ASR e conferência/gira são referências não examinadas. L109–118 pacote gratuito, doações, Salud10/desconto10 dólares/membresia. L238–256 contatos/recursos/membresia/aviso informativo. Identidades familiares privadas/crianças e contatos omitidos dos derivados.",
+      "claims_and_evidence": "Opiniões, analogias ecológicas/espirituais, alegações históricas/nutricionais e acusação de agendas/manipulação sem estudo primário, ensaio de nutrientes, norma ou análise documental examinados. Não validar causalidade incêndios/clima, superioridade de dieta, alegações sobre filhos/gestação vegana ou consumo como único modo de manter espécie.",
+      "uncertainties": [
+        "L53notações150200anos e10,15anos são restauração florestal, preservadas literalmente sem converter150a200/10a15. L54traz3,8billones de alcance de rede: não converter escala/decimal por plausibilidade.",
+        "L78relato uma vaca/quatro ou cinco meses de alimentação familiar não fornece pessoas, peso/volume, receita ou validade. L87vinte libras/dia são dieta alegada de lobos, não porção humana.",
+        "Referências de autores/nomes de povos/estudos têm ruídos localizados; não confirmadas por outra fonte. L16524o7não convertido em24/7 como fato.",
+        "Infância/gestação, abate/sacrifício e ração permanecem contextos críticos não operacionais. Sem defeito de fórmula culinária material identificado; nenhuma ASRnova neste lote."
+      ],
+      "decision": "Negativo de receita operacional no ASR salvo; referências alimentares/ecológicas sem fórmula e alegações não verificadas separadas."
+    },
+    {
+      "item_id": "ES20F02",
+      "episode": 92,
+      "guid": "83b3228f-f541-468c-8ee2-7854c33574ea",
+      "version": "original_v3",
+      "rss": {
+        "guid": "83b3228f-f541-468c-8ee2-7854c33574ea",
+        "title": "92: ¿Cuánto Sabes de tu Microbiota? con la Dra. Patricia Restrepo",
+        "author": "Fundación Weston A. Price con Alberto Medina y Anette Ruiz",
+        "pubDate": "Wed, 22 Jan 2025 10:00:00 +0000",
+        "page": "https://sabiastradiciones.libsyn.com/92-una-introduccin-a-nuestra-microbiota-con-la-dra-patricia-restrepo",
+        "media": "https://traffic.libsyn.com/secure/sabiastradiciones/Ep._92_Microbiota.mp3?dest-id=863873",
+        "duration": "42:41",
+        "length": "36988113"
+      },
+      "identity_sha256_utf8": {
+        "guid": "3cd3789818ad8388ad4f6e347125eb268f2cf4a4d0f7af9fb2553fc20f2aa482",
+        "page_url": "dc845df7340b330da0929a1128ab31c640a67d73efa9388f0de0754c710e3dd4",
+        "media_url": "5aef92a720b54e93e7e2d9710c0fcbb5244a5f1e33a7b67f35c4207f408adad6"
+      },
+      "source_metadata_sha256": {
+        "fixed_catalog": "513e646658a518feabcb5c8605d2c8beccd85e26a355647fa0f1367aec6890d0",
+        "rss_snapshot": "35b873badf5f5eb6a311b5f6d04c68e995066b99af3515fec0dc346c59f0efd5",
+        "audio_catalogue": "d16de80bc4063d0ae5f81eccd62d22568faaa96340e278cc6e3fb53f9104a3e6"
+      },
+      "originals": {
+        "txt": {
+          "file_basename": "es-92.txt",
+          "sha256": "37291ccac166fe240d9a5dff5500a197580169fd637af855fde950081cad4fc0",
+          "bytes": 38178
+        },
+        "mp3": {
+          "file_basename": "es-92.mp3",
+          "sha256": "bd9c753224c6271219cd775c81d0298e6a2fefccbe635c3b44bafd338eec7c16",
+          "bytes": 36988113
+        },
+        "log": {
+          "file_basename": "es-92.log",
+          "sha256": "dcb182193134a30c2c1ae1dde4e1e5fddfffe2427f724c08ba296586207538d9",
+          "bytes": 792
+        },
+        "verified": {
+          "file_basename": "es-92.verified.json",
+          "sha256": "c79b2e354873e98d5aa7f493f91095e4ee94a9f2d68b6ba704b6e6858ca7ca17",
+          "bytes": 432
+        }
+      },
+      "verified_metadata": {
+        "episode": 92,
+        "guid": "83b3228f-f541-468c-8ee2-7854c33574ea",
+        "title": "92: ¿Cuánto Sabes de tu Microbiota? con la Dra. Patricia Restrepo",
+        "source": "https://sabiastradiciones.libsyn.com/92-una-introduccin-a-nuestra-microbiota-con-la-dra-patricia-restrepo",
+        "status": "verified",
+        "duration": 2560.083673,
+        "duration_display": "00:42:40",
+        "first": "00:00:03",
+        "last": "00:42:31",
+        "timestamp_lines": 270,
+        "media_bytes": 36988113
+      },
+      "actual_language": "Spanish predominant with localized mixed/noisy passages",
+      "observed_language_notes": "Espanhol predominante, com respostas localizadas inglesas/ruidosas e números de microbiota corrompidos; sem certificar idioma/fidelidade do áudio.",
+      "whole_available_asr_read": true,
+      "read_ranges_inclusive": [
+        [
+          1,
+          270
+        ]
+      ],
+      "display_units": [
+        {
+          "local_label": "ES20F02-U1",
+          "range_inclusive": [
+            1,
+            110
+          ],
+          "first_timestamp_text": "00:00:03",
+          "last_timestamp_text": "00:18:44",
+          "numbered_payload_sha256_utf8": "06b8ca203aaa460dc421ac7ec1a4f0369dfdca5452b96828f1f313202e440529",
+          "actually_displayed_untruncated_and_read": true,
+          "provider_chunk_id": "abd1a5"
+        },
+        {
+          "local_label": "ES20F02-U2",
+          "range_inclusive": [
+            111,
+            212
+          ],
+          "first_timestamp_text": "00:19:00",
+          "last_timestamp_text": "00:34:57",
+          "numbered_payload_sha256_utf8": "0add9d1f1b2b61226e0ecd57f7dcd6ae4e635c2e7006705a2d8cde7467878da8",
+          "actually_displayed_untruncated_and_read": true,
+          "provider_chunk_id": "7dfee4"
+        },
+        {
+          "local_label": "ES20F02-U3",
+          "range_inclusive": [
+            213,
+            270
+          ],
+          "first_timestamp_text": "00:35:02",
+          "last_timestamp_text": "00:42:31",
+          "numbered_payload_sha256_utf8": "bc38cb23199ada9e057f9027d21fcd50bab04a81f94408ffe6bc26210e0b9e26",
+          "actually_displayed_untruncated_and_read": true,
+          "provider_chunk_id": "da2a0d"
+        }
+      ],
+      "source_lines": 270,
+      "source_chars": 37626,
+      "first_timestamp_text": "00:00:03",
+      "last_timestamp_text": "00:42:31",
+      "proof": {
+        "reader": "delegated_agent",
+        "record_basename": "ES20F02.json",
+        "record_sha256": "0628fc62b0499cb526489897d4fac3d6fc71bb5d4575c8482ea556bd7b7a6700",
+        "individual_manifest_sha256": "82156b8324173075a097aefe63424bd97ffae30a92d6a8894e2ca784e64b3367",
+        "listening_performed": false,
+        "retranscription_performed": false,
+        "historical_asr_command": "Not executed by this reader; command history not reconstructed as fact. Original log hashed and preserved.",
+        "discarded_truncated_attempts_recovered": []
+      },
+      "other_versions_in_private_baseline": [],
+      "summary_own_words": "Microbiota, biodiversidade/solo/corpo, parto/lactância, exposição ambiental e alimentação/ciclos; alegações de doenças/qualidade de vida e preferência por caldo de ossos.",
+      "culinary_own_words": "Caldo de ossos aparece como preferência sem fórmula; gui/mel como comparação de prateleira sem processo. Frutas/vegetais/lácteos/trigo/açúcar/cereal são categorias de dieta, sem preparo dosado. Fórmula infantil, leite materno, higienização e cosmética não viram fichas adultas.",
+      "preparations": [
+        {
+          "preparo": "Caldo de ossos de criação regenerativa",
+          "classe": "alvo temático como preferência alimentar, sem fórmula",
+          "localizador": "L240–246/38:08–39:26",
+          "ingredientes_medidas": "Caldo de ossos de animais de criação regenerativa/cuidados com solo e animal; sem espécie/cortes, peso, água, vegetais, temperos ou quantidade.",
+          "metodo_tempo_rendimento": "Consumo/preferência citados; nenhuma extração, fervura, tempo, temperatura, redução, conservação ou rendimento ditados.",
+          "variantes_limites": "Não há protocolo de restaurar microbiota, teor de nutrientes ou fórmula a transferir de outro episódio. Fala de pele como boca é mecanismo/analogia, não uso tópico do caldo."
+        },
+        {
+          "preparo": "ASR gui e mel em contraste de conservação",
+          "classe": "alimentos apenas citados, sem processo",
+          "localizador": "L179–183/29:25–30:14",
+          "ingredientes_medidas": "Gui (nome ASR não certificado) e mel em contraste com cereal industrial; sem ingredientes de produção ou doses.",
+          "metodo_tempo_rendimento": "Longa vida de prateleira é alegação comparativa, sem prazo/método/temperatura/validade confirmada.",
+          "variantes_limites": "Não reconstruir ghee, clarificação ou conservação por interpretação do nome; mel não é receita de adoçante nem dose substituta."
+        }
+      ],
+      "carbohydrates": "Mel/açúcar/trigo/cereal/frutas/lácteos mencionados sem doses ou macros, nenhum adoçante alternativo/fórmula low-carb. Sem calcular composição de caldo.",
+      "ads_and_promotions": "Abertura credenciais/programas educativos/alimentares e relato de reversão de diabetes, contato/compartilhar; L97–105 anúncio parcialmente corrompido, recupera doações, Salud10/desconto10 dólares/membresia e compartilhar, sem importar pacote não legível. Entrevistas de solo/sol e referência Dominguez citadas sem leitura transferida. L255–270 contatos/recursos/membresia/aviso informativo/não médico. Contatos/identidades privadas omitidos dos derivados.",
+      "claims_and_evidence": "Relato/promoção, explicações mecanísticas, analogia e estudos citados sem exame de estudo primário, microbioma original, laudo de composição ou prontuário. Não validar causalidade das doenças, superioridade microbiológica do caldo, reversão clínica, evitar esterilização/antibióticos ou segurança de alimentação infantil/gestação.",
+      "uncertainties": [
+        "L39–47números100trillones/100billones/10microorganismos por célula são alegações variáveis; não harmonizar escalas ou atualidade.",
+        "L72–76/12:21–13:02estudo de2024/diversidade tem130.200 e a130 em frase ruidosa; preservar literalmente, não transformar em130–200 ou130.200 espécies verificadas.",
+        "L97–105início do anúncio ruidoso; não importar elementos de outro corpo. L126–130/22:18–23:36relação solo/microbiota parcialmente corrompida sem método experimental.",
+        "L180gui não definido em técnica ou unidade; não extrair ghee como receita por nome.",
+        "L241caldo possui menção legítima sem medidas; ausência não justifica novaASR. Contextos parto/cesárea/leite materno/fórmula/esterilização/fármacos e tópico de pele são críticos não operacionais."
+      ],
+      "decision": "Alvo caldo presente como preferência sem receita; comparações alimentares adjacentes e alegações clínicas/microbiológicas sem prova primária examinada."
+    },
+    {
+      "item_id": "ES20F03",
+      "episode": 91,
+      "guid": "832c09c8-a087-4501-ac6b-69ea2a4db8ed",
+      "version": "original_v3",
+      "rss": {
+        "guid": "832c09c8-a087-4501-ac6b-69ea2a4db8ed",
+        "title": "91: Buenas Prácticas de Desintoxicación con Katita Williamson de Yo Soy Pachamamista",
+        "author": "Fundación Weston A. Price con Alberto Medina y Anette Ruiz",
+        "pubDate": "Wed, 15 Jan 2025 10:00:00 +0000",
+        "page": "https://sabiastradiciones.libsyn.com/91-cmo-desintoxicarnos-con-katita-williamson-de-yo-soy-pachamamista",
+        "media": "https://traffic.libsyn.com/secure/sabiastradiciones/Ep._91_Introduccion_Detox.mp3?dest-id=863873",
+        "duration": "46:01",
+        "length": "37350309"
+      },
+      "identity_sha256_utf8": {
+        "guid": "a0c51ba3f697694cf12cde1c05e052423f3fcaaa2c084e83a6fe50fed4af2802",
+        "page_url": "20a9a19ffe7d71fca2a9284ccf250e627d08c71eb387f5c4195726bd5b560340",
+        "media_url": "002aa30b4b496c0d808e2a631785ffad531f8273660c127a355691b880691c55"
+      },
+      "source_metadata_sha256": {
+        "fixed_catalog": "513e646658a518feabcb5c8605d2c8beccd85e26a355647fa0f1367aec6890d0",
+        "rss_snapshot": "35b873badf5f5eb6a311b5f6d04c68e995066b99af3515fec0dc346c59f0efd5",
+        "audio_catalogue": "d16de80bc4063d0ae5f81eccd62d22568faaa96340e278cc6e3fb53f9104a3e6"
+      },
+      "originals": {
+        "txt": {
+          "file_basename": "es-91.txt",
+          "sha256": "32ae83ca7d0a240886c67d8e7ffc76ca1f08203713fd10703de8dc4f59676594",
+          "bytes": 32613
+        },
+        "mp3": {
+          "file_basename": "es-91.mp3",
+          "sha256": "eb9befb756be14b3353bd4c47d022eefabc43f5b45e1309d15c5b9b4ad7c3693",
+          "bytes": 37350309
+        },
+        "log": {
+          "file_basename": "es-91.log",
+          "sha256": "6e4d61cb9f361fb3a342a146257199a83731b16f006b8c4ddfbdbe8d4c323aa3",
+          "bytes": 841
+        },
+        "verified": {
+          "file_basename": "es-91.verified.json",
+          "sha256": "3590978d3041430504fe36bd2e1c9b070301d5f7721f29ef5e51af2559412995",
+          "bytes": 450
+        }
+      },
+      "verified_metadata": {
+        "episode": 91,
+        "guid": "832c09c8-a087-4501-ac6b-69ea2a4db8ed",
+        "title": "91: Buenas Prácticas de Desintoxicación con Katita Williamson de Yo Soy Pachamamista",
+        "source": "https://sabiastradiciones.libsyn.com/91-cmo-desintoxicarnos-con-katita-williamson-de-yo-soy-pachamamista",
+        "status": "verified",
+        "duration": 2760.790023,
+        "duration_display": "00:46:01",
+        "first": "00:00:01",
+        "last": "00:45:52",
+        "timestamp_lines": 285,
+        "media_bytes": 37350309
+      },
+      "actual_language": "Spanish predominant with localized mixed/noisy passages",
+      "observed_language_notes": "Espanhol predominante; blocos ingleses/ruidosos localizados e saltos grandes perto do final de práticas corporais. Não certifica língua/fidelidade do áudio.",
+      "whole_available_asr_read": true,
+      "read_ranges_inclusive": [
+        [
+          1,
+          285
+        ]
+      ],
+      "display_units": [
+        {
+          "local_label": "ES20F03-U1",
+          "range_inclusive": [
+            1,
+            124
+          ],
+          "first_timestamp_text": "00:00:01",
+          "last_timestamp_text": "00:20:31",
+          "numbered_payload_sha256_utf8": "206fa3ececedc999d61710946c93b4abd2c614a538122b87cd24a80856aef2f9",
+          "actually_displayed_untruncated_and_read": true,
+          "provider_chunk_id": "6e63a4"
+        },
+        {
+          "local_label": "ES20F03-U2",
+          "range_inclusive": [
+            125,
+            263
+          ],
+          "first_timestamp_text": "00:20:37",
+          "last_timestamp_text": "00:43:59",
+          "numbered_payload_sha256_utf8": "1ee8e6719670ad71176f091e9753666dc134354b139d8ae374ca093443d613d0",
+          "actually_displayed_untruncated_and_read": true,
+          "provider_chunk_id": "db4614"
+        },
+        {
+          "local_label": "ES20F03-U3",
+          "range_inclusive": [
+            264,
+            285
+          ],
+          "first_timestamp_text": "00:44:03",
+          "last_timestamp_text": "00:45:52",
+          "numbered_payload_sha256_utf8": "5589a0c2f8b85a2481450b23f524edfa14572d7c6ed82b84b1d6b9dccf69709b",
+          "actually_displayed_untruncated_and_read": true,
+          "provider_chunk_id": "e329a6"
+        }
+      ],
+      "source_lines": 285,
+      "source_chars": 32067,
+      "first_timestamp_text": "00:00:01",
+      "last_timestamp_text": "00:45:52",
+      "proof": {
+        "reader": "delegated_agent",
+        "record_basename": "ES20F03.json",
+        "record_sha256": "c0a78f3874176c5ddead187345de6ef20463f04e552ef06dc8e27e42e40c080a",
+        "individual_manifest_sha256": "5042e63aa36b2244ba11187651b940a5ab603bb05c0657b93a930acc662a80e3",
+        "listening_performed": false,
+        "retranscription_performed": false,
+        "historical_asr_command": "Not executed by this reader; command history not reconstructed as fact. Original log hashed and preserved.",
+        "discarded_truncated_attempts_recovered": []
+      },
+      "other_versions_in_private_baseline": [],
+      "summary_own_words": "Desintoxicação, obstáculos/plásticos/redes, tradições de cura e nutrição, jejum/sucos/limpeza hepática, digestão/fermentados/carne/sal e práticas corporais.",
+      "culinary_own_words": "Folhas verdes cozidas com gordura e carne suína por várias horas são técnica parcial. Suco de chucrute e protocolos de suco/limpeza são falas clínicas sem fórmulas operacionais. Sem caldo/gelatina recuperados neste corpo.",
+      "preparations": [
+        {
+          "preparo": "Folhas verdes com gordura e carne suína",
+          "classe": "técnica culinária adjacente parcial",
+          "localizador": "L171–182/26:05–28:16",
+          "ingredientes_medidas": "Folhas verdes não identificadas, gordura e carne de porco/chancho; exemplo do sul dos Estados Unidos. Sem peso, gordura dosada, temperos ou água.",
+          "metodo_tempo_rendimento": "Cozinhar por várias horas/por muito tempo; sem calor/temperatura, equipamento ou rendimento. Um punhado é contraste de consumo de folhas cozidas, não lote de receita.",
+          "variantes_limites": "Um kilo de folhas em suco cada manhã é exemplo criticado, não dose prescrita nem equivalência da receita. Alegações sobre digestão/oxalatos não são ensaio ou detoxificação validada."
+        },
+        {
+          "preparo": "Sucos verdes/limpeza hepática/fermentados antes de comer",
+          "classe": "contextos clínicos críticos não operacionais",
+          "localizador": "L157–166;183–196;203–217",
+          "ingredientes_medidas": "Sucos de folhas verdes sem espécie/doses; limpeza hepática recordada como cerca de cinco dias com suco de maçã por vários dias e talvez suco de pomelo no dia, gordura em quantidade não declarada/tipo desconhecido; pouco suco de chucrute antes de comer, sem dose.",
+          "metodo_tempo_rendimento": "Recordação de jejum/limpeza, explicitamente sem lembrar detalhes; não sequência de tratamento ou receita. Fermentados/ervas amargas citados por acidez/digestão sem preparo, tempo/temperatura/rendimento.",
+          "variantes_limites": "Não completar azeite/sais ou outro ingrediente por conhecimento do protocolo. Cinco dias é memória incerta, não prescrição. Bolinhas serem cálculos ou depósitos de gordura é debate narrado, não prova. Não validar uso como quelante de metais ou tratamento tiroide/detox."
+        }
+      ],
+      "carbohydrates": "Suco de maçã/pomelo, folhas, chocolate/cacau e carboidratos para tireoide são referências sem dose culinária/macros. Um kilo de folhas em suco é exemplo criticado, não receita. Sem adoçante substituto/low-carb ou restrição prescrita no relatório.",
+      "ads_and_promotions": "Abertura canal/site YoSoyPachamamista e recursos de alimentação/fermentação/herbolaria/concepção. Entrevista Swann, ensinamento SusanWheat, ToxicSuperfoods/Norton e BornToRun citados sem exame de fontes/receitas externas. L120–129 pacote gratuito, doações, Salud10/desconto10 dólares/membresia; L267–285 contatos/recursos/membresia/aviso informativo. Contatos/identidades privadas omitidos dos derivados.",
+      "claims_and_evidence": "Experiências, opinião, mecanismos e referências indiretas sem estudo primário, ensaio toxicológico/composição ou prontuário examinados. A própria convidada diz não ter visto estudo sobre microbios quelarem metais. Não validar detox, purgas/jejum/limpeza, causalidade de sintomas com tireoide ou benefícios de sol/exercício/práticas corporais como tratamento.",
+      "uncertainties": [
+        "L185/29:08limpeza hepática explicitamente lembrada sem detalhes; salto atéL186/29:49e referências a muita gordura não permitem identificar ingrediente/quantidade ou relação. Candidato semântico material para eventual diagnóstico, não justifica preencher protocolo ou executar ASR agora.",
+        "L252–254/39:21–43:07saltos grandes/inglês ruidoso em práticas corporais; escovação seca/linfa citada, mas sequência perdida não vira protocolo.",
+        "L181umkilo suco cada manhã versuspunhado cozido são contraste, não valores normalizados para fórmula. L163par de dias jejum é hipótese contextual, não duração clínica recomendada.",
+        "Pergunta sal marinho emL220–222não recebe dose/formulação; não inventar bebida de sal ou substituir suero de outro episódio.",
+        "Sem tempos/temperaturas numéricos/rendimento de preparo ou método seguro de detoxificação. Tradição/relato não equivale estudo/medida."
+      ],
+      "decision": "Técnica alimentar parcial de folhas verdes; protocolos e alegações de detox permanecem contextos críticos não operacionais, com ruído/lacunas preservados."
+    },
+    {
+      "item_id": "ES20F04",
+      "episode": 90,
+      "guid": "a3ad63ee-1311-485e-899a-8ee0d0759f72",
+      "version": "original_v3",
+      "rss": {
+        "guid": "a3ad63ee-1311-485e-899a-8ee0d0759f72",
+        "title": "90: Necesidades Nutricionales En Cada Etapa De La Mujer con la Dra. Fernanda López Ferreira",
+        "author": "Fundación Weston A. Price con Alberto Medina y Anette Ruiz",
+        "pubDate": "Wed, 08 Jan 2025 10:00:00 +0000",
+        "page": "https://sabiastradiciones.libsyn.com/90-necesidades-nutricionales-en-cada-etapa-de-la-mujer-con-la-dra-fernanda-lpez",
+        "media": "https://traffic.libsyn.com/secure/sabiastradiciones/Ep_90_Alimentacion_Mujer_Etapas.mp3?dest-id=863873",
+        "duration": "54:16",
+        "length": "39352966"
+      },
+      "identity_sha256_utf8": {
+        "guid": "57b56cd59ceb9dbe6b1e66a2c75757e0629bc12724e663c81192b0fa7d8be36d",
+        "page_url": "d3314e3c5656ea95dfdd27760de352fead2023cb6439438bc0ab2a66976d0b05",
+        "media_url": "6f030eb0a89cf0153c6ba33b8ad59e9245a9db52f5140d324b8724e20d583f93"
+      },
+      "source_metadata_sha256": {
+        "fixed_catalog": "513e646658a518feabcb5c8605d2c8beccd85e26a355647fa0f1367aec6890d0",
+        "rss_snapshot": "35b873badf5f5eb6a311b5f6d04c68e995066b99af3515fec0dc346c59f0efd5",
+        "audio_catalogue": "d16de80bc4063d0ae5f81eccd62d22568faaa96340e278cc6e3fb53f9104a3e6"
+      },
+      "originals": {
+        "txt": {
+          "file_basename": "es-90.txt",
+          "sha256": "145e4f45e1e288311c5237a2a3c52305df35e2e0ab9521c946a13d9e21f0c35c",
+          "bytes": 35951
+        },
+        "mp3": {
+          "file_basename": "es-90.mp3",
+          "sha256": "d09a731135c4421c29686d2cd60e9bb8f7cbb2915ff34678989dc766b77bd5a7",
+          "bytes": 39352966
+        },
+        "log": {
+          "file_basename": "es-90.log",
+          "sha256": "f4e6a10bc9cdc75a1803f051903d00fff95b1fdf17143a24556e5362bd7ffe49",
+          "bytes": 942
+        },
+        "verified": {
+          "file_basename": "es-90.verified.json",
+          "sha256": "58caa7a7ec89e52082d173993f1e3f61c628cc81a7fa2c4d722760420369c763",
+          "bytes": 468
+        }
+      },
+      "verified_metadata": {
+        "episode": 90,
+        "guid": "a3ad63ee-1311-485e-899a-8ee0d0759f72",
+        "title": "90: Necesidades Nutricionales En Cada Etapa De La Mujer con la Dra. Fernanda López Ferreira",
+        "source": "https://sabiastradiciones.libsyn.com/90-necesidades-nutricionales-en-cada-etapa-de-la-mujer-con-la-dra-fernanda-lpez",
+        "status": "verified",
+        "duration": 3255.281438,
+        "duration_display": "00:54:15",
+        "first": "00:00:00",
+        "last": "00:54:06",
+        "timestamp_lines": 225,
+        "media_bytes": 39352966
+      },
+      "actual_language": "Spanish/English mixed",
+      "observed_language_notes": "Espanhol e longos blocos ingleses/ruidosos sobretudo gestação/lactação/infância/menopausa, inclusive abertura mista. Não rotular espanhol apenas pelo catálogo.",
+      "whole_available_asr_read": true,
+      "read_ranges_inclusive": [
+        [
+          1,
+          225
+        ]
+      ],
+      "display_units": [
+        {
+          "local_label": "ES20F04-U1",
+          "range_inclusive": [
+            1,
+            97
+          ],
+          "first_timestamp_text": "00:00:00",
+          "last_timestamp_text": "00:18:17",
+          "numbered_payload_sha256_utf8": "c258357ab80f5dab4f991e4757d758a944e63376c56b195fa16a2125b9142693",
+          "actually_displayed_untruncated_and_read": true,
+          "provider_chunk_id": "ed774e"
+        },
+        {
+          "local_label": "ES20F04-U2",
+          "range_inclusive": [
+            98,
+            190
+          ],
+          "first_timestamp_text": "00:18:22",
+          "last_timestamp_text": "00:44:07",
+          "numbered_payload_sha256_utf8": "2509ece0dc800ffb8a4e3e1f0e82b75a08ac47cbf2c7d610ccf2550a11fa84c3",
+          "actually_displayed_untruncated_and_read": true,
+          "provider_chunk_id": "97f6b4"
+        },
+        {
+          "local_label": "ES20F04-U3",
+          "range_inclusive": [
+            191,
+            225
+          ],
+          "first_timestamp_text": "00:45:14",
+          "last_timestamp_text": "00:54:06",
+          "numbered_payload_sha256_utf8": "498f4c8f400f2af2dd069c8ce8b403b61f460569046c174613fb271746f5af9d",
+          "actually_displayed_untruncated_and_read": true,
+          "provider_chunk_id": "682917"
+        }
+      ],
+      "source_lines": 225,
+      "source_chars": 35491,
+      "first_timestamp_text": "00:00:00",
+      "last_timestamp_text": "00:54:06",
+      "proof": {
+        "reader": "delegated_agent",
+        "record_basename": "ES20F04.json",
+        "record_sha256": "f452f94d45e7b6b90b936ea9f8315f645feacb4f45bfb01dfb8d1aa768b393e9",
+        "individual_manifest_sha256": "8b3c465a3e878ce315291a2644571127ca0a69c3679c2b3e9a1030520e6f973f",
+        "listening_performed": false,
+        "retranscription_performed": false,
+        "historical_asr_command": "Not executed by this reader; command history not reconstructed as fact. Original log hashed and preserved.",
+        "discarded_truncated_attempts_recovered": []
+      },
+      "other_versions_in_private_baseline": [],
+      "summary_own_words": "Necessidades nutricionais femininas por fases de vida, gordura/proteína/colesterol e estatinas, relatos gestacionais/lactação/infância e consultas/menopausa.",
+      "culinary_own_words": "Caldo de ossos/tutano como fonte de gordura sem fórmula; abacate em salada/óleo coco/azeitonas como exemplos. Fígado/ovos/toucinho e alimentação infantil/gestacional ficam críticos sem fichas operacionais.",
+      "preparations": [
+        {
+          "preparo": "Gordura/tutano do caldo de ossos",
+          "classe": "alvo temático como exemplo alimentar, sem fórmula",
+          "localizador": "L54–59/10:39–12:17",
+          "ingredientes_medidas": "Gordura da carne, gema de ovo e gordura/tutano de caldo de ossos; sem espécie/cortes, massa, água, vegetais, temperos ou doses.",
+          "metodo_tempo_rendimento": "Preferências/fontes de gordura citadas, sem método de caldo/extração/consumo, temperatura, tempo ou rendimento.",
+          "variantes_limites": "Não equivale a composição/D3 medidos ou dose hormonal; não transferir gordura separada a fórmula inexistente."
+        },
+        {
+          "preparo": "Abacate em salada, coco/azeitonas",
+          "classe": "menções alimentares adjacentes sem fórmula",
+          "localizador": "L59–60/12:17–12:35",
+          "ingredientes_medidas": "Palta/abacate como salada, óleo de coco e azeitonas como fontes complementares, sem combinação ou quantidade declarada.",
+          "metodo_tempo_rendimento": "Sem preparo de salada, molho, método/tempo/temperatura/rendimento; não misturar todos os exemplos numa receita.",
+          "variantes_limites": "Preferências e aconselhamento de fonte de gordura, não comparação de composição/efeito validada."
+        },
+        {
+          "preparo": "Fígado/ovos/toucinho e alimentação gestacional/infantil",
+          "classe": "relatos clínicos/infantis críticos não operacionais",
+          "localizador": "L31–40;113–116;139–182;194–200",
+          "ingredientes_medidas": "Fígado uma vez por semana/cada15dias em relato de gestação (frequência divergente sem peso); ovos com tocino, carne bovina/de pasto, frutas/coco/água de coco como exemplos sem doses. L153frase two hubs/4hubsperday/30% sobre lactação tem relações perdidas. Gema de ovo, tripas e carne em alimentação complementar são relato infantil sem porção/cocção/dose. Proteína industrial em caso clínico idoso sem produto/formulação.",
+          "metodo_tempo_rendimento": "Nenhuma receita, preparo clínico validado, tempo/temperatura ou rendimento. Produção de leite e referências à tese são relatos não examinados; não calcular volume ou aumento.",
+          "variantes_limites": "Não orientar gestação/introdução infantil/cetose/jejum ou troca de suplementação/fármacos. L153números/ovos não viram protocolo de lactação. Relatos de criança/autismo/melhora em3meses e fármacos são alegações clínicas, não ensaio. Sem nomes/casos identificáveis nos derivados."
+        }
+      ],
+      "carbohydrates": "Frutas/água coco, açúcar/doces/cereais/pão/biscoitos e descrição pessoal de dieta baixa em carboidratos/cetogênica não fornecem fórmula, dose ou macros. Alegação de frutose/triglicerídeos e baixo carboidrato na gestação não validada; nenhum adoçante alternativo dosado.",
+      "ads_and_promotions": "Abertura credenciais/consulta/testemunhos e compartilhar; entrevistas anteriores de disruptores/colesterol citadas sem leitura transferida. L132–138 pacote gratuito, doações/membresia e recursos; código/desconto não recuperados neste anúncio ruidoso, não importar de outro texto. Tese sobre ovos/lactação citada sem identificação suficiente/abertura. L207–225 contatos/recursos/membresia e aviso informativo/não médico; identidades privadas/crianças/contatos omitidos.",
+      "claims_and_evidence": "Relatos clínicos e pessoais/promocionais, mecanismos e referências indiretas sem estudo primário, laudo de nutrientes, exame laboratorial/prontuário ou tese examinados. Não validar causalidade de sintomas, retirar estatinas/ferro/suplementos, recomendações de gestação/infância ou cura de autismo/lúpus/condições.",
+      "uncertainties": [
+        "L27–28/04:21–05:31testemunho anterior tem salto/ruído; não reconstruir quadro clínico.",
+        "L114–116/21:41–23:07menu/necessidades têm ingredientes/relacões ruidosos; ovos+toucinho são menção, não fórmula.",
+        "L153–157/30:33–32:10quantidade de ovos/frequência e30%lactação estão materialmente corrompidos; candidata perda semântica futura, sem novaASR neste lote. Preservar two hubs,4hubsperday,30% como fragmentos, não dose resolvida.",
+        "L16113,14anos e L70180,190colesterol preservados literalmente, sem normalizar intervalo/escala/unidades ausentes.",
+        "L187–198/41:24–49:56adolescência/fertilidade/menopausa/casos têm longos blocos e saltos ruidosos; não reconstruir prescrições ou exames.",
+        "Nenhuma ausência legítima de medida de caldo justifica retranscrição por contagem. Todo o texto incluindo repetições/final lido, sem escuta."
+      ],
+      "decision": "Alvo caldo/tutano sem receita e menções adjacentes; grande núcleo clínico/infantil crítico não operacional, idiomas mistos/defeitos preservados."
+    },
+    {
+      "item_id": "ES20F05",
+      "episode": 89,
+      "guid": "625365cb-d30f-4ce4-a3a6-58904f42a336",
+      "version": "original_v3",
+      "rss": {
+        "guid": "625365cb-d30f-4ce4-a3a6-58904f42a336",
+        "title": "89: Autosuficiencia en Armonía con la Tierra con Christoff Richter",
+        "author": "Fundacion Weston A. Price con Alberto Medina y Anette Ruiz",
+        "pubDate": "Wed, 01 Jan 2025 18:33:00 +0000",
+        "page": "https://sabiastradiciones.libsyn.com/89-de-violinistas-citadinos-a-campesinos-autosuficientes",
+        "media": "https://traffic.libsyn.com/secure/sabiastradiciones/89_Cristobal_Richter.mp3?dest-id=863873",
+        "duration": "46:08",
+        "length": "33671158"
+      },
+      "identity_sha256_utf8": {
+        "guid": "57a53c2091fb7d9f3a1fe9ed5aabb6213c373c0b6a58deba1a090fcb2f924e27",
+        "page_url": "fdde6e3edbcdcff830c9005ef71e91471fa78c9a46a6b4110e1c245dc8e372ba",
+        "media_url": "ba97d32cb1fe8be11f444da7bdaae67c8209f71c5d817d5ecaa86d270b112b97"
+      },
+      "source_metadata_sha256": {
+        "fixed_catalog": "513e646658a518feabcb5c8605d2c8beccd85e26a355647fa0f1367aec6890d0",
+        "rss_snapshot": "35b873badf5f5eb6a311b5f6d04c68e995066b99af3515fec0dc346c59f0efd5",
+        "audio_catalogue": "d16de80bc4063d0ae5f81eccd62d22568faaa96340e278cc6e3fb53f9104a3e6"
+      },
+      "originals": {
+        "txt": {
+          "file_basename": "es-89.txt",
+          "sha256": "21b7677c040e444f82da37382088111b475d3c019c4ebd0879381d2c209f5acd",
+          "bytes": 15452
+        },
+        "mp3": {
+          "file_basename": "es-89.mp3",
+          "sha256": "56badc8e7f772ff961935248343b9603e4201d9311a7928e9dde241b0b2b84f8",
+          "bytes": 33671158
+        },
+        "log": {
+          "file_basename": "es-89.log",
+          "sha256": "90c67566aba096d4c3ae6d8bf3b8f6972874d757df18d71191379a378efe65c4",
+          "bytes": 842
+        },
+        "verified": {
+          "file_basename": "es-89.verified.json",
+          "sha256": "b0b101447c6be6c39dab25eeeed2b96d08e492d8509e2da3faa8a107af96bb36",
+          "bytes": 420
+        }
+      },
+      "verified_metadata": {
+        "episode": 89,
+        "guid": "625365cb-d30f-4ce4-a3a6-58904f42a336",
+        "title": "89: Autosuficiencia en Armonía con la Tierra con Christoff Richter",
+        "source": "https://sabiastradiciones.libsyn.com/89-de-violinistas-citadinos-a-campesinos-autosuficientes",
+        "status": "verified",
+        "duration": 2767.784531,
+        "duration_display": "00:46:08",
+        "first": "00:00:00",
+        "last": "00:45:52",
+        "timestamp_lines": 142,
+        "media_bytes": 33671158
+      },
+      "actual_language": "English/noise dominant with Spanish passages",
+      "observed_language_notes": "Abertura/perguntas/anúncio/final em espanhol; núcleo extensamente inglês ruidoso com saltos grandes de trajetória/criação/construção. Não certifica idioma/fidelidade do áudio.",
+      "whole_available_asr_read": true,
+      "read_ranges_inclusive": [
+        [
+          1,
+          142
+        ]
+      ],
+      "display_units": [
+        {
+          "local_label": "ES20F05-U1",
+          "range_inclusive": [
+            1,
+            141
+          ],
+          "first_timestamp_text": "00:00:00",
+          "last_timestamp_text": "00:45:48",
+          "numbered_payload_sha256_utf8": "6e58b63c7066dd904389ffad5afa5dfb67df278bf8d5485c18982d1c8c369821",
+          "actually_displayed_untruncated_and_read": true,
+          "provider_chunk_id": "3a9c59"
+        },
+        {
+          "local_label": "ES20F05-U2",
+          "range_inclusive": [
+            142,
+            142
+          ],
+          "first_timestamp_text": "00:45:52",
+          "last_timestamp_text": "00:45:52",
+          "numbered_payload_sha256_utf8": "adc4cddbf7c963591bc681be3eef8ed1caa39adb5ab70facc1792d98f1dfe4cd",
+          "actually_displayed_untruncated_and_read": true,
+          "provider_chunk_id": "215ed5"
+        }
+      ],
+      "source_lines": 142,
+      "source_chars": 15306,
+      "first_timestamp_text": "00:00:00",
+      "last_timestamp_text": "00:45:52",
+      "proof": {
+        "reader": "delegated_agent",
+        "record_basename": "ES20F05.json",
+        "record_sha256": "3c11ab30997a3fd228071bccf41b4dd6ecab237fe953429183b36bc75d36e1bd",
+        "individual_manifest_sha256": "26a1cb57e8f741debc4285452edf2c2d199b42c0e88e3ec06b961dbe30ae9482",
+        "listening_performed": false,
+        "retranscription_performed": false,
+        "historical_asr_command": "Not executed by this reader; command history not reconstructed as fact. Original log hashed and preserved.",
+        "discarded_truncated_attempts_recovered": []
+      },
+      "other_versions_in_private_baseline": [],
+      "summary_own_words": "Mudança da cidade para vida rural, autonomia/energia/água/casa natural e criação de animais, erros/aprendizados, encontros/conferências e conselho de começar.",
+      "culinary_own_words": "Fricassê de pato e caldo de pato são menções separadas sem fórmula. Leite/manteiga como objetivo de criação, sem processamento. Tripa em corda de instrumento barroco é material musical, não comida; cob/barro/palha/cal são construção, não ingredientes humanos.",
+      "preparations": [
+        {
+          "preparo": "Fricassê de pato",
+          "classe": "menção de degustação sem fórmula",
+          "localizador": "L67–68/24:50–24:59",
+          "ingredientes_medidas": "Pato; nenhum outro ingrediente ou quantidade declarado.",
+          "metodo_tempo_rendimento": "Prato provado pelos anfitriões, sem método, temperos, líquido, tempo/temperatura ou rendimento.",
+          "variantes_limites": "Nome do prato não autoriza acrescentar molho/creme/farinha/caldo por receita conhecida."
+        },
+        {
+          "preparo": "Caldo de pato e uso de aves",
+          "classe": "alvo temático em trecho ruidoso, sem fórmula",
+          "localizador": "L78–87/26:45–29:58",
+          "ingredientes_medidas": "Caldo de pato, aves/gallinas/gallos, sem cortes/ossos, peso, água/vegetais/temperos ou doses. Variedade ASR coffee ducks não identificada.",
+          "metodo_tempo_rendimento": "Consumo em encontro/festival mencionado; sem técnica ou tempo/temperatura/rendimento. Leite/manteiga são plano de criação/produção emL78sem receita própria.",
+          "variantes_limites": "Não juntar caldo com fricassê como se mesma receita. Coelhos emL84–87são criação/alimentação de cão no relato, não fórmula humana; não inferir espécie de pato por nome ruidoso."
+        }
+      ],
+      "carbohydrates": "Sem açúcar/amido/adoçante dosado ou composição/macros de prato; cereza encima del postre é metáforaL29, não sobremesa recuperada.",
+      "ads_and_promotions": "Abertura trajetórias/visão de vida, compartilhar e contatos; conferências/homesteaders/JoelSalatin e curso de construção citados sem leitura transferida. L57–66 pacote gratuito, doações, Salud10/desconto10 dólares/membresia; L127–142 contatos/recursos/membresia/aviso informativo. Casos/identidades privadas e contatos omitidos dos derivados.",
+      "claims_and_evidence": "Relato pessoal/projeto e opiniões de saúde/política/agricultura sem estudo primário, ensaio de composição, projeto técnico/segurança ou norma examinados. Não validar alegações sobre pandemia/vírus/produção/autossuficiência nem engenharia de construção.",
+      "uncertainties": [
+        "L21–56/03:55–22:26trajetória/mudança/construção/cocção em camping muito corrompidas; estufa é equipamento de narrativa, sem método culinário recuperável.",
+        "L72–91/25:34–32:28criação/espécies/alimentação/plantio perdem relações; coffee ducks não convertido a raça por plausibilidade. L81caldo de pato é menção, não receita recuperada.",
+        "L92–107/34:26–39:46proporções/métodos de cob/argila/cal/palha são construção e têm ruído; não ficha alimentar.",
+        "L68fricassê tem ausência legítima de parâmetros; não retranscrever só porque uma receita completa seria desejável. Nenhuma ASRnova/escuta."
+      ],
+      "decision": "Alvo caldo de pato e prato adjacente presentes como menções sem fórmula; ração/construção/música fora de receitas humanas, EN/ruído dominante preservado."
+    },
+    {
+      "item_id": "ES20F06",
+      "episode": 88,
+      "guid": "39a47542-18bf-4350-b0bb-44aa488c2553",
+      "version": "original_v3",
+      "rss": {
+        "guid": "39a47542-18bf-4350-b0bb-44aa488c2553",
+        "title": "88: Un Nuevo Modelo para Entender el Corazón con el Dr. Manel Ballester",
+        "author": "Fundación Weston A. Price con Alberto Medina  y Anette Ruiz",
+        "pubDate": "Wed, 25 Dec 2024 10:00:00 +0000",
+        "page": "https://sabiastradiciones.libsyn.com/88-nuevo-modelo-del-corazn",
+        "media": "https://traffic.libsyn.com/secure/sabiastradiciones/Ep._88_Dr.Manel_Ballester_Nuevo_Modelo_Corazon.mp3?dest-id=863873",
+        "duration": "48:27",
+        "length": "33067150"
+      },
+      "identity_sha256_utf8": {
+        "guid": "6298a791be232abf7cd255c141445e11c12abc2147fd489e4c794ca79f1dcda4",
+        "page_url": "cd68d0ab692357b4dc206efc3b01bd4ed05d1fa8b0f6d2303fa73d5fcbc33cbb",
+        "media_url": "597b28aa3d3484c4238548e11a4c2bd265b1a9865a3af2161ba3dbf580107854"
+      },
+      "source_metadata_sha256": {
+        "fixed_catalog": "513e646658a518feabcb5c8605d2c8beccd85e26a355647fa0f1367aec6890d0",
+        "rss_snapshot": "35b873badf5f5eb6a311b5f6d04c68e995066b99af3515fec0dc346c59f0efd5",
+        "audio_catalogue": "d16de80bc4063d0ae5f81eccd62d22568faaa96340e278cc6e3fb53f9104a3e6"
+      },
+      "originals": {
+        "txt": {
+          "file_basename": "es-88.txt",
+          "sha256": "c2298ff380e70592ed55047a7947a0e59b9fdde33d566ae7e464f4a7fc4fcb76",
+          "bytes": 28048
+        },
+        "mp3": {
+          "file_basename": "es-88.mp3",
+          "sha256": "5bce0ebc96782c11d8e32e952c132b63bee23a50e69bf092ce44e74ca2db47a7",
+          "bytes": 33067150
+        },
+        "log": {
+          "file_basename": "es-88.log",
+          "sha256": "ab72757bbefc15b4778d75e8628cc6cfd90c77c9012e870a94ab73e3e4045d5a",
+          "bytes": 867
+        },
+        "verified": {
+          "file_basename": "es-88.verified.json",
+          "sha256": "22cea6dbf1058f2a0c2a3682b7bf58740aef2fdf082b7cb665d29ce7f0f167e5",
+          "bytes": 391
+        }
+      },
+      "verified_metadata": {
+        "episode": 88,
+        "guid": "39a47542-18bf-4350-b0bb-44aa488c2553",
+        "title": "88: Un Nuevo Modelo para Entender el Corazón con el Dr. Manel Ballester",
+        "source": "https://sabiastradiciones.libsyn.com/88-nuevo-modelo-del-corazn",
+        "status": "verified",
+        "duration": 2906.83,
+        "duration_display": "00:48:27",
+        "first": "00:00:00",
+        "last": "00:48:18",
+        "timestamp_lines": 178,
+        "media_bytes": 33067150
+      },
+      "actual_language": "Spanish predominant with localized mixed/noisy passages",
+      "observed_language_notes": "Espanhol predominante com blocos mistos/ruidosos, saltos grandes e longas linhas exibidas integralmente. Não equivale a escuta ou fidelidade do áudio.",
+      "whole_available_asr_read": true,
+      "read_ranges_inclusive": [
+        [
+          1,
+          178
+        ]
+      ],
+      "display_units": [
+        {
+          "local_label": "ES20F06-U1",
+          "range_inclusive": [
+            1,
+            125
+          ],
+          "first_timestamp_text": "00:00:00",
+          "last_timestamp_text": "00:29:13",
+          "numbered_payload_sha256_utf8": "2a7523d6578541ec261e026ad1b343d6e13a8a2d1f7b2b02d894c2a49a1c8461",
+          "actually_displayed_untruncated_and_read": true,
+          "provider_chunk_id": "416b83"
+        },
+        {
+          "local_label": "ES20F06-U2",
+          "range_inclusive": [
+            126,
+            178
+          ],
+          "first_timestamp_text": "00:29:15",
+          "last_timestamp_text": "00:48:18",
+          "numbered_payload_sha256_utf8": "97e6e177be59a89d2fa4827a00c9c975de984ecf003a4fb55fa56014574a44af",
+          "actually_displayed_untruncated_and_read": true,
+          "provider_chunk_id": "c36c55"
+        }
+      ],
+      "source_lines": 178,
+      "source_chars": 27473,
+      "first_timestamp_text": "00:00:00",
+      "last_timestamp_text": "00:48:18",
+      "proof": {
+        "reader": "delegated_agent",
+        "record_basename": "ES20F06.json",
+        "record_sha256": "97df9039de49d6bd65c4aaa9dc17f405624c2ce442184c93040b9d7aa7e2f250",
+        "individual_manifest_sha256": "7112c144c4f2a9eca96cb429992b81c8e2a2e60d881e52e73e2b07e170c9ed47",
+        "listening_performed": false,
+        "retranscription_performed": false,
+        "historical_asr_command": "Not executed by this reader; command history not reconstructed as fact. Original log hashed and preserved.",
+        "discarded_truncated_attempts_recovered": []
+      },
+      "other_versions_in_private_baseline": [],
+      "summary_own_words": "Modelo helicoidal do coração, anatomia/campos magnéticos/biocampo, emoções/sincronização e medicina energética segundo o entrevistado.",
+      "culinary_own_words": "Sem receita, caldo, gelatina ou alimento dosado. Ferver coraçõesL8/L46édescrição de dissecção anatômica de órgãos explantados/inservíveis, não preparar coração para comer. Colágeno/fibrasL38são anatomia; frio/calor/escalas de biologiaquântica não são temperaturas culinárias.",
+      "preparations": [],
+      "carbohydrates": "Sem açúcar/amido/adoçante ou macros de preparação. Peso300gL55éalegação de massa do órgão, não quantidade de ingrediente.",
+      "ads_and_promotions": "Abertura credenciais/biografia detalhada nas notas e compartilhar; conferência/amizades/referências e livros de medicina energética/JamesOsman/RandolphStone/ValeryHunt e artigoNature2011 citados sem fontes abertas. L101–104 anúncio incompleto com SabiduríaenlasTradiciones/solicitação e retorno ao programa; não importar pacote/código/doação não recuperados. L162–178 contatos/recursos/membresia e aviso informativo/não médico. Identidades privadas/contatos omitidos dos derivados.",
+      "claims_and_evidence": "Hipóteses/opiniões, mecanismos/analogias e estudos/medidas referidos sem exame de artigo primário, experimento, anatomia visual, dados, prontuário ou ensaio. Não validar coração não funcionar como bomba, biocampo/emoções/antena/premonições ou tratamento de ansiedade sem fármacos. Relato de dissecação não é observação visual feita por este agente.",
+      "uncertainties": [
+        "L31–32/05:02–09:02salto grande; L46/12:12eL55/15:04descrição/modelo incompletos. Não reconstruir métodos anatômicos ou mecanismo cardíaco.",
+        "L99–104/23:46–26:03experimento/anúncio parcialmente corrompidos, não completar publicidade por outro corpo.",
+        "L151–160/39:42–43:16história clínica/emoções/sistema nervoso contém saltos e ruído; não produzir protocolo energético/medicamento.",
+        "Nenhum defeito de preparação culinária material identificado: negativo restrito ao ASR salvo inteiro, sem novaASR/escuta."
+      ],
+      "decision": "Negativo culinário; fervura de coração é contexto anatômico não alimentar, alegações clínicas/científicas não verificadas."
+    },
+    {
+      "item_id": "ES20F07",
+      "episode": 87,
+      "guid": "2d05a457-f13f-4049-8803-fa67a3729520",
+      "version": "original_v3",
+      "rss": {
+        "guid": "2d05a457-f13f-4049-8803-fa67a3729520",
+        "title": "87: Nutrición y Salud Dental con la Dra. Mercedes Ramos Vértiz",
+        "author": "Fundacion Weston A. Price con Alberto Medina y Anette Ruiz",
+        "pubDate": "Sat, 21 Dec 2024 10:00:00 +0000",
+        "page": "https://sabiastradiciones.libsyn.com/87-salud-dental-con-la-dra-mercedes-ramos-vrtiz",
+        "media": "https://traffic.libsyn.com/secure/sabiastradiciones/87_-_Dra._Mercedes_Ramos_Odontologia.mp3?dest-id=863873",
+        "duration": "44:05",
+        "length": "33674220"
+      },
+      "identity_sha256_utf8": {
+        "guid": "7380024c1be1b24c51117fca9fe7af2ebe1dc4655c4e813006aee53bf49f595e",
+        "page_url": "0c8c40cdd06ab7488fbedb7c0ff21e6d1f706b4454962e0a07daebb6786e1107",
+        "media_url": "38bc7e6d63b1b380ab1e0dd145f1bfafec6594ccb74336748ea13a97115fb453"
+      },
+      "source_metadata_sha256": {
+        "fixed_catalog": "513e646658a518feabcb5c8605d2c8beccd85e26a355647fa0f1367aec6890d0",
+        "rss_snapshot": "35b873badf5f5eb6a311b5f6d04c68e995066b99af3515fec0dc346c59f0efd5",
+        "audio_catalogue": "d16de80bc4063d0ae5f81eccd62d22568faaa96340e278cc6e3fb53f9104a3e6"
+      },
+      "originals": {
+        "txt": {
+          "file_basename": "es-87.txt",
+          "sha256": "78eca8b672ecbf7c72924a53bc13cc2c37b58e5da56e1aac15c7cdc876b1e8d9",
+          "bytes": 34381
+        },
+        "mp3": {
+          "file_basename": "es-87.mp3",
+          "sha256": "762bfb8545350743e87680b047f9bbacff2f1fae0a83632dab619b110fc9b58a",
+          "bytes": 33674220
+        },
+        "log": {
+          "file_basename": "es-87.log",
+          "sha256": "12cc9e61fdbc1d2d77d74624ec3b929c62b4d924319a1cc27a94d15064e879c8",
+          "bytes": 817
+        },
+        "verified": {
+          "file_basename": "es-87.verified.json",
+          "sha256": "d6143cb62096a41906e8e6279034ce8af41fbca7dd54a97548e7cffb6ffb7ef7",
+          "bytes": 408
+        }
+      },
+      "verified_metadata": {
+        "episode": 87,
+        "guid": "2d05a457-f13f-4049-8803-fa67a3729520",
+        "title": "87: Nutrición y Salud Dental con la Dra. Mercedes Ramos Vértiz",
+        "source": "https://sabiastradiciones.libsyn.com/87-salud-dental-con-la-dra-mercedes-ramos-vrtiz",
+        "status": "verified",
+        "duration": 2644.601179,
+        "duration_display": "00:44:05",
+        "first": "00:00:01",
+        "last": "00:43:54",
+        "timestamp_lines": 235,
+        "media_bytes": 33674220
+      },
+      "actual_language": "Spanish predominant with localized mixed/noisy passages",
+      "observed_language_notes": "Espanhol predominante com blocos ingleses/ruidosos localizados e pequenas regressões/duplicações. Todo final lido; não língua do áudio certificada.",
+      "whole_available_asr_read": true,
+      "read_ranges_inclusive": [
+        [
+          1,
+          235
+        ]
+      ],
+      "display_units": [
+        {
+          "local_label": "ES20F07-U1",
+          "range_inclusive": [
+            1,
+            104
+          ],
+          "first_timestamp_text": "00:00:01",
+          "last_timestamp_text": "00:21:32",
+          "numbered_payload_sha256_utf8": "f5f6f919a4511f2422ca3699ba862f8b287d262cd69c46644a0b8dfd684f3b45",
+          "actually_displayed_untruncated_and_read": true,
+          "provider_chunk_id": "a94e2f"
+        },
+        {
+          "local_label": "ES20F07-U2",
+          "range_inclusive": [
+            105,
+            205
+          ],
+          "first_timestamp_text": "00:21:35",
+          "last_timestamp_text": "00:40:20",
+          "numbered_payload_sha256_utf8": "b9674f1b66e39bed74c48e3aeb79f308c2340eb40a5d0f58ebb662253feacdd4",
+          "actually_displayed_untruncated_and_read": true,
+          "provider_chunk_id": "c61607"
+        },
+        {
+          "local_label": "ES20F07-U3",
+          "range_inclusive": [
+            206,
+            235
+          ],
+          "first_timestamp_text": "00:40:29",
+          "last_timestamp_text": "00:43:54",
+          "numbered_payload_sha256_utf8": "92a78722bb001d0524836ad664f0dd40fbe1b6ba8ded40ef1db3ea79d28626fa",
+          "actually_displayed_untruncated_and_read": true,
+          "provider_chunk_id": "16c987"
+        }
+      ],
+      "source_lines": 235,
+      "source_chars": 33748,
+      "first_timestamp_text": "00:00:01",
+      "last_timestamp_text": "00:43:54",
+      "proof": {
+        "reader": "delegated_agent",
+        "record_basename": "ES20F07.json",
+        "record_sha256": "d23c3e0021e7721e42545e3bbb9646a8b546904221f25bc76b52b9bd921e7fa5",
+        "individual_manifest_sha256": "fcd5a69b275f749d374b6dc5989372d2dbced1dd0a5d44c64fbc0175b884b42a",
+        "listening_performed": false,
+        "retranscription_performed": false,
+        "historical_asr_command": "Not executed by this reader; command history not reconstructed as fact. Original log hashed and preserved.",
+        "discarded_truncated_attempts_recovered": []
+      },
+      "other_versions_in_private_baseline": [],
+      "summary_own_words": "Odontologia biológica/neurofocal, trajetória/voluntariado e dieta, dente como órgão/meridianos, amálgama/inflamação, nutrientes e recomendações alimentares gerais.",
+      "culinary_own_words": "Mate muito açucarado em relato sem fórmula; batata/cenoura/abóbora/mandioca, melancia/melão, carnes de pasto/ovos/crucíferas/folhas são categorias alimentares sem preparação dosada. Sem caldo/gelatina; fibras colágenas são tecido dental, não alimento. Papaína de mamão é agente odontológico, não receita humana.",
+      "preparations": [
+        {
+          "preparo": "Mate com açúcar",
+          "classe": "bebida em relato alimentar, sem fórmula",
+          "localizador": "L32–34/06:45–07:32",
+          "ingredientes_medidas": "Yerba mate e muito açúcar segundo relato, sem espécie, peso, água ou proporção.",
+          "metodo_tempo_rendimento": "Bebida consumida como fonte de energia no relato de comunidade; sem infusão/temperatura/tempo/rendimento.",
+          "variantes_limites": "Não interpretar como receita recomendada ou ligar dieta/doença como resultado de estudo examinado. Nenhum adoçante alternativo."
+        }
+      ],
+      "carbohydrates": "Açúcar de mate, farinhas/doces/bebidas carbonatadas, tubérculos/frutas aparecem sem dose/macros; não calcular carboidratos ou sugerir substituições. Sem adoçante alternativo dosado.",
+      "ads_and_promotions": "Abertura credenciais/pós-graduação/conferências, fundação/trabalho voluntário e compartilhar. L119–128 pacote gratuito, doações, Salud10/desconto10 dólares/membresia; cursos/profissionais/WestonPrice e tecnologias/termografia/odontologia como referências não examinadas. L218–235 contatos/recursos/membresia/aviso informativo. Caso de amiga/pacientes sem nomes/identidades privadas; contatos omitidos nos derivados.",
+      "claims_and_evidence": "Relatos/opiniões clínicos, alegações nutricionais/tóxicas/meridianos e referências históricas sem prontuário, estudo primário, laudo de nutrientes/metais, dado epidemiológico ou currículo universitário examinados. Não validar causalidade de doenças/amálgamas/canal/cáries, dispensa de higiene/fluoreto/tratamento ou eficácia da odontologia biológica como conclusão deste trabalho.",
+      "uncertainties": [
+        "L64–75/12:41–17:42história clínica/formação/voluntariado tem ruído e saltos; não reconstruir diagnóstico, intervenção ou dieta por outro episódio.",
+        "L88cinco,quatrodecadacinco eL81–83três/33médicospor100mil são estatísticas narradas sem dados/verificação; não converter em ensaio ou contexto atual.",
+        "L190–207recomendação de carne/ovos/folhas/crucíferas não contém receita, dose de vitaminas ou garantia de não ter cáries; infância permanece contexto crítico.",
+        "Nenhum defeito material de fórmula culinária identificado; ausência de medidas legítima. Papaína/meridianos/termografia/tecidos colágenos não viram fichas de alimentos."
+      ],
+      "decision": "Menção adjacente de mate sem fórmula; núcleo clínico/odontológico crítico e categorias alimentares não são receitas operacionais."
+    },
+    {
+      "item_id": "ES20F08",
+      "episode": 86,
+      "guid": "75d2ad1e-0342-4254-9160-06c2991bb379",
+      "version": "original_v3",
+      "rss": {
+        "guid": "75d2ad1e-0342-4254-9160-06c2991bb379",
+        "title": "86: Cuida Tu Dieta Digital con el Dr. Yamil Ortiz",
+        "author": "Alberto Medina y Anette Ruiz",
+        "pubDate": "Wed, 18 Dec 2024 10:00:00 +0000",
+        "page": "https://sabiastradiciones.libsyn.com/86-cuida-tu-dieta-digital-con-el-dr-yamil-ortiz",
+        "media": "https://traffic.libsyn.com/secure/sabiastradiciones/86_-_Dr._Yamil_Ortiz_Tecnologia_y_VideoJuegos.mp3?dest-id=863873",
+        "duration": "45:23",
+        "length": "38734357"
+      },
+      "identity_sha256_utf8": {
+        "guid": "275d8e05eeace8ed0cfa6572d6e2c091d20ab62dd6957c2240ca7775e0926d33",
+        "page_url": "085d91c29ff93a9ebd99429a57f3d3cf9cea093ef9de599bf15fab0c8b3c6713",
+        "media_url": "9c0e1130500f87ff897e31aaa22926eafdf7ac6d53f5b26f36d62afb6faa528b"
+      },
+      "source_metadata_sha256": {
+        "fixed_catalog": "513e646658a518feabcb5c8605d2c8beccd85e26a355647fa0f1367aec6890d0",
+        "rss_snapshot": "35b873badf5f5eb6a311b5f6d04c68e995066b99af3515fec0dc346c59f0efd5",
+        "audio_catalogue": "d16de80bc4063d0ae5f81eccd62d22568faaa96340e278cc6e3fb53f9104a3e6"
+      },
+      "originals": {
+        "txt": {
+          "file_basename": "es-86.txt",
+          "sha256": "49b36398681792101bec7a6fb5db0d989cc586e553b6158175d7b0e828a71904",
+          "bytes": 43274
+        },
+        "mp3": {
+          "file_basename": "es-86.mp3",
+          "sha256": "607dabe2cf5088b2e09d30fed44f102bf164562183ff4693857c824fcafa7730",
+          "bytes": 38734357
+        },
+        "log": {
+          "file_basename": "es-86.log",
+          "sha256": "30b154a0a10f559a11e2390490f8acaf173bd21cdef0a6a10410dd15b7a3a7a6",
+          "bytes": 842
+        },
+        "verified": {
+          "file_basename": "es-86.verified.json",
+          "sha256": "bde454cf5f3f07a45f72f04ed6582e16a2eec16b40e428bea3c7765351ebb3dc",
+          "bytes": 393
+        }
+      },
+      "verified_metadata": {
+        "episode": 86,
+        "guid": "75d2ad1e-0342-4254-9160-06c2991bb379",
+        "title": "86: Cuida Tu Dieta Digital con el Dr. Yamil Ortiz",
+        "source": "https://sabiastradiciones.libsyn.com/86-cuida-tu-dieta-digital-con-el-dr-yamil-ortiz",
+        "status": "verified",
+        "duration": 2722.368571,
+        "duration_display": "00:45:22",
+        "first": "00:00:00",
+        "last": "00:45:13",
+        "timestamp_lines": 271,
+        "media_bytes": 38734357
+      },
+      "actual_language": "Spanish predominant with localized mixed/noisy passages",
+      "observed_language_notes": "Espanhol predominante com blocos mistos/ingleses localizados e duplicações de fronteira; não áudio validado.",
+      "whole_available_asr_read": true,
+      "read_ranges_inclusive": [
+        [
+          1,
+          271
+        ]
+      ],
+      "display_units": [
+        {
+          "local_label": "ES20F08-U1",
+          "range_inclusive": [
+            1,
+            80
+          ],
+          "first_timestamp_text": "00:00:00",
+          "last_timestamp_text": "00:15:04",
+          "numbered_payload_sha256_utf8": "631e0c66866b2235912caaa36d7b6fcee707a540dcc0e1c657494e46769070d9",
+          "actually_displayed_untruncated_and_read": true,
+          "provider_chunk_id": "71ffd9"
+        },
+        {
+          "local_label": "ES20F08-U2",
+          "range_inclusive": [
+            81,
+            182
+          ],
+          "first_timestamp_text": "00:15:22",
+          "last_timestamp_text": "00:30:50",
+          "numbered_payload_sha256_utf8": "e5aa593896465fbf207b0f245905e9a38684a5565fbe8b458398bf2c75b8389a",
+          "actually_displayed_untruncated_and_read": true,
+          "provider_chunk_id": "df0329"
+        },
+        {
+          "local_label": "ES20F08-U3",
+          "range_inclusive": [
+            183,
+            271
+          ],
+          "first_timestamp_text": "00:30:54",
+          "last_timestamp_text": "00:45:13",
+          "numbered_payload_sha256_utf8": "f41c4ceb010338e350403b842aa1d4e86616c6021d96536e2475f3c1a1875ea9",
+          "actually_displayed_untruncated_and_read": true,
+          "provider_chunk_id": "94e083"
+        }
+      ],
+      "source_lines": 271,
+      "source_chars": 42656,
+      "first_timestamp_text": "00:00:00",
+      "last_timestamp_text": "00:45:13",
+      "proof": {
+        "reader": "delegated_agent",
+        "record_basename": "ES20F08.json",
+        "record_sha256": "9158b2c82300041e480871ed79f01f79edd8921ed0d085f34031cb40e82ec013",
+        "individual_manifest_sha256": "eabc6467d6774bea1444452a45f407fb2d84a85926f3c95d7f2c0c0e21e012b2",
+        "listening_performed": false,
+        "retranscription_performed": false,
+        "historical_asr_command": "Not executed by this reader; command history not reconstructed as fact. Original log hashed and preserved.",
+        "discarded_truncated_attempts_recovered": []
+      },
+      "other_versions_in_private_baseline": [],
+      "summary_own_words": "Tecnologia/pantallas, usos ativo/passivo, cognição/saúde mental, limites e diagnóstico de uso problemático, modelagem parental, brincar/tédio e dieta digital.",
+      "culinary_own_words": "Sem caldo/gelatina ou preparo alimentar. Dieta digitalL207–224éanalogia de conteúdo/quantidade de tecnologia, não menu. Refeições em família/evitar telas ao comer não especificam alimentos. Copita de vinhoL160éexemplo de enfrentamento emocional, sem receita/dose e sem recomendação de álcool.",
+      "preparations": [],
+      "carbohydrates": "Sem ingredientes açúcar/amido/adoçante dosados ou macros; sobrepeso/diabetes são efeitos alegados de sedentarismo, não resultado de receita.",
+      "ads_and_promotions": "Abertura credenciais/projetos universitários/metodologia/financiamento de propostas e compartilhar. Conferência/charlas, certificação/realidade virtual e jogos/consoles citados como exemplos, não fontes ou produtos examinados. L141–150 pacote gratuito, doações, Salud10/desconto10 dólares/membresia. L253–271 contatos/recursos/membresia/aviso informativo. Crianças/familiares privados e contatos omitidos dos derivados.",
+      "claims_and_evidence": "Explicações, referências à literatura/investigação própria e recomendações atribuídas à pediatria/DSM sem artigos, instrumentos, estudos originais ou documentos normativos examinados. A fala distingue associação de causalidade para jogos/violência e observa debate diagnóstico; não promover números/diagnóstico/regras pediátricas a constatação ou recomendação atual deste trabalho.",
+      "uncertainties": [
+        "L81horassemanais/idades, L130–136diretrizes por faixas etárias e tempos de tela são tecnologia, não tempos culinários. Não atualizar por inferência temporal.",
+        "L188–204/31:32–35:24fobias/criatividade/tédio têm perdas localizadas e saltos, sem receita a recuperar.",
+        "L221–224/37:22–38:46conexão/dieta digital parcialmente corrompidos: metáfora, não preparação alimentar.",
+        "L3520,30anos eL34247preservados literalmente em contexto digital, sem normalização numérica para medidas alimentares.",
+        "Nenhum defeito de fórmula culinária material identificado; negativo restrito ao ASR disponível inteiro, sem ASRnova/escuta."
+      ],
+      "decision": "Negativo culinário; dieta digital e refeições são contextos/analogias, não receitas. Estudos/recomendações citados não foram examinados."
+    },
+    {
+      "item_id": "ES20F09",
+      "episode": 85,
+      "guid": "16753d22-9478-43a4-9211-1a45f1c2b6ce",
+      "version": "original_v3",
+      "rss": {
+        "guid": "16753d22-9478-43a4-9211-1a45f1c2b6ce",
+        "title": "85: ¿Debes Protegerte del Sol? con la Dra. Patricia Restrepo",
+        "author": "Fundación Weston A. Price con Alberto Medina y Anette Ruiz",
+        "pubDate": "Wed, 11 Dec 2024 10:00:00 +0000",
+        "page": "https://sabiastradiciones.libsyn.com/85-nutricin-solar-con-la-dra-patricia-restrepo",
+        "media": "https://traffic.libsyn.com/secure/sabiastradiciones/EP._85_-_Dra._Patricia_Restrepo_Luz_Solar.mp3?dest-id=863873",
+        "duration": "44:45",
+        "length": "31930774"
+      },
+      "identity_sha256_utf8": {
+        "guid": "1d3a85e067bbeacd83bb5e39a79cdbd4e7c12c46b8571eb34b7f931d9d3a0b04",
+        "page_url": "91ed33092debd19e45c27074cce27ea99a83c541a664bfd0cb093a5f907ce3c7",
+        "media_url": "919c79630ffa879c00c0894ef09dc2d8c33fdbe4002ecc1386350eb215ae7d5f"
+      },
+      "source_metadata_sha256": {
+        "fixed_catalog": "513e646658a518feabcb5c8605d2c8beccd85e26a355647fa0f1367aec6890d0",
+        "rss_snapshot": "35b873badf5f5eb6a311b5f6d04c68e995066b99af3515fec0dc346c59f0efd5",
+        "audio_catalogue": "d16de80bc4063d0ae5f81eccd62d22568faaa96340e278cc6e3fb53f9104a3e6"
+      },
+      "originals": {
+        "txt": {
+          "file_basename": "es-85.txt",
+          "sha256": "d3a921c5d5fbd2fc3f7e850d0c74418b299ab34684f3a70b1ffb2de43668d798",
+          "bytes": 22147
+        },
+        "mp3": {
+          "file_basename": "es-85.mp3",
+          "sha256": "c4aed61810a34d489c1c1b715de7f6b30bde675327ba86cd1b18e33c5a089b8b",
+          "bytes": 31930774
+        },
+        "log": {
+          "file_basename": "es-85.log",
+          "sha256": "9090f7fe4ed07632e8e1b986ebc1ca8f63626a14548f180bebe3836d2bb7691a",
+          "bytes": 817
+        },
+        "verified": {
+          "file_basename": "es-85.verified.json",
+          "sha256": "cd834947bcd27099b47e8dcf6fbe4ff26fad5b5c9079e23123bcc97031b8195e",
+          "bytes": 404
+        }
+      },
+      "verified_metadata": {
+        "episode": 85,
+        "guid": "16753d22-9478-43a4-9211-1a45f1c2b6ce",
+        "title": "85: ¿Debes Protegerte del Sol? con la Dra. Patricia Restrepo",
+        "source": "https://sabiastradiciones.libsyn.com/85-nutricin-solar-con-la-dra-patricia-restrepo",
+        "status": "verified",
+        "duration": 2684.478438,
+        "duration_display": "00:44:44",
+        "first": "00:00:00",
+        "last": "00:44:36",
+        "timestamp_lines": 187,
+        "media_bytes": 31930774
+      },
+      "actual_language": "English/noise dominant with Spanish passages",
+      "observed_language_notes": "Abertura/anúncio/final em espanhol; quase todo núcleo extensamente inglês/ruidoso com relações perdidas. Não certificar idioma do áudio pelo rótuloES.",
+      "whole_available_asr_read": true,
+      "read_ranges_inclusive": [
+        [
+          1,
+          187
+        ]
+      ],
+      "display_units": [
+        {
+          "local_label": "ES20F09-U1",
+          "range_inclusive": [
+            1,
+            118
+          ],
+          "first_timestamp_text": "00:00:00",
+          "last_timestamp_text": "00:26:11",
+          "numbered_payload_sha256_utf8": "3e81938acc0ccd039d4ca2f9dc54a986dd1df01836a0ee282c0b1873d27eed3f",
+          "actually_displayed_untruncated_and_read": true,
+          "provider_chunk_id": "63ac5b"
+        },
+        {
+          "local_label": "ES20F09-U2",
+          "range_inclusive": [
+            119,
+            187
+          ],
+          "first_timestamp_text": "00:26:46",
+          "last_timestamp_text": "00:44:36",
+          "numbered_payload_sha256_utf8": "0082af795611794f732dea7707e058137245209adb2bf0685697cc5c5ee65a67",
+          "actually_displayed_untruncated_and_read": true,
+          "provider_chunk_id": "ec8b50"
+        }
+      ],
+      "source_lines": 187,
+      "source_chars": 22013,
+      "first_timestamp_text": "00:00:00",
+      "last_timestamp_text": "00:44:36",
+      "proof": {
+        "reader": "delegated_agent",
+        "record_basename": "ES20F09.json",
+        "record_sha256": "d0a9471e932741ab33a9a32103f49b74767f2d05e442c369a07f8e17585372ff",
+        "individual_manifest_sha256": "0620026ec60a07b6c287db40cd0d74bc969f247b274ddcaa8beb5768a69ea134",
+        "listening_performed": false,
+        "retranscription_performed": false,
+        "historical_asr_command": "Not executed by this reader; command history not reconstructed as fact. Original log hashed and preserved.",
+        "discarded_truncated_attempts_recovered": []
+      },
+      "other_versions_in_private_baseline": [],
+      "summary_own_words": "Exposição solar, vitaminaD e ritmos circadianos, filtros/óculos/luz artificial e alegações clínicas/energéticas, alimento/animais expostos ao sol como exemplos.",
+      "culinary_own_words": "Sem caldo/gelatina ou receita. Manga amarela/suco em frase ruidosaL126éexemplo de alimento originado de planta/sol, contrastado com óleo vegetal/carne vegetariana processada/glutamato/emulsificante/texturizante, sem fórmula ou medidas. Food como elemento ancestral e vitaminaD não são ingredientes dosados.",
+      "preparations": [],
+      "carbohydrates": "Manga/fruto/exemplo de produto processado sem açúcar/amido/adoçante ou macros; não inferir composição nutricional pela exposição solar.",
+      "ads_and_promotions": "Abertura credenciais/programas educativos/alimentares e relato de reversão de diabetes; conferência/mentores/aulas referidos sem exame de fontes. L87–96 pacote gratuito, doações, Salud10/desconto10 dólares/membresia; L172–187 contatos/recursos/membresia/aviso informativo/não médico. Identidades privadas/contatos omitidos dos derivados.",
+      "claims_and_evidence": "Opiniões/mecanismos e estudos citados sem artigos originais, métodos/dados, rótulos, ensaios de composição ou laudos clínicos examinados. Não validar alegações de câncer, efeito do sol/protetores/óculos/contato, superioridade de vitaminaD solar ou tratamento/prevenção de doenças como achado deste trabalho.",
+      "uncertainties": [
+        "L29–85/03:59–20:04trajetória/conferência/luz/estudos/mecanismos com perdas semânticas extensas;2004/2020e20anos não harmonizados como data de estudo atual.",
+        "L106–128/23:36–30:35ritmo/uso solar e exemplo alimentar estão ruidosos; não completar espectro, horários, dose de exposição ou ingrediente.",
+        "L135–159/32:29–41:18óculos/filtros/melatonina/melanina e condições clínicas materialmente corrompidos; não reconstruir recomendação sanitária/ocular.",
+        "Nenhum defeito de preparação culinária material com fórmula identificável; ausência legítima de medidas não justifica novaASR por contagem. Sem escuta."
+      ],
+      "decision": "Negativo culinário no ASR salvo, com núcleo EN/ruído dominante e alegações clínicas não verificadas."
+    },
+    {
+      "item_id": "ES20F10",
+      "episode": 84,
+      "guid": "d7ed504e-2cf4-40b9-888b-aed9804e8788",
+      "version": "original_v3",
+      "rss": {
+        "guid": "d7ed504e-2cf4-40b9-888b-aed9804e8788",
+        "title": "84: Cómo Alcanzar Una Buena Salud Tiroidea con la Dra. Norma Mendoza",
+        "author": "Fundación Weston A. Price con Alberto Medina y Anette Ruiz",
+        "pubDate": "Sat, 07 Dec 2024 10:00:00 +0000",
+        "page": "https://sabiastradiciones.libsyn.com/84-la-salud-de-la-tiroides-la-glndula-maestra-con-la-dra-norma-mendoza",
+        "media": "https://traffic.libsyn.com/secure/sabiastradiciones/Ep._84_Dra_Norma_Mendoza_Tiroides.mp3?dest-id=863873",
+        "duration": "42:50",
+        "length": "29897710"
+      },
+      "identity_sha256_utf8": {
+        "guid": "e9718ab596d1ca639c4e2236931c49d305eac59b3036932de4a9f58b95f06450",
+        "page_url": "da486e01002ad661de539003bc7e4bf236e7eb957e3fccec973584880e0f969f",
+        "media_url": "098a65448767d6b5f2d01e1c3e10a3ec30e4ad4062664e6e650cdf2409141a6c"
+      },
+      "source_metadata_sha256": {
+        "fixed_catalog": "513e646658a518feabcb5c8605d2c8beccd85e26a355647fa0f1367aec6890d0",
+        "rss_snapshot": "35b873badf5f5eb6a311b5f6d04c68e995066b99af3515fec0dc346c59f0efd5",
+        "audio_catalogue": "d16de80bc4063d0ae5f81eccd62d22568faaa96340e278cc6e3fb53f9104a3e6"
+      },
+      "originals": {
+        "txt": {
+          "file_basename": "es-84.txt",
+          "sha256": "493eebcca4d9c9712da94a2b3e95f3f37aa649a008bc93817a341fee5c5e4f32",
+          "bytes": 32526
+        },
+        "mp3": {
+          "file_basename": "es-84.mp3",
+          "sha256": "979937704e64bd8a7814613159ad1254d8877237883aa49dc724dbe8300f8dc3",
+          "bytes": 29897710
+        },
+        "log": {
+          "file_basename": "es-84.log",
+          "sha256": "9710188d18b8e01ef57c205ce63afe0d524deab36f22e82031239064a9ea6d40",
+          "bytes": 792
+        },
+        "verified": {
+          "file_basename": "es-84.verified.json",
+          "sha256": "5a98d5545031a088b46eb21ebc4fd266a3fadc71d0fc1a8adb0ea5716e7f31a3",
+          "bytes": 433
+        }
+      },
+      "verified_metadata": {
+        "episode": 84,
+        "guid": "d7ed504e-2cf4-40b9-888b-aed9804e8788",
+        "title": "84: Cómo Alcanzar Una Buena Salud Tiroidea con la Dra. Norma Mendoza",
+        "source": "https://sabiastradiciones.libsyn.com/84-la-salud-de-la-tiroides-la-glndula-maestra-con-la-dra-norma-mendoza",
+        "status": "verified",
+        "duration": 2569.899,
+        "duration_display": "00:42:50",
+        "first": "00:00:00",
+        "last": "00:42:41",
+        "timestamp_lines": 255,
+        "media_bytes": 29897710
+      },
+      "actual_language": "Spanish predominant with localized mixed/noisy passages",
+      "observed_language_notes": "Espanhol predominante com blocos mistos/ingleses localizados, sobretudo mecanismos/óleos/produção e saltos de ASR; não áudio validado.",
+      "whole_available_asr_read": true,
+      "read_ranges_inclusive": [
+        [
+          1,
+          255
+        ]
+      ],
+      "display_units": [
+        {
+          "local_label": "ES20F10-U1",
+          "range_inclusive": [
+            1,
+            115
+          ],
+          "first_timestamp_text": "00:00:00",
+          "last_timestamp_text": "00:18:04",
+          "numbered_payload_sha256_utf8": "c1ad1a61026753e99c80992e2baf3f2236ed9a3299fe29ceef8215a4ec9584bd",
+          "actually_displayed_untruncated_and_read": true,
+          "provider_chunk_id": "80fde7"
+        },
+        {
+          "local_label": "ES20F10-U2",
+          "range_inclusive": [
+            116,
+            238
+          ],
+          "first_timestamp_text": "00:18:09",
+          "last_timestamp_text": "00:41:17",
+          "numbered_payload_sha256_utf8": "1434ccfc914a7d0d4fb9e7f1262db2ec9e5eaa9ffbe41a8b4e663ef56c705ad1",
+          "actually_displayed_untruncated_and_read": true,
+          "provider_chunk_id": "12245b"
+        },
+        {
+          "local_label": "ES20F10-U3",
+          "range_inclusive": [
+            239,
+            255
+          ],
+          "first_timestamp_text": "00:41:18",
+          "last_timestamp_text": "00:42:41",
+          "numbered_payload_sha256_utf8": "5c4d9b0ba5b7e438685f5d5a1e4cdf2c4f43be9aab4e1bfa7eb4fcc41ad50e44",
+          "actually_displayed_untruncated_and_read": true,
+          "provider_chunk_id": "ee2776"
+        }
+      ],
+      "source_lines": 255,
+      "source_chars": 32069,
+      "first_timestamp_text": "00:00:00",
+      "last_timestamp_text": "00:42:41",
+      "proof": {
+        "reader": "delegated_agent",
+        "record_basename": "ES20F10.json",
+        "record_sha256": "21cf91b9b74e13f8d77bffc2644f02080953340ef8b82d77b686a53ea2d0c7c8",
+        "individual_manifest_sha256": "49a2d0d309c425966229ea52af14d2f5dc20ec28c3e3b6009a59e9be9b562c9f",
+        "listening_performed": false,
+        "retranscription_performed": false,
+        "historical_asr_command": "Not executed by this reader; command history not reconstructed as fact. Original log hashed and preserved.",
+        "discarded_truncated_attempts_recovered": []
+      },
+      "other_versions_in_private_baseline": [],
+      "summary_own_words": "Tireoide/iodo/hormônios, nutrição/intestino e carne/caldo, germinação/antinutrientes, óleos/açúcar/adoçantes, substâncias ambientais e estresse.",
+      "culinary_own_words": "Caldo de ossos com mínimo36horas de cocção, sem demais parâmetros; demolho/germinação de leguminosas sem fórmula. PizzaL46–51éanalogia de entrega hormonal, não receita. Peixe selvagem/mar aberto/carne/espinafre/acelga são categorias/recomendações, não preparações.",
+      "preparations": [
+        {
+          "preparo": "Caldo de ossos de longa cocção",
+          "classe": "alvo temático parcial com tempo explícito, não ensaio de nutrientes",
+          "localizador": "L156–160/23:38–24:22;L218–220/38:16–38:30",
+          "ingredientes_medidas": "Ossos sem espécie/corte, peso ou quantidade; gordura do caldo mencionada. Sem água, vegetais, temperos/ácido ou doses. Relato de antigos intercâmbios de ossos, sem proporção.",
+          "metodo_tempo_rendimento": "Cozinhar por36 horas como mínimo segundo a fala. Sem temperatura, intensidade/equipamento, reposição de água, coagem, redução, conservação, volume ou rendimento.",
+          "variantes_limites": "36horas é tempo narrado, não duração validada para extração/segurança. Alegações de glutamina/gordura reparar intestino, fácil absorção e benefício tireoidiano não são análise/eficácia demonstradas. Não inserir espécie/ácido ou instruções de outro caldo."
+        },
+        {
+          "preparo": "Demolho e germinação de leguminosas/sementes",
+          "classe": "processos tradicionais citados sem fórmula",
+          "localizador": "L170–175/27:39–28:43;L218/38:16",
+          "ingredientes_medidas": "Leguminosas/sementes não identificadas, sem peso, água, sal ou cultura dosados.",
+          "metodo_tempo_rendimento": "Demolhar até germinar/germinar; sem sequência de lavagem/troca de água/cocção, duração, temperatura ou rendimento.",
+          "variantes_limites": "Retirar ácido fítico/mais nutrientes/digestão são alegações sem ensaio de teor ou protocolo sanitário. Não preencher germinação por prática conhecida."
+        }
+      ],
+      "carbohydrates": "Açúcar/adoçantes artificiais são criticados genericamente, sem nomes, doses, receita substituta ou macros. Germinação não autoriza calcular amido/carboidratos. Sem concentração/composição do caldo medida.",
+      "ads_and_promotions": "Abertura credenciais/certificações e compartilhar, mensagem de ouvinte sem identidade privada nos derivados. L130–139 pacote gratuito, doações, Salud10/desconto10 dólares/membresia. Produtores/rede citados sem auditoria/exame externo; L236–255 contatos/recursos/membresia/aviso informativo. Sem contatos/casos identificáveis.",
+      "claims_and_evidence": "Explicações/opiniões/analogias e experiências de consulta sem estudo primário, exame/tese, laudo de nutrientes, currículo/norma ou protocolo sanitário examinados. Não validar causalidade/diagnóstico tireoidiano, iodo/sal/fluoreto como tratamento ou dano universal de óleos/adoçantes; efeito reparador do caldo não é ensaio.",
+      "uncertainties": [
+        "L99–103/13:38–15:20eL150–166/21:56–26:33perdas em produção/mecanismos/óleos; não reconstruir componente químico/processo por plausibilidade.",
+        "L156–160descrição de glutamina/gordura é mecanismo alegado com ruído, não receita dosada. L220tempo36horas legível e preservado sem inserir temperatura.",
+        "Iodação/fluoretação de sal/água, consumo de iodo/hormônios/cirurgia são contextos clínico-industriais sem posologia/receita; não virar fórmula adulta.",
+        "L129T1/T2/T3/T4e1/2/3/4são nomenclatura hormonal segundo discurso, não medidas culinárias. Alegações de ferro/B12 e100%indispensável não são resultado composicional.",
+        "Ausência de espécie/água/temperos no caldo é legítima; não novaASR por contagem. Todo final/anúncio lido, sem escuta."
+      ],
+      "decision": "Alvo caldo com mínimo36horas narrado e germinação parcial; benefícios/composição/condutas clínicas não validados ou operacionalizados."
+    },
+    {
+      "item_id": "ES20F11",
+      "episode": 83,
+      "guid": "ab206bc2-2dac-4e30-b1f9-1d3aed0181b5",
+      "version": "original_v3",
+      "rss": {
+        "guid": "ab206bc2-2dac-4e30-b1f9-1d3aed0181b5",
+        "title": "83: El Valor Nutricional Único de la Carne con la Dra. María Fernanda López Ferreira",
+        "author": "Fundación Weston A. Price con Alberto Medina y Anette Ruiz",
+        "pubDate": "Wed, 04 Dec 2024 10:00:00 +0000",
+        "page": "https://sabiastradiciones.libsyn.com/83-los-nutrientes-exclusivos-o-ms-biodisponibles-de-la-carne-con-dra-mara-fernanda-lpez-ferreira",
+        "media": "https://traffic.libsyn.com/secure/sabiastradiciones/Ep_83_Maria_Fernanda_Lopez_CARNE.mp3?dest-id=863873",
+        "duration": "50:45",
+        "length": "36316834"
+      },
+      "identity_sha256_utf8": {
+        "guid": "25a72bd124cc7eed98430a4b626d7d0bb0da48e471b2dae2f02a7dee17ce4bb6",
+        "page_url": "bd46e9ded1ad0a461f1aca2ec5dd1f9a68759dfc682a917f92df33f4eb27379d",
+        "media_url": "964ab8ce3f2052688836f8c37f95257a2a86758476fc2e00e304cc7590085320"
+      },
+      "source_metadata_sha256": {
+        "fixed_catalog": "513e646658a518feabcb5c8605d2c8beccd85e26a355647fa0f1367aec6890d0",
+        "rss_snapshot": "35b873badf5f5eb6a311b5f6d04c68e995066b99af3515fec0dc346c59f0efd5",
+        "audio_catalogue": "d16de80bc4063d0ae5f81eccd62d22568faaa96340e278cc6e3fb53f9104a3e6"
+      },
+      "originals": {
+        "txt": {
+          "file_basename": "es-83.txt",
+          "sha256": "339616423e706daccc8a1fb518dbcb556e8510a16b17d803e582963d47bfa5ab",
+          "bytes": 36648
+        },
+        "mp3": {
+          "file_basename": "es-83.mp3",
+          "sha256": "8763f6accf6cea916f5554b3783b75a40082779ff2d1e2960c650a52f6342812",
+          "bytes": 36316834
+        },
+        "log": {
+          "file_basename": "es-83.log",
+          "sha256": "06b6bb3be16010f01b42aecfa50a35cee62afd192fdf52645408e3d4fb625d35",
+          "bytes": 892
+        },
+        "verified": {
+          "file_basename": "es-83.verified.json",
+          "sha256": "65c98300fa66b7df07585f9223b1901a3ef32e9c546a9963c5a8b87e2342275c",
+          "bytes": 477
+        }
+      },
+      "verified_metadata": {
+        "episode": 83,
+        "guid": "ab206bc2-2dac-4e30-b1f9-1d3aed0181b5",
+        "title": "83: El Valor Nutricional Único de la Carne con la Dra. María Fernanda López Ferreira",
+        "source": "https://sabiastradiciones.libsyn.com/83-los-nutrientes-exclusivos-o-ms-biodisponibles-de-la-carne-con-dra-mara-fernanda-lpez-ferreira",
+        "status": "verified",
+        "duration": 3043.988,
+        "duration_display": "00:50:44",
+        "first": "00:00:01",
+        "last": "00:50:35",
+        "timestamp_lines": 256,
+        "media_bytes": 36316834
+      },
+      "actual_language": "Spanish predominant with localized mixed/noisy passages",
+      "observed_language_notes": "Espanhol predominante com trechos ingleses/ruidosos de mecanismos/relatos, nomes culinários e pequenas regressões/duplicações. Não prova da língua/fidelidade do áudio.",
+      "whole_available_asr_read": true,
+      "read_ranges_inclusive": [
+        [
+          1,
+          256
+        ]
+      ],
+      "display_units": [
+        {
+          "local_label": "ES20F11-U1",
+          "range_inclusive": [
+            1,
+            99
+          ],
+          "first_timestamp_text": "00:00:01",
+          "last_timestamp_text": "00:23:20",
+          "numbered_payload_sha256_utf8": "ffd0c2941d01173a83b1fa724774990872ea6bb9858c2244104dc8c51f5d0be9",
+          "actually_displayed_untruncated_and_read": true,
+          "provider_chunk_id": "f1ad5d"
+        },
+        {
+          "local_label": "ES20F11-U2",
+          "range_inclusive": [
+            100,
+            210
+          ],
+          "first_timestamp_text": "00:23:36",
+          "last_timestamp_text": "00:44:34",
+          "numbered_payload_sha256_utf8": "554b8a4c77461c14d08e993b814ce4e5608fa62d9d1b73ea6231275d25918f64",
+          "actually_displayed_untruncated_and_read": true,
+          "provider_chunk_id": "89ae6b"
+        },
+        {
+          "local_label": "ES20F11-U3",
+          "range_inclusive": [
+            211,
+            256
+          ],
+          "first_timestamp_text": "00:44:42",
+          "last_timestamp_text": "00:50:35",
+          "numbered_payload_sha256_utf8": "36cffb164121dd99a3371244b9d33e5bf63ed85e2ea6cca41fe736508c7b3969",
+          "actually_displayed_untruncated_and_read": true,
+          "provider_chunk_id": "24cc2b"
+        }
+      ],
+      "source_lines": 256,
+      "source_chars": 36115,
+      "first_timestamp_text": "00:00:01",
+      "last_timestamp_text": "00:50:35",
+      "proof": {
+        "reader": "delegated_agent",
+        "record_basename": "ES20F11.json",
+        "record_sha256": "3cdce83c2c7a92b6eebe624450503840f297db7f38db1d332269d53fbe26a873",
+        "individual_manifest_sha256": "08a7961d144fc2f0f0264668954ff0af7ccdb5d2c8104081aa0ee0e7244e8d36",
+        "listening_performed": false,
+        "retranscription_performed": false,
+        "historical_asr_command": "Not executed by this reader; command history not reconstructed as fact. Original log hashed and preserved.",
+        "discarded_truncated_attempts_recovered": []
+      },
+      "other_versions_in_private_baseline": [],
+      "summary_own_words": "Nutrientes alegados de carne/vísceras/gordura e biodisponibilidade, história vegetariana, tradições bolivianas e pratos/caldos/gelatina, alegações clínicas e críticas à indústria.",
+      "culinary_own_words": "Gelatina de pata com açúcar, ocro/caldo de galinha com batata e arroz opcional, carne ao forno, arroz majadito ruidoso, charque com batata, fígado/ovo, cabeça no forno de barro, caldo cremoso e Ranga citados sem fórmulas dosadas. Pinchos e língua/vísceras/cartilagens são menções sem receitas.",
+      "preparations": [
+        {
+          "preparo": "Gelatina de pata bovina boliviana",
+          "classe": "alvo temático sem fórmula",
+          "localizador": "L35–38;45–46/07:57–09:12",
+          "ingredientes_medidas": "Pata de vaca e açúcar na versão atual de rua segundo a fala, sem doses/água/temperos.",
+          "metodo_tempo_rendimento": "Tradição/consumo citados, sem extração, cocção, tempo/temperatura, molde, concentração ou rendimento.",
+          "variantes_limites": "Não completar canela/leite/panela de outro país/episódio. Lamentar açúcar não fornece variante dosada com adoçante."
+        },
+        {
+          "preparo": "ASR ocro de galinha crioula",
+          "classe": "alvo de caldo parcial",
+          "localizador": "L45–46/09:08–09:12",
+          "ingredientes_medidas": "Galinha crioula, batata e às vezes arroz; caldo, sem massa/água ou temperos dosados.",
+          "metodo_tempo_rendimento": "Cozido a lenha, sem equipamento, duração, temperatura ou rendimento.",
+          "variantes_limites": "Oc ro/ocro é nome ASR; não corrigir para outro prato por conhecimento externo. Arroz é opcional explícito, não dose fixa."
+        },
+        {
+          "preparo": "ASR que perí bovino",
+          "classe": "preparo adjacente parcial",
+          "localizador": "L47/09:30",
+          "ingredientes_medidas": "Pedaço de carne próximo ao lombo da vaca, nome que perí, sem peso/tempero.",
+          "metodo_tempo_rendimento": "Vai ao forno, sem tempo/temperatura/rendimento.",
+          "variantes_limites": "Não certificar corte/nome gastronômico por semelhança."
+        },
+        {
+          "preparo": "Arroz majadito",
+          "classe": "prato adjacente em frase ruidosa",
+          "localizador": "L49–51/09:41–09:50",
+          "ingredientes_medidas": "Arroz e carne/proteína; expressão feito orizo/torizo é incerta, sem confirmar tipo de carne/enchido ou ingredientes adicionais. Sem doses.",
+          "metodo_tempo_rendimento": "Comparado à paella/atribuído à herança espanhola, sem método/tempo/temperatura/rendimento.",
+          "variantes_limites": "A frase pura proteína não elimina arroz explicitamente nomeado e não demonstra ausência de carboidrato; não inventar composição de paella."
+        },
+        {
+          "preparo": "Charque com batatas",
+          "classe": "menção alimentar/conservação histórica sem fórmula",
+          "localizador": "L52–53/09:55–10:13",
+          "ingredientes_medidas": "Carne chamada charque com batatas, sem espécie, sal ou quantidades declarados.",
+          "metodo_tempo_rendimento": "Usado historicamente onde não havia como refrigerar; não dita cura/secagem, cocção, duração/temperatura ou rendimento.",
+          "variantes_limites": "Nome de conserva não fornece processo sanitário validado ou validade sem frio; não acrescentar sal/sol por tradição."
+        },
+        {
+          "preparo": "Fígado revolto com ovo",
+          "classe": "preparo adjacente sem doses",
+          "localizador": "L54–56/10:22–10:43",
+          "ingredientes_medidas": "Fígado e ovo como desjejum de mercado, sem espécie/pesos/temperos/gordura.",
+          "metodo_tempo_rendimento": "Revolto/mistura citada, sem técnica térmica, tempo/temperatura ou rendimento.",
+          "variantes_limites": "Não acrescentar cebola/ligante ou tempo de outra receita."
+        },
+        {
+          "preparo": "Cabeça em forno de barro",
+          "classe": "relato culinário parcial",
+          "localizador": "L66–67/13:09–13:23",
+          "ingredientes_medidas": "Uma cabeça animal, espécie não explicitada, sem peso/temperos/líquido.",
+          "metodo_tempo_rendimento": "Pôr em forno de barro, contexto de cozinha a lenha; sem calor/tempo/temperatura/rendimento.",
+          "variantes_limites": "Não presumir bovino/porco ou gelificação por proximidade com discussão de carne."
+        },
+        {
+          "preparo": "Caldo de ossos de textura cremosa",
+          "classe": "alvo temático parcial em relato infantil",
+          "localizador": "L148–154/31:42–32:43",
+          "ingredientes_medidas": "Ossos/cartilagens/colágeno genericamente, sem espécie/cortes, água, gordura/vegetais/tempero ou doses.",
+          "metodo_tempo_rendimento": "ASR yo los lipo sobre os caldos que ficam como cremita; ação exata não recuperada, sem confirmar liquidificar. Consumo familiar/infantil citado; sem tempo/temperatura/concentração/rendimento.",
+          "variantes_limites": "Cremita é textura, não creme de leite adicionado. Não ficha clínica/adulta/infantil reconstruída; não transferir36horas doEP84."
+        },
+        {
+          "preparo": "Ranga de intestinos",
+          "classe": "prato adjacente nomeado, sem receita",
+          "localizador": "L155–158/32:56–33:16",
+          "ingredientes_medidas": "Diz somente intestinos; nome Ranga, sem espécie, dose, água/tempero.",
+          "metodo_tempo_rendimento": "Consumo e gosto citados, sem limpeza/recheio/cocção, tempo/temperatura/rendimento.",
+          "variantes_limites": "Não corrigir intestino para estômago por prato conhecido. Uso de órgãos para mal-estar abdominal é relato terapêutico não validado."
+        },
+        {
+          "preparo": "Banha suína para cozinhar",
+          "classe": "uso de gordura apenas citado",
+          "localizador": "L32–34/07:29–07:42",
+          "ingredientes_medidas": "Banha de porco, sem quantidade ou ingredientes de renderização.",
+          "metodo_tempo_rendimento": "Uso culinário de memória familiar, sem extração/cozer, tempo/temperatura/rendimento.",
+          "variantes_limites": "Não fórmula de renderização ou composição medida."
+        }
+      ],
+      "carbohydrates": "Açúcar explícito na gelatina atual, batata/arroz/charque acompanhado/pão e frutas como exemplos; nenhum macro medido ou substituto não açucarado dosado. Pura proteína no majadito contradiz arroz nomeado e não autoriza low-carb. Dietas clínicas restritivas não são receitas.",
+      "ads_and_promotions": "Abertura credenciais/consultas/testemunhos e contato; L114–123 pacote gratuito, doações, Salud10/desconto10 dólares/membresia. Pesquisa/internet/estudos e suplementos citados sem fonte primária examinada. L239–256 recursos/site/contatos/membresia/aviso informativo; identidades privadas/casos/menores e contatos omitidos dos derivados.",
+      "claims_and_evidence": "Relatos clínicos/pessoais e opiniões, mecanismos nutricionais e estudos/números referidos sem artigo primário, ensaio composicional, prontuário ou dado epidemiológico examinados. Não validar que carne cure condições psiquiátricas/autismo, dispensa de fármaco/suplemento ou superioridade/composição/biodisponibilidade100%. Alegação deOmega3/D2/D3/VitA não é laudo.",
+      "uncertainties": [
+        "L49–51majadito tem tipo de carne/ingrediente feito orizo/torizo perdido; não identificar chorizo/charque por semelhança.",
+        "L152yo los lipo torna ação do caldo cremoso incerta; não confirmar liquidificador/creme por plausibilidade. Outros ingredientes/tempo ausentes legitimamente. Candidatos focais futuros sem novaASR agora.",
+        "L63o85%/90%da vida animal e seis meses de engorda são relato de criação sem auditoria, não método de prato. L129cinco cenouras é exemplo de biodisponibilidade, não fórmula.",
+        "L151–158colágeno/cartilagens e órgãos para mal-estar são contextos nutricionais/terapêuticos, não medida de extração/eficácia.",
+        "L206–222dieta carnívora clínica (carne/ovos/vísceras/caldo) e retirada de medicamentos emum/seismeses são relato com outras terapias, não ensaio/receita/prescrição; L210tuberculosis é ruído sem termo resolvido. Não copiar nomes/casos privados.",
+        "Sem massa/doses, tempos/temperaturas numéricos ou rendimento em qualquer receita recuperada;36horas de outro corpo não transferidas."
+      ],
+      "decision": "Vários alvos culinários e adjacentes parciais sem medidas, com variantes explícitas/nomes ruidosos; alegações clínicas/infantis não operacionalizadas."
+    },
+    {
+      "item_id": "ES20F12",
+      "episode": 82,
+      "guid": "c643e3ab-5276-437e-8108-8434046fa749",
+      "version": "original_v3",
+      "rss": {
+        "guid": "c643e3ab-5276-437e-8108-8434046fa749",
+        "title": "82: Alternativas Sanas a Productos de Uso Diario con Ximena De La Serna",
+        "author": "Fundación Weston A. Price con Alberto Medina y Anette Ruiz",
+        "pubDate": "Wed, 27 Nov 2024 10:00:00 +0000",
+        "page": "https://sabiastradiciones.libsyn.com/82-alternativas-no-txicas-para-el-cuidado-personal-y-del-hogar-con-ximena-de-la-serna",
+        "media": "https://traffic.libsyn.com/secure/sabiastradiciones/82_Si_No_Te_Lo_Puedes_Comer_No_Te_lo_Apliques.mp3?dest-id=863873",
+        "duration": "49:15",
+        "length": "35763838"
+      },
+      "identity_sha256_utf8": {
+        "guid": "ec2c44665e025ae27f8547ae1bad6ad327514058a108d3c7720511a1d67edd6e",
+        "page_url": "58281a98a4b3d9e113e8ca76c0f4be34624e37e38504398d6db886f16c5386d4",
+        "media_url": "2e3e494b2508c7d8649d9fba80a59efb0a46493c41a5dcf712d589b130be6ce1"
+      },
+      "source_metadata_sha256": {
+        "fixed_catalog": "513e646658a518feabcb5c8605d2c8beccd85e26a355647fa0f1367aec6890d0",
+        "rss_snapshot": "35b873badf5f5eb6a311b5f6d04c68e995066b99af3515fec0dc346c59f0efd5",
+        "audio_catalogue": "d16de80bc4063d0ae5f81eccd62d22568faaa96340e278cc6e3fb53f9104a3e6"
+      },
+      "originals": {
+        "txt": {
+          "file_basename": "es-82.txt",
+          "sha256": "9c002d28fd58ac60e52971da6f6bc7f09ddd687886c216f2c07a83fc583732b5",
+          "bytes": 37868
+        },
+        "mp3": {
+          "file_basename": "es-82.mp3",
+          "sha256": "c368f2eeab26d75ceab656e49a227f357e42a91aac0071b79620f1c2389893e4",
+          "bytes": 35763838
+        },
+        "log": {
+          "file_basename": "es-82.log",
+          "sha256": "5746735892fcf75795c0b0720f946bf439e17ac0536b16a2d3d5f82018009b41",
+          "bytes": 892
+        },
+        "verified": {
+          "file_basename": "es-82.verified.json",
+          "sha256": "7b43d897f60e2bb25b64349cd658c039f42119b7f1299f40cb9950aeadd1fcac",
+          "bytes": 453
+        }
+      },
+      "verified_metadata": {
+        "episode": 82,
+        "guid": "c643e3ab-5276-437e-8108-8434046fa749",
+        "title": "82: Alternativas Sanas a Productos de Uso Diario con Ximena De La Serna",
+        "source": "https://sabiastradiciones.libsyn.com/82-alternativas-no-txicas-para-el-cuidado-personal-y-del-hogar-con-ximena-de-la-serna",
+        "status": "verified",
+        "duration": 2954.006563,
+        "duration_display": "00:49:14",
+        "first": "00:00:01",
+        "last": "00:49:05",
+        "timestamp_lines": 297,
+        "media_bytes": 35763838
+      },
+      "actual_language": "Spanish predominant with localized mixed/noisy passages",
+      "observed_language_notes": "Espanhol predominante com respostas inglesas/ruidosas localizadas em cosmética/rasurar/filtragem e nomes de plantas; não áudio validado.",
+      "whole_available_asr_read": true,
+      "read_ranges_inclusive": [
+        [
+          1,
+          297
+        ]
+      ],
+      "display_units": [
+        {
+          "local_label": "ES20F12-U1",
+          "range_inclusive": [
+            1,
+            122
+          ],
+          "first_timestamp_text": "00:00:01",
+          "last_timestamp_text": "00:18:31",
+          "numbered_payload_sha256_utf8": "8f8735c94fe00a941fe93908a8d147445ffd9b91da18e401855dcd97a5f5cb98",
+          "actually_displayed_untruncated_and_read": true,
+          "provider_chunk_id": "43f7e9"
+        },
+        {
+          "local_label": "ES20F12-U2",
+          "range_inclusive": [
+            123,
+            243
+          ],
+          "first_timestamp_text": "00:18:50",
+          "last_timestamp_text": "00:39:19",
+          "numbered_payload_sha256_utf8": "0d2efe624d401ea39dbeed0708accf92760455e65a55302985af198aae1eb206",
+          "actually_displayed_untruncated_and_read": true,
+          "provider_chunk_id": "3f6ada"
+        },
+        {
+          "local_label": "ES20F12-U3",
+          "range_inclusive": [
+            244,
+            297
+          ],
+          "first_timestamp_text": "00:39:20",
+          "last_timestamp_text": "00:49:05",
+          "numbered_payload_sha256_utf8": "f566198c23407de6dcc1d90d0e70bc794a3e8ba27cec6f333846e9b957158cbe",
+          "actually_displayed_untruncated_and_read": true,
+          "provider_chunk_id": "c7e2de"
+        }
+      ],
+      "source_lines": 297,
+      "source_chars": 37338,
+      "first_timestamp_text": "00:00:01",
+      "last_timestamp_text": "00:49:05",
+      "proof": {
+        "reader": "delegated_agent",
+        "record_basename": "ES20F12.json",
+        "record_sha256": "92919117d341fa10e442faae038365459f9b0b11c207b93deac02d219eb40094",
+        "individual_manifest_sha256": "4675434260eb9059bf096e3ca435f5b4f3d75361b3bd5bebedb680a39a0052e4",
+        "listening_performed": false,
+        "retranscription_performed": false,
+        "historical_asr_command": "Not executed by this reader; command history not reconstructed as fact. Original log hashed and preserved.",
+        "discarded_truncated_attempts_recovered": []
+      },
+      "other_versions_in_private_baseline": [],
+      "summary_own_words": "Alternativas domésticas a cosméticos/higiene/perfumes/textéis/produtos de limpeza, microorganismos/esterilização e filtros de água segundo entrevistada.",
+      "culinary_own_words": "Nenhuma receita alimentar/caldo/gelatina. Ingredientes de aparência culinária (sebo/banha, coco, bicarbonato, vinagre e plantas) são tópicos/limpeza; castanhas explicitamente não comestíveis. Se não puder comer não pôr na pele é máxima/opinião, não prova de que os produtos tópicos são alimentos.",
+      "preparations": [
+        {
+          "preparo": "Bicarbonato/água para higiene dental",
+          "classe": "contexto cosmético/higiene crítico, não ficha alimentar operacional",
+          "localizador": "L42–60/06:54–08:51",
+          "ingredientes_medidas": "Bicarbonato de sódio e/ou água, escova/fio dental, sem quantidade/concentração.",
+          "metodo_tempo_rendimento": "Higiene dental citada por fricção, sem preparação/tempo/rendimento de produto.",
+          "variantes_limites": "Não receita comestível nem recomendação odontológica validada/dispensa de pasta/fluoreto."
+        },
+        {
+          "preparo": "Gordura animal como creme",
+          "classe": "contexto cosmético/higiene crítico, não ficha alimentar operacional",
+          "localizador": "L62–67/09:29–10:47",
+          "ingredientes_medidas": "Gordura bovina/sebo e porco com cheiro mais forte segundo fala; desodorização citada em trecho ruidoso sem ingredientes ou doses.",
+          "metodo_tempo_rendimento": "Uso sobre pele e produtos de marcas mencionados, sem renderização/desodorização, mistura, tempo/temperatura/rendimento.",
+          "variantes_limites": "Não método culinário de banha/sebo nem composição/absorção/segurança comprovadas."
+        },
+        {
+          "preparo": "Desodorante de leite de magnésia",
+          "classe": "contexto cosmético/higiene crítico, não ficha alimentar operacional",
+          "localizador": "L81–89/12:30–13:32",
+          "ingredientes_medidas": "Leite de magnésia, sem concentração/dose ou demais ingredientes.",
+          "metodo_tempo_rendimento": "Remete a procurar na internet, sem receita ou método próprio recuperado.",
+          "variantes_limites": "Produto tópico/farmacêutico, não leite animal de bebida/receita; referência externa não aberta."
+        },
+        {
+          "preparo": "Lavagem/condicionador capilar de plantas e vinagre",
+          "classe": "contexto cosmético/higiene crítico, não ficha alimentar operacional",
+          "localizador": "L94–113/14:18–16:53",
+          "ingredientes_medidas": "Planta de saponinas com nome espanhol esquecido, traduzida como hierba jabón; castanha europeia explicitamente NÃO comestível para sabão. Vinagre de maçã diluído: uma parte de vinagre para10partes de água, sem tipo de medida/volume.",
+          "metodo_tempo_rendimento": "Infusões vegetais para lavar, terminar com vinagre diluído; sem dose de planta, infusão/duração/temperatura, tempo de contato ou rendimento. L104diz10partes de cabelo eL105corrige explicitamente água.",
+          "variantes_limites": "Preservar correção interna, não bebida ou lavagem alimentar. Bicarbonato no cabelo é criticado, não ingrediente misturado. Não certificar espécie vegetal ou segurança cosmética."
+        },
+        {
+          "preparo": "Óleo de coco para rasurar",
+          "classe": "contexto cosmético/higiene crítico, não ficha alimentar operacional",
+          "localizador": "L118–123/17:42–18:50",
+          "ingredientes_medidas": "Óleo referido como cocoa/coco em trecho ruidoso, sem quantidade.",
+          "metodo_tempo_rendimento": "Uso para rasurar/pele sugerido, sem preparo/tempo/temperatura/rendimento.",
+          "variantes_limites": "Nome/ação parcialmente incertos; não transformar em receita alimentar ou renderização."
+        },
+        {
+          "preparo": "Produtos para limpeza doméstica",
+          "classe": "contexto cosmético/higiene crítico, não ficha alimentar operacional",
+          "localizador": "L244–258/39:20–43:22",
+          "ingredientes_medidas": "Sabão puro sem perfume/corante, vinagre branco, água quente/vapor, bicarbonato e água oxigenada são opções listadas; sem doses/proporções ou concentração de peróxido.",
+          "metodo_tempo_rendimento": "Limpar superfícies/fornos/exaustor/janelas/cerâmica, sem método de preparo ou temperatura numérica. Lista de agentes NÃO é receita de misturá-los.",
+          "variantes_limites": "Não comestíveis, fórmula de higienização de alimento, potabilidade ou inocuidade toxicológica demonstrada. Piscina natural/microrganismos e osmose inversa são outros contextos técnicos, sem protocolo."
+        }
+      ],
+      "carbohydrates": "Sem açúcar/amido/adoçante ou macros de preparação alimentar. Leite de magnésia é produto de desodorante, não leite/receita alimentar; saponinas/castanhas de sabão não comida.",
+      "ads_and_promotions": "Abertura educação/projetos/episódio anterior de disruptores referido sem leitura transferida; cursos de cabelo e receitas/tutoriais internet citados sem abertura. L161–169 anúncio parcial recupera doações, Salud10/desconto10 dólares/membresia/contatos; início de pacote não legível, não importar de outro texto. Marcas/EWG/estatísticas e filtros citados sem rótulo/ensaio examinados. L279–297 canais/site/contatos/recursos/membresia/aviso informativo. Sem contatos/identidades privadas nos derivados.",
+      "claims_and_evidence": "Opiniões, relatos e mecanismos/estatísticas/rótulos alegados sem análise toxicológica/nutricional, artigo primário, ficha regulatória ou teste de produto/água examinados. Não validar ausência de dano/toxicidade, segurança cosmética/dental, propriedades de peróxido/óleos essenciais, dispensa de esterilização ou potabilidade de filtro/piscina.",
+      "uncertainties": [
+        "L65/09:58gorduras/desodorização têm sintaxe ruidosa e sem método; não reconstruir renderização ou desodorizar gordura de comer.",
+        "L104–105vinagre1:10tem correção interna de cabelo para água, relação preservada; uso é capilar, não bebida/molho.",
+        "L118–123/17:42–18:50rasurar/óleo de coco eL255–274/41:18–46:40limpeza/piscinas/filtragem têm trechos corrompidos; não preencher dose/concentração ou protocolo.",
+        "L30–32/L180–181números de produtos/ingredientes são estatísticas citadas, não composição/risco testados.100%algodão/natural e20%nylon são tecidos/marketing, não receita.",
+        "Nenhuma perda de fórmula alimentar material identificada. Cosméticos/medicamentos/limpeza ficam críticos não operacionais; sem ASRnova/escuta."
+      ],
+      "decision": "Negativo de receita alimentar; seis conjuntos de uso tópico/higiene separados criticamente, com relação capilar1vinagre:10água preservada sem promover a alimento."
+    },
+    {
+      "item_id": "ES20F13",
+      "episode": 81,
+      "guid": "4023e9a9-5998-43ba-b539-599f2ef2e8de",
+      "version": "original_v3",
+      "rss": {
+        "guid": "4023e9a9-5998-43ba-b539-599f2ef2e8de",
+        "title": "81: Tu Cocina, ¿Fuente de Salud o de Enfermedad? con Galia Kleiman",
+        "author": "Fundacion Weston A. Price con Alberto Medina y Anette Ruiz",
+        "pubDate": "Wed, 20 Nov 2024 10:00:00 +0000",
+        "page": "https://sabiastradiciones.libsyn.com/81-tu-cocina-fuente-de-salud-o-de-enfermedad",
+        "media": "https://traffic.libsyn.com/secure/sabiastradiciones/Ep._81_Cocina_Salud_o_Enfermedad.mp3?dest-id=863873",
+        "duration": "52:12",
+        "length": "35347966"
+      },
+      "identity_sha256_utf8": {
+        "guid": "657b9ccb0910428545468fc26e214352c7744490049ad0e74c84d29f9d729434",
+        "page_url": "aa040d1773ef4cea8fb2e3736f2f88e9b1755d17f098d5714b0e577dc1f2edf0",
+        "media_url": "135cf498b926edb41901c9aca2c96509193ccffebcc8e51eebae3a060b3d65b8"
+      },
+      "source_metadata_sha256": {
+        "fixed_catalog": "513e646658a518feabcb5c8605d2c8beccd85e26a355647fa0f1367aec6890d0",
+        "rss_snapshot": "35b873badf5f5eb6a311b5f6d04c68e995066b99af3515fec0dc346c59f0efd5",
+        "audio_catalogue": "d16de80bc4063d0ae5f81eccd62d22568faaa96340e278cc6e3fb53f9104a3e6"
+      },
+      "originals": {
+        "txt": {
+          "file_basename": "es-81.txt",
+          "sha256": "893832bd52a66e4e242cd86f5b45baeaefc2d872ed3f3c940b63d89cc58ade53",
+          "bytes": 34684
+        },
+        "mp3": {
+          "file_basename": "es-81.mp3",
+          "sha256": "590e1ea2ddaff8a9fd224941e13cdeab5e9fa0774109bcafec2b68fd5a7b3087",
+          "bytes": 35347966
+        },
+        "log": {
+          "file_basename": "es-81.log",
+          "sha256": "7f53a9b6a4d7b0e5bb97dd1f1b9cf7dfe6fff0f452aacf56e3d6ad662d6ca18f",
+          "bytes": 917
+        },
+        "verified": {
+          "file_basename": "es-81.verified.json",
+          "sha256": "2fa899dc1d30af823d2f6f8fd388989453e674afb598f5c07bc8d3482ded9a3c",
+          "bytes": 408
+        }
+      },
+      "verified_metadata": {
+        "episode": 81,
+        "guid": "4023e9a9-5998-43ba-b539-599f2ef2e8de",
+        "title": "81: Tu Cocina, ¿Fuente de Salud o de Enfermedad? con Galia Kleiman",
+        "source": "https://sabiastradiciones.libsyn.com/81-tu-cocina-fuente-de-salud-o-de-enfermedad",
+        "status": "verified",
+        "duration": 3131.599531,
+        "duration_display": "00:52:12",
+        "first": "00:00:01",
+        "last": "00:51:47",
+        "timestamp_lines": 265,
+        "media_bytes": 35347966
+      },
+      "actual_language": "Spanish predominant with localized mixed/noisy passages",
+      "observed_language_notes": "Espanhol predominante com blocos ingleses/ruidosos em utensílios/manutenção/limpeza e saltos; não determina língua/fidelidade do áudio.",
+      "whole_available_asr_read": true,
+      "read_ranges_inclusive": [
+        [
+          1,
+          265
+        ]
+      ],
+      "display_units": [
+        {
+          "local_label": "ES20F13-U1",
+          "range_inclusive": [
+            1,
+            121
+          ],
+          "first_timestamp_text": "00:00:01",
+          "last_timestamp_text": "00:26:06",
+          "numbered_payload_sha256_utf8": "846f25b15767db8c9ec4be7d79522225f53982c55883fb8f599957310f065c9a",
+          "actually_displayed_untruncated_and_read": true,
+          "provider_chunk_id": "b76b7c"
+        },
+        {
+          "local_label": "ES20F13-U2",
+          "range_inclusive": [
+            122,
+            231
+          ],
+          "first_timestamp_text": "00:26:12",
+          "last_timestamp_text": "00:47:29",
+          "numbered_payload_sha256_utf8": "86a464fd3a0c7be7f7e4f57ff14cbc807b96a1f2631f050548715da652b240bf",
+          "actually_displayed_untruncated_and_read": true,
+          "provider_chunk_id": "0d4369"
+        },
+        {
+          "local_label": "ES20F13-U3",
+          "range_inclusive": [
+            232,
+            265
+          ],
+          "first_timestamp_text": "00:47:40",
+          "last_timestamp_text": "00:51:47",
+          "numbered_payload_sha256_utf8": "d061011ae0eea4e345b323a294275b275a63130f90d396bd86f88a0889a42145",
+          "actually_displayed_untruncated_and_read": true,
+          "provider_chunk_id": "5d5a44"
+        }
+      ],
+      "source_lines": 265,
+      "source_chars": 34256,
+      "first_timestamp_text": "00:00:01",
+      "last_timestamp_text": "00:51:47",
+      "proof": {
+        "reader": "delegated_agent",
+        "record_basename": "ES20F13.json",
+        "record_sha256": "96b6860e33d1a6aae26d1764e4051666cd7d751681ffbbe76153e15bdd84ed15",
+        "individual_manifest_sha256": "bfea304e511c95f15fad3aaeef8e5b554827dc3c9c42b614bcedf3bbe74f9ab1",
+        "listening_performed": false,
+        "retranscription_performed": false,
+        "historical_asr_command": "Not executed by this reader; command history not reconstructed as fact. Original log hashed and preserved.",
+        "discarded_truncated_attempts_recovered": []
+      },
+      "other_versions_in_private_baseline": [],
+      "summary_own_words": "Materiais/utensílios de cozinha, madeira/ferro/inox/cobre/barro, microondas/alumínio/plásticos, recipientes/limpeza/manuseio e tradições.",
+      "culinary_own_words": "Caldo em inox, molho de tomate/massa, geleias/doce de leite/bolinhas leite-chocolate e batatas/carne tampadas ao forno sem fórmulas. Cerca deuma hora em cura do ferro está com relações térmicas perdidas; não é tempo do caldo. Técnicas de limpeza são críticas não alimentares.",
+      "preparations": [
+        {
+          "preparo": "Caldo de ossos em panela inox",
+          "classe": "alvo temático como escolha de recipiente",
+          "localizador": "L97–105/22:02–24:07",
+          "ingredientes_medidas": "Caldo de ossos sem espécie/corte, peso/água/tempero; panela de aço inox.",
+          "metodo_tempo_rendimento": "Uso de panela inox para caldo/sopas citado, sem extração, tempo/temperatura, redução/conservação ou rendimento.",
+          "variantes_limites": "Não transferir36horas de outro corpo ou validar inocuidade/teor por tipo de panela."
+        },
+        {
+          "preparo": "Molho de tomate para massa",
+          "classe": "menção culinária/recipiente sem receita",
+          "localizador": "L91–105/21:16–24:07",
+          "ingredientes_medidas": "Tomate/molho de tomate para massa sem demais ingredientes/doses. Vinagre aparece como exemplo condicional genérico de ingrediente ácido, não adição confirmada a este molho.",
+          "metodo_tempo_rendimento": "Contrasta evitar ferro fundido para ácidos e preferir inox; sem método/tempo/temperatura/rendimento de molho.",
+          "variantes_limites": "Não misturar exemplos ou completar fórmula de molho por tradição; alegações de migração/nutrientes não foram testadas."
+        },
+        {
+          "preparo": "Doces/geleias e chocolate em cobre",
+          "classe": "preparos apenas citados por recipiente",
+          "localizador": "L106–115/24:14–25:28",
+          "ingredientes_medidas": "Geleias, doce de leite, bolinhas brasileiras sem nome de leite e chocolate, chocolate/açúcar para derreter. Sem proporções ou ingredientes extras.",
+          "metodo_tempo_rendimento": "Uso ocasional de cobre/derreter/cocção de doces citado, sem técnica dos preparos, tempo/temperatura/rendimento.",
+          "variantes_limites": "Não nomear bolinha por semelhança nem presumir leite condensado/manteiga; metal não é ensaio composicional."
+        },
+        {
+          "preparo": "Batatas e carnes em panela tampada no forno",
+          "classe": "técnica adjacente parcial",
+          "localizador": "L127–143/26:54–29:30",
+          "ingredientes_medidas": "Batatas; carnes de cocção lenta genericamente; recipiente de ferro esmaltado com tampa. Sem pesos/gordura/líquidos/temperos.",
+          "metodo_tempo_rendimento": "Pôr no recipiente, tampar e levar ao forno. Alternativa de barreira de papel tipo parchment natural sem revestimento antes do alumínio é mencionada, com preferência da fala por evitar alumínio; nenhuma duração/temperatura/rendimento.",
+          "variantes_limites": "Não garantir segurança ou acelerar cocção por tipo de material; não inserir óleo ou etapa de folha de outro preparo."
+        },
+        {
+          "preparo": "Curar/conservar camada de gordura do ferro e usar inox",
+          "classe": "manutenção de utensílio, não receita alimentar",
+          "localizador": "L83–100/17:44–22:40",
+          "ingredientes_medidas": "Óleo de coco OU ASR talou de respect (origem/nome incertos) como gordura do ferro, sem quantidade; muito quente e bastante gordura para inox, sem dose.",
+          "metodo_tempo_rendimento": "Aplicação/retirada de excesso e cerca deuma hora aparecem emL90com condição térmica/seqüência corrompidas; sem temperatura/escala recuperada. Evitar raspar camada de gordura citado. Inox: pré-aquecer sem alimento e utilizar gordura, sem tempo numérico.",
+          "variantes_limites": "Não reconstruir forno/graus ou renderização, nem tratar gordura da superfície como receita. Falta de relação térmica é defeito material para eventual diagnóstico futuro."
+        },
+        {
+          "preparo": "Limpeza/manuseio/armazenamento de cozinha",
+          "classe": "contexto técnico crítico não ficha comestível ou sanitária validada",
+          "localizador": "L40–49;149–150;186–203;224–231",
+          "ingredientes_medidas": "Bicarbonato e limão, OU vinagre de maçã depois de sabão para madeira; água em barro natural como recipiente; sabão sólido de azeite e outras opções de vinagre/bicarbonato sem doses. Frascos de vidro para geladeira/congelar sem parâmetros; duas tábuas para carne versus alimentos crus.",
+          "metodo_tempo_rendimento": "Passar bicarbonato/esfregar limão/enxaguar ou vinagre após lavar, sol citado; limpeza forno contém salto grandeL196–197. Lavagem mãos/superfícies e vinagre após cru são narrativas sem concentração/tempo de contato/validação.",
+          "variantes_limites": "Não protocolo de descontaminação/potabilidade/armazenamento ou receita de misturar todos agentes. Não validar que natural/biodegradável não faz mal ou que vinagre basta contra patógenos. Esponja/lufa é limpeza, não ingrediente alimentar."
+        }
+      ],
+      "carbohydrates": "Açúcar/chocolate/leite, geleias/doce de leite, massa/batatas citados sem doses/macros ou adoçantes alternativos. Sem baixo carboidrato inferido por panela/metal ou texto de marca caldo/fermentos.",
+      "ads_and_promotions": "Abertura marca caldo/fermentos e credenciais; felicitação episódio500WiseTraditions em inglês sem leitura transferida. L116–126 pacote gratuito, doações, Salud10/desconto10 dólares/membresia. Episódio anterior vinagre/experimentos internet, marcas/garagesale/cursos e sites citados não examinados. L247–265 canais/site/contatos/recursos/membresia/aviso informativo; sem contatos/identidades privadas nos derivados.",
+      "claims_and_evidence": "Opiniões/recomendações técnicas, mecanismos e referências a experimentos/tecnologia sem artigo primário, teste de migração/material, laudo microbiológico/composição, certificado ou norma sanitária examinados. Não validar microondas destruir nutrientes/água, inocuidade absoluta de materiais, efeito nutricional do metal ou segurança de higiene por tradição.",
+      "uncertainties": [
+        "L35–39/06:23–09:50cuidados da madeira têm saltos grandes e perdas; não completar recomendações de manutenção.",
+        "L90/20:11–21:16gordura/uma hora/temperatura em cura do ferro materialmente corrompidos, não inventar forno/graus/óleo de origem desconhecida.",
+        "L196–203/39:21–42:35receita/combinação de limpeza do forno tem salto grande; não reconstruir mistura ou dose.",
+        "L109nome bolinha brasileira esquecido, não resolver por combinação leite/chocolate;L91–92ácido/vinagre genérico não ingrediente confirmado de molho.",
+        "Cru/contaminação cruzada e produtos de limpeza não são fichas alimentares; tempo de1hora cura do utensílio não vai ao caldo. Ausências de tempo/temperatura de preparos são legítimas. Sem ASRnova/escuta."
+      ],
+      "decision": "Alvo caldo em recipiente e vários usos culinários parciais; manutenção/limpeza com defeitos específicos e segurança não validadas, sem parâmetros transferidos."
+    },
+    {
+      "item_id": "ES20F14",
+      "episode": 80,
+      "guid": "053a5b68-cf71-4c37-b49f-4d5c17afcce0",
+      "version": "original_v3",
+      "rss": {
+        "guid": "053a5b68-cf71-4c37-b49f-4d5c17afcce0",
+        "title": "80: Salud y Bienestar Mediante la Autoeducación con Ana De Azcárate",
+        "author": "Fundación Weston A. Price con Alberto Medina y Anette Ruiz",
+        "pubDate": "Wed, 13 Nov 2024 10:00:00 +0000",
+        "page": "https://sabiastradiciones.libsyn.com/80-salud-y-bienestar-mediante-la-autoeducacin",
+        "media": "https://traffic.libsyn.com/secure/sabiastradiciones/Ep.80_Autoeducarse_Ana_de_Azcarate.mp3?dest-id=863873",
+        "duration": "43:09",
+        "length": "30456970"
+      },
+      "identity_sha256_utf8": {
+        "guid": "350aadaa3a44f253b62d34beba516cdb5c2bdec3e80dfa86c12497d539eef9a7",
+        "page_url": "4db2b09f69f6ac5e6657241e438475acf035c6bae047929cb8eaa8ffc8cf5ec3",
+        "media_url": "39b797e37bd1ea01f88d43523e5e2e7fcb2f2062ffc27d14bde465363d224973"
+      },
+      "source_metadata_sha256": {
+        "fixed_catalog": "513e646658a518feabcb5c8605d2c8beccd85e26a355647fa0f1367aec6890d0",
+        "rss_snapshot": "35b873badf5f5eb6a311b5f6d04c68e995066b99af3515fec0dc346c59f0efd5",
+        "audio_catalogue": "d16de80bc4063d0ae5f81eccd62d22568faaa96340e278cc6e3fb53f9104a3e6"
+      },
+      "originals": {
+        "txt": {
+          "file_basename": "es-80.txt",
+          "sha256": "92c506980baf04bc2c174ee5365f227954a58ee5745893fab3a369068976aea2",
+          "bytes": 25530
+        },
+        "mp3": {
+          "file_basename": "es-80.mp3",
+          "sha256": "e9516223c7815ca1f24cab9649405988ef86803741e4d9dcbe1fdb564c21a198",
+          "bytes": 30456970
+        },
+        "log": {
+          "file_basename": "es-80.log",
+          "sha256": "9190b06cd565c23b147fd643c40162159ceac01ba3124019cf9c297d95c9f2b7",
+          "bytes": 792
+        },
+        "verified": {
+          "file_basename": "es-80.verified.json",
+          "sha256": "75b0b4518573f81d8fe4b39fbd7b120f3aa5da617900ee671103e0a24a8c8d14",
+          "bytes": 411
+        }
+      },
+      "verified_metadata": {
+        "episode": 80,
+        "guid": "053a5b68-cf71-4c37-b49f-4d5c17afcce0",
+        "title": "80: Salud y Bienestar Mediante la Autoeducación con Ana De Azcárate",
+        "source": "https://sabiastradiciones.libsyn.com/80-salud-y-bienestar-mediante-la-autoeducacin",
+        "status": "verified",
+        "duration": 2588.632531,
+        "duration_display": "00:43:09",
+        "first": "00:00:01",
+        "last": "00:43:00",
+        "timestamp_lines": 194,
+        "media_bytes": 30456970
+      },
+      "actual_language": "Spanish predominant with mixed/noisy passages",
+      "observed_language_notes": "Espanhol predominante; respostas entre L28–50 e139–142 misturadas/ruidosas, sem conferir áudio.",
+      "whole_available_asr_read": true,
+      "read_ranges_inclusive": [
+        [
+          1,
+          194
+        ]
+      ],
+      "display_units": [
+        {
+          "local_label": "ES20F14-U1",
+          "range_inclusive": [
+            1,
+            118
+          ],
+          "first_timestamp_text": "00:00:01",
+          "last_timestamp_text": "00:27:46",
+          "numbered_payload_sha256_utf8": "97cf4b1f25bf01f2b5a239775965ea90600c05fdc3fedf2a917c5ca0c990c60e",
+          "actually_displayed_untruncated_and_read": true,
+          "provider_chunk_id": "83c1af"
+        },
+        {
+          "local_label": "ES20F14-U2",
+          "range_inclusive": [
+            119,
+            194
+          ],
+          "first_timestamp_text": "00:28:20",
+          "last_timestamp_text": "00:43:00",
+          "numbered_payload_sha256_utf8": "fce9c404e56ab7b69e4e483425e180d06a2d6d4228b9485fec030585eae9d863",
+          "actually_displayed_untruncated_and_read": true,
+          "provider_chunk_id": "f18413"
+        }
+      ],
+      "source_lines": 194,
+      "source_chars": 25210,
+      "first_timestamp_text": "00:00:01",
+      "last_timestamp_text": "00:43:00",
+      "proof": {
+        "reader": "delegated_agent",
+        "record_basename": "ES20F14.json",
+        "record_sha256": "4fd1ebe95036942521b3ce61084e7b64733ead37de830a96b3e0b1393e640b17",
+        "individual_manifest_sha256": "20e084b7c7c6ddfc3006ccf21cc2ad3fb0dd19a2e3f119fd43b8fc40c3f4f41f",
+        "listening_performed": false,
+        "retranscription_performed": false,
+        "historical_asr_command": "Not executed by this reader; command history not reconstructed as fact. Original log hashed and preserved.",
+        "discarded_truncated_attempts_recovered": [
+          {
+            "attempt": "ES20F14 U1 before context compaction",
+            "provider_chunk_id": null,
+            "reason": "Global context output truncation; no payload available to reader, not counted. Entire U1 recovered in83c1af."
+          }
+        ]
+      },
+      "other_versions_in_private_baseline": [],
+      "summary_own_words": "Autodidatismo, livros físicos/digitais, editora e comunidade de alimentação tradicional; história pessoal de saúde e plantas domésticas.",
+      "culinary_own_words": "Fermentos em refeições e banha de porco aparecem sem fórmula. Conselho final é cozinhar; não há receita de caldo/gelatina ou preparação com medidas.",
+      "preparations": [
+        {
+          "preparo": "Fermentos nas refeições",
+          "classe": "hábito alimentar mencionado sem fórmula",
+          "localizador": "L42–50/11:17–14:19",
+          "ingredientes_medidas": "Fermentos de distintos tipos não identificados, sem ingredientes ou quantidades.",
+          "metodo_tempo_rendimento": "Hábito de consumo/comunidade de fermentação, sem processo, tempo, temperatura ou rendimento.",
+          "variantes_limites": "L48–50 ruidosas não permitem completar tipos/culturas pela bibliografia ou outros episódios."
+        },
+        {
+          "preparo": "Óleos macerados de plantas",
+          "classe": "uso pessoal fitoterápico crítico, não ficha alimentar operacional",
+          "localizador": "L31–39/05:57–10:12",
+          "ingredientes_medidas": "Plantas/colheita e óleo não identificados; sândalo/lavanda citados antes em aromaterapia, sem vínculo confirmado com maceração.",
+          "metodo_tempo_rendimento": "Colher e macerar para produzir óleos de uso pessoal, sem veículo, proporção, tempo, calor ou rendimento.",
+          "variantes_limites": "Não certificar espécie, uso oral ou receita culinária; relação entre trechos sofre ruído/lacunas."
+        }
+      ],
+      "carbohydrates": "Banha/manteiga/margarina são comparação de gorduras, sem dose/receita. Açúcar/amido/adoçantes/macros não especificados em preparação.",
+      "ads_and_promotions": "Credenciais e divulgação de editora Diente de León, traduções/livros/cursos/conferências/autores, sem abrir livros. L77–85 pacote informativo e doações/membresia/desconto10 dólares; código não recuperado, não importar. L148–171 incentivo a associar/conferência/comprar livros. L175–194 canais/recursos/membresia/aviso; contatos excluídos dos derivados.",
+      "claims_and_evidence": "Testemunho pessoal, opiniões e publicidade; nenhuma análise nutricional, ensaio clínico, livro ou estudo primário examinados. Não validar mecanismos autoimunes, aromaterapia, GAPS ou eficácia terapêutica de livros.",
+      "uncertainties": [
+        "L28–50/04:11–14:19 relações de sintomas, plantas, óleos e fermentos perdidas ou misturadas; preservar limitação, sem fórmula inventada.",
+        "L139–142/34:01–36:42 nomes e narrativa ruidosos; não transferir conteúdo dos livros/edições.",
+        "L51–56/15:44–16:15 banha de porco contraposta a margarina/manteiga, sem método de renderização.",
+        "Preparações/alimentos do relato de furacãoL128 não são identificados; não extrair conservação inexistente."
+      ],
+      "decision": "Leitura integral; duas menções limitadas e nenhum método alimentar operacional."
+    },
+    {
+      "item_id": "ES20F15",
+      "episode": 79,
+      "guid": "bced4809-399b-491d-908a-cc5e4cc50bf0",
+      "version": "original_v3",
+      "rss": {
+        "guid": "bced4809-399b-491d-908a-cc5e4cc50bf0",
+        "title": "79: Nutrición Óptima los Primeros Mil Días de Vida con Christine Muldoon",
+        "author": "Fundacion Weston A. Price con Alberto Medina y Anette Ruiz",
+        "pubDate": "Sat, 09 Nov 2024 09:00:00 +0000",
+        "page": "https://sabiastradiciones.libsyn.com/79-nutricin-ptima-los-primeros-mil-das-de-vida",
+        "media": "https://traffic.libsyn.com/secure/sabiastradiciones/Ep._79_Nutricion_Optima_1000_Dias.mp3?dest-id=863873",
+        "duration": "42:46",
+        "length": "38413856"
+      },
+      "identity_sha256_utf8": {
+        "guid": "3203b2cc1fd622cde88b2b5ae4c6d16112a6fc1442ea6fc065a0b0591277f068",
+        "page_url": "03416b857fc3dcdec9a5facffe68a86d60761cf812b27baa3548700c72f37ded",
+        "media_url": "7aea6d54baacc033b83af4998943c1730ad4146f589e1b4e7550bf3792173f07"
+      },
+      "source_metadata_sha256": {
+        "fixed_catalog": "513e646658a518feabcb5c8605d2c8beccd85e26a355647fa0f1367aec6890d0",
+        "rss_snapshot": "35b873badf5f5eb6a311b5f6d04c68e995066b99af3515fec0dc346c59f0efd5",
+        "audio_catalogue": "d16de80bc4063d0ae5f81eccd62d22568faaa96340e278cc6e3fb53f9104a3e6"
+      },
+      "originals": {
+        "txt": {
+          "file_basename": "es-79.txt",
+          "sha256": "b3af0dddfa96203b415b77c752d3bf68b7cb8066737b90c31a095439ac1cbde0",
+          "bytes": 30156
+        },
+        "mp3": {
+          "file_basename": "es-79.mp3",
+          "sha256": "7d78e7f49130499c88eeae6af24544058fe1cc16985101d8db3db408730e89a9",
+          "bytes": 38413856
+        },
+        "log": {
+          "file_basename": "es-79.log",
+          "sha256": "00894d8a8d5e8fae6cd33fa77d94ae7d2bda983da4f7bcaf34ad8a7237b7b342",
+          "bytes": 792
+        },
+        "verified": {
+          "file_basename": "es-79.verified.json",
+          "sha256": "ea36850954244076f852f5110c81c0a7b835919e72536ebb4ddbca7b95a1af3a",
+          "bytes": 418
+        }
+      },
+      "verified_metadata": {
+        "episode": 79,
+        "guid": "bced4809-399b-491d-908a-cc5e4cc50bf0",
+        "title": "79: Nutrición Óptima los Primeros Mil Días de Vida con Christine Muldoon",
+        "source": "https://sabiastradiciones.libsyn.com/79-nutricin-ptima-los-primeros-mil-das-de-vida",
+        "status": "verified",
+        "duration": 2565.421542,
+        "duration_display": "00:42:45",
+        "first": "00:00:01",
+        "last": "00:42:37",
+        "timestamp_lines": 236,
+        "media_bytes": 38413856
+      },
+      "actual_language": "Spanish predominant with localized mixed/noisy passages",
+      "observed_language_notes": "Espanhol predominante; trechos mistos/ruidosos em apresentações, comparação de caldos, sinais infantis e refeições.",
+      "whole_available_asr_read": true,
+      "read_ranges_inclusive": [
+        [
+          1,
+          236
+        ]
+      ],
+      "display_units": [
+        {
+          "local_label": "ES20F15-U1",
+          "range_inclusive": [
+            1,
+            120
+          ],
+          "first_timestamp_text": "00:00:01",
+          "last_timestamp_text": "00:23:18",
+          "numbered_payload_sha256_utf8": "9900161e3c579048d178dcc17da06e830f35338a2bf199aee36ca7861c368063",
+          "actually_displayed_untruncated_and_read": true,
+          "provider_chunk_id": "874802"
+        },
+        {
+          "local_label": "ES20F15-U2",
+          "range_inclusive": [
+            121,
+            236
+          ],
+          "first_timestamp_text": "00:23:36",
+          "last_timestamp_text": "00:42:37",
+          "numbered_payload_sha256_utf8": "d19f5bd554bcf3b744456c68be8fcab924ac7d6c6d945461193c1c8926f7aa51",
+          "actually_displayed_untruncated_and_read": true,
+          "provider_chunk_id": "69b7e2"
+        }
+      ],
+      "source_lines": 236,
+      "source_chars": 29611,
+      "first_timestamp_text": "00:00:01",
+      "last_timestamp_text": "00:42:37",
+      "proof": {
+        "reader": "delegated_agent",
+        "record_basename": "ES20F15.json",
+        "record_sha256": "0b3ff0da6e5835e626e79d1b63b216b3f6428f337626471cc5b7e9bc815fca87",
+        "individual_manifest_sha256": "9ec2de40b05bee75dd13e960e2da86e3c6869759c7507d110d199ab7e519ebf6",
+        "listening_performed": false,
+        "retranscription_performed": false,
+        "historical_asr_command": "Not executed by this reader; command history not reconstructed as fact. Original log hashed and preserved.",
+        "discarded_truncated_attempts_recovered": []
+      },
+      "other_versions_in_private_baseline": [],
+      "summary_own_words": "Entrevista sobre nutrição pré-concepcional, primeiros1000dias, alimentação complementar e seletividade infantil.",
+      "culinary_own_words": "Seis conjuntos de preparos/usos preservados somente como contexto infantil crítico, incluindo caldos, tutano20minutos, fígado e cereais em caldo. Nenhuma ficha adulta operacional.",
+      "preparations": [
+        {
+          "preparo": "Gema de ovo",
+          "classe": "contexto infantil crítico; extração documental, não ficha alimentar operacional",
+          "localizador": "L35–39/09:00–09:35",
+          "ingredientes_medidas": "Um ovo, só gema oferecida; um pouco de sal, sem dose.",
+          "metodo_tempo_rendimento": "Entrevistada descreve ovo frito com gema não cozida; tempo, gordura, temperatura e rendimento não dados.",
+          "variantes_limites": "Alegações digestivas/nutritivas e adequação infantil não verificadas; não orientar oferta crua."
+        },
+        {
+          "preparo": "Fígado na gordura/purê ou tiras",
+          "classe": "contexto infantil crítico; extração documental, não ficha alimentar operacional",
+          "localizador": "L40–42/09:42–10:16",
+          "ingredientes_medidas": "Pedacinho pequeno de fígado bovino OU galinha OU pato; manteiga OU banha; um pouco de sal e manteiga no purê, sem massas.",
+          "metodo_tempo_rendimento": "Cozimento na gordura, alternativa amassada como purê ou cortada em tirinhas; sem tempo/temperatura/rendimento.",
+          "variantes_limites": "Opções descritas para bebê, sem validação de segurança/nutrição ou adaptação adulta."
+        },
+        {
+          "preparo": "Tutano assado e batido",
+          "classe": "contexto infantil crítico; extração documental, não ficha alimentar operacional",
+          "localizador": "L44–50/10:32–11:28",
+          "ingredientes_medidas": "Tutano no osso sem espécie, número ou peso; um pouco de sal.",
+          "metodo_tempo_rendimento": "Relato de bandeja no forno por cerca de20minutos até cinza/branco; retirar do osso e bater até branco/cremoso. Temperatura/escala/tempo de bater/rendimento ausentes; colheradas como oferta sem quantidade.",
+          "variantes_limites": "Cor e20minutos não demonstram parâmetro sanitário; relato explicitamente infantil."
+        },
+        {
+          "preparo": "Caldo de osso e caldo de carne",
+          "classe": "contexto infantil crítico; extração documental, não ficha alimentar operacional",
+          "localizador": "L25–32/07:00–08:20;L51–72/11:43–13:46;L146/27:32;L188/35:36",
+          "ingredientes_medidas": "Caldo de osso: só osso não especificado. Meatstock: bom pedaço de carne com osso e água filtrada, sem proporções/peso/espécie para carne genérica.",
+          "metodo_tempo_rendimento": "Osso:24horas OU48horas como exemplos longos. Carne: primeiro máximo3horasL67; frango2horasL68; carne máximo4horasL69, divergência preservada. Temperatura/fogo/equipamento/rendimento/conservação ausentes.",
+          "variantes_limites": "L72ruído perde comparação entre caldos; não resolver qual é mais nutritivo. Glicina/glutationa/prolina e fechar intestino são alegações sem ensaio/composição examinados. Fermentos citados sem fórmula."
+        },
+        {
+          "preparo": "Aveia e arroz de molho/cozidos em caldo",
+          "classe": "contexto infantil crítico; extração documental, não ficha alimentar operacional",
+          "localizador": "L138/26:06;L154–160/28:55–29:55",
+          "ingredientes_medidas": "Aveia, caldo, muita gordura/manteiga e carne ou creme; arroz, caldo e opcional um pouco de alga sem identificação/dose; água de remolho não quantificada.",
+          "metodo_tempo_rendimento": "Remolho e cozimento em caldo sem tempo, temperatura, proporções ou rendimento. Conselho de introdução: arroz após mínimo1ano; fala geral a partir12meses, relato pessoal só2anos.",
+          "variantes_limites": "Frequências/idades não recomendação validada. Alternativas não definem equivalência ou receita lowcarb; aveia/arroz são amidos."
+        },
+        {
+          "preparo": "Vegetais cozidos com gordura e opções de café da manhã",
+          "classe": "contexto infantil crítico; extração documental, não ficha alimentar operacional",
+          "localizador": "L147–153/27:43–28:47;L196–200/36:59–38:01",
+          "ingredientes_medidas": "Vegetais não especificados com muita gordura; sardinhas, anchovas, ovas pequenas, iogurte integral, cottage e conservas de mariscos citados sem doses; ASR trufa na lista de pescados não corrigida.",
+          "metodo_tempo_rendimento": "Cozimento genérico dos vegetais e alimentos comerciais, sem método/tempo/temperatura/rendimento.",
+          "variantes_limites": "Produtos enlatados/defumados e alegações de micronutrientes não são fórmulas caseiras nem adequação infantil demonstrada."
+        }
+      ],
+      "carbohydrates": "Aveia/arroz/farinhas/pães/panquecas/bolachas/doces citados; sem açúcar/adoçantes em fórmula específica e sem macros. Melhoria nutritiva alegada não elimina amido. Algas/creme opcionais sem doses.",
+      "ads_and_promotions": "Credenciais e podcast Modern Ancestral Mamas;L84–93pacote gratuito/folheto, doações e Salud10/desconto10dólares. Livro de Price/fotos recomendados, não abertos. L203–214promoção de utensílios/vidro/cerâmica, sem laudos. L216–236projeto/canais/recursos/membresia/aviso, contatos omitidos.",
+      "claims_and_evidence": "Opiniões, mecanismos e estudos não identificados/examinados, história familiar e orientações clínicas. Sem análise de nutrientes, avaliação individual, estudos de reflexo/engasgo, diretriz sanitária ou rótulo examinados; sinais de engasgo e alimentação infantil não validados.",
+      "uncertainties": [
+        "L65–69caldo: osso24/48h; carne máximo3h, frango2h e carne máximo4h; preservar divergência interna.",
+        "L72/13:46comparação nutritiva truncada/ruidosa sem conclusão recuperável.",
+        "L74–77/15:10–15:47 sinais de engasgo/cores contraditórios; não transformar em orientação de emergência.",
+        "L106/19:37terceiro sinal de prontidão perde complemento. L12418meses a34anos eL15411,12meses preservados literalmente, sem inferir faixa.",
+        "L151trufa na lista de pescados eL203–204conselho/silla parcialmente perdido; não completar com outra versão.",
+        "Cozimento de tutano tem20minutos, não temperatura; ausência desta é legítima no texto legível."
+      ],
+      "decision": "Leitura integral; contexto infantil crítico com todas medidas explicitadas, sem adaptação a receitas adultas."
+    },
+    {
+      "item_id": "ES20F16",
+      "episode": 78,
+      "guid": "a2c78b34-4a26-4c22-904b-e34ee9af9068",
+      "version": "original_v3",
+      "rss": {
+        "guid": "a2c78b34-4a26-4c22-904b-e34ee9af9068",
+        "title": "78: Si No te Mueves, te Enfermas con el Dr. Diego Martínez Conde",
+        "author": "Fundación Weston A. Price con Alberto Medina y Anette Ruiz",
+        "pubDate": "Wed, 06 Nov 2024 09:00:00 +0000",
+        "page": "https://sabiastradiciones.libsyn.com/78-si-no-te-mueves-te-enfermas",
+        "media": "https://traffic.libsyn.com/secure/sabiastradiciones/Ep._78_Movimiento_Corporal.mp3?dest-id=863873",
+        "duration": "46:31",
+        "length": "35635067"
+      },
+      "identity_sha256_utf8": {
+        "guid": "3ff1b033d1c667e171adbaa80aabbd74c17a638c90e0a29f9d07b4f7671235e1",
+        "page_url": "32167a13770f350ef3c53c8336d43c7a27bf30b14237ff6447d7c7274a147d34",
+        "media_url": "df30b6a08c5bd08f9a34012c0d96e7c2d9cd008e3663673693f1586702bccbba"
+      },
+      "source_metadata_sha256": {
+        "fixed_catalog": "513e646658a518feabcb5c8605d2c8beccd85e26a355647fa0f1367aec6890d0",
+        "rss_snapshot": "35b873badf5f5eb6a311b5f6d04c68e995066b99af3515fec0dc346c59f0efd5",
+        "audio_catalogue": "d16de80bc4063d0ae5f81eccd62d22568faaa96340e278cc6e3fb53f9104a3e6"
+      },
+      "originals": {
+        "txt": {
+          "file_basename": "es-78.txt",
+          "sha256": "99be4ef7098ae7120c9587e1d8678dab02da190daa08fabfa86f3465d86a594c",
+          "bytes": 42527
+        },
+        "mp3": {
+          "file_basename": "es-78.mp3",
+          "sha256": "6b976959f9e2cc137e457a0bec02c41837cb2ab85fb87ececbd1ffcaf7cb0fe3",
+          "bytes": 35635067
+        },
+        "log": {
+          "file_basename": "es-78.log",
+          "sha256": "4a42aba6a88ce6868a6be865187eefa8af859cddf2405ab49ff71bba6acf3f8e",
+          "bytes": 842
+        },
+        "verified": {
+          "file_basename": "es-78.verified.json",
+          "sha256": "a5a2a0e557d27f605bd8145a4e8220b6992f498f317815acb2015527ce624002",
+          "bytes": 392
+        }
+      },
+      "verified_metadata": {
+        "episode": 78,
+        "guid": "a2c78b34-4a26-4c22-904b-e34ee9af9068",
+        "title": "78: Si No te Mueves, te Enfermas con el Dr. Diego Martínez Conde",
+        "source": "https://sabiastradiciones.libsyn.com/78-si-no-te-mueves-te-enfermas",
+        "status": "verified",
+        "duration": 2790.606213,
+        "duration_display": "00:46:31",
+        "first": "00:00:01",
+        "last": "00:46:22",
+        "timestamp_lines": 313,
+        "media_bytes": 35635067
+      },
+      "actual_language": "Spanish predominant with localized mixed/noisy passages",
+      "observed_language_notes": "Espanhol predominante, mistura/ruído localizado em introdução, narrativas e fim.",
+      "whole_available_asr_read": true,
+      "read_ranges_inclusive": [
+        [
+          1,
+          313
+        ]
+      ],
+      "display_units": [
+        {
+          "local_label": "ES20F16-U1",
+          "range_inclusive": [
+            1,
+            110
+          ],
+          "first_timestamp_text": "00:00:01",
+          "last_timestamp_text": "00:16:31",
+          "numbered_payload_sha256_utf8": "18f235638d80b738eaa139340da2f6dbd95141cb9b4815aeae784c218712b90c",
+          "actually_displayed_untruncated_and_read": true,
+          "provider_chunk_id": "fa727f"
+        },
+        {
+          "local_label": "ES20F16-U2",
+          "range_inclusive": [
+            111,
+            227
+          ],
+          "first_timestamp_text": "00:16:34",
+          "last_timestamp_text": "00:33:49",
+          "numbered_payload_sha256_utf8": "63d9f0d717139d2743dab504c8facbb9a9641e373b2ba29297bab2fb8f7b96bf",
+          "actually_displayed_untruncated_and_read": true,
+          "provider_chunk_id": "27b211"
+        },
+        {
+          "local_label": "ES20F16-U3",
+          "range_inclusive": [
+            228,
+            313
+          ],
+          "first_timestamp_text": "00:33:51",
+          "last_timestamp_text": "00:46:22",
+          "numbered_payload_sha256_utf8": "f375420c2a5dae782acee8edae866d59525a43d88521594b6fb2d0112cba8d54",
+          "actually_displayed_untruncated_and_read": true,
+          "provider_chunk_id": "5cb7c8"
+        }
+      ],
+      "source_lines": 313,
+      "source_chars": 41843,
+      "first_timestamp_text": "00:00:01",
+      "last_timestamp_text": "00:46:22",
+      "proof": {
+        "reader": "delegated_agent",
+        "record_basename": "ES20F16.json",
+        "record_sha256": "8158353efce7c564de9adef1c6c3fa000718ea3494ee1bb900500c171d88c243",
+        "individual_manifest_sha256": "f32aee1e6a7d3305713b2edc8c6fc1d6223dd3634fdf5181e88280738ba7988c",
+        "listening_performed": false,
+        "retranscription_performed": false,
+        "historical_asr_command": "Not executed by this reader; command history not reconstructed as fact. Original log hashed and preserved.",
+        "discarded_truncated_attempts_recovered": []
+      },
+      "other_versions_in_private_baseline": [],
+      "summary_own_words": "Sedentarismo, mobilidade, força, envelhecimento e recomendações de exercício/recuperação segundo entrevistado.",
+      "culinary_own_words": "Negativo de preparo alimentar: caça/coleta/preparo genérico e colher cocos são exemplos de atividade física; beber água de nascente e tomar um trago são menções sem fórmula.",
+      "preparations": [],
+      "carbohydrates": "Sem ingredientes/quantidades culinárias, açúcar/amido/adoçante ou macros de receita. Massa muscular/gordura são tecidos corporais; pesos de exercício não ingredientes.",
+      "ads_and_promotions": "Credenciais/clínicas;L128–137pacote gratuito/folheto, doações, Salud10/desconto10dólares/membresia. TRX/rodillos e redes/treinadores promovidos sem ensaios de produto examinados. L295–313canais/recursos/membresia/aviso; contatos não publicados.",
+      "claims_and_evidence": "Opiniões profissionais, mecanismos, experiências/prescrições genéricas e relato familiar, sem estudos antropológicos/epidemiológicos/primários examinados. Números de exercícios/tempos/cargas não são culinários e não se tornam plano terapêutico validado.",
+      "uncertainties": [
+        "L171–174/23:36–25:02 narrativa de movimento/idades eL288–294/43:37–44:30 exercício final têm ruído, sem ingredientes alimentares.",
+        "L270/40:39 apoio/silla com negação possivelmente perdida; não reproduzir como instrução de segurança.",
+        "L21310,15veces eL23380,60o18anos são notações do ASR relativas a exercício/idades, sem normalização culinária.",
+        "Não há defeito de fórmula alimentar concreto que justifique nova ASR nesta leitura."
+      ],
+      "decision": "Negativo culinário integral, exercício e alegações clínicas mantidos no escopo próprio."
+    },
+    {
+      "item_id": "ES20F17",
+      "episode": 77,
+      "guid": "c50d70ab-0247-494b-8ec4-1180466ae825",
+      "version": "original_v3",
+      "rss": {
+        "guid": "c50d70ab-0247-494b-8ec4-1180466ae825",
+        "title": "77: ¿Son Seguros los Métodos Anticonceptivos Farmacológicos? con Vanessa Castillo",
+        "author": "Fundacion Weston A. Price con Alberto Medina y Anette Ruiz",
+        "pubDate": "Wed, 30 Oct 2024 09:00:00 +0000",
+        "page": "https://sabiastradiciones.libsyn.com/77-anticonceptivos-farmacolgicos-un-delito-contra-la-humanidad",
+        "media": "https://traffic.libsyn.com/secure/sabiastradiciones/Ep.77_Anticonceptivos_Farmacologicos.mp3?dest-id=863873",
+        "duration": "50:25",
+        "length": "42743440"
+      },
+      "identity_sha256_utf8": {
+        "guid": "4ee7be8461da448d104c10386afe05183963d9feaa3aec3a9c291888fdc99f95",
+        "page_url": "46ce119a45438d28b5ad7842c19778ad67d081228d50e8e484ef386449aa3d4b",
+        "media_url": "975e74a45700bc94b3855b22e07b3f24623d907e6f8f36c4eb74fe655b1251a6"
+      },
+      "source_metadata_sha256": {
+        "fixed_catalog": "513e646658a518feabcb5c8605d2c8beccd85e26a355647fa0f1367aec6890d0",
+        "rss_snapshot": "35b873badf5f5eb6a311b5f6d04c68e995066b99af3515fec0dc346c59f0efd5",
+        "audio_catalogue": "d16de80bc4063d0ae5f81eccd62d22568faaa96340e278cc6e3fb53f9104a3e6"
+      },
+      "originals": {
+        "txt": {
+          "file_basename": "es-77.txt",
+          "sha256": "b6f77f33553427ea7bce7b878f8b3fa49470b9f70735ad4b9d274cf8243b4665",
+          "bytes": 30884
+        },
+        "mp3": {
+          "file_basename": "es-77.mp3",
+          "sha256": "f8dce13c2826ad0b300579bf2c699f3da9e75b07a585a32389ebf7aaa4f229a7",
+          "bytes": 42743440
+        },
+        "log": {
+          "file_basename": "es-77.log",
+          "sha256": "8b743a6b1d59099e69bdd43b6d3478cd665f2ce867049385fc1b0c10704e6bcf",
+          "bytes": 892
+        },
+        "verified": {
+          "file_basename": "es-77.verified.json",
+          "sha256": "f422f52d5d6e77e47b0acd458977c6121daf462f3a17174bf0733ce1614323a7",
+          "bytes": 443
+        }
+      },
+      "verified_metadata": {
+        "episode": 77,
+        "guid": "c50d70ab-0247-494b-8ec4-1180466ae825",
+        "title": "77: ¿Son Seguros los Métodos Anticonceptivos Farmacológicos? con Vanessa Castillo",
+        "source": "https://sabiastradiciones.libsyn.com/77-anticonceptivos-farmacolgicos-un-delito-contra-la-humanidad",
+        "status": "verified",
+        "duration": 3024.515805,
+        "duration_display": "00:50:25",
+        "first": "00:00:00",
+        "last": "00:50:16",
+        "timestamp_lines": 204,
+        "media_bytes": 42743440
+      },
+      "actual_language": "Spanish predominant with substantial mixed/noisy passages",
+      "observed_language_notes": "Espanhol com extensas respostas inglesas/ruidosas, especialmente09–19min e36–48min; não afirmar conteúdo fiel ao áudio.",
+      "whole_available_asr_read": true,
+      "read_ranges_inclusive": [
+        [
+          1,
+          204
+        ]
+      ],
+      "display_units": [
+        {
+          "local_label": "ES20F17-U1",
+          "range_inclusive": [
+            1,
+            92
+          ],
+          "first_timestamp_text": "00:00:00",
+          "last_timestamp_text": "00:23:44",
+          "numbered_payload_sha256_utf8": "dc6f7776993775b824d5183843fd838f178ac12c52115b64d5131c33eb4bdfc3",
+          "actually_displayed_untruncated_and_read": true,
+          "provider_chunk_id": "ba1d78"
+        },
+        {
+          "local_label": "ES20F17-U2",
+          "range_inclusive": [
+            93,
+            204
+          ],
+          "first_timestamp_text": "00:23:51",
+          "last_timestamp_text": "00:50:16",
+          "numbered_payload_sha256_utf8": "a2bdb9367d5bfb24e5f597f790ab3ff9adac18c07e4dce7948448ee09407c3f7",
+          "actually_displayed_untruncated_and_read": true,
+          "provider_chunk_id": "b87053"
+        }
+      ],
+      "source_lines": 204,
+      "source_chars": 30487,
+      "first_timestamp_text": "00:00:00",
+      "last_timestamp_text": "00:50:16",
+      "proof": {
+        "reader": "delegated_agent",
+        "record_basename": "ES20F17.json",
+        "record_sha256": "fb1c3570c0432bfc429760ade73c1f86148539a73f2e1d2ba2f2b34b02f0cf7f",
+        "individual_manifest_sha256": "5fe482d1d34bd044f755a893793fa5b71117d0238732878386d8911e33043fcc",
+        "listening_performed": false,
+        "retranscription_performed": false,
+        "historical_asr_command": "Not executed by this reader; command history not reconstructed as fact. Original log hashed and preserved.",
+        "discarded_truncated_attempts_recovered": []
+      },
+      "other_versions_in_private_baseline": [],
+      "summary_own_words": "Métodos anticoncepcionais, ciclos, riscos alegados, responsabilidade compartilhada e retorno ao equilíbrio hormonal segundo entrevistada.",
+      "culinary_own_words": "Nenhuma receita de caldo/gelatina ou fórmula alimentar. Hidratação, fibras, vegetais e gorduras pertencem a conselho clínico; fígado é órgão humano no mecanismo de metabolização, não ingrediente.",
+      "preparations": [
+        {
+          "preparo": "Alimentação/hidratação em conselho pós-anticoncepcional",
+          "classe": "contexto clínico crítico, não protocolo/ficha alimentar operacional",
+          "localizador": "L150–179/36:11–43:47",
+          "ingredientes_medidas": "Água/hidratação sem volume;4a6porções de fibra sem tamanho de porção/frequência explícita; vegetais/espinafre/leguminosas, amargos como rúcula e dente-de-leão, proteínas/gorduras/fibras genéricas. Sem doses de alimentos ou suplementos.",
+          "metodo_tempo_rendimento": "Orientações de dieta e evitar óleos hidrogenados/açúcar refinado/ultraprocessados, sem preparo culinário/tempo/temperatura/rendimento.",
+          "variantes_limites": "Não prescrição de suspensão farmacológica, terapia hepática ou eficácia contraceptiva. Há ruído que perde ligação entre ingredientes/alegações; não completar protocolo."
+        }
+      ],
+      "carbohydrates": "Açúcar referido como metabolismo e restrição de refinados; legumes/fibra sem fórmula, macros ou substituto adoçante. Folato/vitaminas/minerais em lista clínica ruidosa não são ingredientes/doses alimentares.",
+      "ads_and_promotions": "Credenciais/cursos método sintotérmico;livro This Is Your Brain on Birth Control recomendadoL131–133não aberto, estudos citados não lidos. L105–115pacote gratuito/folheto, doações, Salud10/desconto10dólares/membresia. FinalL188–204projetos/podcast/recursos/membresia/aviso; contatos omitidos.",
+      "claims_and_evidence": "Opiniões/experiência e estatísticas citadas sem estudos identificados/examinados, sem diretrizes atuais ou ensaios/rótulos de fármacos. Não validar risco de câncer/suicídio, vitamina-deficiência, mecanismo contraceptivo, retirada abrupta ou efetividade de métodos.",
+      "uncertainties": [
+        "L36–58/07:58–17:15 eL116–120/27:44–29:23 respostas farmacológicas apresentam lacunas/ruído.",
+        "L165lista de vitaminas repete V2/vitaminaA, não corrigir para outros nutrientes.",
+        "L170–179/40:52–43:47 protocolo/retirada/hidratação/fibra muito ruidosos;4a6porções preservadas com unidade porção não definida e sem uso operacional.",
+        "L54cada28years/L61cada28daños, L1585,10anos são notações ruidosas, não converter para calendários/doses.",
+        "Defeitos clínicos concretos não são perda de fórmula culinária; não gerar ASR meramente para contagem."
+      ],
+      "decision": "Leitura integral; negativo de receita, conselho alimentar clínico isolado criticamente."
+    },
+    {
+      "item_id": "ES20F18",
+      "episode": 76,
+      "guid": "9c8f4c36-8e44-41c2-9bc3-a409f611ea41",
+      "version": "original_v3",
+      "rss": {
+        "guid": "9c8f4c36-8e44-41c2-9bc3-a409f611ea41",
+        "title": "76: Guía para Entender los Disruptores Hormonales con Ximena De La Serna",
+        "author": "Fundación Weston A. Price con Alberto Medina y Anette Ruiz",
+        "pubDate": "Wed, 23 Oct 2024 09:00:00 +0000",
+        "page": "https://sabiastradiciones.libsyn.com/76-los-disruptores-endocrinos-toxinas-en-todas-partes",
+        "media": "https://traffic.libsyn.com/secure/sabiastradiciones/Ep._76_Disruptores_Endocrinos.mp3?dest-id=863873",
+        "duration": "47:00",
+        "length": "38826977"
+      },
+      "identity_sha256_utf8": {
+        "guid": "7de1b65d797c02f26385d1ca114b166196f5941b500de2684bedf72a323b4ab5",
+        "page_url": "9f517e1cb11f4becaae1132d3c938b9f8448e823397ef8b101a4817f859a60e6",
+        "media_url": "e368daa2730e17771080f6bc296ef19de2b8a2de56542a03aac127ec066737a6"
+      },
+      "source_metadata_sha256": {
+        "fixed_catalog": "513e646658a518feabcb5c8605d2c8beccd85e26a355647fa0f1367aec6890d0",
+        "rss_snapshot": "35b873badf5f5eb6a311b5f6d04c68e995066b99af3515fec0dc346c59f0efd5",
+        "audio_catalogue": "d16de80bc4063d0ae5f81eccd62d22568faaa96340e278cc6e3fb53f9104a3e6"
+      },
+      "originals": {
+        "txt": {
+          "file_basename": "es-76.txt",
+          "sha256": "ffa9449ba53f288a368c8ab991724c6138f38f13f6b1ee5f19e8bec30a6f2c06",
+          "bytes": 38762
+        },
+        "mp3": {
+          "file_basename": "es-76.mp3",
+          "sha256": "f17f039bf0aeff71bc07339e733a8b9d63c8f5aa343f5d51c4c83489ed0ff99b",
+          "bytes": 38826977
+        },
+        "log": {
+          "file_basename": "es-76.log",
+          "sha256": "faed8d8a2af811f61d25a39f43f98c77e2fd1a5d9b2a0f0e4ee1431afafa152b",
+          "bytes": 842
+        },
+        "verified": {
+          "file_basename": "es-76.verified.json",
+          "sha256": "6c601a19ea83e81002dbad1970453fd76e9e4c74f22e47fa4a8fa7e8a1a1c665",
+          "bytes": 423
+        }
+      },
+      "verified_metadata": {
+        "episode": 76,
+        "guid": "9c8f4c36-8e44-41c2-9bc3-a409f611ea41",
+        "title": "76: Guía para Entender los Disruptores Hormonales con Ximena De La Serna",
+        "source": "https://sabiastradiciones.libsyn.com/76-los-disruptores-endocrinos-toxinas-en-todas-partes",
+        "status": "verified",
+        "duration": 2819.539569,
+        "duration_display": "00:47:00",
+        "first": "00:00:01",
+        "last": "00:46:51",
+        "timestamp_lines": 291,
+        "media_bytes": 38826977
+      },
+      "actual_language": "Spanish predominant with localized mixed/noisy passages",
+      "observed_language_notes": "Espanhol predominante com mistura/ruído sobretudo em limpeza, alimentos e finais; não inferir fidelidade de áudio.",
+      "whole_available_asr_read": true,
+      "read_ranges_inclusive": [
+        [
+          1,
+          291
+        ]
+      ],
+      "display_units": [
+        {
+          "local_label": "ES20F18-U1",
+          "range_inclusive": [
+            1,
+            111
+          ],
+          "first_timestamp_text": "00:00:01",
+          "last_timestamp_text": "00:16:51",
+          "numbered_payload_sha256_utf8": "9ce1fba8848d7e28b8b3b07aa8617822eef3d11b01f32502a127cbd7e71dd16f",
+          "actually_displayed_untruncated_and_read": true,
+          "provider_chunk_id": "a1bf5f"
+        },
+        {
+          "local_label": "ES20F18-U2",
+          "range_inclusive": [
+            112,
+            223
+          ],
+          "first_timestamp_text": "00:16:54",
+          "last_timestamp_text": "00:35:29",
+          "numbered_payload_sha256_utf8": "b423f91a2b1645d0edad1751183124d105e3d5f2857769df016076b8726fa842",
+          "actually_displayed_untruncated_and_read": true,
+          "provider_chunk_id": "2740a7"
+        },
+        {
+          "local_label": "ES20F18-U3",
+          "range_inclusive": [
+            224,
+            291
+          ],
+          "first_timestamp_text": "00:35:36",
+          "last_timestamp_text": "00:46:51",
+          "numbered_payload_sha256_utf8": "0ee66b72d8e46d5eabdc61aecb67c8f0701a0e9c1da8d01c030ca689e6bb9983",
+          "actually_displayed_untruncated_and_read": true,
+          "provider_chunk_id": "d43f97"
+        }
+      ],
+      "source_lines": 291,
+      "source_chars": 38118,
+      "first_timestamp_text": "00:00:01",
+      "last_timestamp_text": "00:46:51",
+      "proof": {
+        "reader": "delegated_agent",
+        "record_basename": "ES20F18.json",
+        "record_sha256": "4463d6eb4059707ccd2526873ba7b11227f4542ffc0ca4bb9e4719398d8b7864",
+        "individual_manifest_sha256": "a5a173067aa10252e4ffe39c54078807f87d0407e05242a8f6d41f48b79ceff7",
+        "listening_performed": false,
+        "retranscription_performed": false,
+        "historical_asr_command": "Not executed by this reader; command history not reconstructed as fact. Original log hashed and preserved.",
+        "discarded_truncated_attempts_recovered": []
+      },
+      "other_versions_in_private_baseline": [],
+      "summary_own_words": "Disruptores endócrinos alegados em tecidos, móveis, cosméticos, plásticos, água/agroquímicos/anticoncepcionais; crítica a rótulos e propostas domésticas.",
+      "culinary_own_words": "Negativo de receita/caldo/gelatina. Utensílios/plásticos e alimentos orgânicos são contextos de exposição; efeito cóctel é metáfora toxicológica, não bebida. Limpeza com água/sabão/vinagre é não alimentar.",
+      "preparations": [
+        {
+          "preparo": "Limpeza doméstica e água filtrada",
+          "classe": "higiene/técnica crítica, não ficha alimentar operacional",
+          "localizador": "L102–122/15:51–18:52;L235–236/38:26–38:41;L248–262/40:24–42:45",
+          "ingredientes_medidas": "Água e sabão/vinagre branco em lista ruidosaL119; nenhuma dose/proporção/concentração. Água filtrada sem tecnologia/especificação.",
+          "metodo_tempo_rendimento": "Conselho genérico de manter limpo e fazer produtos domésticos, sem receita, tempo, calor, rendimento ou ensaio de potabilidade.",
+          "variantes_limites": "Lista não autoriza misturar agentes nem comprova higienização alimentar; máxima comestível para limpar não torna sabão alimento."
+        }
+      ],
+      "carbohydrates": "Sem quantidades culinárias, açúcar/amido/adoçantes ou macros. Mercúrio/arsênio/metais como exemplos de natural não são ingredientes.",
+      "ads_and_promotions": "Credenciais/cursos hormonais e conferência/livros/pesquisadores citados sem abertura;L137–146pacote gratuito/folheto, doações, Salud10/desconto10dólares. Anúncio de episódio futuro sobre alternativas, prova não transferida. L273–291canais/recursos/membresia/aviso; contatos excluídos.",
+      "claims_and_evidence": "Opiniões, mecanismos, estatísticas e relatos de estudos/regulamentos sem artigo primário, laudo de água, migração de utensílio, rótulo ou norma examinados. Causalidade universal de câncer, orientação sexual/comportamento, suposta conspiração/órgãos reguladores permanecem alegações não validadas; sem recomendar alteração farmacológica ou segurança toxicológica.",
+      "uncertainties": [
+        "L119–122/17:42–18:52 relações de limpeza/alimento/contaminação perdidas em ruído.",
+        "L164/25:31temperaturas corporais36,36,26grauscentígrados e97/98Fahrenheit incertas, não corrigir/usar como temperaturas culinárias.",
+        "L212–213/33:23–33:32ASR3000partículas porbilleting com dúvida expressa de quem fala: unidade regulatória não recuperada, não converter em limite de potabilidade.",
+        "L224–226/35:36–36:38 afirmação sobre FDA/processos legais ruidosa; sem validação jurídica.",
+        "Natural/orgânico100% e categorias/demeter são rótulos discutidos, não composição/ausência de tóxico provada; nenhuma perda de fórmula culinária concreta justifica ASRnova."
+      ],
+      "decision": "Leitura integral negativa de receita; higiene/exposição em seção crítica sem operacionalizar agentes."
+    },
+    {
+      "item_id": "ES20F19",
+      "episode": 75,
+      "guid": "4d3011f6-6c53-4a27-b195-434e5541a60a",
+      "version": "original_v3",
+      "rss": {
+        "guid": "4d3011f6-6c53-4a27-b195-434e5541a60a",
+        "title": "75: Destrezas para la Autosuficiencia con Finca La Maye",
+        "author": "Fundación Weston A. Price con Alberto Medina y Anette Ruiz",
+        "pubDate": "Sat, 19 Oct 2024 09:00:00 +0000",
+        "page": "https://sabiastradiciones.libsyn.com/75-destrezas-para-la-autosuficiencia-alimentaria",
+        "media": "https://traffic.libsyn.com/secure/sabiastradiciones/Ep._75_Destrezas_Autosuficiencia.mp3?dest-id=863873",
+        "duration": "48:11",
+        "length": "38681069"
+      },
+      "identity_sha256_utf8": {
+        "guid": "230574594635023ecc60d1a53fea2b7c197905bbf067caca5030a67d8e428ac5",
+        "page_url": "0dbbb3d8d47a1259eb7a8c85dcca90df37e8ac16888038d5d422f8873fafb940",
+        "media_url": "2aa824e2416c5681b1f0b2b589152d61a8612088071ffbd74c419c6a5c52c79c"
+      },
+      "source_metadata_sha256": {
+        "fixed_catalog": "513e646658a518feabcb5c8605d2c8beccd85e26a355647fa0f1367aec6890d0",
+        "rss_snapshot": "35b873badf5f5eb6a311b5f6d04c68e995066b99af3515fec0dc346c59f0efd5",
+        "audio_catalogue": "d16de80bc4063d0ae5f81eccd62d22568faaa96340e278cc6e3fb53f9104a3e6"
+      },
+      "originals": {
+        "txt": {
+          "file_basename": "es-75.txt",
+          "sha256": "c130a39e1c2dc399d706852a2f875ac2bf3d366bc1a829c8d43c7550bed73546",
+          "bytes": 41659
+        },
+        "mp3": {
+          "file_basename": "es-75.mp3",
+          "sha256": "0174ab2cd43df9b9d89fea29d4a4d914055054ff2b370e6fa669c8d1d30377e7",
+          "bytes": 38681069
+        },
+        "log": {
+          "file_basename": "es-75.log",
+          "sha256": "163909966206270c3c69b1cfb984ac96e0e38a6881cbc3b334d1fbbdc81c274c",
+          "bytes": 867
+        },
+        "verified": {
+          "file_basename": "es-75.verified.json",
+          "sha256": "e3c385ee1432c921a4443d0e81de8f23a25249d96fc40542a429b514bf9cfc14",
+          "bytes": 400
+        }
+      },
+      "verified_metadata": {
+        "episode": 75,
+        "guid": "4d3011f6-6c53-4a27-b195-434e5541a60a",
+        "title": "75: Destrezas para la Autosuficiencia con Finca La Maye",
+        "source": "https://sabiastradiciones.libsyn.com/75-destrezas-para-la-autosuficiencia-alimentaria",
+        "status": "verified",
+        "duration": 2890.301224,
+        "duration_display": "00:48:10",
+        "first": "00:00:00",
+        "last": "00:48:01",
+        "timestamp_lines": 207,
+        "media_bytes": 38681069
+      },
+      "actual_language": "Spanish predominant with limited localized mixed/noisy passages",
+      "observed_language_notes": "Espanhol predominante; longos parágrafos corridos integralmente lidos, alguns nomes/ações ruidosos, sem áudio conferido.",
+      "whole_available_asr_read": true,
+      "read_ranges_inclusive": [
+        [
+          1,
+          207
+        ]
+      ],
+      "display_units": [
+        {
+          "local_label": "ES20F19-U1",
+          "range_inclusive": [
+            1,
+            47
+          ],
+          "first_timestamp_text": "00:00:00",
+          "last_timestamp_text": "00:11:31",
+          "numbered_payload_sha256_utf8": "9bef629b357f6afef6ecf608a96960cd917f9978fd5b71d52ae86fa6afa91ba1",
+          "actually_displayed_untruncated_and_read": true,
+          "provider_chunk_id": "74cb55"
+        },
+        {
+          "local_label": "ES20F19-U2",
+          "range_inclusive": [
+            48,
+            108
+          ],
+          "first_timestamp_text": "00:17:43",
+          "last_timestamp_text": "00:36:53",
+          "numbered_payload_sha256_utf8": "8b2b044d486e3037da159a88e323f13c94bf35cb2d51600668fdb7839ff5d6ed",
+          "actually_displayed_untruncated_and_read": true,
+          "provider_chunk_id": "5187f9"
+        },
+        {
+          "local_label": "ES20F19-U3",
+          "range_inclusive": [
+            109,
+            207
+          ],
+          "first_timestamp_text": "00:37:02",
+          "last_timestamp_text": "00:48:01",
+          "numbered_payload_sha256_utf8": "d7da96a1b81b6f0c6940e9052e8a672cc81e4dfd17d8e7fcb62c6c147242617e",
+          "actually_displayed_untruncated_and_read": true,
+          "provider_chunk_id": "b00063"
+        }
+      ],
+      "source_lines": 207,
+      "source_chars": 41032,
+      "first_timestamp_text": "00:00:00",
+      "last_timestamp_text": "00:48:01",
+      "proof": {
+        "reader": "delegated_agent",
+        "record_basename": "ES20F19.json",
+        "record_sha256": "01c3e61846236cbb1936413dbde17b5efbb7d5a3261ad03cabb98cac0b8eb0ff",
+        "individual_manifest_sha256": "3f1f8c5ad2d70b823e31f21540ea63da63ff54944de9c70ad3b9762c3cf369d5",
+        "listening_performed": false,
+        "retranscription_performed": false,
+        "historical_asr_command": "Not executed by this reader; command history not reconstructed as fact. Original log hashed and preserved.",
+        "discarded_truncated_attempts_recovered": []
+      },
+      "other_versions_in_private_baseline": [],
+      "summary_own_words": "Vida rural, comunidade, observação agrícola, abate e uso integral animal, conservas e cosméticos domésticos segundo duas produtoras.",
+      "culinary_own_words": "Oito conjuntos próprios: conservas/congelamento, lardo/presunto, pato confitado, patê de órgãos, carne untável e ovos em conserva; dois usos cosméticos isolados. Sem caldo/gelatina/tutano ou fórmula completa de conservação.",
+      "preparations": [
+        {
+          "preparo": "Conservas vegetais/congelamento animal",
+          "classe": "menção culinária sem fórmula",
+          "localizador": "L96–97/29:30–30:59",
+          "ingredientes_medidas": "Tomate/berinjela/pimentão como excedentes; produtos animais genéricos. Sem pesos/ácido/sal/açúcar.",
+          "metodo_tempo_rendimento": "Fazer conservas vegetais e preferência por congelar carnes; sem técnica de conserva, temperaturas, tempos, validade ou rendimento.",
+          "variantes_limites": "Fermentos anunciados na abertura sem fórmula no corpo. Tomate fresco em saladaL137sem receita; não inferir esterilização/segurança."
+        },
+        {
+          "preparo": "Lardo e presunto serrano",
+          "classe": "uso culinário histórico; conservação não validada",
+          "localizador": "L97/30:59–33:30",
+          "ingredientes_medidas": "Toucinho de um porco anteriormente abatido, sal e especiarias não identificadas; presunto serrano/salga da carne sem doses.",
+          "metodo_tempo_rendimento": "Lardo descrito como toucinho salgado com especiarias e consumo em torrada; presunto curado referido, sem ordem de etapas/tempo/temperatura/rendimento.",
+          "variantes_limites": "Seis anos é tempo desde abate/experiência, não cura/validade. Sem fórmula segura de cura caseira."
+        },
+        {
+          "preparo": "Pato confitado",
+          "classe": "menção culinária com gordura do mesmo animal",
+          "localizador": "L97–98/30:59–34:47",
+          "ingredientes_medidas": "Pato e gordura de pato disponíveis pelo uso do animal inteiro, sem cortes/massas/proporções/temperos.",
+          "metodo_tempo_rendimento": "Confitar é técnica citada, sem intensidade de calor/tempo/temperatura/armazenagem/rendimento.",
+          "variantes_limites": "Preferência por sabor; carne guardada congelada. Não atribuir estabilidade fora de refrigeração. Três meses/oito semanas são idades de criação de frango, não cocção."
+        },
+        {
+          "preparo": "Patê de órgãos de pato",
+          "classe": "menção culinária sem fórmula",
+          "localizador": "L98/33:30–34:47",
+          "ingredientes_medidas": "Fígado, coração, ASR vaso, testículos no contexto do pato; sem doses.",
+          "metodo_tempo_rendimento": "Produzir patê usando órgãos, sem processamento/cocção/gordura adicionada/tempo/temperatura/rendimento.",
+          "variantes_limites": "ASR vaso pode ser nome ruidoso de órgão, não certificar baço. Ingredientes de produtos comerciais não identificados nem incorporados."
+        },
+        {
+          "preparo": "Carne untável ASR riguetes",
+          "classe": "menção culinária; conservação não validada",
+          "localizador": "L99/34:47–35:24",
+          "ingredientes_medidas": "Carne muscular não especificada e sal sem dose; relativa alta concentração de solutos alegada.",
+          "metodo_tempo_rendimento": "Carne libera líquido e fica salgada; produto untável sem processo completo, gordura especificada, tempo/temperatura/rendimento.",
+          "variantes_limites": "Não renomear rillette como identidade confirmada ou importar receita/gordura de outro episódio. Base de conservação alegada não é segurança demonstrada."
+        },
+        {
+          "preparo": "Ovos em conserva ASR encurtidos",
+          "classe": "relato culinário; conservação não operacional",
+          "localizador": "L101–113/35:36–37:31",
+          "ingredientes_medidas": "Ovos; um frasco de cerca de duas dúzias no relato e dez dúzias ou mais feitas no verão. Sem líquido de conserva/ácido/sal/açúcar/proporções.",
+          "metodo_tempo_rendimento": "Conserva citada sem método de cocção, acidez, tempo/temperatura/armazenagem ou rendimento definido por fórmula. Relato de consumir frasco em uma semana.",
+          "variantes_limites": "Uma semana é consumo, não validade; referência anterior ovo cozido ou cru é receio narrado, não afirmar conserva crua. Vídeo/curso externo não aberto."
+        },
+        {
+          "preparo": "Xampu de ovo e ovos congelados",
+          "classe": "cosmética crítica; não ficha alimentar",
+          "localizador": "L145–164/41:18–42:45",
+          "ingredientes_medidas": "Ovo, mel e vinagre; às vezes argilas e óleos essenciais, sem quantidades.",
+          "metodo_tempo_rendimento": "Mistura para lavar cabelo; ovos batidos congelados para esse fim, sem método/temperatura/validade.",
+          "variantes_limites": "Ovos frescos são comidos, congelados aqui usados no cabelo; não promover mistura capilar a alimento. Ovo para curtir pele de coelho é contexto técnico separado sem método."
+        },
+        {
+          "preparo": "Hidratante de azeite/flores",
+          "classe": "cosmética crítica; não ficha alimentar",
+          "localizador": "L165/42:51–43:10",
+          "ingredientes_medidas": "Azeite produzido na finca e flores da horta não identificadas, sem doses.",
+          "metodo_tempo_rendimento": "Uso para hidratante, sem fórmula/maceração/tempo/temperatura/rendimento.",
+          "variantes_limites": "Não inferir uso oral, espécie vegetal ou inocuidade cosmética."
+        }
+      ],
+      "carbohydrates": "Torrada para lardo e cereais de ração não são receita lowcarb; ração não comida humana. Mel apenas xampu, sem dose. Nenhum adoçante alternativo/macros em receita; não inferir açúcar em conservas não especificadas.",
+      "ads_and_promotions": "Credenciais/projeto Finca La Maya, canais, curso online de abate e curso de conservas em colaboração com Somos Salvajes, vídeo de ovos não abertos. L75–85pacote gratuito/folheto/doações/Salud10/desconto10dólares/membresia. L190–207projetos/recursos/membresia/aviso, contatos omitidos.",
+      "claims_and_evidence": "Experiência doméstica e opiniões agrícolas/éticas/nutricionais, publicidade de cursos, sem laudo microbiológico/composição, processo de conserva validado, estudo primário ou vídeo/receita externa examinados. Relato de não adoecer ou mudar receio não prova segurança.",
+      "uncertainties": [
+        "L95–96/27:38–29:30 transição sobre abate/conservação tem lacuna/ruído; não completar técnica.",
+        "L98vaso no patê é nome de órgão incerto, conservar literal sem certificar baço. L99riguetes pode sugerir prato conhecido mas não identidade atestada.",
+        "L103–113não há salmoura/vinagre legível para ovos; fórmula faltante não pode vir do vídeo ou de outraASR.",
+        "L45 100,200anos é história rural ambígua, não medida culinária. L97oito semanas/três meses são criação e seis anos história, não conservação.",
+        "Ovos/cereais oferecidos aos animais e curtimento de pele não entram em receitas humanas."
+      ],
+      "decision": "Leitura integral com oito entradas, conservas sem parâmetros e cosméticos críticos sem adaptação alimentar."
+    }
+  ]
+}

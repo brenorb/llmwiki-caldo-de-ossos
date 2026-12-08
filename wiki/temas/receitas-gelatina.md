@@ -1,5 +1,7 @@
 # Gelatinas, mousses, balas e bebidas com caldo
 
+O [reparo do EP113](receitas-wapf-reparo-culinario-es6.md#ep113--gelificação-caldos-e-duas-gelatinas-de-pata) recupera duas menções distintas: doce colombiano de pata com panela/piloncillo/canela e gelatina espanhola com leite/açúcar/canela, usando pata como fonte da grenetina. Não há proporções ou método completo. Uma troca por adoçante exigiria testar textura/doses; no preparo com leite, lactose permanece. Queijo de cabeça reduzido, moldado/refrigerado não declara gelatina adicionada.
+
 No [lote PDF10b](receitas-wapf-pdf10b.md), “caldos ricos em gelatina” aparece em princípios editoriais e anúncios, sem dose, concentração medida ou fórmula de sobremesa. Não se importou para Spring 2010 a alegação comercial de 2 oz/cup da edição Winter 2016.
 
 Para usos salgados e outros preparos, o [caderno complementar WAPF](receitas-wapf-other-lote1.md) inclui molho reduzido com gelatina opcional, natilla de tutano sem açúcar listado e empanadas doces cuja massa/açúcar precisam de reformulação para menos carboidratos. As medidas originais e limites estão separados das propostas da wiki.

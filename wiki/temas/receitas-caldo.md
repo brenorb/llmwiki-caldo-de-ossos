@@ -1,5 +1,7 @@
 # Receitas de caldo de ossos
 
+Os [seis reparos ES20e](receitas-wapf-reparo-culinario-es6.md) distinguem o consomê da barbacoa, caldo da carcaça e caldo de verduras com rodelas de carne/osso/tutano. As descrições não informam proporções ou parâmetros completos. Cerca de20minutos é o tempo narrado para tutano assado em canoa, sem temperatura; não foi aplicado à panela de caldo.
+
 No [lote ES20d](receitas-wapf-audio-es20d.md), proteína de caldo é um produto citado em conversa sobre suplementos. Não há fórmula de produção, dose de gelatina ou diluição; a lista comercial contraditória foi preservada e não virou receita.
 
 O [lote PDF10b](receitas-wapf-pdf10b.md) descreve arroz cozido em caldo com manteiga, sem proporções do caldo, e recomendações culturais/comerciais sem fórmula. O preparo do arroz que conserva líquido é distinto do método de escorrer e enxaguar; nenhum fornece composição medida ou receita completa de produção do caldo.

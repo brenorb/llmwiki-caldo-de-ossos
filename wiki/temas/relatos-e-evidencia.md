@@ -1,5 +1,7 @@
 # Caldo de ossos · Relatos e evidência por desfecho
 
+Nos [episódios ES20e e reparos](../fontes/wapf-audio-es20e-leituras.md), reparar articulações após corrida, melhorar intestino/imunidade ou cobrir vitaminas são alegações das entrevistas. Não foram examinados ensaios, laudos ou rótulos que confirmem esses efeitos/teores. Degustação e memória familiar sustentam o relato culinário, sem estabelecer causalidade clínica.
+
 As alegações sobre banha, vitaminas e suplementos no [lote ES20d](../fontes/wapf-audio-es20d-leituras.md) pertencem às entrevistas. Não houve exame de laudo/rótulo ou estudo primário nesse lote; números de vitamina D por colher não são composição confirmada de banha ou caldo.
 
 O [lote PDF10b](../fontes/wapf-pdf10b-leitura.md) separa recomendação editorial, relato etnográfico secundário, resenha terapêutica e publicidade de medidas de caldo ou ensaios humanos. A resenha do GAPS e elogios ao tutano não demonstram causalidade; percentuais de fitato de grãos e estudos de soja não são resultados de consumo de caldo.

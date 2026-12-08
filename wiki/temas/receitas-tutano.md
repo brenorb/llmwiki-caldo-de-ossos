@@ -1,5 +1,7 @@
 # Tutano · Manteigas, cremes e sorvetes
 
+O [EP113 nas versões V3/Redux](receitas-wapf-reparo-culinario-es6.md) descreve tutano em fêmur longitudinal assado cerca de20minutos, sem temperatura/peso, com sal e alho/salsa opcionais. Outra preparação usa rodelas de chambarete no caldo e um osso por pessoa, sem peso. Pão/tortilla são acompanhamentos amiláceos; omiti-los seria adaptação nossa, não testada.
+
 Estas são outras possibilidades de aproveitamento dos ossos, reunidas na leitura das receitas da WAPF. **Tutano é o ingrediente; não é caldo líquido nem gelatina em pó.** As medidas culinárias não informam percentuais de colágeno, condroitina ou ácido hialurônico. [Análise específica de tutano](../fontes/weston-price-caldo-gelatina.md#afirmações-de-saúde)
 
 As sugestões para reduzir carboidratos são da wiki, sem teste ou cálculo de macros. Use manteiga e laticínios pasteurizados; para fórmulas sem cocção dos ovos, use ovos pasteurizados. A composição depende da porção, da fruta e dos produtos. [Conservação e cocção](seguranca-conservacao.md)

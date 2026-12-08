@@ -8,6 +8,9 @@
 
 ### Cozinha
 
+- [Caldo, tutano e vísceras nos vinte episódios ES20e](wiki/temas/receitas-wapf-audio-es20e.md)
+- [Duas gelatinas de pata, queijo de cabeça e bananeira: seis reparos fscript](wiki/temas/receitas-wapf-reparo-culinario-es6.md)
+
 - [Banha, biscuits, batatas e proteína de caldo: vinte episódios ES20d](wiki/temas/receitas-wapf-audio-es20d.md)
 
 - [Molho, mingau, smoothie e menções de caldo nos dez PDFs PDF10b](wiki/temas/receitas-wapf-pdf10b.md)
@@ -454,3 +457,6 @@
 - [Dez PDFs WAPF: Spring 2010, pareceres e limites do lote10b](wiki/fontes/wapf-pdf10b-leitura.md)
 
 - [Vinte ASRs ES20d: versões, autoria, inventário e limites](wiki/fontes/wapf-audio-es20d-leituras.md)
+
+- [ES20e: versões, autoria e cobertura](wiki/fontes/wapf-audio-es20e-leituras.md)
+- [Seis retranscrições completas: execução e limites](wiki/fontes/wapf-audio-reparo-culinario-es6.md)

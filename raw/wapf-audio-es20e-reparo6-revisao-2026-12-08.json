@@ -1,0 +1,641 @@
+{
+  "date": "2026-12-08",
+  "scope": "Integration of twenty existing V3 texts plus six complete Redux repairs; not whole-site completion",
+  "root_integrity": {
+    "mechanical_only_not_new_semantic_reading": true,
+    "manifests": [
+      {
+        "manifest": "manifesto-final-20e-ASR.json",
+        "sha256": "e60d8635f2b960597d3a2b5082915ba5ff02751c7a017a7cbd31a1b755c95082",
+        "files_checked": 86
+      },
+      {
+        "manifest": "manifesto-final-reparo6.json",
+        "sha256": "c76745d56715381e153be0343e3bb0b8b8e05439d3078f2ab5d2b8ba62a9e2c5",
+        "files_checked": 76
+      }
+    ],
+    "originals80_hash_bytes": 80,
+    "original_payloads53": 53,
+    "original_narrative_projections": [
+      {
+        "episode": 114,
+        "four_originals": true,
+        "payloads": 4,
+        "narrative_projection": true
+      },
+      {
+        "episode": 113,
+        "four_originals": true,
+        "payloads": 3,
+        "narrative_projection": true
+      },
+      {
+        "episode": 112,
+        "four_originals": true,
+        "payloads": 3,
+        "narrative_projection": true
+      },
+      {
+        "episode": 111,
+        "four_originals": true,
+        "payloads": 4,
+        "narrative_projection": true
+      },
+      {
+        "episode": 110,
+        "four_originals": true,
+        "payloads": 1,
+        "narrative_projection": true
+      },
+      {
+        "episode": 109,
+        "four_originals": true,
+        "payloads": 2,
+        "narrative_projection": true
+      },
+      {
+        "episode": 108,
+        "four_originals": true,
+        "payloads": 2,
+        "narrative_projection": true
+      },
+      {
+        "episode": 107,
+        "four_originals": true,
+        "payloads": 2,
+        "narrative_projection": true
+      },
+      {
+        "episode": 106,
+        "four_originals": true,
+        "payloads": 4,
+        "narrative_projection": true
+      },
+      {
+        "episode": 105,
+        "four_originals": true,
+        "payloads": 2,
+        "narrative_projection": true
+      },
+      {
+        "episode": 104,
+        "four_originals": true,
+        "payloads": 3,
+        "narrative_projection": true
+      },
+      {
+        "episode": 103,
+        "four_originals": true,
+        "payloads": 3,
+        "narrative_projection": true
+      },
+      {
+        "episode": 102,
+        "four_originals": true,
+        "payloads": 4,
+        "narrative_projection": true
+      },
+      {
+        "episode": 101,
+        "four_originals": true,
+        "payloads": 3,
+        "narrative_projection": true
+      },
+      {
+        "episode": 100,
+        "four_originals": true,
+        "payloads": 3,
+        "narrative_projection": true
+      },
+      {
+        "episode": 99,
+        "four_originals": true,
+        "payloads": 2,
+        "narrative_projection": true
+      },
+      {
+        "episode": 98,
+        "four_originals": true,
+        "payloads": 2,
+        "narrative_projection": true
+      },
+      {
+        "episode": 97,
+        "four_originals": true,
+        "payloads": 2,
+        "narrative_projection": true
+      },
+      {
+        "episode": 96,
+        "four_originals": true,
+        "payloads": 2,
+        "narrative_projection": true
+      },
+      {
+        "episode": 95,
+        "four_originals": true,
+        "payloads": 2,
+        "narrative_projection": true
+      }
+    ],
+    "private435_baseline20d_sha256": "65a5c7304f7fb02f4af7e41b30968e15f40fd399bee2a30477877869f104f4dc",
+    "private435_delta20_flags_and_locators_only": [
+      114,
+      113,
+      112,
+      111,
+      110,
+      109,
+      108,
+      107,
+      106,
+      105,
+      104,
+      103,
+      102,
+      101,
+      100,
+      99,
+      98,
+      97,
+      96,
+      95
+    ],
+    "private_counts_before": {
+      "versions": 178,
+      "GUIDs": 172
+    },
+    "private_counts_after": {
+      "versions": 198,
+      "GUIDs": 192
+    },
+    "public435_byte_identity_not_assumed": true,
+    "repair_versions_outside435": 6,
+    "repair_new_GUIDs": 0,
+    "repair_payloads20": 20,
+    "repair_ASR_blocks157": 157,
+    "repair_checks": [
+      {
+        "episode": 113,
+        "same_original_GUID_and4hashes": true,
+        "run_hash_argv_flags_fullMP3_return": true,
+        "ffprobe_logs_output_hashes": true,
+        "payloads": 4,
+        "blocks": 29,
+        "narrative_projection": true
+      },
+      {
+        "episode": 107,
+        "same_original_GUID_and4hashes": true,
+        "run_hash_argv_flags_fullMP3_return": true,
+        "ffprobe_logs_output_hashes": true,
+        "payloads": 4,
+        "blocks": 27,
+        "narrative_projection": true
+      },
+      {
+        "episode": 103,
+        "same_original_GUID_and4hashes": true,
+        "run_hash_argv_flags_fullMP3_return": true,
+        "ffprobe_logs_output_hashes": true,
+        "payloads": 3,
+        "blocks": 27,
+        "narrative_projection": true
+      },
+      {
+        "episode": 98,
+        "same_original_GUID_and4hashes": true,
+        "run_hash_argv_flags_fullMP3_return": true,
+        "ffprobe_logs_output_hashes": true,
+        "payloads": 3,
+        "blocks": 21,
+        "narrative_projection": true
+      },
+      {
+        "episode": 96,
+        "same_original_GUID_and4hashes": true,
+        "run_hash_argv_flags_fullMP3_return": true,
+        "ffprobe_logs_output_hashes": true,
+        "payloads": 3,
+        "blocks": 28,
+        "narrative_projection": true
+      },
+      {
+        "episode": 95,
+        "same_original_GUID_and4hashes": true,
+        "run_hash_argv_flags_fullMP3_return": true,
+        "ffprobe_logs_output_hashes": true,
+        "payloads": 3,
+        "blocks": 25,
+        "narrative_projection": true
+      }
+    ],
+    "failed_attempt_log_locator_map": [
+      {
+        "historical_record_file": "es-113.stdout.log",
+        "preserved_file": "es-113-attempt1-sandbox.stdout.log",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "bytes": 0
+      },
+      {
+        "historical_record_file": "es-113.stderr.log",
+        "preserved_file": "es-113-attempt1-sandbox.stderr.log",
+        "sha256": "6c88be97d2afa678873425b9fe09a23ffcc1f80ead9f54329dc96a03cb85f05d",
+        "bytes": 318
+      }
+    ],
+    "privacy_pattern_findings": [],
+    "no_ASR_or_listening_performed_by_root": true,
+    "no_Git_wiki_mutation": true,
+    "independent_QA_manifest_files": 29,
+    "root_semantic_scope": {
+      "six_Markdown_derivatives_complete": true,
+      "lines": 304,
+      "outputs": [
+        "40fa7b",
+        "bedc69",
+        "5b9461",
+        "5aa89f",
+        "42c56e"
+      ],
+      "primary_focal_lines": 115,
+      "primary_focal_versions": 6,
+      "primary_outputs": [
+        "a68770",
+        "f77166"
+      ],
+      "whole_originals_reread": false,
+      "all_raw_narratives_reread": false
+    },
+    "verifier_provenance": {
+      "derived_from_B_frozen_script_SHA256": "74bbee3ae88cbc90c692147a20d7ca3d210158ed679a8c756bbbea87eb3abc12",
+      "adaptation": "Read-only input paths redirected; results written only to root review directory; independent QA manifest added."
+    },
+    "RSS_metadata_exact_matches": 20,
+    "RSS_snapshot_SHA256": "35b873badf5f5eb6a311b5f6d04c68e995066b99af3515fec0dc346c59f0efd5"
+  },
+  "B_QA_manifest_SHA256": "4126b80af3fa875ccd99fd18c05df1ec00a6d573b04e1f213138bfe6b8423570",
+  "B_semantic_review": {
+    "complete_Markdown_lines": 304,
+    "raw_entries": 77,
+    "primary_focal_lines": 876,
+    "primary_versions": 15,
+    "new_whole_ASR_readings": 0
+  },
+  "proposals_applied_exactly": [
+    {
+      "key": "P01",
+      "severity": "factual precision, no quantified recipe changed",
+      "source_version": "EP103 original_v3",
+      "source_sha256": "bb68162113297560ab4a279396bf3f767ce27bb4c4fb35dd5c2991630d85fcb9",
+      "source_ranges": [
+        [
+          193,
+          198
+        ],
+        [
+          201,
+          207
+        ]
+      ],
+      "focal": "F08",
+      "file": "caderno-culinario-20e-ASR.md",
+      "before": "**Fígado picado (L193–198; 37:04–39:20):** fígado de boi OU frango, denominado ASR **chop livre** em festas judaicas/Páscoa, sem outros ingredientes. A história/possível receita está materialmente corrompida. Livros de Sally Fallon/Julia Child/antigos e internet não foram abertos. Fígado cru/rosado e aconselhamento clínico estão na seção crítica.",
+      "proposed_after": "**Fígado picado (L193–198; 37:04–39:20):** fígado, com espécie não declarada nessa história, denominado ASR **chop livre** em festas judaicas/Páscoa, sem outros ingredientes. A história/possível receita está materialmente corrompida. Livros de Sally Fallon/Julia Child/antigos e internet não foram abertos. Fígado cru/rosado e aconselhamento clínico estão na seção crítica.",
+      "reason": "A espécie bovina/frango é citada em orientação geral posterior de selagem/cru; não pertence ao relato do fígado picado."
+    },
+    {
+      "key": "P01a",
+      "severity": "clarification of raw combined grouping",
+      "file": "originais-20e-sanitizados.json",
+      "json_pointer": "$.items[11].preparations[6].ingredientes_medidas",
+      "before": "Fígado de boi OU frango; fígado picado chamado chop livre em festas judaicas/Páscoa é relato, sem outros ingredientes.",
+      "proposed_after": "Fígado picado chamado chop livre em festas judaicas/Páscoa é relato sem espécie ou outros ingredientes declarados. Fígado de boi OU frango é especificado depois, na orientação geral sobre selar/cru.",
+      "reason": "O raw agrupa ambas as passagens; explicitar a associação evita que o ingrediente migre para o primeiro preparo sem remover o dado da segunda passagem."
+    }
+  ],
+  "thematic_remissions_added": [
+    {
+      "key": "R01",
+      "source": "EP103 original_v3",
+      "source_sha256": "bb68162113297560ab4a279396bf3f767ce27bb4c4fb35dd5c2991630d85fcb9",
+      "ranges": [
+        [
+          25,
+          26
+        ]
+      ],
+      "focal": "F24",
+      "already_in_raw": "$.items[11].culinary_own_words",
+      "proposed_MD_own_words": "EP103 original_v3 L25–26: caldo com órgãos aparece como lembrança de recomendação quando doente, sem órgão, quantidade ou preparo. É menção clínica histórica, sem receita ou eficácia demonstrada.",
+      "count_as_recipe": false,
+      "counts_raw_preparations_unchanged": true
+    },
+    {
+      "key": "R02",
+      "source": "EP100 original_v3",
+      "source_sha256": "df1791cc3b6d654fb9b5cab465451e4418928d4584e8387164b9cf61be7d6235",
+      "ranges": [
+        [
+          174,
+          177
+        ]
+      ],
+      "focal": "F23",
+      "already_in_raw": "$.items[14].uncertainties[2]",
+      "proposed_MD_own_words": "EP100 original_v3 L174–177: o convidado prefere carne com osso em comentário sobre carne cultivada/clonagem. Não descreve preparo, caldo ou medidas, nem apresenta teste de autenticidade ou segurança.",
+      "count_as_recipe": false,
+      "counts_raw_preparations_unchanged": true
+    }
+  ],
+  "failed_attempt_log_locator_map": [
+    {
+      "historical_record_file": "es-113.stdout.log",
+      "preserved_file": "es-113-attempt1-sandbox.stdout.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "historical_record_file": "es-113.stderr.log",
+      "preserved_file": "es-113-attempt1-sandbox.stderr.log",
+      "sha256": "6c88be97d2afa678873425b9fe09a23ffcc1f80ead9f54329dc96a03cb85f05d",
+      "bytes": 318
+    }
+  ],
+  "log_scope_precision": {
+    "source": "six stderr logs, exact hashes in repairedraw",
+    "individual_markers": "transcribing chunk i/N = mensagens de progresso, não confirmação individual literal de término",
+    "completion": "done transcribing N chunks + six successful returns0 support aggregate157",
+    "limits": "Não fornecem intervalos internos por chunk nem prova de áudio íntegro/fidelidade/transcrição sem perdas."
+  },
+  "raw_original_SHA256": "c51913324e5895ccb645ed20528d4ea63bff2ddaf5519ca503314e6f2c715487",
+  "raw_public_SHA256": "a5165a9654bbc541ba4466107e9ddbab7045a921b89ff13d60281f25479c0586",
+  "repair_raw_byte_identical": false,
+  "public_table_before_SHA256": "9ea5a5c6183152846d9c581b79979afaa0b52d2b03e73d4d3b4be93ff1a90982",
+  "public_table_after_SHA256": "343909c11205060561d2c4f69005f449aa3856e21b56d60f307e75cb66c5fdeb",
+  "counts_before": {
+    "versions": 178,
+    "GUIDs": 172
+  },
+  "counts_after": {
+    "versions": 198,
+    "GUIDs": 192
+  },
+  "changes": [
+    {
+      "episode": 114,
+      "guid": "fdc12fd8-ac80-4374-8071-9483e4217bef",
+      "version": "original_v3",
+      "txt_sha256": "9638fa57f31720178797c7fef232e4ea0c519fcc2b41fe3046007d3d5c227909",
+      "pointer": "$.items[0]"
+    },
+    {
+      "episode": 113,
+      "guid": "c1481661-9da8-49c6-b6d7-9df5c5a660ac",
+      "version": "original_v3",
+      "txt_sha256": "eec7214b0a095195c7bf0d7eaf049625504b929b044211de080b7060c27c1c8c",
+      "pointer": "$.items[1]"
+    },
+    {
+      "episode": 112,
+      "guid": "134318ea-653f-4559-8d8e-2f93fa62b534",
+      "version": "original_v3",
+      "txt_sha256": "5ad1e03e702a762d54397edc5d6a98f2b1f18981d551dc397d5112df2bc22fa8",
+      "pointer": "$.items[2]"
+    },
+    {
+      "episode": 111,
+      "guid": "08e5f3cb-e218-4449-9892-4d1a23bd6765",
+      "version": "original_v3",
+      "txt_sha256": "437c54eb49456aa91c1d0449265ece8410f0054ef3adb007bcff9f74703eee5e",
+      "pointer": "$.items[3]"
+    },
+    {
+      "episode": 110,
+      "guid": "0fe926ed-82a6-4407-866b-b50bc4197155",
+      "version": "original_v3",
+      "txt_sha256": "3ed032ee80bf31d112d4ef0b76fc7754ca95f99408ef6c4eff02d19fd94a4edb",
+      "pointer": "$.items[4]"
+    },
+    {
+      "episode": 109,
+      "guid": "a848ba52-e0a0-4b63-8c29-bdf166cf7fbc",
+      "version": "original_v3",
+      "txt_sha256": "20e710cb188ba69743bf4241191cee0a91b9c0926192a139460a837ec2bf03b0",
+      "pointer": "$.items[5]"
+    },
+    {
+      "episode": 108,
+      "guid": "cea5748a-48d0-4da4-9162-f3b8f1c5e66a",
+      "version": "original_v3",
+      "txt_sha256": "63b33d1bc097ce26679a96df228766160659048b7bea549f8b35fc30d3be8b0d",
+      "pointer": "$.items[6]"
+    },
+    {
+      "episode": 107,
+      "guid": "18598a5d-418d-4704-a0fb-330062396504",
+      "version": "original_v3",
+      "txt_sha256": "696e74b2d6eab79e1e4acbf4d10d5927ab5bbb55462ba92ffa96d929d59354bc",
+      "pointer": "$.items[7]"
+    },
+    {
+      "episode": 106,
+      "guid": "2226ee96-a206-4aa9-99ae-55283f44da44",
+      "version": "original_v3",
+      "txt_sha256": "dffb0f15271b43ce8201cd13668af7dffaa2da3bcca295bac66e2d3e09b1c2f0",
+      "pointer": "$.items[8]"
+    },
+    {
+      "episode": 105,
+      "guid": "126d6941-47e0-4504-a0db-b0af1ed7cfcf",
+      "version": "original_v3",
+      "txt_sha256": "c5c896a7015d56d934d0c5dc79078865ca32346257c4b036cc20d7db080b506e",
+      "pointer": "$.items[9]"
+    },
+    {
+      "episode": 104,
+      "guid": "896434b9-2d45-45ac-bb0f-0a2d473032fe",
+      "version": "original_v3",
+      "txt_sha256": "d38af34e4db2b7f8d35e5388756034e33d3f93be216f6c1680eaf3a2a1e22504",
+      "pointer": "$.items[10]"
+    },
+    {
+      "episode": 103,
+      "guid": "2aa64b93-fed4-4036-98e9-a7a770570127",
+      "version": "original_v3",
+      "txt_sha256": "bb68162113297560ab4a279396bf3f767ce27bb4c4fb35dd5c2991630d85fcb9",
+      "pointer": "$.items[11]"
+    },
+    {
+      "episode": 102,
+      "guid": "8c144890-313e-470c-b22c-5b8b65a3b700",
+      "version": "original_v3",
+      "txt_sha256": "6c2ee03ee580ecc19c9c6bbb45f7427a3256559004361897c3ca06e47ca9e326",
+      "pointer": "$.items[12]"
+    },
+    {
+      "episode": 101,
+      "guid": "f3e60b51-029f-438c-b38b-f3ef179b7510",
+      "version": "original_v3",
+      "txt_sha256": "21017876e0de2d09b3e598961f48b0caceec0d0876d1df4fe9407db9c2e1fbb3",
+      "pointer": "$.items[13]"
+    },
+    {
+      "episode": 100,
+      "guid": "6b0a3b46-dcfb-48c1-8ff3-bebb947a4e2f",
+      "version": "original_v3",
+      "txt_sha256": "df1791cc3b6d654fb9b5cab465451e4418928d4584e8387164b9cf61be7d6235",
+      "pointer": "$.items[14]"
+    },
+    {
+      "episode": 99,
+      "guid": "67733386-7b90-493c-8ef5-795161814747",
+      "version": "original_v3",
+      "txt_sha256": "c338979121831c610548c74570015c3214afd85618c8217362d0bcfa1549f1b6",
+      "pointer": "$.items[15]"
+    },
+    {
+      "episode": 98,
+      "guid": "7164d593-ddbf-49d9-b9ec-ba8b6c5e64da",
+      "version": "original_v3",
+      "txt_sha256": "1b235cfba0a1cf5a9ee8dc8e00ecff61136695c914846dd9712843597356b341",
+      "pointer": "$.items[16]"
+    },
+    {
+      "episode": 97,
+      "guid": "1421285f-115b-4f22-b2e9-67148c738add",
+      "version": "original_v3",
+      "txt_sha256": "9c10f52e4707b472acadf018a92c5153dc9dfb317b1704e8ae0b70667e52ce24",
+      "pointer": "$.items[17]"
+    },
+    {
+      "episode": 96,
+      "guid": "b4adde7f-9ff8-4bce-9bae-af42ba667713",
+      "version": "original_v3",
+      "txt_sha256": "927a2d8b6c1d87264a0d20a69495cbb237990a433c819fb9e1d8f7fdce4b2c79",
+      "pointer": "$.items[18]"
+    },
+    {
+      "episode": 95,
+      "guid": "bea730ea-dec7-4693-842e-e5f9c941bcba",
+      "version": "original_v3",
+      "txt_sha256": "a79f2f16babc77dd61e1969d1072001bccb8ff6f9d2f6ef7b886c74a6658e122",
+      "pointer": "$.items[19]"
+    }
+  ],
+  "unchanged_rows": 415,
+  "only_changed_columns": [
+    "exact_full_reading_proof",
+    "reading_proof_locators"
+  ],
+  "previous15c_and20d_locators_preserved": true,
+  "extra_versions_outside435": 16,
+  "versions_including_extras": 214,
+  "new_GUIDs_acquired": 0,
+  "public_files_SHA256": {
+    "raw/wapf-audio-es20e-leituras-2026-12-08.json": "a5165a9654bbc541ba4466107e9ddbab7045a921b89ff13d60281f25479c0586",
+    "raw/wapf-audio-reparo-culinario-es6-2026-12-08.json": "cb4d870cbf51e5a94f866b4dcadc52249b7f1d587827df0fd28616129d67278d",
+    "raw/wapf-audio-versoes435-es20e-2026-12-08.tsv": "343909c11205060561d2c4f69005f449aa3856e21b56d60f307e75cb66c5fdeb",
+    "wiki/fontes/wapf-audio-es20e-leituras.md": "659e284a139cca0fcd2af40e6a7d3a5d1533b4e4c3500ab41de2f12f63cb17ed",
+    "wiki/fontes/wapf-audio-es20e-inventario.md": "f7026dcda9532454aca76242ccbe1cc47297e238107c1afd428712061e398750",
+    "wiki/temas/receitas-wapf-audio-es20e.md": "45463f8a3d6f8aa37baca4cca74c058d152b454d0f8b270158db2da273cdc211",
+    "wiki/fontes/wapf-audio-reparo-culinario-es6.md": "05504071cc5cb1a5eff25e9ca7ef5baaca6c46901632d7bf06fdcb3835461d36",
+    "wiki/fontes/wapf-audio-reparo-culinario-es6-inventario.md": "cc19ca5cb6dad7f5e418b917cfd8934fafb6d43f942c13cc18e62fdfd02ff7d6",
+    "wiki/temas/receitas-wapf-reparo-culinario-es6.md": "3c3f28a7ceffd0aaf28a176b9f8cfae6bbf420d0730e955617d4b73a6536bab5"
+  },
+  "status": "Reviewed; final independent projection, field, identity, privacy and link checks passed.",
+  "limits": "Integrity, ASR completion and reading are separate. No listening, clinical/food-safety/botanical validation or whole-source rereading by root/B.",
+  "repair_raw_frozen_SHA256": "e37457016eb81c7f9e3dd10e40728fb972f2eff5b15d0e9d4a01b060f0c8bdc7",
+  "repair_raw_public_SHA256": "cb4d870cbf51e5a94f866b4dcadc52249b7f1d587827df0fd28616129d67278d",
+  "additional_uncertainty_qualification": {
+    "scope": "Qualificação de inferência fonética do mesmoTXT, sem novaASR ou transferência entre preparos",
+    "raised_by": "principal; B concorda após confrontar o focalF06 já lido",
+    "source_txt_sha256": "96a4d0834f70861923d8c42804359b1e1f1fcad41a7a5e3c0e3fa6d02cc331df",
+    "source_ranges": [
+      [
+        216,
+        224
+      ]
+    ],
+    "existing_B_focal": "F06 ReduxEP113 L187–224 e248–261, sem nova íntegra",
+    "snapshot_repair_raw_sha256": "e37457016eb81c7f9e3dd10e40728fb972f2eff5b15d0e9d4a01b060f0c8bdc7",
+    "preserve_A_and_B_frozen_manifest": "4126b80af3fa875ccd99fd18c05df1ec00a6d573b04e1f213138bfe6b8423570",
+    "changes": [
+      {
+        "pointer": "$.items[0].culinary_own_words",
+        "before": "Nova leitura distingue Rillet e queijo de cabeça, recupera redução do líquido/molde/refrigeração, fervura/estiramento do doce colombiano e segunda gelatina de leite/canela/açúcar. Há curry/milanesa de peito como menções adicionais. Sem fórmulas quantificadas novas;20 minutos do tutano permanece único tempo numérico culinário específico.",
+        "after": "Nova leitura distingue Rillet e queijo de cabeça, recupera redução do líquido/molde/refrigeração, estiramento do doce colombiano e segunda gelatina de leite/canela/açúcar. Há possível referência à fervura das patas colombianas, segmentada como ir viendo em L217, mas essa etapa permanece incerta; hirviendo de L224 pertence à gelatina espanhola. Há curry/milanesa de peito como menções adicionais. Sem fórmulas quantificadas novas;20 minutos do tutano permanece único tempo numérico culinário específico."
+      },
+      {
+        "pointer": "$.items[0].preparations[10].metodo_tempo_rendimento",
+        "before": "Ferver patas e misturar com adoçante/canela; doce de Valle del Cauca, mais chicloso/mastigável porque o estiram. Sem sequência completa de extração/estiramento, concentração, tempo, temperatura, molde ou rendimento.",
+        "after": "Possível referência à fervura das patas, segmentada como ir viendo em L217; etapa incerta. Mistura com panela/piloncillo e canela e estiramento são descritos; doce de Valle del Cauca, mais chicloso/mastigável porque o estiram. Sem sequência completa de extração/estiramento, concentração, tempo, temperatura, molde ou rendimento."
+      },
+      {
+        "pointer": "$.items[0].preparations[10].variantes_limites",
+        "before": "L217 ir viendo parece segmentação ASR, contexto explicita fervura. Atletas/articulações/colágeno são alegações não medidas. Receitas internet não abertas; açúcar não substituído por adoçante.",
+        "after": "L217 ir viendo pode ser segmentação fonética de uma referência à fervura, mas a etapa não é inequívoca no ASR; não completar com hirviendo de L224, que pertence à gelatina espanhola. Atletas/articulações/colágeno são alegações não medidas. Receitas internet não abertas; açúcar não substituído por adoçante."
+      },
+      {
+        "pointer": "$.items[0].comparison_with_original_frozen_proof",
+        "before": "Original_v3 L59–61 mistura/destrói duas receitas; ReduxL70–78 as separa e nomeia como ASR Rillet e queijo de cabeça/paté de tet, com carne bovina/suína em gordura versus cabeça bovina/suína fervida com especiarias/aromáticos, líquido reduzido, molde/refrigeração. OriginalL172–176 perde segunda receita e método: ReduxL216–224 recupera fervura e estirar doce colombiano, depois gelatina de leite/canela/açúcar em Barcelona com pata bovina como fonte. Nenhuma dose/tempo/temperatura foi fabricada; variantes pertencem a preparos distintos. Cecina e curry/milanesa agora estão legíveis. Conteúdo original permanece congelado; novoASR é versão dos mesmosGUID/MP3, não prova de áudio ou GUID novo.",
+        "after": "Original_v3 L59–61 mistura/destrói duas receitas; ReduxL70–78 as separa e nomeia como ASR Rillet e queijo de cabeça/paté de tet, com carne bovina/suína em gordura versus cabeça bovina/suína fervida com especiarias/aromáticos, líquido reduzido, molde/refrigeração. OriginalL172–176 perde segunda receita e método: ReduxL216–224 recupera mistura com panela/piloncillo e canela e estiramento do doce colombiano, com possível referência à fervura segmentada como ir viendo em L217, etapa incerta. Depois há gelatina de leite/canela/açúcar em Barcelona com pata bovina como fonte; hirviendo explícito em L224 pertence somente a essa preparação. Nenhuma dose/tempo/temperatura foi fabricada; variantes pertencem a preparos distintos. Cecina e curry/milanesa agora estão legíveis. Conteúdo original permanece congelado; novoASR é versão dos mesmosGUID/MP3, não prova de áudio ou GUID novo."
+      }
+    ],
+    "ingredients_leaf_change_required": false,
+    "ingredients_reason": "Patas,panela/piloncillo e canela estão explicitamente na fala; não alterar lista ou doses ausentes. A qualificação é de método e narrativas associadas.",
+    "projection_effect": "Repairraw público deixará de ser byteidêntico ao congelado; registrar quatrofolhas e novos hashes. Base435/rawV3 sem alteração.",
+    "MD_scope": "Qualificar quadro inicial e parágrafo do doce colombiano e nota associada: possível referência incerta à fervuraL217; fervura explícitaL224 só gelatina espanhola. Não mudar fervura explícita do queijo de cabeçaL76."
+  },
+  "B_additional_uncertainty_manifest_SHA256": "68fa0b0dd16fd244fb09579e84e1e751d8fa4447d8ea9b0abda728b7d1ccf1ad",
+  "initial_projection_checks_before_uncertainty_qualification": {
+    "V3_raw_leaf_deltas": 1,
+    "V3_MD_exact_correction": true,
+    "remissions": 2,
+    "V3_preparations_unchanged": 40,
+    "repair_preparations": 37,
+    "repair_raw_byte_identical": true,
+    "changed_table_rows": 20,
+    "unchanged_table_rows": 415,
+    "GUID_counts_by_language": {
+      "en": 97,
+      "es": 95
+    },
+    "Markdown_files": 321,
+    "local_links": 3669,
+    "broken_links": 0,
+    "privacy_checked_files": 20,
+    "privacy_pattern_findings": 0,
+    "outputs": [
+      "0a8b55",
+      "f92b60"
+    ]
+  },
+  "final_projection_checks": {
+    "V3_raw_leaf_changes": 1,
+    "repair_raw_leaf_changes": 4,
+    "V3_preparations": 40,
+    "repair_preparations": 37,
+    "thematic_remissions": 2,
+    "changed_table_rows": 20,
+    "unchanged_table_rows": 415,
+    "public_file_hashes_checked": 9,
+    "privacy_checked_files": 21,
+    "privacy_pattern_findings": 0,
+    "Markdown_files": 321,
+    "local_links": 3669,
+    "broken_links": 0,
+    "outputs": [
+      "4cc9b9",
+      "fcc6bb"
+    ]
+  },
+  "independent_public_projection_review": {
+    "manifest_SHA256": "250196a80fbd14271e8eb2747d9316305f2c8269eb8c8410a8fbc3595290cda1",
+    "reviewed_QA_snapshot_SHA256": "830473025a33eb3a6d9b3d5110e8308259a854a7b7c03c1a2c0fd03b1a509bec",
+    "result": "No material finding pending",
+    "scope": "Exact public projection/deltas; not new full sixMarkdown or26ASR rereading",
+    "after_review_delta": "Only this review reference and status were added to the reviewed QA snapshot; nine source/recipe/table file hashes unchanged."
+  }
+}

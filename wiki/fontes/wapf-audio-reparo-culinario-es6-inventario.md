@@ -1,0 +1,16 @@
+# Inventário — seis reparos culinários ES20e
+
+Versões próprias dos mesmos seis GUIDs/MP3s, sem escuta, cortes ou aumento de GUIDs. Os original_v3/ES20e ficam congelados; nenhuma prova migra entre versões. [Raw sanitizado](../../raw/wapf-audio-reparo-culinario-es6-2026-12-08.json): autor/dataRSS, URLs/chaves SHA UTF-8, quatro hashes originais, ffprobe, argv/flags reais com caminhos ocultados, logs/blocos/retornos e provas de leitura.
+
+| EP | GUID literal | Fonte | MP3 inteiro (s) | Novo TXT lido | Blocos ASR / retorno |
+|---|---|---|---|---|---|
+| 113 | `c1481661-9da8-49c6-b6d7-9df5c5a660ac` | [113: Beneficios Económicos, Ecológicos y Nutricionales de Consumir y Aprovechar el Animal de Rabo a Cabo con Galia Kleiman de La Cocina de Galia](https://sabiastradiciones.libsyn.com/113-volvamos-a-aprovechar-el-animal-de-rabo-a-cabo-con-galia-kleiman-de-la-cocina-de-galia) | 3419.694308 | L1–297; 4 unidades | 29 / 0 |
+| 107 | `18598a5d-418d-4704-a0fb-330062396504` | [107: Impactos de la Gentrificación y Gourmetización de los Alimentos Tradicionales con Claudia García](https://sabiastradiciones.libsyn.com/107-los-impactos-de-la-gentrificacin-y-la-gourmetizacin-de-los-alimentos-con-claudia-garca) | 3126.101587 | L1–330; 4 unidades | 27 / 0 |
+| 103 | `2aa64b93-fed4-4036-98e9-a7a770570127` | [103: Por qué Debes Incluir Órganos en tu Dieta con Galia Kleiman de La Cocina de Galia](https://sabiastradiciones.libsyn.com/103-rganos-alimento-nutritivo-y-ancestral-con-galia-kleiman-de-la-cocina-de-galia) | 3172.812562 | L1–330; 3 unidades | 27 / 0 |
+| 98 | `7164d593-ddbf-49d9-b9ec-ba8b6c5e64da` | [98: ¿Qué Consecuencias ha Provocado la Domesticación Humana? con Galia Kleiman de La Cocina de Galia](https://sabiastradiciones.libsyn.com/98-una-reflexin-sobre-la-domesticacin-del-ser-humano-con-galia-kleiman) | 2453.231646 | L1–205; 3 unidades | 21 / 0 |
+| 96 | `b4adde7f-9ff8-4bce-9bae-af42ba667713` | [96: ¿Es posible producir carne mientras se regeneran los ecosistemas? con Warenka Smutny y Eduardo Ochoa de Vikinga Tropical](https://sabiastradiciones.libsyn.com/96-crianza-regenerativa-de-animales-para-consumo-con-vikinga-tropical) | 3191.850542 | L1–341; 3 unidades | 28 / 0 |
+| 95 | `bea730ea-dec7-4693-842e-e5f9c941bcba` | [95: Plantas Alimenticias No Convencionales, Un Recurso a Tu Alcance con Nina Duarte](https://sabiastradiciones.libsyn.com/95-plantas-alimenticias-no-convencionales-un-recurso-a-tu-alcance-con-nina-duarte) | 2888.019083 | L1–272; 3 unidades | 25 / 0 |
+
+Totais: seis versões adicionais fora435, **zero GUID novo**, 1775 linhas, 259373 caracteres e 20 unidades de leitura integral. Todas as execuções úteis terminaram em retorno0; uma tentativa anterior do EP113 falhou antes de transcrever por restrição do cache uv no sandbox, foi preservada e só foi repetida após retorno terminal. Zero reinício por timeout.
+
+Todas as saídas foram lidas incluindo anúncios, finais, repetições e ruídos. Cinco ASRs reparados têm espanhol predominante com ruído localizado; EP95 mistura longos blocos em português/espanhol. Isso não certifica língua ou fidelidade do áudio. Os intervalos de timestamps e eventuais regressões estão no raw; intervalos entre marcadores não demonstram, sozinhos, omissão do áudio.

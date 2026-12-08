@@ -1,5 +1,7 @@
 # Proveniência e critérios de evidência
 
+A [integração ES20e e seis reparos](fontes/wapf-audio-es20e-leituras.md) conserva as duas versões, seus hashes e escopos. [QA](../raw/wapf-audio-es20e-reparo6-revisao-2026-12-08.json) registra a espécie do fígado separada por contexto, duas menções sem fórmula, nomes históricos/preservados de logs e conclusão agregada de157blocos. Só vinte linhas de prova da base435 mudaram; seis novasASRs dos mesmosGUIDs ficam fora dela.
+
 A [integração ES20d](fontes/wapf-audio-es20d-leituras.md) aplica vinte deltas por GUID/versão/TXT à tabela pública efetiva. Preserva os localizadores15c e os snapshots privados; duas precisões editoriais estão no [registro de revisão](../raw/wapf-audio-es20d-revisao-2026-12-08.json). Prova de leitura do texto salvo, ASR, aquisição e escuta têm escopos separados.
 
 A [integração PDF10b](fontes/wapf-pdf10b-leitura.md) preserva dez identidades por SHA, 421 provas de página e 43 fichas culinárias/editoriais. O [QA versionado](../raw/wapf-pdf10b-revisao-2026-12-08.json) distingue o original 42/294/221, a correção 42/294/225 e o adendo 43/301/225. Correspondência e integridade não comprovam completude semântica; a menção adicional de caldo/tutano foi registrada após revisão focal.

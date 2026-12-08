@@ -1458,3 +1458,11 @@ O QA B leu todos os derivados e364linhas focais de nove versões; o principal le
 ## [2026-12-08] revisão | Completude das menções temáticas
 
 A revisão do lote PDF10b recuperou duas menções de caldo e tutano ausentes das fichas iniciais, embora a correspondência JSON/Markdown conferisse. A regra de extração em AGENTS.md passou a exigir também quadros, princípios alimentares, listas culturais, resenhas e anúncios, com classificação de alcance e revisão de completude temática. Esse controle complementa as verificações de identidade, campos e números.
+
+## [2026-12-08] ingestão | ES20e e seis reparos integrais com fscript
+
+Entraram vinte original_v3 dosEP114–95 (4.607linhas/653.105caracteres/53unidades) e seis novasASRs inteiras dosEP113/107/103/98/96/95 (1.775linhas/259.373caracteres/20unidades), lidos porA. [CadernoV3](wiki/temas/receitas-wapf-audio-es20e.md), [reparos](wiki/temas/receitas-wapf-reparo-culinario-es6.md) e [notas](wiki/fontes/wapf-audio-es20e-leituras.md) distinguem duas gelatinas de pata, queijo de cabeça, caldos, tutano e usos vegetais. Açúcar/amido originais e propostas nossas não testadas permanecem explícitos.
+
+QA B revisou6MD/77entradas e876linhas focais de15versões; principal6MD/115linhas focais de6versões. Foram conferidos162arquivos de origem,29doQA,80originais,73payloads e vinte metadadosRSS. A projeção corrige a atribuição de espécie no relato do fígado picado e acrescenta duas menções sem fórmula. Quatro folhasRedux e o caderno qualificam a possível fervura colombiana como interpretação incerta deL217, sem transferir a fervura espanhola deL224; congelados intactos. O mapa de logs preserva nomes históricos da tentativaEP113falha antes de repetir. As seis execuções úteis processaram MP3s inteiros com fscript text/raw/local, Redux,chunk120/overlap2,retorno0 e157blocos concluídos agregadamente, sem teto de duração ou escuta.
+
+Vinte deltas foram aplicados à tabela pública20d porGUID/versão/TXT, preservando415linhas e os localizadores15c/20d. Estado192GUIDs/198versões na base435; os seis reparos dos mesmosGUIDs ficam fora dela,16extras/214versões ao incluir os anteriores. Não se validaram benefícios clínicos, composição, processamento seguro, botânica ou equivalências de adoçantes. A leitura integral de todo o universo solicitado permanece pendente.

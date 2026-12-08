@@ -396,3 +396,7 @@ A [nota A124](../wiki/fontes/wapf-health-a124.md) e o [caderno de preparações]
 ## 2026-12-08 · Fechamento C123,370corpos sinalizados e união503
 
 A [nota C123](../wiki/fontes/wapf-health-corpos-c123.md), o [caderno](../wiki/temas/receitas-wapf-corpos-c123.md) e o [registro crítico](../wiki/fontes/wapf-health-corpos-c123-critico.md) documentam95editoriais/28secundários. Inventário individual inclui autoria/data,12idiomas observados, hashes e faixas;246arquivos e123bylines/datas conferidos pelo principal. A uniãoA124+B123+C123fecha370corpos selecionados, separados dos125comentários. Ganso269 não foi duplicado: [503URLs](wapf-health-negativos-provas503-2026-12-08.json) entre1022,519fora da prova pública. A fila519 continua em leitura/consolidação, sem negar achados por ausência de termos.
+
+## 2026-12-08 · Leitura integral EN249
+
+A [íntegra EN249](../wiki/fontes/wapf-audio-en249-leitura.md) acrescenta umGUID/uma versão lida:55GUIDs/58versões com prova localizada, restando371GUIDs/377versões na base426/435.551linhas/47.988caracteres e quatro hashes reconferidos, sem novaASR. Osso de corte suíno após ensopado é método parcial; relatos familiares são multicomponentes. [Delta](wapf-audio-leituras-delta-en249-2026-12-08.json).

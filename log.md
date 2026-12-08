@@ -1318,3 +1318,7 @@ Publicado [C123](wiki/fontes/wapf-health-corpos-c123.md):246hashes, faixas integ
 ## [2026-12-08] revisão | Ferramenta e rastreabilidade das transcrições
 
 As [instruções de ingestão](AGENTS.md) agora nomeiamfscript em modo textual bruto/local e exigem registrar o comando real, duração e cobertura de blocos. Gravações permanecem integrais, sem corte de duração. Comando não preservado de execução antiga é lacuna documental, sem reconstrução retroativa. Processamento e leitura mantêm provas separadas; nenhuma gravação foi retranscrita por esta alteração de instrução.
+
+## [2026-12-08] ingestão | EN249, osso suíno e relatos paleo/keto
+
+Lida a íntegra textual do [EN249](wiki/fontes/wapf-audio-en249-leitura.md):551linhas/47.988caracteres,20blocos já processados, quatro hashes reconferidos. O método parcial de osso suíno preserva lacunas; relatos familiares e publicidade ficam separados de eficácia clínica. Nenhum nome de criança foi reproduzido. Cobertura55GUIDs/58versões, sem retranscrição ou escuta integral.

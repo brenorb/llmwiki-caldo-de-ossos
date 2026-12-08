@@ -1,0 +1,19 @@
+{
+  "date": "2026-12-08",
+  "previous_delta": "raw/wapf-audio-leituras-delta-en250-2026-12-08.json",
+  "previous_delta_sha256": "07bb07960cb5e07bdcc40c3b912a01e809ee3d14e862177b2de25d04e6989f2f",
+  "previous_full435_table_sha256": "559d738915a79d8664b42eec3cb65724e408851028d5105a92ee5e8fabd8b382",
+  "new_proof": "raw/wapf-audio-en249-leitura-2026-12-08.json",
+  "added_guid": "9f8a6866-a322-4974-b8af-2fcdb98e4d4e",
+  "added_version_sha256": "b84efa9ce3eacc2e20f0dcaf77fe0eea8a030291b32f4ed5ae7527ec413033f3",
+  "selected_guids": 426,
+  "whole_asr_versions": 435,
+  "guids_with_some_full_version_read": 55,
+  "en_guids_with_full_version_read": 45,
+  "es_guids_with_full_version_read": 10,
+  "versions_with_exact_full_reading": 58,
+  "guids_without_full_proof_located": 371,
+  "versions_without_exact_full_proof": 377,
+  "all435_versions_newly_rehashed": false,
+  "limits": "One exact reading delta; fourEN249 originals rehashed. No new ASR/listening or rereading of435versions."
+}

@@ -282,3 +282,7 @@ O [caldo de Mary Bryant Shrader](receitas-wapf-podcast-lote3.md) aproveita carca
 ## Ganso com cebola, cenoura, aipo e tomilho
 
 A [ficha completa do caldo de ganso](receita-wapf-goose-stock.md) usa carcaça/pescoço da ave, água para encher a panela semlitros definidos,½cup de vinagre,2cebolas,2cenouras descascadas,2pedaços de aipo, ramos de tomilho e1colher de chá de pimenta verde. A fonte manda cozinhar tampado em fervura suave por4–24h, coar e refrigerar. Peso da ave, temperatura e rendimento não são informados. Cenoura/cebola permanecem originais; proposta de reduzir cenoura é nossa, não testada ou quantificada como keto.
+
+## Osso suíno depois de um ensopado
+
+No [episódio249 da WAPF](../fontes/wapf-audio-en249-leitura.md), o convidado descreve usar o osso de um *pork butt* depois de fazer um ensopado. Não informa água, massa, ingredientes completos, tempo, temperatura ou rendimento. A continuação por vários dias fica ambígua; não é instrução de conservação. Para cozinhar, escolha uma das fichas medidas acima. O episódio não permite classificar o ensopado ou seu caldo como keto por porção.

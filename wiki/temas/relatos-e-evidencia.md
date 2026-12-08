@@ -57,3 +57,7 @@ O [relato de eczema do EN159](../fontes/weston-price-caldo-gelatina.md#mais-doze
 | Alegação contextual | O que o original permite concluir |
 |---|---|
 | TextoWAPF associa proteínas ligantes/microrganismos e alimentação a proteção contra chumbo. | [Xiao2016](../fontes/xiao-2016-lactococcus-chumbo.md) testa uma cepa recombinante em ratos; reduz alguns indicadores, sem testar caldo,glicina,fermentados habituais ou eficácia humana. Não estabelece uma dose de alimento protetora. [Interpretação do parâmetro de água](../fontes/epa-chumbo-nivel-acao.md) |
+
+## Família paleo/keto no episódio249
+
+O [EN249](../fontes/wapf-audio-en249-leitura.md) inclui relatos familiares de bem-estar e mudanças de sintomas de pele/respiração/comportamento durante várias alterações da dieta. Caldo é um dos alimentos mencionados, sem dose, acompanhamento clínico consultado ou comparação que o isole. Esses relatos não demonstram benefício terapêutico do caldo e não são ensaio pediátrico. Nomes e detalhes clínicos identificáveis das crianças foram omitidos. Publicidade de probiótico no mesmo episódio também não é evidência sobre caldo.

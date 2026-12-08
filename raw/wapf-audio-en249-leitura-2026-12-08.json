@@ -1,0 +1,58 @@
+{
+  "date": "2026-12-08",
+  "guid": "9f8a6866-a322-4974-b8af-2fcdb98e4d4e",
+  "episode": 249,
+  "title": "249: A fat-fueled family",
+  "page": "https://wisetraditions.libsyn.com/249-a-fat-fueled-family",
+  "media": "https://traffic.libsyn.com/secure/wisetraditions/A_fat-fueled_family_rev.mp3?dest-id=323969",
+  "language": "en",
+  "version": "original_v3",
+  "proof_kind": "root_agent_semantic_reading",
+  "full_available_asr_text_read": true,
+  "lines": 551,
+  "characters": 47988,
+  "read_ranges_inclusive": [
+    [
+      1,
+      140
+    ],
+    [
+      141,
+      280
+    ],
+    [
+      281,
+      420
+    ],
+    [
+      421,
+      551
+    ]
+  ],
+  "hashes_revalidated": {
+    "mp3": "097823d5b10e7a7e48a1f7b10a26cf9f1e2a0967d3f090d6cfd7c95c1e7cea7c",
+    "txt": "b84efa9ce3eacc2e20f0dcaf77fe0eea8a030291b32f4ed5ae7527ec413033f3",
+    "log": "5edac338e9fcb10752e2504a5ede766c69ffe0698114aa533197ab83b31e2c3d",
+    "verified.json": "c33e577a5504f76efa797c13eb12418eba34431bf04001a57234881f136aff03"
+  },
+  "duration_seconds_from_prior_media_audit": 2252.744898,
+  "logged_chunks_from_prior_processing": 20,
+  "new_asr": false,
+  "new_full_audio_listening": false,
+  "private_fixed_catalog_sha256": "9d8d29ccdeeef6e0ac70e72cdd3707ada90e7a446fb301b2fd2fe8184b623229",
+  "semantic_summary": {
+    "culinary_target": "Bone from a pork-butt stew subsequently used for broth; speaker says continue broth for several days, without saying continuous heating/refilling/cooling conditions. No ingredient amounts, water ratio, temperatures, yield or validated storage protocol.",
+    "adjacent_culinary": "Organ burgers named without recipe; almond-flour wraps with chicken, cheese wraps, eggs/bacon, meat/cheese snacks and planned sourdough project. No complete formulations or macros. Gummy/fruit-roll-up reference is snack example, not gelatin recipe.",
+    "anecdotes": "Family describes well-being and childhood symptoms during multiple dietary changes including paleo/keto, dairy and fermented foods. No isolated broth intervention or verified clinical comparison. Minor names and identifying symptom details excluded from public synthesis.",
+    "sponsorship": "Probiotic efficacy/clinical-trial/heat-tolerance claims are advertising, not studies read or broth evidence.",
+    "editorial_disagreement": "Outro qualifies almond-flour tortillas on nut preparation; not silently harmonized with guests.",
+    "composition_or_repigmentation": "No B9/K/copper or collagen-type percentage assay in broth; no repigmentation measure."
+  },
+  "limits": [
+    "Full ASR551lines including ads/review/outro read by agent; no whole audio listening or accuracy validation.",
+    "Books, claimed studies, brands and external guides are separate and not read by association.",
+    "Historical budget/event/discount claims not verified as current facts.",
+    "The complete historical ASR command is not preserved in these four artifacts; not reconstructed as fact.",
+    "No pediatric ketogenic/carnivore or raw-food protocol adopted."
+  ]
+}

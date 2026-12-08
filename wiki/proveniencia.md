@@ -283,3 +283,7 @@ O [A124](fontes/wapf-health-a124.md) completa96editoriais/28secundários, com in
 ## Fechamento C123 e união503
 
 O [C123](fontes/wapf-health-corpos-c123.md) acrescenta95editoriais/28secundários com provas integrais individuais,246hashes reconferidos e datas/bylines dos123HTMLs verificadas. O idioma observado na leitura textual fica separado do atributo HTML; autores históricos/tradutores e datas não se confundem com byline editorial. Revisão principal completa de nota/caderno/crítico e focal C215 não é releitura principal de todos123corpos. C269 é o ganso já publicado:122URLs novas somadas a381resultam503/1022;519fora da prova pública. As três partições completam370corpos, enquanto125comentários e demais mídias continuam objetos separados.
+
+## Leitura integral EN249
+
+A [nota EN249](fontes/wapf-audio-en249-leitura.md) cobre551linhas/47.988caracteres, quatro hashes reconferidos e corpo inteiro com anúncios/final. O osso suíno reaproveitado é método parcial; “vários dias” não vira conservação validada. Relatos familiares e publicidade não foram promovidos a efeitos do caldo. Nomes das crianças omitidos. Delta55GUIDs/58versões na base426/435, sem novaASR/escuta ou releitura das435.

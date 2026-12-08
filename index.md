@@ -375,3 +375,5 @@
 - [WAPF C123:corpos integrais, autoria, datas e12idiomas](wiki/fontes/wapf-health-corpos-c123.md)
 - [Encocado com coco, outras preparações e menções a caldo: C123](wiki/temas/receitas-wapf-corpos-c123.md)
 - [Limites clínicos e sanitários das alegações C123](wiki/fontes/wapf-health-corpos-c123-critico.md)
+
+- [Wise Traditions249:osso suíno, paleo/keto e relatos familiares sem efeito isolado de caldo](wiki/fontes/wapf-audio-en249-leitura.md)

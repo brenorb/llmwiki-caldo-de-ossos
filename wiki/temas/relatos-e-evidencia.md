@@ -81,3 +81,10 @@ Essas leituras acrescentam registro das alegações e seus contextos; **não acr
 ## Relato esportivo e publicidade no periódico de2016
 
 O artigo Fueling the Modern Athlete relata caldo em triatlo, descreve digestibilidade e compara-o a uma bebida esportiva. Não apresenta receita, eletrólitos medidos ou comparação controlada de desempenho; alegada estabilidade no calor/frio não é teste de segurança. O anúncio de72h/2oz de gelatina porcup é publicidade sem laudo. Textos vizinhos sobre microbioma/fertilidade e glifosato também não apresentam ensaio próprio de ingestão de caldo ou detecção quantitativa no líquido. [Periódico completo lido pelo agente e limites das afirmações](../fontes/wapf-pdfs15-leitura.md)
+
+
+## Atualização da comparação clínica — 08/12/2026
+
+A [busca atualizada](atualizacao-cientifica-2026-12-08.md) não localizou novo ensaio humano de caldo para pele, intestino ou repigmentação nas consultas declaradas. A [comparação dos dois estudos de pele](comparacao-estudos-pele-2026-12-08.md) distingue fórmula oral com antioxidantes versus placebo de programa com cinco tópicos e colágeno sem controle. Resultados instrumentais pontuais e mudanças pré–pós desses produtos não confirmam que o caldo explique os depoimentos. Nenhum mediu a reversão da cor de fios brancos.
+
+O [caso forense com gelatina](../fontes/caso-gelatina-2026-resumo.md), lido apenas no resumo, tem contexto de disfagia/doença neuromuscular. Um relato sem comparador não fornece incidência ou risco relativo geral e não testa benefício do caldo. Cópias e detalhes pessoais desnecessários não foram reproduzidos.

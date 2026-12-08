@@ -1,0 +1,398 @@
+{
+  "date": "2026-12-08",
+  "status": "prepared_for_review_not_claim_of_publication",
+  "evidence_matrix": {
+    "date": "2026-12-08",
+    "novos_ensaios_humanos_de_caldo_localizados": 0,
+    "novos_objetos_humanos_pertinentes_indiretos": [
+      {
+        "id": "HYCOS",
+        "DOI": "10.1111/jocd.71121",
+        "PMID": "43047132",
+        "trial": "TCTR20250619006",
+        "publicacao": "2026-08-25",
+        "entrada_PubMed": "2026-11-18",
+        "novidade": "Novo ao acervo por entrada posterior ao corte; publicação antecede11/11. Não chamar publicação nova de novembro.",
+        "classe": "Ensaio humano de fórmula multicomponente com colágeno hidrolisado; indireto para caldo",
+        "desenho": "Centro único, randomizado70/70, duplo-cego, placebo semelhante;12semanas; adultos tailandeses30–60anos.140randomizados,135completaram(66produto/69placebo); eficácia por protocolo, sem imputação; segurança declaradaITT.",
+        "intervencao": "5000mg de peptídeos de colágeno+250mg glutationa+11.5mg succinato deD-alfa-tocoferol; sachê total6.5g com excipientes, uma vez/dia em150–200mLágua. Espécie/massa molecular do colágeno não detalhadas na fórmula dos métodos; não completar por marca ou referências.",
+        "comparador": "Sachê6.5g sócom excipientes(maltodextrina,ácido cítrico,aroma laranja,stevia), mesma água e duração. Produto não permite isolar colágeno dos antioxidantes.",
+        "desfechos": "Corneometer,hidratação;CutometerR2/R5/R6/R7;PRIMOSRa/Rmax/Rt/R3z;rugasCosNat0–7;questionário;sangue/urina.",
+        "resultados_nucleares": [
+          {
+            "objeto": "Hidratação semana12",
+            "produto": "65.11±12.06 vs60.37±13.23inicial",
+            "placebo": "63.09±13.73 vs57.64±13.88inicial",
+            "p_entre": "0.194",
+            "interpretacao": "Sem diferença entre grupos; melhora pré–pós em ambos não estabelece vantagem."
+          },
+          {
+            "objeto": "Elasticidade",
+            "semana4": "R2p0.046;R5p0.034;R7p0.067(testes unicaudais)",
+            "semana12": "R2p0.861;R5p0.792;R7p0.130",
+            "interpretacao": "Não repetir vantagem global/sustentada12semanas emR2/R5/R7 a partir do resumo."
+          },
+          {
+            "objeto": "R3z, unidadeµm no texto de rugosidade",
+            "produto_inicial": "71.62±18.31",
+            "placebo_inicial": "75.74±16.20",
+            "semana12": "67.98±18.39 vs74.38±14.07;p0.013 unicaudal",
+            "semana4_p": "0.029",
+            "semana8_p": "0.103",
+            "interpretacao": "Tabela4 marca diferença nas semanas4e12; narrativa§3.4 refere semana8com valores da4. Preservar divergência."
+          },
+          {
+            "objeto": "Rugas por escala clínica",
+            "semana12": "2.67±0.91 vs2.62±0.84;p0.74",
+            "interpretacao": "Sem diferença entre grupos na graduação clínica."
+          },
+          {
+            "objeto": "Segurança",
+            "relato": "Sem eventos atribuídos ao produto; corpo relataACR>30mg/g em9produto/7placebo, elevaçõesAST/ALT em indivíduos e qualifica atribuição.",
+            "limite": "Normalidade global do resumo requer qualificação; médias/atribuição não equivalem a inexistência de alterações individuais."
+          }
+        ],
+        "financiamento": "BlackmoresInstitute forneceu ativo/placebo e financiamento; fundosNaresuan/PERCH-CICtambém. Sponsor declara não atuar em análise/interpretação/decisão de publicar. Uma afiliação Blackmores e autor com recursos/conceituação constam; autores declaram nenhum conflito. Preservar todas declarações, sem reclassificar como financiamento independente.",
+        "limitacoes": [
+          "Testes unicaudais em vários desfechos/tempos; sem ajuste por multiplicidade descrito para conjunto.",
+          "AnálisePP135 e cabeçalho de segurança70/70 apesar de5perdas; dados individuais e manejo das medidas finais ausentes não disponibilizados.",
+          "Resumo/discussão mais amplos que resultados pontuais das tabelas.",
+          "Sem colágeno isolado, caldo, intestino, repigmentação capilar ou benefício clínico sistêmico medidos.",
+          "Registro tailandês retornou apenas shellJS; não foi possível verificar protocolo/data de registro. Artigo informa ensaio julho2022–julho2025; não assumir registro prospectivo.",
+          "Dados disponíveis mediante pedido, não obtidos; sem contato com autores."
+        ],
+        "correcao_retratacao": "PubMedsemCommentsCorrections;JATSis-retracted=no e nenhumrelated-article de correção. Busca limitada às fontes consultadas, não garantia universal."
+      },
+      {
+        "id": "AI-skin",
+        "DOI": "10.7759/cureus.120329",
+        "PMID": "43107293",
+        "trial": "NCT07879833",
+        "publicacao": "2026-11-27",
+        "entrada_PubMed": "2026-11-29",
+        "novidade": "Publicação e entrada posteriores ao corte principal.",
+        "classe": "Intervenção humana multicomponente, braço único, colágeno oral+cinco tópicos; sem caldo",
+        "desenho": "12semanas;43mulheres inscritas,38PP;35–55anos no artigo. Centro único; sem controle paralelo; marca coberta e avaliadores cegos para tempo/creme, mas registro indicaNONE no campo de máscara. Primeiras29receberam0.6%retinol pelo algoritmo, restantes designadasA/C; subgruposPP27/5/6não comparáveis comoRCTtriplo.",
+        "intervencao": "Cinco tópicos(inclui10%tetrahexildecilascorbato,protetorFPS30,cremenoturno0.3%ou0.6%retinolou bakuchiol,cremeolhos eclareadorconforme necessidade)+suplemento diário de peptídeos de colágeno tipoI de bacalhau. Dose/massa do suplemento ausente no artigo e descrição do registro; não usar2.5/5g de ensaios citados como dose desta intervenção.",
+        "comparador": "Sóbaseline; sem braço sem colágeno,sem placebo ou regime tópico equivalente.",
+        "resultados_nucleares": [
+          {
+            "objeto": "Resultados pré–pós semana12 noPP38",
+            "linhas_finas_globais": "−12.7%;p<0.001",
+            "suavidade_tatil": "−11.7%;p<0.001",
+            "olheiras": "−11.1%;p<0.001",
+            "hidratacao": "52.16±11.95→61.09±13.34,+17.1%;p<0.001",
+            "limite": "Mudanças dentro do mesmo grupo e de um programa; não efeito isolado do colágeno ou daAI."
+          },
+          {
+            "objeto": "Instrumentos sem diferença detectada",
+            "TEWL": "13.37±4.46→12.72±4.80,p0.327",
+            "firmeza_indentometro": "2.06±0.38→2.11±0.36,p0.385",
+            "limite": "Não converter melhora visual/tátil em melhora instrumental generalizada."
+          },
+          {
+            "objeto": "Relato de satisfação",
+            "favoravel_amplo": "36/38=94.7%, inclui resposta fair",
+            "limiar_mais_estrito": "24/38=63.2%pelo menos good",
+            "limite": "Desfechos e limiares de questionário próprios; sem controle."
+          },
+          {
+            "objeto": "Segurança",
+            "eventos": "4eventos não graves em3pessoas, considerados improvavelmente relacionados;5descontinuaram(2voluntárias,3sem seguimento);semREAÇÕESdeaplicação relatadas",
+            "limite": "Não é prova de segurança em outras populações ou de caldo."
+          }
+        ],
+        "financiamento": "MDalgorithms financiou,desenhou,forneceu produtos,selecionou4participantes ilustrativas e redigiu manuscrito. SGS foi paga para condução/análise; autores têm emprego/assessoria/equity no fabricante ouCRO, conforme declarações.",
+        "limitacoes": [
+          "Sem grupo comparador, não isola ingrediente nem benefício da personalização.",
+          "Nenhum ajuste para múltiplas comparações; subgrupospequenos/desiguais e métodos de alocação distintos.",
+          "Quatro participantes da análise ilustrativa PRIMOS selecionados pelo patrocinador, exemplos individuais sem análise estatística; não presumir identidade com as fotografias clínicas da Figura1.",
+          "Algoritmo/dados de treino proprietários.",
+          "Registro retrospectivo:estudo30/09/2025–13/02/2026;primeira submissão10/10/2026,publicação19/10/2026.",
+          "Registro inclui35–65anos e diz alocação por algoritmo; artigo35–55ealteraçãoA/C após29. Registro descrevePRIMOS como desfecho secundário, artigo só4exemplos selecionados; não resolver discrepâncias por suposição.",
+          "Não mede fios brancos/repigmentação capilar, caldo, gelatina alimentar ou efeito intestinal."
+        ],
+        "correcao_retratacao": "PubMedsemCommentsCorrections eJATSsemrelated-article de correção/retração. Limite às fontes consultadas."
+      },
+      {
+        "id": "Caso-gelatina",
+        "DOI": "10.1097/PAF.0000000000001198",
+        "PMID": "43145548",
+        "publicacao": "2026-12-07",
+        "classe": "Relato forense humano, n1; não ensaio e não caldo",
+        "alcance_lido": "Somente resumo completo PubMed e página de resumo/compra da editora; íntegra não obtida/lida (paywall).",
+        "achado": "Relato de morte por obstrução ao consumir alimento denominado gelatin em criança com doença neuromuscular e disfagia. Contexto forense, sem fórmula ou matriz padronizada.",
+        "limites": "Caso único sem comparador, dose ou matriz padronizada: não estima risco geral/relativo nem eficácia e não equivale a caldo ou peptídeos. Detalhes pediátricos omitidos; financiamento e declarações da íntegra não verificados.",
+        "correcao_retratacao": "PubMedsemCommentsCorrections no objeto consultado; sem avaliação integral."
+      }
+    ],
+    "uso": "Dados de método para descrição científica, não instrução clínica pessoal. Unidades e denominadores preservados; sem conversão para caldo."
+  },
+  "primary_sources": [
+    {
+      "id": "HYCOS",
+      "DOI": "10.1111/jocd.71121",
+      "PMID": "43047132",
+      "PMC": "PMC13504726",
+      "title": "Safety and Efficacy of a Hydrolyzed Collagen Formulation (HYCOS) for Facial Skin Elasticity and Wrinkles: A Randomized, Double‐Blind, Placebo‐Controlled Trial",
+      "source_JATS_sha256": "8032a94400bba169be81de3e9b86ee5eb2d39c8fc9e79904872d40cf0835f09e",
+      "read_by": "delegated_agents_C_and_independent_B",
+      "full_primary_text_including_tables_figures_methods_results_finals_references": true,
+      "tables": 7,
+      "figures": 2,
+      "human_review_of_originals_by_root_not_claimed": true
+    },
+    {
+      "id": "AI-skin",
+      "DOI": "10.7759/cureus.120329",
+      "PMID": "43107293",
+      "PMC": "PMC13816206",
+      "title": "Artificial Intelligence-Personalized Skincare Regimen for Skin Aging: A 12-Week Clinical Study",
+      "source_JATS_sha256": "3544ee5b5cd0ff84af135be8adc4ad88d535c83c63ca9df1adfa2e31e1df3dbd",
+      "read_by": "delegated_agents_C_and_independent_B",
+      "full_primary_text_including_tables_figures_methods_results_finals_references": true,
+      "tables": 4,
+      "figures": 3,
+      "human_review_of_originals_by_root_not_claimed": true
+    }
+  ],
+  "independent_QA_additions": [
+    {
+      "id": "B-SCI-01",
+      "class": "additional_source_quality_qualification",
+      "required_derivative_correction": false,
+      "finding": "Normalidade laboratorial global é ainda mais ampla que os dados impressos: bilirubina direta média supera o próprio intervalo de referência daTabela7.",
+      "evidence": "HYCOSexaustivoL455–456:baseline0.40±0.15/0.39±0.15;week12 0.36±0.12/0.37±0.14;reference0.1–0.3mg/dL. TambémL412qualificaACR/AST/ALT e resumoL56 afirma valoresnormais.",
+      "recommendation": "Manter qualificação de segurança já existente; opcional acrescentar que nem todas as médias impressas se encaixam no intervalo. Não inferir dano causal do produto."
+    },
+    {
+      "id": "B-SCI-02",
+      "class": "additional_source_internal_discrepancy",
+      "required_derivative_correction": false,
+      "finding": "Narrativa de questionário HYCOS diz nenhuma diferença entre grupos, enquantoTabela6 usa sinal a emQ2sem12 eQ3/Q8sem4.",
+      "evidence": "HYCOSL380 versusL394/L395/L400 e legendaL408. Tukey descrito para comparações dentro doquestionário; não há ajuste global documentado para todoconjunto.",
+      "recommendation": "Se incorporar satisfação, preservar essa divergência e o escopo dos ajustes; não chamar todooestudo de ausência absoluta de ajuste. Nota/matriz atuais não alegam ausência de diferenças noquestionário."
+    },
+    {
+      "id": "B-SCI-03",
+      "class": "interpretive_caution",
+      "required_derivative_correction": false,
+      "finding": "p unilateral de superioridade no baseline não estabelece equivalência/balanço basal.",
+      "evidence": "HYCOSL267R2baseline0.537±0.056vs0.564±0.065,p0.994;legendaL300testaProduct−Placebo>0. MethodsL161mencionaANCOVAquandoexigido, mas resultados não detalhamajuste correspondente para desfechos apresentados.",
+      "recommendation": "Descreverp.046/.034comovantagenspontuais conforme tabelas; não apresentar igualdade basal ou efeitoajustadosustentado como demonstrados. Nenhuma reanálise individual realizada."
+    }
+  ],
+  "access_forensic": "Abstract only from PubMed and publisher paywall landing; fulltext not obtained",
+  "known_registry_limits": "Selected fields/records, not267fullprotocols; TCTR shell only; ANZfields only; NCT07879833fullJSONread by independentB in priorQA",
+  "corrections_retractions_scope": "PubMed metadata of48directbrothrecords and selected2fullarticles/case; no notice found there, not universalCrossmarksurveillance",
+  "reading_provenance": {
+    "C_full_primary_articles": 2,
+    "B_independent_full_primary_articles": 2,
+    "same_objects_not_four_distinct_studies": true,
+    "full_tables": 11,
+    "full_figures": 5,
+    "no_new_fullread_recount_in_derivative_preparation": true,
+    "read_proof_JATS_hashes": [
+      "8032a94400bba169be81de3e9b86ee5eb2d39c8fc9e79904872d40cf0835f09e",
+      "3544ee5b5cd0ff84af135be8adc4ad88d535c83c63ca9df1adfa2e31e1df3dbd"
+    ],
+    "root_agent_full_primary_articles": 2,
+    "root_agent_complete_figures": 5
+  },
+  "related_exclusions_abstract_only": [
+    {
+      "PMID": "43143400",
+      "DOI": "10.1016/j.foodres.2026.121244",
+      "date": "2026-11-16",
+      "scope": "Resumo completo",
+      "disposition": "Gelatinasporcina,bovina,tilápia,bacalhau,asno;ensaios celularesHDF-αe ratos13mesespor30dias. Sem humanos ingerindo produto; não promover resultado a caldo.",
+      "full_article_read": false
+    },
+    {
+      "PMID": "43047167",
+      "DOI": "10.1111/jocd.71175",
+      "scope": "Resumo completo",
+      "disposition": "FHLS/baseTCM+PQQ/astaxantina/polifenóis; colágeno é medida celular. Resumo não descreve caldo/gelatina/peptídeos como intervenção; fora do alvo.",
+      "full_article_read": false
+    },
+    {
+      "PMID": "43047141",
+      "DOI": "10.1111/jocd.71041",
+      "scope": "Resumo completo",
+      "disposition": "Meta-análise, não novo ensaio primário; localizador complementar, sem reanálise integral nesta frente.",
+      "full_article_read": false
+    },
+    {
+      "PMID": "43129070",
+      "DOI": "10.4085/1062-6050-0625.25",
+      "scope": "Resumo completo",
+      "disposition": "Revisão de nutrição/ligamento, não novo ensaio primário; referências não herdaram leitura.",
+      "full_article_read": false
+    }
+  ],
+  "independent_B_fullread_proof_sanitized": [
+    {
+      "id": "HYCOS",
+      "DOI": "10.1111/jocd.71121",
+      "read_by": "delegated_agent_B",
+      "whole_JATS_text_read": true,
+      "full_semantic_ranges_inclusive": [
+        [
+          1,
+          150
+        ],
+        [
+          151,
+          250
+        ],
+        [
+          251,
+          350
+        ],
+        [
+          351,
+          450
+        ],
+        [
+          451,
+          525
+        ],
+        [
+          526,
+          594
+        ],
+        [
+          595,
+          694
+        ]
+      ],
+      "original_JATS_sha256": "8032a94400bba169be81de3e9b86ee5eb2d39c8fc9e79904872d40cf0835f09e",
+      "rendered_TXT_sha256": "48d5278f4a90ad1b1e547568e2001e8e15bde64862987a171fb9f0d64fa8eab3",
+      "rendered_lines": 694,
+      "rendered_chars": 140892,
+      "tables_read_in_full": {
+        "1": [
+          175,
+          226
+        ],
+        "2": [
+          231,
+          252
+        ],
+        "3": [
+          257,
+          303
+        ],
+        "4": [
+          308,
+          354
+        ],
+        "5": [
+          355,
+          376
+        ],
+        "6": [
+          381,
+          408
+        ],
+        "7": [
+          413,
+          528
+        ]
+      },
+      "all28references_read_as_citations_not_opened": true,
+      "front_methods_results_discussion_funding_conflicts_final_included": true,
+      "audio_or_external_primary_references_opened": false,
+      "completed_utc": "2026-12-08T20:38:20.510619+00:00",
+      "figures_visually_examined": [
+        {
+          "figure_number": 1,
+          "sha256": "075c5f020c3389e6fcd3acaf32651d6700255f7a17f1085294fc4773eac651d7",
+          "image_not_publicly_reproduced": true
+        },
+        {
+          "figure_number": 2,
+          "sha256": "3336d7bf7b5c4cde32031fbaae3e3f4a584e3c59b38b7f06973bb2f764c71c32",
+          "image_not_publicly_reproduced": true
+        }
+      ]
+    },
+    {
+      "id": "AI-skin",
+      "DOI": "10.7759/cureus.120329",
+      "read_by": "delegated_agent_B",
+      "whole_JATS_text_read": true,
+      "full_semantic_ranges_inclusive": [
+        [
+          1,
+          100
+        ],
+        [
+          101,
+          150
+        ],
+        [
+          151,
+          200
+        ],
+        [
+          201,
+          250
+        ],
+        [
+          251,
+          312
+        ]
+      ],
+      "original_JATS_sha256": "3544ee5b5cd0ff84af135be8adc4ad88d535c83c63ca9df1adfa2e31e1df3dbd",
+      "rendered_TXT_sha256": "765810631f46f00b6aca9dbe7285c6b710dd3094737820745579e2a197e12a5b",
+      "rendered_lines": 312,
+      "rendered_chars": 61778,
+      "tables_read_in_full": {
+        "1": [
+          132,
+          153
+        ],
+        "2": [
+          169,
+          187
+        ],
+        "3": [
+          192,
+          210
+        ],
+        "4": [
+          211,
+          229
+        ]
+      },
+      "all36references_read_as_citations_not_opened": true,
+      "front_methods_results_discussion_funding_conflicts_final_appendix_included": true,
+      "completed_utc": "2026-12-08T20:39:32.635071+00:00",
+      "figures_visually_examined": [
+        {
+          "figure_number": 1,
+          "sha256": "1e5b7e438217f52f53e48de3d56ca7bc5088b3bc815226ecfb41a84bcff207ce",
+          "image_not_publicly_reproduced": true
+        },
+        {
+          "figure_number": 2,
+          "sha256": "e34a26147733c0e1b7f8fb125342ff00e5ac6c0117d0378b44afaa62bb8067f9",
+          "image_not_publicly_reproduced": true
+        },
+        {
+          "figure_number": 3,
+          "sha256": "63e352f7d105bcfeadabd0dee73c8121f61629b69284126ed5715ee8901a3332",
+          "image_not_publicly_reproduced": true
+        }
+      ]
+    }
+  ],
+  "root_review_record": "ciencia-revisao-principal-2026-12-08.json",
+  "root_metadata_addendum_forensic": {
+    "PMID": "43145548",
+    "entry_PubMed": "2026-12-07",
+    "PubMed_CoiStatement_own_paraphrase": "Autores declaram nenhum conflito de interesse.",
+    "fulltext_funding_not_checked": true
+  }
+}

@@ -1,0 +1,724 @@
+{
+  "date": "2026-12-08",
+  "structured_searches": {
+    "date": "2026-12-08",
+    "cutoff_main": "2026-11-11",
+    "cutoff_pigment_specific": "2026-11-25",
+    "end": "2026-12-08",
+    "PubMed": [
+      {
+        "name": "P01_bone_all",
+        "query": "(\"bone broth\"[Title/Abstract] OR \"bone soup\"[Title/Abstract]) AND (\"1800/01/01\"[Date - Publication] : \"2026/12/08\"[Date - Publication])",
+        "count": "48",
+        "returned": 48,
+        "PMIDs": [
+          "42603125",
+          "42424728",
+          "42013772",
+          "41976482",
+          "41964337",
+          "41703875",
+          "41623986",
+          "41330934",
+          "41252890",
+          "41126868",
+          "40929860",
+          "40829474",
+          "40679361",
+          "40662415",
+          "40282826",
+          "40231951",
+          "40180691",
+          "40115501",
+          "39697650",
+          "39096802",
+          "38806235",
+          "38445510",
+          "38388200",
+          "38317402",
+          "38301563",
+          "37835329",
+          "37156286",
+          "36652814",
+          "35425794",
+          "35398684",
+          "34945519",
+          "34841524",
+          "34833355",
+          "34653917",
+          "32326809",
+          "31681789",
+          "30675120",
+          "30599999",
+          "29893587",
+          "29509826",
+          "31304245",
+          "28804437",
+          "26015751",
+          "25090462",
+          "23375414",
+          "22461816",
+          "8082052",
+          "7364258"
+        ],
+        "QueryTranslation": "(\"bone broth\"[Title/Abstract] OR \"bone soup\"[Title/Abstract]) AND 1800/01/01:2026/12/08[Date - Publication]",
+        "warnings": [
+          "Restrictions achieved. start and count adjusted to 0, 9999"
+        ]
+      },
+      {
+        "name": "P02_bone_delta",
+        "query": "(\"bone broth\"[Title/Abstract] OR \"bone soup\"[Title/Abstract]) AND (\"2026/11/12\"[Date - Publication] : \"2026/12/08\"[Date - Publication] OR \"2026/11/12\"[Date - Entry] : \"2026/12/08\"[Date - Entry]) AND (\"1800/01/01\"[Date - Publication] : \"2026/12/08\"[Date - Publication])",
+        "count": "0",
+        "returned": 0,
+        "PMIDs": [],
+        "QueryTranslation": "(\"bone broth\"[Title/Abstract] OR \"bone soup\"[Title/Abstract]) AND (2026/11/12:2026/12/08[Date - Publication] OR 2026/11/12:2026/12/08[Date - Entry]) AND 1800/01/01:2026/12/08[Date - Publication]",
+        "warnings": [
+          "Restrictions achieved. start and count adjusted to 0, 9999",
+          "No items found."
+        ]
+      },
+      {
+        "name": "P03_human_broad",
+        "query": "(\"bone broth\"[All Fields] OR \"bone soup\"[All Fields] OR (\"bone stock\"[Title/Abstract] AND (ingest*[Title/Abstract] OR drink*[Title/Abstract] OR diet*[Title/Abstract]))) AND (human*[Title/Abstract] OR trial[Title/Abstract] OR patient*[Title/Abstract] OR volunteer*[Title/Abstract]) AND (\"1800/01/01\"[Date - Publication] : \"2026/12/08\"[Date - Publication])",
+        "count": "14",
+        "returned": 14,
+        "PMIDs": [
+          "41964337",
+          "40180691",
+          "38806235",
+          "38445510",
+          "38317402",
+          "37835329",
+          "35425794",
+          "26015751",
+          "23737220",
+          "23375414",
+          "23074495",
+          "9714033",
+          "8082052",
+          "8053345"
+        ],
+        "QueryTranslation": "(\"bone broth\"[All Fields] OR \"bone soup\"[All Fields] OR (\"bone stock\"[Title/Abstract] AND (\"ingest*\"[Title/Abstract] OR \"drink*\"[Title/Abstract] OR \"diet*\"[Title/Abstract]))) AND (\"human*\"[Title/Abstract] OR \"trial\"[Title/Abstract] OR \"patient*\"[Title/Abstract] OR \"volunteer*\"[Title/Abstract]) AND 1800/01/01:2026/12/08[Date - Publication]",
+        "warnings": [
+          "Restrictions achieved. start and count adjusted to 0, 9999"
+        ]
+      },
+      {
+        "name": "P04_bone_pigment",
+        "query": "(\"bone broth\"[Title/Abstract] OR \"bone soup\"[Title/Abstract]) AND (gray[Title/Abstract] OR grey[Title/Abstract] OR graying[Title/Abstract] OR greying[Title/Abstract] OR repigment*[Title/Abstract] OR canities[Title/Abstract]) AND (\"1800/01/01\"[Date - Publication] : \"2026/12/08\"[Date - Publication])",
+        "count": "0",
+        "returned": 0,
+        "PMIDs": [],
+        "QueryTranslation": "(\"bone broth\"[Title/Abstract] OR \"bone soup\"[Title/Abstract]) AND (\"gray\"[Title/Abstract] OR \"grey\"[Title/Abstract] OR \"graying\"[Title/Abstract] OR \"greying\"[Title/Abstract] OR \"repigment*\"[Title/Abstract] OR \"canities\"[Title/Abstract]) AND 1800/01/01:2026/12/08[Date - Publication]",
+        "warnings": [
+          "Restrictions achieved. start and count adjusted to 0, 9999",
+          "No items found."
+        ]
+      },
+      {
+        "name": "P05_bone_skin_gut",
+        "query": "(\"bone broth\"[Title/Abstract] OR \"bone soup\"[Title/Abstract]) AND (skin[Title/Abstract] OR intestin*[Title/Abstract] OR gut[Title/Abstract] OR permeab*[Title/Abstract]) AND (\"2026/11/12\"[Date - Publication] : \"2026/12/08\"[Date - Publication] OR \"2026/11/12\"[Date - Entry] : \"2026/12/08\"[Date - Entry]) AND (\"1800/01/01\"[Date - Publication] : \"2026/12/08\"[Date - Publication])",
+        "count": "0",
+        "returned": 0,
+        "PMIDs": [],
+        "QueryTranslation": "(\"bone broth\"[Title/Abstract] OR \"bone soup\"[Title/Abstract]) AND (\"skin\"[Title/Abstract] OR \"intestin*\"[Title/Abstract] OR \"gut\"[Title/Abstract] OR \"permeab*\"[Title/Abstract]) AND (2026/11/12:2026/12/08[Date - Publication] OR 2026/11/12:2026/12/08[Date - Entry]) AND 1800/01/01:2026/12/08[Date - Publication]",
+        "warnings": [
+          "Restrictions achieved. start and count adjusted to 0, 9999",
+          "No items found."
+        ]
+      },
+      {
+        "name": "P06_gelatin_oral_delta",
+        "query": "(gelatin[Title/Abstract] OR gelatine[Title/Abstract]) AND (oral[Title/Abstract] OR ingest*[Title/Abstract] OR supplement*[Title/Abstract] OR eat*[Title/Abstract] OR diet*[Title/Abstract]) AND (trial[Title/Abstract] OR human*[Title/Abstract] OR random*[Title/Abstract] OR participant*[Title/Abstract]) AND (\"2026/11/12\"[Date - Publication] : \"2026/12/08\"[Date - Publication] OR \"2026/11/12\"[Date - Entry] : \"2026/12/08\"[Date - Entry]) AND (\"1800/01/01\"[Date - Publication] : \"2026/12/08\"[Date - Publication])",
+        "count": "19",
+        "returned": 19,
+        "PMIDs": [
+          "43145548",
+          "43143400",
+          "43137081",
+          "43129070",
+          "43116774",
+          "43072405",
+          "43046250",
+          "43044627",
+          "43041480",
+          "43040524",
+          "43038656",
+          "43038567",
+          "43035888",
+          "43034387",
+          "43021781",
+          "43021721",
+          "43016497",
+          "42838668",
+          "42556400"
+        ],
+        "QueryTranslation": "(\"gelatin\"[Title/Abstract] OR \"gelatine\"[Title/Abstract]) AND (\"oral\"[Title/Abstract] OR \"ingest*\"[Title/Abstract] OR \"supplement*\"[Title/Abstract] OR \"eat\"[Title/Abstract] OR \"diet*\"[Title/Abstract]) AND (\"trial\"[Title/Abstract] OR \"human*\"[Title/Abstract] OR \"random*\"[Title/Abstract] OR \"participant*\"[Title/Abstract]) AND (2026/11/12:2026/12/08[Date - Publication] OR 2026/11/12:2026/12/08[Date - Entry]) AND 1800/01/01:2026/12/08[Date - Publication]",
+        "warnings": [
+          "Restrictions achieved. start and count adjusted to 0, 9999"
+        ]
+      },
+      {
+        "name": "P07_collagen_glycine_target_delta",
+        "query": "(collagen[Title/Abstract] OR glycine[Title/Abstract]) AND (skin[Title/Abstract] OR repigment*[Title/Abstract] OR canities[Title/Abstract] OR intestin*[Title/Abstract] OR gut[Title/Abstract]) AND (oral[Title/Abstract] OR ingest*[Title/Abstract] OR supplement*[Title/Abstract]) AND (random*[Title/Abstract] OR trial[Title/Abstract]) AND (\"2026/11/12\"[Date - Publication] : \"2026/12/08\"[Date - Publication] OR \"2026/11/12\"[Date - Entry] : \"2026/12/08\"[Date - Entry]) AND (\"1800/01/01\"[Date - Publication] : \"2026/12/08\"[Date - Publication])",
+        "count": "15",
+        "returned": 15,
+        "PMIDs": [
+          "43151131",
+          "43143400",
+          "43134499",
+          "43107293",
+          "43097137",
+          "43096777",
+          "43094815",
+          "43061608",
+          "43047167",
+          "43047158",
+          "43047141",
+          "43047132",
+          "43047109",
+          "43030211",
+          "43025703"
+        ],
+        "QueryTranslation": "(\"collagen\"[Title/Abstract] OR \"glycine\"[Title/Abstract]) AND (\"skin\"[Title/Abstract] OR \"repigment*\"[Title/Abstract] OR \"canities\"[Title/Abstract] OR \"intestin*\"[Title/Abstract] OR \"gut\"[Title/Abstract]) AND (\"oral\"[Title/Abstract] OR \"ingest*\"[Title/Abstract] OR \"supplement*\"[Title/Abstract]) AND (\"random*\"[Title/Abstract] OR \"trial\"[Title/Abstract]) AND (2026/11/12:2026/12/08[Date - Publication] OR 2026/11/12:2026/12/08[Date - Entry]) AND 1800/01/01:2026/12/08[Date - Publication]",
+        "warnings": [
+          "Restrictions achieved. start and count adjusted to 0, 9999"
+        ]
+      },
+      {
+        "name": "P08_bone_correction",
+        "query": "(\"bone broth\"[Title/Abstract] OR \"bone soup\"[Title/Abstract]) AND (retract*[Title/Abstract] OR correct*[Title/Abstract] OR \"Retracted Publication\"[Publication Type] OR \"Retraction of Publication\"[Publication Type] OR \"Published Erratum\"[Publication Type]) AND (\"1800/01/01\"[Date - Publication] : \"2026/12/08\"[Date - Publication])",
+        "count": "0",
+        "returned": 0,
+        "PMIDs": [],
+        "QueryTranslation": "(\"bone broth\"[Title/Abstract] OR \"bone soup\"[Title/Abstract]) AND (\"retract*\"[Title/Abstract] OR \"correct*\"[Title/Abstract] OR \"Retracted Publication\"[Publication Type] OR \"Published Erratum\"[Publication Type]) AND 1800/01/01:2026/12/08[Date - Publication]",
+        "warnings": [
+          "\"Retraction of Publication\"[Publication Type]",
+          "Restrictions achieved. start and count adjusted to 0, 9999",
+          "No items found."
+        ]
+      }
+    ],
+    "PubMed_unique_returned": 85,
+    "ClinicalTrials": [
+      {
+        "query": "\"bone broth\"",
+        "totalCount": 1,
+        "returned": 1,
+        "NCTIDs": [
+          "NCT05740670"
+        ]
+      },
+      {
+        "query": "\"bone soup\"",
+        "totalCount": 0,
+        "returned": 0,
+        "NCTIDs": []
+      },
+      {
+        "query": "\"bone stock\"",
+        "totalCount": 33,
+        "returned": 33,
+        "NCTIDs": [
+          "NCT03172715",
+          "NCT03924063",
+          "NCT02679352",
+          "NCT02484781",
+          "NCT01539122",
+          "NCT07651215",
+          "NCT02237482",
+          "NCT01598636",
+          "NCT01764984",
+          "NCT06806449",
+          "NCT06768541",
+          "NCT04968405",
+          "NCT04980729",
+          "NCT04692714",
+          "NCT07630519",
+          "NCT03877315",
+          "NCT01700543",
+          "NCT01578408",
+          "NCT06740851",
+          "NCT05500066",
+          "NCT07715162",
+          "NCT04701268",
+          "NCT07764614",
+          "NCT06089291",
+          "NCT07600632",
+          "NCT06319911",
+          "NCT02743208",
+          "NCT01464645",
+          "NCT05447819",
+          "NCT03369457",
+          "NCT05773352",
+          "NCT06209255",
+          "NCT06382792"
+        ]
+      },
+      {
+        "query": "gelatin AND (skin OR hair OR intestinal OR gut)",
+        "totalCount": 233,
+        "returned": 233,
+        "NCTIDs": [
+          "NCT03595371",
+          "NCT04713332",
+          "NCT03024567",
+          "NCT00451880",
+          "NCT03261947",
+          "NCT07830797",
+          "NCT06599918",
+          "NCT03920059",
+          "NCT01956916",
+          "NCT02908347",
+          "NCT02310347",
+          "NCT04417621",
+          "NCT02644200",
+          "NCT06593366",
+          "NCT01983124",
+          "NCT01572727",
+          "NCT04239261",
+          "NCT02483962",
+          "NCT00560482",
+          "NCT04429802",
+          "NCT02740985",
+          "NCT06175676",
+          "NCT05957432",
+          "NCT01672593",
+          "NCT01961661",
+          "NCT07092930",
+          "NCT07232927",
+          "NCT05871086",
+          "NCT00620451",
+          "NCT04141059",
+          "NCT06869824",
+          "NCT00492960",
+          "NCT04932941",
+          "NCT06797817",
+          "NCT06146426",
+          "NCT03850990",
+          "NCT06268184",
+          "NCT04682665",
+          "NCT05807139",
+          "NCT02211417",
+          "NCT07111065",
+          "NCT04887766",
+          "NCT05672108",
+          "NCT07371169",
+          "NCT06260618",
+          "NCT01889238",
+          "NCT03637933",
+          "NCT05605080",
+          "NCT02002689",
+          "NCT00868062",
+          "NCT01489943",
+          "NCT04880369",
+          "NCT03185871",
+          "NCT03740321",
+          "NCT03654547",
+          "NCT06920758",
+          "NCT02458781",
+          "NCT02007512",
+          "NCT02001610",
+          "NCT06871579",
+          "NCT00607724",
+          "NCT02070211",
+          "NCT01487551",
+          "NCT04225819",
+          "NCT00636610",
+          "NCT00889096",
+          "NCT05605795",
+          "NCT05510778",
+          "NCT00889473",
+          "NCT01149200",
+          "NCT05309837",
+          "NCT03862872",
+          "NCT01048463",
+          "NCT00486863",
+          "NCT05573204",
+          "NCT06101992",
+          "NCT01070199",
+          "NCT03062943",
+          "NCT01695850",
+          "NCT01557478",
+          "NCT07792512",
+          "NCT06097182",
+          "NCT00704340",
+          "NCT05693597",
+          "NCT04672460",
+          "NCT05059275",
+          "NCT01695707",
+          "NCT02229981",
+          "NCT03428477",
+          "NCT02366312",
+          "NCT07381881",
+          "NCT02108951",
+          "NCT04035668",
+          "NCT01193764",
+          "NCT03706209",
+          "NCT03121261",
+          "NCT01596764",
+          "NCT02106468",
+          "NCT02234466",
+          "NCT00613197",
+          "NCT05076656",
+          "NCT03305653",
+          "NCT00752102",
+          "NCT03569007",
+          "NCT03569930",
+          "NCT01677195",
+          "NCT01396213",
+          "NCT07827651",
+          "NCT02683733",
+          "NCT07916688",
+          "NCT01453491",
+          "NCT00744016",
+          "NCT01032343",
+          "NCT07504536",
+          "NCT02426918",
+          "NCT05389761",
+          "NCT03030248",
+          "NCT01831791",
+          "NCT01958021",
+          "NCT00793494",
+          "NCT05940558",
+          "NCT01684072",
+          "NCT07477223",
+          "NCT01458561",
+          "NCT02683759",
+          "NCT02588339",
+          "NCT01887834",
+          "NCT01919229",
+          "NCT03341767",
+          "NCT02505854",
+          "NCT07036432",
+          "NCT00767728",
+          "NCT01585298",
+          "NCT00777335",
+          "NCT04966416",
+          "NCT01598311",
+          "NCT05088408",
+          "NCT07576634",
+          "NCT02913105",
+          "NCT06789705",
+          "NCT00351117",
+          "NCT07027826",
+          "NCT04545476",
+          "NCT05874284",
+          "NCT01132664",
+          "NCT07241585",
+          "NCT04377386",
+          "NCT00791492",
+          "NCT02187783",
+          "NCT01827631",
+          "NCT01176227",
+          "NCT05966441",
+          "NCT02295059",
+          "NCT01953172",
+          "NCT07045896",
+          "NCT07171489",
+          "NCT04977388",
+          "NCT07691749",
+          "NCT07279558",
+          "NCT01929330",
+          "NCT04637308",
+          "NCT03215784",
+          "NCT00792740",
+          "NCT02053636",
+          "NCT06705192",
+          "NCT05424276",
+          "NCT02358694",
+          "NCT07339956",
+          "NCT06626516",
+          "NCT00777049",
+          "NCT07123584",
+          "NCT00925002",
+          "NCT02528981",
+          "NCT02045797",
+          "NCT02974725",
+          "NCT07609810",
+          "NCT05688020",
+          "NCT03708718",
+          "NCT04323228",
+          "NCT02125162",
+          "NCT05957016",
+          "NCT03827447",
+          "NCT02014584",
+          "NCT03357237",
+          "NCT02510911",
+          "NCT05033483",
+          "NCT01154101",
+          "NCT00935012",
+          "NCT02724072",
+          "NCT04019639",
+          "NCT01191177",
+          "NCT07929558",
+          "NCT02965599",
+          "NCT07040436",
+          "NCT02649075",
+          "NCT07127796",
+          "NCT03422679",
+          "NCT03830762",
+          "NCT07675356",
+          "NCT07498218",
+          "NCT07087691",
+          "NCT06135259",
+          "NCT01695460",
+          "NCT00490776",
+          "NCT01815840",
+          "NCT00631852",
+          "NCT06022406",
+          "NCT03281044",
+          "NCT07596628",
+          "NCT03682029",
+          "NCT01327053",
+          "NCT03102645",
+          "NCT02530385",
+          "NCT03872557",
+          "NCT05086770",
+          "NCT01028222",
+          "NCT04701034",
+          "NCT01538732",
+          "NCT05945693",
+          "NCT00439309",
+          "NCT03996733",
+          "NCT04350177",
+          "NCT00704392",
+          "NCT06827873",
+          "NCT03164382",
+          "NCT03740724",
+          "NCT02281370",
+          "NCT03020186",
+          "NCT04637945",
+          "NCT05420584",
+          "NCT05121948",
+          "NCT00706966",
+          "NCT03681444"
+        ]
+      }
+    ],
+    "ClinicalTrials_unique_returned": 267,
+    "conclusao_delimitada": "Nenhum novo ensaio/resultado humano de caldo de ossos encontrado nas consultas e fontes descritas até08/12. Dois novos artigos humanos com colágeno/fórmulas e1caso de gelatina separados. Sem conclusão de ausência universal.",
+    "limites": [
+      "Busca narrativa,sem dupla triagem e sembases proprietárias/ICTRPuniversal.",
+      "Termos ingleses e identificação em títulos/resumos podem omitir estudos de nomes regionais ou não indexados.",
+      "A consulta direta foi repetida sem filtro humano para evitar confundir palavrasHumans/órgãos com ensaio humano.",
+      "Modelos de digestão que simulam adulto/idoso e sensoriais não são ensaios clínicos de ingestão terapêutica.",
+      "Bone stock trouxe ortopedia; não confundir estoque ósseo com fundo.",
+      "CutoffporpublicaçãoOUentrada noPubMed identifica publicação antiga recém-indexada;HYCOSnão é publicadoapós11/11.",
+      "Consultas de gelatina/colágeno são complementares dirigidas, não revisão de todo ensaio de todos os suplementos."
+    ]
+  },
+  "web_complementary_discovery_queries": [
+    {
+      "queries": [
+        "\"bone broth\" clinical trial 2026 human",
+        "\"bone broth\" trial skin gut repigmentation 2025 2026",
+        "site.clinicaltrials.gov \"bone broth\""
+      ],
+      "domains": "Semfiltro;nenhum resultado secundário usado como evidência de eficácia ou ausência."
+    },
+    {
+      "queries": [
+        "site.pubmed.ncbi.nlm.nih.gov \"bone broth\" \"2026\"",
+        "site.clinicaltrials.gov \"bone broth\"",
+        "site.pubmed.ncbi.nlm.nih.gov \"gelatin\" \"repigmentation\"",
+        "site.pubmed.ncbi.nlm.nih.gov \"bone broth\" retraction correction"
+      ],
+      "domains": "Operadores site;resultadosprimários pertinentes conciliados comPubMed/API,secundários não adotados."
+    },
+    {
+      "queries": [
+        "\"ACTRN12620000092998\" trial publication",
+        "\"bone broth\" \"clinical trial\" \"2026\"",
+        "\"bone broth\" \"repigmentation\"",
+        "\"bone broth\" \"skin\" \"randomized\""
+      ],
+      "domains_per_query": [
+        [
+          "pubmed.ncbi.nlm.nih.gov",
+          "niim.com.au",
+          "anzctr.org.au",
+          "brothandco.com.au"
+        ],
+        [
+          "pubmed.ncbi.nlm.nih.gov",
+          "clinicaltrials.gov",
+          "sciencedirect.com",
+          "link.springer.com",
+          "frontiersin.org",
+          "mdpi.com"
+        ],
+        [
+          "pubmed.ncbi.nlm.nih.gov",
+          "clinicaltrials.gov",
+          "sciencedirect.com",
+          "link.springer.com",
+          "frontiersin.org",
+          "mdpi.com"
+        ],
+        [
+          "pubmed.ncbi.nlm.nih.gov",
+          "clinicaltrials.gov",
+          "sciencedirect.com",
+          "link.springer.com",
+          "frontiersin.org",
+          "mdpi.com"
+        ]
+      ]
+    }
+  ],
+  "web_limits": "Buscas web complementares de descoberta; retornos do motor não são universo sistemático, leitura integral ou ensaios. Resultados quantitativos finais derivam das8consultasPubMed e4CT preservadas.",
+  "outside_window_primary_locators_not_fullread": [
+    {
+      "url": "https://www.mdpi.com/2227-9059/12/7/1553",
+      "title": "Ketosis Suppression and Ageing (KetoSAge) Part2",
+      "date": "2024",
+      "scope": "Trechoindexadocom hábito de caldo num participante; intervenção não isola caldo; fora do período novo. Não incorporar números como efeito de caldo; não artigo integral lido nesta frente."
+    },
+    {
+      "url": "https://www.frontiersin.org/journals/medicine/articles/10.3389/fmed.2026.1805900/full",
+      "DOI": "10.3389/fmed.2026.1805900",
+      "date": "2026-06-22",
+      "scope": "Resultado de busca de ensaioAquamin;caldo só referência,fora da intervenção/período; não íntegra consultada nesta frente."
+    }
+  ],
+  "clinicaltrials_payload_kind": "NCT identifier lists and counts; NOT267full study/protocol records",
+  "pubmed_payload_kind": "8query returns,85uniquePMIDs; NOT85full article readings",
+  "screening": "Scope per object; selected candidate abstracts/metadata,2fullprimaryarticles,1forensicabstractonly",
+  "registry_checks_selected": [
+    {
+      "ID": "NCT05740670",
+      "url": "https://clinicaltrials.gov/study/NCT05740670",
+      "original_SHA256": "c2dd37f1262c4123774fb6496e2d5f8bbf2b071a8566050b0a316fcd532f49b6",
+      "hasResults": false,
+      "title": "The Safety and Efficacy of a Bone Broth Diet on Weight Loss in Obese Adults",
+      "status": "COMPLETED",
+      "lastUpdatePostDate": "2024-01-30",
+      "firstSubmit": "2023-01-26",
+      "firstPost": "2023-02-23",
+      "start": {
+        "date": "2023-01-25",
+        "type": "ACTUAL"
+      },
+      "completion": {
+        "date": "2023-10-10",
+        "type": "ACTUAL"
+      },
+      "enrollment": {
+        "count": 100,
+        "type": "ACTUAL"
+      },
+      "sponsor": {
+        "responsibleParty": {
+          "type": "SPONSOR"
+        },
+        "leadSponsor": {
+          "name": "Veyl Ventures LLC",
+          "class": "INDUSTRY"
+        },
+        "collaborators": [
+          {
+            "name": "KGK Science Inc.",
+            "class": "INDUSTRY"
+          }
+        ]
+      },
+      "scope_lido": "Status/desenho/intervenção/desfechos;NCT07879833também elegibilidade e discrepâncias com artigo. Não declara íntegra de todos módulos/contatos/anexos.",
+      "interpretacao": "Conhecido sem resultados novos no registro"
+    },
+    {
+      "ID": "NCT07839494",
+      "url": "https://clinicaltrials.gov/study/NCT07839494",
+      "original_SHA256": "afc4b220144f657ec4676cd1039d9a8c18d3cc3d1ac60d5d2501ddf83baa8de4",
+      "hasResults": false,
+      "title": "A Clinical Trial to Investigate the Efficacy of BioCopper1®, Restore Cu1, and Grow + Restore Cu1 on Hair and Skin Improvements in Healthy Adults",
+      "status": "NOT_YET_RECRUITING",
+      "lastUpdatePostDate": "2026-10-15",
+      "firstSubmit": "2026-09-18",
+      "firstPost": "2026-09-24",
+      "start": {
+        "date": "2026-11",
+        "type": "ESTIMATED"
+      },
+      "completion": {
+        "date": "2027-07",
+        "type": "ESTIMATED"
+      },
+      "enrollment": {
+        "count": 88,
+        "type": "ESTIMATED"
+      },
+      "sponsor": {
+        "responsibleParty": {
+          "type": "SPONSOR"
+        },
+        "leadSponsor": {
+          "name": "Mitosynergy LLC",
+          "class": "INDUSTRY"
+        },
+        "collaborators": [
+          {
+            "name": "KGK Science Inc.",
+            "class": "INDUSTRY"
+          }
+        ]
+      },
+      "scope_lido": "Status/desenho/intervenção/desfechos;NCT07879833também elegibilidade e discrepâncias com artigo. Não declara íntegra de todos módulos/contatos/anexos.",
+      "interpretacao": "Conhecido sem resultados novos no registro"
+    },
+    {
+      "ID": "NCT07879833",
+      "url": "https://clinicaltrials.gov/study/NCT07879833",
+      "original_SHA256": "912ca344e19bacb72de2ccaa43eb6238144c4fb8e20da2b46b09a41e0c3c5573",
+      "hasResults": false,
+      "title": "AI-Personalized Skincare Regimen for Facial Photoaging in Women",
+      "status": "COMPLETED",
+      "lastUpdatePostDate": "2026-10-19",
+      "firstSubmit": "2026-10-10",
+      "firstPost": "2026-10-19",
+      "start": {
+        "date": "2025-09-30",
+        "type": "ACTUAL"
+      },
+      "completion": {
+        "date": "2026-02-13",
+        "type": "ACTUAL"
+      },
+      "enrollment": {
+        "count": 43,
+        "type": "ACTUAL"
+      },
+      "sponsor": {
+        "responsibleParty": {
+          "type": "SPONSOR"
+        },
+        "leadSponsor": {
+          "name": "MDalgorithms Inc.",
+          "class": "INDUSTRY"
+        }
+      },
+      "scope_lido": "Status/desenho/intervenção/desfechos;NCT07879833também elegibilidade e discrepâncias com artigo. Não declara íntegra de todos módulos/contatos/anexos.",
+      "interpretacao": "Registro retrospectivo, sem resultados depositados; publicação27/11é objeto distinto."
+    },
+    {
+      "ID": "ACTRN12620000092998",
+      "url": "https://www.anzctr.org.au/Trial/Registration/TrialReview.aspx?ACTRN=12620000092998",
+      "HTML_SHA256": "dd69e5ccce72656238268fa9d5cda8883c96a422a0ff5fa191f28392838c64b9",
+      "scope_lido": "Campos focais de data/status/publicações; não nova leitura do relatórioNIIM2021",
+      "date_submitted": "2019-12-23",
+      "registered": "2020-02-03",
+      "last_updated": "2020-02-03",
+      "status_visible": "Not yet recruiting",
+      "documentos_visible": "No documents have been uploaded by study researchers.",
+      "interpretacao": "Registro desatualizado não invalida relatório2021; sem novo resultado publicado no registro consultado."
+    },
+    {
+      "ID": "TCTR20250619006",
+      "url": "https://www.thaiclinicaltrials.org/show/TCTR20250619006",
+      "HTML_SHA256": "a79e32fe12f52076d7ee571f682d619a5f1bfc5611c5ea36ac3e9162825d4f10",
+      "scope_lido": "ShellHTML apenas; sem protocolo/dados disponibilizados pela resposta.",
+      "interpretacao": "Registro citado pelo artigo; não verificado integralmente, sem data/regime prospectivo inferidos doID."
+    }
+  ]
+}

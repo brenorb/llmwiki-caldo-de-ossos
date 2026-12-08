@@ -40,6 +40,9 @@
 
 ### Ciência e saúde
 
+- [Atualização científica até 08/12/2026: buscas e limites](wiki/temas/atualizacao-cientifica-2026-12-08.md)
+- [Comparação dos dois estudos de pele e do relato com gelatina](wiki/temas/comparacao-estudos-pele-2026-12-08.md)
+
 - [Proteína, aminoácidos, sódio, minerais e variação entre preparações](wiki/temas/composicao.md)
 - [Transformação, gelificação e diferenças entre caldo e hidrolisado](wiki/temas/colageno-gelatina.md)
 - [Estudos humanos e pré-clínicos, suplementos e limites das alegações](wiki/temas/alegacoes-saude.md)
@@ -70,6 +73,10 @@
 - [Seis novas leituras de textos ASR da WAPF](raw/wapf-leitura-integral-6-2026-11-25.json), com [revisão integral ES144](raw/wapf-revisao-es144-2026-11-25.json) e [conferência localizada EN165](raw/wapf-revisao-en165-2026-11-25.json)
 
 ## Notas de fonte
+
+- [HYCOS: colágeno com antioxidantes versus placebo](wiki/fontes/wisutthathum-2026-hycos.md)
+- [Thompson: tópicos e colágeno oral, braço único](wiki/fontes/thompson-2026-pele-ai-colageno.md)
+- [Relato forense com gelatina: resumo e limites](wiki/fontes/caso-gelatina-2026-resumo.md)
 
 - [WAPF: quinze PDFs lidos em texto/visual,189páginas, receitas e publicidade](wiki/fontes/wapf-pdfs15-leitura.md)
 

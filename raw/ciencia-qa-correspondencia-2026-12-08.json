@@ -1,0 +1,653 @@
+{
+  "date": "2026-12-08",
+  "scope": "Correspondência integral da matrizC com o raw sanitizado; alterações restritas a privacidade/acesso no casoabstrato. Provas integraisC/Banteriores, sem nova contagem.",
+  "source_matrix_sha256": "c9c71fb49409b44a946a2b28f07d910577dce658c3adac37ccde07972ffe3496",
+  "source_corrected_note_sha256": "33b8b9e4faff0fa6dc4902c27c9f5afa16bb17811e3a7b4fe7252851735a9f18",
+  "independent_QA_findings_sha256": "a4ce7da0e38286a367fba78b18f96d908e376d113b32498d9ec97564606671ea",
+  "matrix_leaf_fields": 91,
+  "fields": [
+    {
+      "source_json_pointer": "/date",
+      "public_json_pointer": "/evidence_matrix/date",
+      "status": "identical_value",
+      "source_value_sha256": "a06142d961b7bc94ef5ba039980719fc9250cc47045d54947234fca7349cf36c",
+      "public_value_sha256": "a06142d961b7bc94ef5ba039980719fc9250cc47045d54947234fca7349cf36c"
+    },
+    {
+      "source_json_pointer": "/novos_ensaios_humanos_de_caldo_localizados",
+      "public_json_pointer": "/evidence_matrix/novos_ensaios_humanos_de_caldo_localizados",
+      "status": "identical_value",
+      "source_value_sha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9",
+      "public_value_sha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+    },
+    {
+      "source_json_pointer": "/novos_objetos_humanos_pertinentes_indiretos/0/id",
+      "public_json_pointer": "/evidence_matrix/novos_objetos_humanos_pertinentes_indiretos/0/id",
+      "status": "identical_value",
+      "source_value_sha256": "ef9048e2bf96d89c09b0cdfca38e02b0c585227beea55095054400d9711fdc26",
+      "public_value_sha256": "ef9048e2bf96d89c09b0cdfca38e02b0c585227beea55095054400d9711fdc26"
+    },
+    {
+      "source_json_pointer": "/novos_objetos_humanos_pertinentes_indiretos/0/DOI",
+      "public_json_pointer": "/evidence_matrix/novos_objetos_humanos_pertinentes_indiretos/0/DOI",
+      "status": "identical_value",
+      "source_value_sha256": "08bb73bf5286ac7f75dfd3d04fa25e4afa9f0e8409fbdc52b0483241c2ee4437",
+      "public_value_sha256": "08bb73bf5286ac7f75dfd3d04fa25e4afa9f0e8409fbdc52b0483241c2ee4437"
+    },
+    {
+      "source_json_pointer": "/novos_objetos_humanos_pertinentes_indiretos/0/PMID",
+      "public_json_pointer": "/evidence_matrix/novos_objetos_humanos_pertinentes_indiretos/0/PMID",
+      "status": "identical_value",
+      "source_value_sha256": "4e7ee5bc59376331acf1cd1f6482c24bf218ffdecc968b70531d24c158912a1a",
+      "public_value_sha256": "4e7ee5bc59376331acf1cd1f6482c24bf218ffdecc968b70531d24c158912a1a"
+    },
+    {
+      "source_json_pointer": "/novos_objetos_humanos_pertinentes_indiretos/0/trial",
+      "public_json_pointer": "/evidence_matrix/novos_objetos_humanos_pertinentes_indiretos/0/trial",
+      "status": "identical_value",
+      "source_value_sha256": "54c95c87214858fb7247c9ad07175f88181af84cdd297d687b4d999e3e07ae89",
+      "public_value_sha256": "54c95c87214858fb7247c9ad07175f88181af84cdd297d687b4d999e3e07ae89"
+    },
+    {
+      "source_json_pointer": "/novos_objetos_humanos_pertinentes_indiretos/0/publicacao",
+      "public_json_pointer": "/evidence_matrix/novos_objetos_humanos_pertinentes_indiretos/0/publicacao",
+      "status": "identical_value",
+      "source_value_sha256": "021564a9a079c1f9b4f0b11d72500cf96cef740307ce6a56932dfe7f3ee211a5",
+      "public_value_sha256": "021564a9a079c1f9b4f0b11d72500cf96cef740307ce6a56932dfe7f3ee211a5"
+    },
+    {
+      "source_json_pointer": "/novos_objetos_humanos_pertinentes_indiretos/0/entrada_PubMed",
+      "public_json_pointer": "/evidence_matrix/novos_objetos_humanos_pertinentes_indiretos/0/entrada_PubMed",
+      "status": "identical_value",
+      "source_value_sha256": "0f45d26b9bca5bab9215ee29cc079e2776099e08de9df505123e52128fe91375",
+      "public_value_sha256": "0f45d26b9bca5bab9215ee29cc079e2776099e08de9df505123e52128fe91375"
+    },
+    {
+      "source_json_pointer": "/novos_objetos_humanos_pertinentes_indiretos/0/novidade",
+      "public_json_pointer": "/evidence_matrix/novos_objetos_humanos_pertinentes_indiretos/0/novidade",
+      "status": "identical_value",
+      "source_value_sha256": "18b8a0b91e858301f782b6013ca9ce938d2f8f7b679d83bcbc316fa00e2b32d5",
+      "public_value_sha256": "18b8a0b91e858301f782b6013ca9ce938d2f8f7b679d83bcbc316fa00e2b32d5"
+    },
+    {
+      "source_json_pointer": "/novos_objetos_humanos_pertinentes_indiretos/0/classe",
+      "public_json_pointer": "/evidence_matrix/novos_objetos_humanos_pertinentes_indiretos/0/classe",
+      "status": "identical_value",
+      "source_value_sha256": "a433848949d832696c057d4f7e160b4eb2acbb60c53a5eb353b44eae29e627b2",
+      "public_value_sha256": "a433848949d832696c057d4f7e160b4eb2acbb60c53a5eb353b44eae29e627b2"
+    },
+    {
+      "source_json_pointer": "/novos_objetos_humanos_pertinentes_indiretos/0/desenho",
+      "public_json_pointer": "/evidence_matrix/novos_objetos_humanos_pertinentes_indiretos/0/desenho",
+      "status": "identical_value",
+      "source_value_sha256": "b1864914d72098e6db7a719d944fc5ac15223a204a787e256c0fed9b8a412a39",
+      "public_value_sha256": "b1864914d72098e6db7a719d944fc5ac15223a204a787e256c0fed9b8a412a39"
+    },
+    {
+      "source_json_pointer": "/novos_objetos_humanos_pertinentes_indiretos/0/intervencao",
+      "public_json_pointer": "/evidence_matrix/novos_objetos_humanos_pertinentes_indiretos/0/intervencao",
+      "status": "identical_value",
+      "source_value_sha256": "fc0969451f880b2269fc8b854e2f14758309f5a2bc48abf45fc793a8b192829f",
+      "public_value_sha256": "fc0969451f880b2269fc8b854e2f14758309f5a2bc48abf45fc793a8b192829f"
+    },
+    {
+      "source_json_pointer": "/novos_objetos_humanos_pertinentes_indiretos/0/comparador",
+      "public_json_pointer": "/evidence_matrix/novos_objetos_humanos_pertinentes_indiretos/0/comparador",
+      "status": "identical_value",
+      "source_value_sha256": "99f2936ee09d2f5eab9371cad7aa00e3f4d79ffd8e2c0f53f8b772136cb64290",
+      "public_value_sha256": "99f2936ee09d2f5eab9371cad7aa00e3f4d79ffd8e2c0f53f8b772136cb64290"
+    },
+    {
+      "source_json_pointer": "/novos_objetos_humanos_pertinentes_indiretos/0/desfechos",
+      "public_json_pointer": "/evidence_matrix/novos_objetos_humanos_pertinentes_indiretos/0/desfechos",
+      "status": "identical_value",
+      "source_value_sha256": "f7c607dedf616c4e782a96774da4f4fa47c3349ea3d7f7c9e6e5f743c8b5ed40",
+      "public_value_sha256": "f7c607dedf616c4e782a96774da4f4fa47c3349ea3d7f7c9e6e5f743c8b5ed40"
+    },
+    {
+      "source_json_pointer": "/novos_objetos_humanos_pertinentes_indiretos/0/resultados_nucleares/0/objeto",
+      "public_json_pointer": "/evidence_matrix/novos_objetos_humanos_pertinentes_indiretos/0/resultados_nucleares/0/objeto",
+      "status": "identical_value",
+      "source_value_sha256": "866bd55db88298362e99d21014dc10543ac6fb355f45e726759a1431a9f42bcc",
+      "public_value_sha256": "866bd55db88298362e99d21014dc10543ac6fb355f45e726759a1431a9f42bcc"
+    },
+    {
+      "source_json_pointer": "/novos_objetos_humanos_pertinentes_indiretos/0/resultados_nucleares/0/produto",
+      "public_json_pointer": "/evidence_matrix/novos_objetos_humanos_pertinentes_indiretos/0/resultados_nucleares/0/produto",
+      "status": "identical_value",
+      "source_value_sha256": "cebaf8ed617c1bceb397a4e5f6a9fddc5ef88c278e3cfcc0fcb450ca8d8b4c12",
+      "public_value_sha256": "cebaf8ed617c1bceb397a4e5f6a9fddc5ef88c278e3cfcc0fcb450ca8d8b4c12"
+    },
+    {
+      "source_json_pointer": "/novos_objetos_humanos_pertinentes_indiretos/0/resultados_nucleares/0/placebo",
+      "public_json_pointer": "/evidence_matrix/novos_objetos_humanos_pertinentes_indiretos/0/resultados_nucleares/0/placebo",
+      "status": "identical_value",
+      "source_value_sha256": "be84252d7cc0669e9627d8e9e4f16f662ed81252dbfa5b973ec9871ec8fde306",
+      "public_value_sha256": "be84252d7cc0669e9627d8e9e4f16f662ed81252dbfa5b973ec9871ec8fde306"
+    },
+    {
+      "source_json_pointer": "/novos_objetos_humanos_pertinentes_indiretos/0/resultados_nucleares/0/p_entre",
+      "public_json_pointer": "/evidence_matrix/novos_objetos_humanos_pertinentes_indiretos/0/resultados_nucleares/0/p_entre",
+      "status": "identical_value",
+      "source_value_sha256": "23c34bfdb0b1cd7c19dbd110cc096b56feebf62af8a5bc8d02a87bb71ef10ac0",
+      "public_value_sha256": "23c34bfdb0b1cd7c19dbd110cc096b56feebf62af8a5bc8d02a87bb71ef10ac0"
+    },
+    {
+      "source_json_pointer": "/novos_objetos_humanos_pertinentes_indiretos/0/resultados_nucleares/0/interpretacao",
+      "public_json_pointer": "/evidence_matrix/novos_objetos_humanos_pertinentes_indiretos/0/resultados_nucleares/0/interpretacao",
+      "status": "identical_value",
+      "source_value_sha256": "5f14f7d673d5ea7d9149032d96d28336dba70dde6350eadbc1f8eac930bcc8d6",
+      "public_value_sha256": "5f14f7d673d5ea7d9149032d96d28336dba70dde6350eadbc1f8eac930bcc8d6"
+    },
+    {
+      "source_json_pointer": "/novos_objetos_humanos_pertinentes_indiretos/0/resultados_nucleares/1/objeto",
+      "public_json_pointer": "/evidence_matrix/novos_objetos_humanos_pertinentes_indiretos/0/resultados_nucleares/1/objeto",
+      "status": "identical_value",
+      "source_value_sha256": "68e0c03ba2c99124f5f55fd0594525fd2b2c80c05abe1d2cac27585871bf75e0",
+      "public_value_sha256": "68e0c03ba2c99124f5f55fd0594525fd2b2c80c05abe1d2cac27585871bf75e0"
+    },
+    {
+      "source_json_pointer": "/novos_objetos_humanos_pertinentes_indiretos/0/resultados_nucleares/1/semana4",
+      "public_json_pointer": "/evidence_matrix/novos_objetos_humanos_pertinentes_indiretos/0/resultados_nucleares/1/semana4",
+      "status": "identical_value",
+      "source_value_sha256": "119722875741bd1f8476a201aa3a0985f41bb1fbce4997ec2b33a7b2fd875ea3",
+      "public_value_sha256": "119722875741bd1f8476a201aa3a0985f41bb1fbce4997ec2b33a7b2fd875ea3"
+    },
+    {
+      "source_json_pointer": "/novos_objetos_humanos_pertinentes_indiretos/0/resultados_nucleares/1/semana12",
+      "public_json_pointer": "/evidence_matrix/novos_objetos_humanos_pertinentes_indiretos/0/resultados_nucleares/1/semana12",
+      "status": "identical_value",
+      "source_value_sha256": "49341d1e1595ecae46978ff1d508db0dec6b473ff78979be020a0091df6677c9",
+      "public_value_sha256": "49341d1e1595ecae46978ff1d508db0dec6b473ff78979be020a0091df6677c9"
+    },
+    {
+      "source_json_pointer": "/novos_objetos_humanos_pertinentes_indiretos/0/resultados_nucleares/1/interpretacao",
+      "public_json_pointer": "/evidence_matrix/novos_objetos_humanos_pertinentes_indiretos/0/resultados_nucleares/1/interpretacao",
+      "status": "identical_value",
+      "source_value_sha256": "718ecbdfec5edfee6b5113c15a956adbc3f7948de04f3a701a93502364796b28",
+      "public_value_sha256": "718ecbdfec5edfee6b5113c15a956adbc3f7948de04f3a701a93502364796b28"
+    },
+    {
+      "source_json_pointer": "/novos_objetos_humanos_pertinentes_indiretos/0/resultados_nucleares/2/objeto",
+      "public_json_pointer": "/evidence_matrix/novos_objetos_humanos_pertinentes_indiretos/0/resultados_nucleares/2/objeto",
+      "status": "identical_value",
+      "source_value_sha256": "a4ef4630de3c34f3dcab0dd1bcd94e489b6fac2f114786cd85103d790505b4ee",
+      "public_value_sha256": "a4ef4630de3c34f3dcab0dd1bcd94e489b6fac2f114786cd85103d790505b4ee"
+    },
+    {
+      "source_json_pointer": "/novos_objetos_humanos_pertinentes_indiretos/0/resultados_nucleares/2/produto_inicial",
+      "public_json_pointer": "/evidence_matrix/novos_objetos_humanos_pertinentes_indiretos/0/resultados_nucleares/2/produto_inicial",
+      "status": "identical_value",
+      "source_value_sha256": "a4aa1d0bf603652447ba9a3bf25fa7dbcea3b44fd2b70fe6d9b03bdadc228cbe",
+      "public_value_sha256": "a4aa1d0bf603652447ba9a3bf25fa7dbcea3b44fd2b70fe6d9b03bdadc228cbe"
+    },
+    {
+      "source_json_pointer": "/novos_objetos_humanos_pertinentes_indiretos/0/resultados_nucleares/2/placebo_inicial",
+      "public_json_pointer": "/evidence_matrix/novos_objetos_humanos_pertinentes_indiretos/0/resultados_nucleares/2/placebo_inicial",
+      "status": "identical_value",
+      "source_value_sha256": "bce970bd030ead4847b5f4deca569d9c80bdbbb4c4548db87d4ac7f903afd97f",
+      "public_value_sha256": "bce970bd030ead4847b5f4deca569d9c80bdbbb4c4548db87d4ac7f903afd97f"
+    },
+    {
+      "source_json_pointer": "/novos_objetos_humanos_pertinentes_indiretos/0/resultados_nucleares/2/semana12",
+      "public_json_pointer": "/evidence_matrix/novos_objetos_humanos_pertinentes_indiretos/0/resultados_nucleares/2/semana12",
+      "status": "identical_value",
+      "source_value_sha256": "175a60cee192c168cd322302c609d4e63f5cc4280f3e8bfc8a2e9f8278a320ae",
+      "public_value_sha256": "175a60cee192c168cd322302c609d4e63f5cc4280f3e8bfc8a2e9f8278a320ae"
+    },
+    {
+      "source_json_pointer": "/novos_objetos_humanos_pertinentes_indiretos/0/resultados_nucleares/2/semana4_p",
+      "public_json_pointer": "/evidence_matrix/novos_objetos_humanos_pertinentes_indiretos/0/resultados_nucleares/2/semana4_p",
+      "status": "identical_value",
+      "source_value_sha256": "a4b8ff97ec7904762f463c085e593387bf063930c190ffba2a46fe7ece53a462",
+      "public_value_sha256": "a4b8ff97ec7904762f463c085e593387bf063930c190ffba2a46fe7ece53a462"
+    },
+    {
+      "source_json_pointer": "/novos_objetos_humanos_pertinentes_indiretos/0/resultados_nucleares/2/semana8_p",
+      "public_json_pointer": "/evidence_matrix/novos_objetos_humanos_pertinentes_indiretos/0/resultados_nucleares/2/semana8_p",
+      "status": "identical_value",
+      "source_value_sha256": "ba64b5633445fe3217a92d2845ea8759ddf292ea13b991fd62723a6da4a95266",
+      "public_value_sha256": "ba64b5633445fe3217a92d2845ea8759ddf292ea13b991fd62723a6da4a95266"
+    },
+    {
+      "source_json_pointer": "/novos_objetos_humanos_pertinentes_indiretos/0/resultados_nucleares/2/interpretacao",
+      "public_json_pointer": "/evidence_matrix/novos_objetos_humanos_pertinentes_indiretos/0/resultados_nucleares/2/interpretacao",
+      "status": "identical_value",
+      "source_value_sha256": "a810d4daa27ea8bd34c6c003f95f85114a91f8017dfee2101c3344e65d05e3a4",
+      "public_value_sha256": "a810d4daa27ea8bd34c6c003f95f85114a91f8017dfee2101c3344e65d05e3a4"
+    },
+    {
+      "source_json_pointer": "/novos_objetos_humanos_pertinentes_indiretos/0/resultados_nucleares/3/objeto",
+      "public_json_pointer": "/evidence_matrix/novos_objetos_humanos_pertinentes_indiretos/0/resultados_nucleares/3/objeto",
+      "status": "identical_value",
+      "source_value_sha256": "e68fefc1255b0810a618f6acf261935deca2ed6236badc254ed1162c25452b02",
+      "public_value_sha256": "e68fefc1255b0810a618f6acf261935deca2ed6236badc254ed1162c25452b02"
+    },
+    {
+      "source_json_pointer": "/novos_objetos_humanos_pertinentes_indiretos/0/resultados_nucleares/3/semana12",
+      "public_json_pointer": "/evidence_matrix/novos_objetos_humanos_pertinentes_indiretos/0/resultados_nucleares/3/semana12",
+      "status": "identical_value",
+      "source_value_sha256": "9259393da45f03eb61cd185f46cea30f8ee143d8dfc4c2340891f99d5ae558e9",
+      "public_value_sha256": "9259393da45f03eb61cd185f46cea30f8ee143d8dfc4c2340891f99d5ae558e9"
+    },
+    {
+      "source_json_pointer": "/novos_objetos_humanos_pertinentes_indiretos/0/resultados_nucleares/3/interpretacao",
+      "public_json_pointer": "/evidence_matrix/novos_objetos_humanos_pertinentes_indiretos/0/resultados_nucleares/3/interpretacao",
+      "status": "identical_value",
+      "source_value_sha256": "929932be39eed9fa90832c818fd7319950e257686098fd0e2f5e30441a4636a4",
+      "public_value_sha256": "929932be39eed9fa90832c818fd7319950e257686098fd0e2f5e30441a4636a4"
+    },
+    {
+      "source_json_pointer": "/novos_objetos_humanos_pertinentes_indiretos/0/resultados_nucleares/4/objeto",
+      "public_json_pointer": "/evidence_matrix/novos_objetos_humanos_pertinentes_indiretos/0/resultados_nucleares/4/objeto",
+      "status": "identical_value",
+      "source_value_sha256": "e8ef56f9da110a63f6912928750d3b3c9236f13130b846c1fe07c21e607a163b",
+      "public_value_sha256": "e8ef56f9da110a63f6912928750d3b3c9236f13130b846c1fe07c21e607a163b"
+    },
+    {
+      "source_json_pointer": "/novos_objetos_humanos_pertinentes_indiretos/0/resultados_nucleares/4/relato",
+      "public_json_pointer": "/evidence_matrix/novos_objetos_humanos_pertinentes_indiretos/0/resultados_nucleares/4/relato",
+      "status": "identical_value",
+      "source_value_sha256": "d2a032d02930ddfff06ab3052cdb0406dafd56afd3e9f2f40e6bf4b4ca74663e",
+      "public_value_sha256": "d2a032d02930ddfff06ab3052cdb0406dafd56afd3e9f2f40e6bf4b4ca74663e"
+    },
+    {
+      "source_json_pointer": "/novos_objetos_humanos_pertinentes_indiretos/0/resultados_nucleares/4/limite",
+      "public_json_pointer": "/evidence_matrix/novos_objetos_humanos_pertinentes_indiretos/0/resultados_nucleares/4/limite",
+      "status": "identical_value",
+      "source_value_sha256": "76536a20dd0e0de46af9ef5f4b9a255bcab7a562c4791d1a12ebc8e0eaabcf25",
+      "public_value_sha256": "76536a20dd0e0de46af9ef5f4b9a255bcab7a562c4791d1a12ebc8e0eaabcf25"
+    },
+    {
+      "source_json_pointer": "/novos_objetos_humanos_pertinentes_indiretos/0/financiamento",
+      "public_json_pointer": "/evidence_matrix/novos_objetos_humanos_pertinentes_indiretos/0/financiamento",
+      "status": "identical_value",
+      "source_value_sha256": "4d49c27078593691cd6cdf87946ed83038f3bbdbd9e3bbf655504b5daf5998ed",
+      "public_value_sha256": "4d49c27078593691cd6cdf87946ed83038f3bbdbd9e3bbf655504b5daf5998ed"
+    },
+    {
+      "source_json_pointer": "/novos_objetos_humanos_pertinentes_indiretos/0/limitacoes/0",
+      "public_json_pointer": "/evidence_matrix/novos_objetos_humanos_pertinentes_indiretos/0/limitacoes/0",
+      "status": "identical_value",
+      "source_value_sha256": "bbdcd68e9d33fc5314141760fdf238359903b221f45184baab7919c5b74697f0",
+      "public_value_sha256": "bbdcd68e9d33fc5314141760fdf238359903b221f45184baab7919c5b74697f0"
+    },
+    {
+      "source_json_pointer": "/novos_objetos_humanos_pertinentes_indiretos/0/limitacoes/1",
+      "public_json_pointer": "/evidence_matrix/novos_objetos_humanos_pertinentes_indiretos/0/limitacoes/1",
+      "status": "identical_value",
+      "source_value_sha256": "8989c9c9092290e565162c3896060491dee0380f2e698bad954d67c8e03f29d3",
+      "public_value_sha256": "8989c9c9092290e565162c3896060491dee0380f2e698bad954d67c8e03f29d3"
+    },
+    {
+      "source_json_pointer": "/novos_objetos_humanos_pertinentes_indiretos/0/limitacoes/2",
+      "public_json_pointer": "/evidence_matrix/novos_objetos_humanos_pertinentes_indiretos/0/limitacoes/2",
+      "status": "identical_value",
+      "source_value_sha256": "32d31e550fd9b95ab93c7a83200f4ceee535afe4fa0ed1a80e721ab24d47094c",
+      "public_value_sha256": "32d31e550fd9b95ab93c7a83200f4ceee535afe4fa0ed1a80e721ab24d47094c"
+    },
+    {
+      "source_json_pointer": "/novos_objetos_humanos_pertinentes_indiretos/0/limitacoes/3",
+      "public_json_pointer": "/evidence_matrix/novos_objetos_humanos_pertinentes_indiretos/0/limitacoes/3",
+      "status": "identical_value",
+      "source_value_sha256": "f917e112d6d4590bbcea9543eac7d5783ac8c7af91df1a0ec87d60dc0e1ddc2b",
+      "public_value_sha256": "f917e112d6d4590bbcea9543eac7d5783ac8c7af91df1a0ec87d60dc0e1ddc2b"
+    },
+    {
+      "source_json_pointer": "/novos_objetos_humanos_pertinentes_indiretos/0/limitacoes/4",
+      "public_json_pointer": "/evidence_matrix/novos_objetos_humanos_pertinentes_indiretos/0/limitacoes/4",
+      "status": "identical_value",
+      "source_value_sha256": "b96eb57bd203526da7924c2dbf74d7d87651c6d4742e6647b40202edfca13a82",
+      "public_value_sha256": "b96eb57bd203526da7924c2dbf74d7d87651c6d4742e6647b40202edfca13a82"
+    },
+    {
+      "source_json_pointer": "/novos_objetos_humanos_pertinentes_indiretos/0/limitacoes/5",
+      "public_json_pointer": "/evidence_matrix/novos_objetos_humanos_pertinentes_indiretos/0/limitacoes/5",
+      "status": "identical_value",
+      "source_value_sha256": "60db91fe3077bec3a21dfc9fc266544b689347a1700b4433e960d5454f6b4967",
+      "public_value_sha256": "60db91fe3077bec3a21dfc9fc266544b689347a1700b4433e960d5454f6b4967"
+    },
+    {
+      "source_json_pointer": "/novos_objetos_humanos_pertinentes_indiretos/0/correcao_retratacao",
+      "public_json_pointer": "/evidence_matrix/novos_objetos_humanos_pertinentes_indiretos/0/correcao_retratacao",
+      "status": "identical_value",
+      "source_value_sha256": "bd053a35130bd0f6075ab70d6d3958f8ed14de0d7af0b9f4788ba5d7db8edd21",
+      "public_value_sha256": "bd053a35130bd0f6075ab70d6d3958f8ed14de0d7af0b9f4788ba5d7db8edd21"
+    },
+    {
+      "source_json_pointer": "/novos_objetos_humanos_pertinentes_indiretos/1/id",
+      "public_json_pointer": "/evidence_matrix/novos_objetos_humanos_pertinentes_indiretos/1/id",
+      "status": "identical_value",
+      "source_value_sha256": "74860fe21a247b15af8a749c0552862b8151db1ec4ab9919a59ca30d4e1c570e",
+      "public_value_sha256": "74860fe21a247b15af8a749c0552862b8151db1ec4ab9919a59ca30d4e1c570e"
+    },
+    {
+      "source_json_pointer": "/novos_objetos_humanos_pertinentes_indiretos/1/DOI",
+      "public_json_pointer": "/evidence_matrix/novos_objetos_humanos_pertinentes_indiretos/1/DOI",
+      "status": "identical_value",
+      "source_value_sha256": "74a3a7241100bd1f337d3b622fb65956215ebe171a66da665e17613def69f6ac",
+      "public_value_sha256": "74a3a7241100bd1f337d3b622fb65956215ebe171a66da665e17613def69f6ac"
+    },
+    {
+      "source_json_pointer": "/novos_objetos_humanos_pertinentes_indiretos/1/PMID",
+      "public_json_pointer": "/evidence_matrix/novos_objetos_humanos_pertinentes_indiretos/1/PMID",
+      "status": "identical_value",
+      "source_value_sha256": "da7b4071a63dca694e1ac77684f088d9cd037eabcc2d66bba66063c30e747985",
+      "public_value_sha256": "da7b4071a63dca694e1ac77684f088d9cd037eabcc2d66bba66063c30e747985"
+    },
+    {
+      "source_json_pointer": "/novos_objetos_humanos_pertinentes_indiretos/1/trial",
+      "public_json_pointer": "/evidence_matrix/novos_objetos_humanos_pertinentes_indiretos/1/trial",
+      "status": "identical_value",
+      "source_value_sha256": "c805e4dcfcbe4bfb6ca47c06602ad54faa44778886ddf35168973c2e6dc95f5a",
+      "public_value_sha256": "c805e4dcfcbe4bfb6ca47c06602ad54faa44778886ddf35168973c2e6dc95f5a"
+    },
+    {
+      "source_json_pointer": "/novos_objetos_humanos_pertinentes_indiretos/1/publicacao",
+      "public_json_pointer": "/evidence_matrix/novos_objetos_humanos_pertinentes_indiretos/1/publicacao",
+      "status": "identical_value",
+      "source_value_sha256": "da3bbc3fc2e390fae91450f60b4b1bb6eefca50e93a6c5c3919370bcf751b02d",
+      "public_value_sha256": "da3bbc3fc2e390fae91450f60b4b1bb6eefca50e93a6c5c3919370bcf751b02d"
+    },
+    {
+      "source_json_pointer": "/novos_objetos_humanos_pertinentes_indiretos/1/entrada_PubMed",
+      "public_json_pointer": "/evidence_matrix/novos_objetos_humanos_pertinentes_indiretos/1/entrada_PubMed",
+      "status": "identical_value",
+      "source_value_sha256": "b6bc126c7974c6cb5938dce094a4c44cecfadf0acc706f303467eb6aa297526b",
+      "public_value_sha256": "b6bc126c7974c6cb5938dce094a4c44cecfadf0acc706f303467eb6aa297526b"
+    },
+    {
+      "source_json_pointer": "/novos_objetos_humanos_pertinentes_indiretos/1/novidade",
+      "public_json_pointer": "/evidence_matrix/novos_objetos_humanos_pertinentes_indiretos/1/novidade",
+      "status": "identical_value",
+      "source_value_sha256": "fdf0dc12f1e71b47f07833745d46fcbc223d73790e2c55d1f5b13ed63f6f4f77",
+      "public_value_sha256": "fdf0dc12f1e71b47f07833745d46fcbc223d73790e2c55d1f5b13ed63f6f4f77"
+    },
+    {
+      "source_json_pointer": "/novos_objetos_humanos_pertinentes_indiretos/1/classe",
+      "public_json_pointer": "/evidence_matrix/novos_objetos_humanos_pertinentes_indiretos/1/classe",
+      "status": "identical_value",
+      "source_value_sha256": "45b37a51fbf2497775bd3be14071541bf1a8e68e1bd71f93c0ca9619c562ef15",
+      "public_value_sha256": "45b37a51fbf2497775bd3be14071541bf1a8e68e1bd71f93c0ca9619c562ef15"
+    },
+    {
+      "source_json_pointer": "/novos_objetos_humanos_pertinentes_indiretos/1/desenho",
+      "public_json_pointer": "/evidence_matrix/novos_objetos_humanos_pertinentes_indiretos/1/desenho",
+      "status": "identical_value",
+      "source_value_sha256": "2744b71c90e3211077ba9bf09fa36d3a80af470e3f51c61b28982e24ff3832de",
+      "public_value_sha256": "2744b71c90e3211077ba9bf09fa36d3a80af470e3f51c61b28982e24ff3832de"
+    },
+    {
+      "source_json_pointer": "/novos_objetos_humanos_pertinentes_indiretos/1/intervencao",
+      "public_json_pointer": "/evidence_matrix/novos_objetos_humanos_pertinentes_indiretos/1/intervencao",
+      "status": "identical_value",
+      "source_value_sha256": "098f51271847c44f3f3264d6185bb5e21784588d0c37136d7a915343e41fb4c2",
+      "public_value_sha256": "098f51271847c44f3f3264d6185bb5e21784588d0c37136d7a915343e41fb4c2"
+    },
+    {
+      "source_json_pointer": "/novos_objetos_humanos_pertinentes_indiretos/1/comparador",
+      "public_json_pointer": "/evidence_matrix/novos_objetos_humanos_pertinentes_indiretos/1/comparador",
+      "status": "identical_value",
+      "source_value_sha256": "f904540dd075b1dd07f8311fc7003014084a5449ce806e6e9e0489530eea4bb7",
+      "public_value_sha256": "f904540dd075b1dd07f8311fc7003014084a5449ce806e6e9e0489530eea4bb7"
+    },
+    {
+      "source_json_pointer": "/novos_objetos_humanos_pertinentes_indiretos/1/resultados_nucleares/0/objeto",
+      "public_json_pointer": "/evidence_matrix/novos_objetos_humanos_pertinentes_indiretos/1/resultados_nucleares/0/objeto",
+      "status": "identical_value",
+      "source_value_sha256": "ca5950fc75ff7dd265e1b9685bd874163946af379a2319165713749ed7b5465e",
+      "public_value_sha256": "ca5950fc75ff7dd265e1b9685bd874163946af379a2319165713749ed7b5465e"
+    },
+    {
+      "source_json_pointer": "/novos_objetos_humanos_pertinentes_indiretos/1/resultados_nucleares/0/linhas_finas_globais",
+      "public_json_pointer": "/evidence_matrix/novos_objetos_humanos_pertinentes_indiretos/1/resultados_nucleares/0/linhas_finas_globais",
+      "status": "identical_value",
+      "source_value_sha256": "af3a2f6fe4300c70d41636e6efaf76768087c2740b81f789eed5cd88eeb436b7",
+      "public_value_sha256": "af3a2f6fe4300c70d41636e6efaf76768087c2740b81f789eed5cd88eeb436b7"
+    },
+    {
+      "source_json_pointer": "/novos_objetos_humanos_pertinentes_indiretos/1/resultados_nucleares/0/suavidade_tatil",
+      "public_json_pointer": "/evidence_matrix/novos_objetos_humanos_pertinentes_indiretos/1/resultados_nucleares/0/suavidade_tatil",
+      "status": "identical_value",
+      "source_value_sha256": "fa56a2406db2680519ca5a56e9721c94a03b02b8f9566d72d70c1fa158e676cc",
+      "public_value_sha256": "fa56a2406db2680519ca5a56e9721c94a03b02b8f9566d72d70c1fa158e676cc"
+    },
+    {
+      "source_json_pointer": "/novos_objetos_humanos_pertinentes_indiretos/1/resultados_nucleares/0/olheiras",
+      "public_json_pointer": "/evidence_matrix/novos_objetos_humanos_pertinentes_indiretos/1/resultados_nucleares/0/olheiras",
+      "status": "identical_value",
+      "source_value_sha256": "fb41cb0b2329ee754c7233942d6d91b8a7ffead4758b4b381e94366b24a1a1aa",
+      "public_value_sha256": "fb41cb0b2329ee754c7233942d6d91b8a7ffead4758b4b381e94366b24a1a1aa"
+    },
+    {
+      "source_json_pointer": "/novos_objetos_humanos_pertinentes_indiretos/1/resultados_nucleares/0/hidratacao",
+      "public_json_pointer": "/evidence_matrix/novos_objetos_humanos_pertinentes_indiretos/1/resultados_nucleares/0/hidratacao",
+      "status": "identical_value",
+      "source_value_sha256": "69f8be3374ffa1e81019e7f874ad7d46acf78240c79b1a7ca9f770faebc701d2",
+      "public_value_sha256": "69f8be3374ffa1e81019e7f874ad7d46acf78240c79b1a7ca9f770faebc701d2"
+    },
+    {
+      "source_json_pointer": "/novos_objetos_humanos_pertinentes_indiretos/1/resultados_nucleares/0/limite",
+      "public_json_pointer": "/evidence_matrix/novos_objetos_humanos_pertinentes_indiretos/1/resultados_nucleares/0/limite",
+      "status": "identical_value",
+      "source_value_sha256": "240225c4f9a54a4a7c857200302c0850c3a591c2193c11b657eb222a6945578c",
+      "public_value_sha256": "240225c4f9a54a4a7c857200302c0850c3a591c2193c11b657eb222a6945578c"
+    },
+    {
+      "source_json_pointer": "/novos_objetos_humanos_pertinentes_indiretos/1/resultados_nucleares/1/objeto",
+      "public_json_pointer": "/evidence_matrix/novos_objetos_humanos_pertinentes_indiretos/1/resultados_nucleares/1/objeto",
+      "status": "identical_value",
+      "source_value_sha256": "61e56da945d17392955a297e62cc4cd557939761a61463a5f2988fbb93f30646",
+      "public_value_sha256": "61e56da945d17392955a297e62cc4cd557939761a61463a5f2988fbb93f30646"
+    },
+    {
+      "source_json_pointer": "/novos_objetos_humanos_pertinentes_indiretos/1/resultados_nucleares/1/TEWL",
+      "public_json_pointer": "/evidence_matrix/novos_objetos_humanos_pertinentes_indiretos/1/resultados_nucleares/1/TEWL",
+      "status": "identical_value",
+      "source_value_sha256": "bcc6b31aa7a600f9a1210dac94f233945109d5acfcd6edad6ab0cd9c0abc977a",
+      "public_value_sha256": "bcc6b31aa7a600f9a1210dac94f233945109d5acfcd6edad6ab0cd9c0abc977a"
+    },
+    {
+      "source_json_pointer": "/novos_objetos_humanos_pertinentes_indiretos/1/resultados_nucleares/1/firmeza_indentometro",
+      "public_json_pointer": "/evidence_matrix/novos_objetos_humanos_pertinentes_indiretos/1/resultados_nucleares/1/firmeza_indentometro",
+      "status": "identical_value",
+      "source_value_sha256": "43408e5c97fea58e9f20239b8109da749a82dc9b7866cab485bdf7b7b3a94a89",
+      "public_value_sha256": "43408e5c97fea58e9f20239b8109da749a82dc9b7866cab485bdf7b7b3a94a89"
+    },
+    {
+      "source_json_pointer": "/novos_objetos_humanos_pertinentes_indiretos/1/resultados_nucleares/1/limite",
+      "public_json_pointer": "/evidence_matrix/novos_objetos_humanos_pertinentes_indiretos/1/resultados_nucleares/1/limite",
+      "status": "identical_value",
+      "source_value_sha256": "a86ecebecc2571695516aa255fbbca0a5b57b6917007a0cf5d972870404f05c9",
+      "public_value_sha256": "a86ecebecc2571695516aa255fbbca0a5b57b6917007a0cf5d972870404f05c9"
+    },
+    {
+      "source_json_pointer": "/novos_objetos_humanos_pertinentes_indiretos/1/resultados_nucleares/2/objeto",
+      "public_json_pointer": "/evidence_matrix/novos_objetos_humanos_pertinentes_indiretos/1/resultados_nucleares/2/objeto",
+      "status": "identical_value",
+      "source_value_sha256": "3ff56a63ccd64005ee6291320b3ebaaa3c7486fd01f3f3bdccf9ca19b71ec502",
+      "public_value_sha256": "3ff56a63ccd64005ee6291320b3ebaaa3c7486fd01f3f3bdccf9ca19b71ec502"
+    },
+    {
+      "source_json_pointer": "/novos_objetos_humanos_pertinentes_indiretos/1/resultados_nucleares/2/favoravel_amplo",
+      "public_json_pointer": "/evidence_matrix/novos_objetos_humanos_pertinentes_indiretos/1/resultados_nucleares/2/favoravel_amplo",
+      "status": "identical_value",
+      "source_value_sha256": "eaf621c54154397315edfdd3e76a25be13b22199cbcf027431d87316b10aea28",
+      "public_value_sha256": "eaf621c54154397315edfdd3e76a25be13b22199cbcf027431d87316b10aea28"
+    },
+    {
+      "source_json_pointer": "/novos_objetos_humanos_pertinentes_indiretos/1/resultados_nucleares/2/limiar_mais_estrito",
+      "public_json_pointer": "/evidence_matrix/novos_objetos_humanos_pertinentes_indiretos/1/resultados_nucleares/2/limiar_mais_estrito",
+      "status": "identical_value",
+      "source_value_sha256": "4628a3e68a5eb99188234aba9fe7f0eb1f26903a91287ffafe92e0e548d56378",
+      "public_value_sha256": "4628a3e68a5eb99188234aba9fe7f0eb1f26903a91287ffafe92e0e548d56378"
+    },
+    {
+      "source_json_pointer": "/novos_objetos_humanos_pertinentes_indiretos/1/resultados_nucleares/2/limite",
+      "public_json_pointer": "/evidence_matrix/novos_objetos_humanos_pertinentes_indiretos/1/resultados_nucleares/2/limite",
+      "status": "identical_value",
+      "source_value_sha256": "b5b84a0c60de0d3c34c91e4aacc5838e7d4b9c386cb67b2de52dc470d7ebc64a",
+      "public_value_sha256": "b5b84a0c60de0d3c34c91e4aacc5838e7d4b9c386cb67b2de52dc470d7ebc64a"
+    },
+    {
+      "source_json_pointer": "/novos_objetos_humanos_pertinentes_indiretos/1/resultados_nucleares/3/objeto",
+      "public_json_pointer": "/evidence_matrix/novos_objetos_humanos_pertinentes_indiretos/1/resultados_nucleares/3/objeto",
+      "status": "identical_value",
+      "source_value_sha256": "e8ef56f9da110a63f6912928750d3b3c9236f13130b846c1fe07c21e607a163b",
+      "public_value_sha256": "e8ef56f9da110a63f6912928750d3b3c9236f13130b846c1fe07c21e607a163b"
+    },
+    {
+      "source_json_pointer": "/novos_objetos_humanos_pertinentes_indiretos/1/resultados_nucleares/3/eventos",
+      "public_json_pointer": "/evidence_matrix/novos_objetos_humanos_pertinentes_indiretos/1/resultados_nucleares/3/eventos",
+      "status": "identical_value",
+      "source_value_sha256": "b0db50fedbcadc3d4d43f1bedabf2d8f2b6739b5d46bccf5b3ba93ef1a77d86c",
+      "public_value_sha256": "b0db50fedbcadc3d4d43f1bedabf2d8f2b6739b5d46bccf5b3ba93ef1a77d86c"
+    },
+    {
+      "source_json_pointer": "/novos_objetos_humanos_pertinentes_indiretos/1/resultados_nucleares/3/limite",
+      "public_json_pointer": "/evidence_matrix/novos_objetos_humanos_pertinentes_indiretos/1/resultados_nucleares/3/limite",
+      "status": "identical_value",
+      "source_value_sha256": "7f9635dd182161e3fbec7d04931db29cfc71e887f371e3e260eddc7dfc5f724d",
+      "public_value_sha256": "7f9635dd182161e3fbec7d04931db29cfc71e887f371e3e260eddc7dfc5f724d"
+    },
+    {
+      "source_json_pointer": "/novos_objetos_humanos_pertinentes_indiretos/1/financiamento",
+      "public_json_pointer": "/evidence_matrix/novos_objetos_humanos_pertinentes_indiretos/1/financiamento",
+      "status": "identical_value",
+      "source_value_sha256": "43d9829542ad0b08638a97cdec134cdae2b4fb9c0a61c21b380160428ab59d4c",
+      "public_value_sha256": "43d9829542ad0b08638a97cdec134cdae2b4fb9c0a61c21b380160428ab59d4c"
+    },
+    {
+      "source_json_pointer": "/novos_objetos_humanos_pertinentes_indiretos/1/limitacoes/0",
+      "public_json_pointer": "/evidence_matrix/novos_objetos_humanos_pertinentes_indiretos/1/limitacoes/0",
+      "status": "identical_value",
+      "source_value_sha256": "1eb650b9bd7291086884701cc7763d8295f5dfe53b311a5d3bed9614646e9a06",
+      "public_value_sha256": "1eb650b9bd7291086884701cc7763d8295f5dfe53b311a5d3bed9614646e9a06"
+    },
+    {
+      "source_json_pointer": "/novos_objetos_humanos_pertinentes_indiretos/1/limitacoes/1",
+      "public_json_pointer": "/evidence_matrix/novos_objetos_humanos_pertinentes_indiretos/1/limitacoes/1",
+      "status": "identical_value",
+      "source_value_sha256": "5d042f4899c0e19b2130bde4605e1f221966276347e49fefa5475d77e4fc393d",
+      "public_value_sha256": "5d042f4899c0e19b2130bde4605e1f221966276347e49fefa5475d77e4fc393d"
+    },
+    {
+      "source_json_pointer": "/novos_objetos_humanos_pertinentes_indiretos/1/limitacoes/2",
+      "public_json_pointer": "/evidence_matrix/novos_objetos_humanos_pertinentes_indiretos/1/limitacoes/2",
+      "status": "identical_value",
+      "source_value_sha256": "3ec1fc7928a28971aa1f316edc28ad69162f20fdf31745f1b9b36484498a10a2",
+      "public_value_sha256": "3ec1fc7928a28971aa1f316edc28ad69162f20fdf31745f1b9b36484498a10a2"
+    },
+    {
+      "source_json_pointer": "/novos_objetos_humanos_pertinentes_indiretos/1/limitacoes/3",
+      "public_json_pointer": "/evidence_matrix/novos_objetos_humanos_pertinentes_indiretos/1/limitacoes/3",
+      "status": "identical_value",
+      "source_value_sha256": "9f4bbe1e5e157feb395ab0d6965030df0a391246daa625d2228d8b0a6fd83cc9",
+      "public_value_sha256": "9f4bbe1e5e157feb395ab0d6965030df0a391246daa625d2228d8b0a6fd83cc9"
+    },
+    {
+      "source_json_pointer": "/novos_objetos_humanos_pertinentes_indiretos/1/limitacoes/4",
+      "public_json_pointer": "/evidence_matrix/novos_objetos_humanos_pertinentes_indiretos/1/limitacoes/4",
+      "status": "identical_value",
+      "source_value_sha256": "1a263a4cdc1e50eb7a7b1d81bc9915e8d745c56bbf79e21b284769146e72ff0c",
+      "public_value_sha256": "1a263a4cdc1e50eb7a7b1d81bc9915e8d745c56bbf79e21b284769146e72ff0c"
+    },
+    {
+      "source_json_pointer": "/novos_objetos_humanos_pertinentes_indiretos/1/limitacoes/5",
+      "public_json_pointer": "/evidence_matrix/novos_objetos_humanos_pertinentes_indiretos/1/limitacoes/5",
+      "status": "identical_value",
+      "source_value_sha256": "b35f66ed55b97c31bcb5aac71f7f3746ee9235d64bc82a9edcdcbd7533cc2c40",
+      "public_value_sha256": "b35f66ed55b97c31bcb5aac71f7f3746ee9235d64bc82a9edcdcbd7533cc2c40"
+    },
+    {
+      "source_json_pointer": "/novos_objetos_humanos_pertinentes_indiretos/1/limitacoes/6",
+      "public_json_pointer": "/evidence_matrix/novos_objetos_humanos_pertinentes_indiretos/1/limitacoes/6",
+      "status": "identical_value",
+      "source_value_sha256": "689ed2a2e7e7ecbafb2fc93a96f2dcc518d335e2dc919b01eb0c61a5858435ed",
+      "public_value_sha256": "689ed2a2e7e7ecbafb2fc93a96f2dcc518d335e2dc919b01eb0c61a5858435ed"
+    },
+    {
+      "source_json_pointer": "/novos_objetos_humanos_pertinentes_indiretos/1/correcao_retratacao",
+      "public_json_pointer": "/evidence_matrix/novos_objetos_humanos_pertinentes_indiretos/1/correcao_retratacao",
+      "status": "identical_value",
+      "source_value_sha256": "e2dfc85ee48829efdf14fa4fc3be099b582d4e00dab6e587ac6b38241b397651",
+      "public_value_sha256": "e2dfc85ee48829efdf14fa4fc3be099b582d4e00dab6e587ac6b38241b397651"
+    },
+    {
+      "source_json_pointer": "/novos_objetos_humanos_pertinentes_indiretos/2/id",
+      "public_json_pointer": "/evidence_matrix/novos_objetos_humanos_pertinentes_indiretos/2/id",
+      "status": "identical_value",
+      "source_value_sha256": "ad0871e26eb67101c16aec496793b2bf0cf294c775d2b8f86ebc5dcf29def970",
+      "public_value_sha256": "ad0871e26eb67101c16aec496793b2bf0cf294c775d2b8f86ebc5dcf29def970"
+    },
+    {
+      "source_json_pointer": "/novos_objetos_humanos_pertinentes_indiretos/2/DOI",
+      "public_json_pointer": "/evidence_matrix/novos_objetos_humanos_pertinentes_indiretos/2/DOI",
+      "status": "identical_value",
+      "source_value_sha256": "70175be2d459346c9fd3e8d9cea21a5d7961773042e9bef8701280bfbbc5a090",
+      "public_value_sha256": "70175be2d459346c9fd3e8d9cea21a5d7961773042e9bef8701280bfbbc5a090"
+    },
+    {
+      "source_json_pointer": "/novos_objetos_humanos_pertinentes_indiretos/2/PMID",
+      "public_json_pointer": "/evidence_matrix/novos_objetos_humanos_pertinentes_indiretos/2/PMID",
+      "status": "identical_value",
+      "source_value_sha256": "3d778fcc0a3c465f3ee14f94f3aab08e85f2e0a7fec0fc22af283b433d4a3915",
+      "public_value_sha256": "3d778fcc0a3c465f3ee14f94f3aab08e85f2e0a7fec0fc22af283b433d4a3915"
+    },
+    {
+      "source_json_pointer": "/novos_objetos_humanos_pertinentes_indiretos/2/publicacao",
+      "public_json_pointer": "/evidence_matrix/novos_objetos_humanos_pertinentes_indiretos/2/publicacao",
+      "status": "identical_value",
+      "source_value_sha256": "4ad672c2f9ff454deb3b7f9bf8481d990c5544f9a2fdc6fb8b524de4f652e556",
+      "public_value_sha256": "4ad672c2f9ff454deb3b7f9bf8481d990c5544f9a2fdc6fb8b524de4f652e556"
+    },
+    {
+      "source_json_pointer": "/novos_objetos_humanos_pertinentes_indiretos/2/classe",
+      "public_json_pointer": "/evidence_matrix/novos_objetos_humanos_pertinentes_indiretos/2/classe",
+      "status": "identical_value",
+      "source_value_sha256": "1508b70d1f538cb6f500d15454f5edb8551067aaf4814bc38ba4a39a6819b621",
+      "public_value_sha256": "1508b70d1f538cb6f500d15454f5edb8551067aaf4814bc38ba4a39a6819b621"
+    },
+    {
+      "source_json_pointer": "/novos_objetos_humanos_pertinentes_indiretos/2/alcance_lido",
+      "public_json_pointer": "/evidence_matrix/novos_objetos_humanos_pertinentes_indiretos/2/alcance_lido",
+      "status": "privacy_or_access_scope_paraphrase",
+      "source_value_sha256": "466b23cfd05b3b02f74a5681b6e9a06087d62d228fb0daeb87e58ce34c64db0d",
+      "public_value_sha256": "fe8684527793f302de44b15db3059b686443b03f98ce0dbd65f9dcadf08d58de"
+    },
+    {
+      "source_json_pointer": "/novos_objetos_humanos_pertinentes_indiretos/2/achado",
+      "public_json_pointer": "/evidence_matrix/novos_objetos_humanos_pertinentes_indiretos/2/achado",
+      "status": "privacy_or_access_scope_paraphrase",
+      "source_value_sha256": "7424745b8a339deb0c44db44837051d59cc213ae2d902f72f560f131db43b93f",
+      "public_value_sha256": "9ba64304c6ead0e073b1dae07b8b69dd10811f5cc1f687b58b9985e661bc0d2e"
+    },
+    {
+      "source_json_pointer": "/novos_objetos_humanos_pertinentes_indiretos/2/limites",
+      "public_json_pointer": "/evidence_matrix/novos_objetos_humanos_pertinentes_indiretos/2/limites",
+      "status": "privacy_or_access_scope_paraphrase",
+      "source_value_sha256": "c7ab9bab82c61ca0555144e1b98162360ddbd2f1c187cac569539d1e58384d66",
+      "public_value_sha256": "37bff204f774cf340ad9312a8d1446ab14fcea5d1be80c390518099f19154c48"
+    },
+    {
+      "source_json_pointer": "/novos_objetos_humanos_pertinentes_indiretos/2/correcao_retratacao",
+      "public_json_pointer": "/evidence_matrix/novos_objetos_humanos_pertinentes_indiretos/2/correcao_retratacao",
+      "status": "identical_value",
+      "source_value_sha256": "c192dced86430fe716390ff5cd558ee9dc9466af5cb2db2402e1f26ef8c6a884",
+      "public_value_sha256": "c192dced86430fe716390ff5cd558ee9dc9466af5cb2db2402e1f26ef8c6a884"
+    },
+    {
+      "source_json_pointer": "/uso",
+      "public_json_pointer": "/evidence_matrix/uso",
+      "status": "identical_value",
+      "source_value_sha256": "1d24fa4b928b119ace05e88541f0f5b4db3697238603a078539e730901e7a4b2",
+      "public_value_sha256": "1d24fa4b928b119ace05e88541f0f5b4db3697238603a078539e730901e7a4b2"
+    }
+  ],
+  "HYCOS_3_QA_additions_in_note_and_raw": true,
+  "all11tables_preserved_as_structured_cells_with_span_attributes": true,
+  "no_figure_or_contact_copy": true,
+  "root_human_original_review_not_claimed": true,
+  "limits": "Uma correspondência de campos não é validação clínica; leitura delegada, busca narrativa, modelos/compostos não equivalentes a caldo.",
+  "root_after_B_QA": "Ver ciencia-revisao-principal-2026-12-08.json: os 91 campos correspondem ao derivado B antes das precisões e adendos documentados; não nova QA semântica integral deste raw."
+}

@@ -1,0 +1,156 @@
+{
+  "data": "2026-12-08",
+  "classe": "Revisão por agente principal; não leitura humana",
+  "B_public_derivative_manifest_sha256": "683e1d39980b72f267918878a3d954e3c5fedbce6cfeb3eba2cee9e4fd4509c5",
+  "B_private_manifest_sha256": "7ce2c7882dfada08c2425ad160994b841780ccf2550d8f279eaeb0366f539baa",
+  "B_package_files_verified": 16,
+  "root_complete_primary_read": {
+    "HYCOS": {
+      "text_sha256": "3aea53c5eab105eb6806652f9aa7ff12dba31434ec69db9e99a4a81d23fc33e4",
+      "lines": 441,
+      "chars": 74810,
+      "tables": 7,
+      "figures": 2,
+      "ranges": [
+        [
+          1,
+          52
+        ],
+        [
+          53,
+          106
+        ],
+        [
+          107,
+          200
+        ],
+        [
+          201,
+          302
+        ],
+        [
+          303,
+          385
+        ],
+        [
+          386,
+          414
+        ],
+        [
+          415,
+          441
+        ]
+      ]
+    },
+    "AI-skin": {
+      "text_sha256": "c91c39d52c7a51ce540d86619fcb7fdeaf16e4b929552efc65fd1962bf6833b6",
+      "lines": 207,
+      "chars": 47372,
+      "tables": 4,
+      "figures": 3,
+      "ranges": [
+        [
+          1,
+          42
+        ],
+        [
+          43,
+          99
+        ],
+        [
+          100,
+          147
+        ],
+        [
+          148,
+          190
+        ],
+        [
+          191,
+          207
+        ]
+      ]
+    }
+  },
+  "same_two_studies_no_double_count": true,
+  "root_all_five_figures_examined": true,
+  "root_table_comparison_to_JATS": {
+    "tables": 11,
+    "cells": 1467,
+    "HYCOS_cells": 1010,
+    "AI_skin_cells": 457,
+    "exact_normalized_text_and_cell_attributes": true,
+    "license": "CC BY 4.0 per original; attribution retained"
+  },
+  "search_counts_reconciled": {
+    "PubMed_queries": 8,
+    "distinct_PMIDs": 85,
+    "ClinicalTrials_queries": 4,
+    "distinct_NCTIDs": 267,
+    "not_full_read_of_all_returned_records": true
+  },
+  "registry_scope_root": "Status/design/age/intervention names/outcome measure+timeFrame fields of three NCT JSONs; no complete protocol, contacts or appendices claimed. ANZ/TCTR retain delegated focal/shell scope.",
+  "root_changes_after_B_QA": [
+    "Precisão: quatro participantes PRIMOS selecionados pelo patrocinador; fotografias clínicas da Figura 1 não identificadas como esse mesmo subconjunto.",
+    "Caso: data de entrada PubMed 07/12 e declaração de ausência de conflitos nos metadados; íntegra/financiamento continuam não verificados.",
+    "Acrescentada prova de leitura integral pelo agente principal dos dois textos primários e cinco figuras."
+  ],
+  "limits": [
+    "Original references read as bibliography; referenced works do not inherit full reading.",
+    "Case remains abstract-only, publisher paywall, no general risk estimate.",
+    "No new bone broth trial found in stated strategies; not universal absence of evidence.",
+    "No food recipe, bone broth composition or hair repigmentation proven by either skin intervention.",
+    "No individual-data reanalysis, investigator contact or clinical recommendation."
+  ],
+  "independent_B_final_refinement_review": {
+    "scope": "Somente os três refinamentos de conteúdo e o alinhamento de um campo PRIMOS; sem nova íntegra dos artigos, raws ou exame visual por B neste adendo.",
+    "first_manifest_sha256": "ae43da10d9946ab0623dff5ee1d46a5be9a14f97febe824318f4cd1f66f19621",
+    "final_addendum_manifest_sha256": "26243efaf6d6624aca5434d18366d6d4d491b72379d5e9088f24d780e1e4fe60",
+    "manifest_files_verified_by_root": 20,
+    "material_findings": 0,
+    "remaining_findings_in_scope": 0,
+    "optional_PRIMOS_observation_resolved": true,
+    "ten_reviewed_file_hashes_before_this_provenance_addendum": [
+      {
+        "file": "raw/ciencia-atualizacao-2026-12-08.json",
+        "sha256": "4806b726938f1cc131c70c9bf715c84a058d7476941a4e0ae41ab3ae3a2c9768"
+      },
+      {
+        "file": "raw/ciencia-buscas-2026-12-08.json",
+        "sha256": "d6c71b7a9220d8ec0ff557e15f5b0d994a89523684141372af666eccb5a93c86"
+      },
+      {
+        "file": "raw/ciencia-qa-correspondencia-2026-12-08.json",
+        "sha256": "6079ab13a7fbd6c545991d3688a04b6a13b09ac9dffb325530e790386f81d2d5"
+      },
+      {
+        "file": "raw/ciencia-resultados-tabelas-2026-12-08.json",
+        "sha256": "47b45636de3857a4799fa4009d5957aba16a823bee1a17993ca73085836bc348"
+      },
+      {
+        "file": "wiki/fontes/caso-gelatina-2026-resumo.md",
+        "sha256": "37c3b81e42fb21d2972ab2912d52fe9bcd0ea690214464e18924a6cf05f4c542"
+      },
+      {
+        "file": "wiki/fontes/thompson-2026-pele-ai-colageno.md",
+        "sha256": "3287fcecb3340996bb97ca75d2b29abbc80befbaf4a3c0393ca7cbb18522d336"
+      },
+      {
+        "file": "wiki/fontes/wisutthathum-2026-hycos.md",
+        "sha256": "80a14e372f69df6fbfc2762162abec6cef73ee5d9400b96150e88865dd23c7cf"
+      },
+      {
+        "file": "wiki/temas/atualizacao-cientifica-2026-12-08.md",
+        "sha256": "97089ce28d29fec11128f52e15843006b6608d7b9e6c066bf45ff5412ea5f72f"
+      },
+      {
+        "file": "wiki/temas/comparacao-estudos-pele-2026-12-08.md",
+        "sha256": "db091ba1895b0f0be8229fff3751131284862480f493c7e08dd511736c797577"
+      },
+      {
+        "file": "raw/ciencia-revisao-principal-2026-12-08.json",
+        "sha256": "d82e8a5231a047cd32366f5b9167bdf5fdd9452888d758111bf40e43cbe76e14"
+      }
+    ]
+  }
+}

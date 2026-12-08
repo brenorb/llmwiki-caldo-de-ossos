@@ -28,3 +28,10 @@ Na digestão, cadeias proteicas dão origem a aminoácidos e peptídeos menores.
 Leia também [Preparo](preparo.md) e [Alegações de saúde](alegacoes-saude.md).
 
 Para preparar sobremesas, consulte as [receitas de gelatina](receitas-gelatina.md).
+
+
+## Estudos de pele acrescentados em dezembro de 2026
+
+O [ensaio HYCOS](../fontes/wisutthathum-2026-hycos.md) comparou uma fórmula de colágeno hidrolisado, glutationa e vitamina E com placebo. As tabelas mostram vantagens pontuais em alguns índices, sem diferença em hidratação ou na graduação clínica de rugas; não isolam colágeno dos antioxidantes. O [programa de Thompson](../fontes/thompson-2026-pele-ai-colageno.md) reuniu cinco tópicos e colágeno oral, com dose oral não informada e sem controle. As mudanças pré–pós não identificam o efeito de cada componente.
+
+Essas intervenções têm doses, matrizes e comparadores próprios. Os resultados não quantificam gelatina num caldo nem demonstram repigmentação de fios. A [comparação por desfecho](comparacao-estudos-pele-2026-12-08.md) preserva resultados favoráveis, nulos, limitações e financiamento.

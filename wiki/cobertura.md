@@ -50,3 +50,10 @@ A [nota antecipada de Allbritton 2010](fontes/allbritton-2010-tutano.md) está i
 
 
 A [primeira faixa29 do lote 7](fontes/wapf-health-lote7-faixa29.md) permanece como registro daquele corte; os [lotes completos 7/8](fontes/wapf-health-lotes7-8.md) a incorporam, acrescentando21+37 URLs e fechando393 positivos, sem somar novamente os 29.
+
+
+## Atualização científica de 08/12/2026
+
+[Dois primários humanos completos](temas/comparacao-estudos-pele-2026-12-08.md), indiretos para caldo: 11 tabelas e cinco figuras lidas por C, B e pelo agente principal. São os mesmos dois estudos; o número de leitores não multiplica objetos. Principal: 648 linhas/122.182 caracteres e 1.467 células reconferidas aos XMLs, com unidades/atributos. Um caso de gelatina permanece somente em resumo. [Prova principal](../raw/ciencia-revisao-principal-2026-12-08.json).
+
+As [oito consultas PubMed e quatro ClinicalTrials.gov](temas/atualizacao-cientifica-2026-12-08.md) retornaram uniões de 85 PMIDs e 267 NCTIDs. São inventários/triagem com escopos individuais, sem leitura integral de todos os resultados ou revisão universal. Não foi localizado novo ensaio/resultado humano de caldo nos alvos descritos; a cobertura dos sites e do Instagram permanece incompleta.

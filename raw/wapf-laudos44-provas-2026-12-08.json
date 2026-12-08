@@ -1,0 +1,3073 @@
+{
+  "data": "2026-12-08",
+  "universo_exato": 44,
+  "paginas_fisicas_total": 49,
+  "novos_objetos_lidos": 39,
+  "novas_paginas_lidas": 44,
+  "remissoes_ja_lidas": 5,
+  "remissoes_paginas": 5,
+  "leitor": "agente C, não humano",
+  "lista_fixa39_sha256": "f1f973baaf48dce2ca0bcca0550cbb489e82fe25061c3d8476bfc35163d5bff2",
+  "reconciliacao_sha256": "5bda70c5ce2146e5450046f5eb91e7437e2990e7ed6a00bf72c4f2b5813363db",
+  "todos_lidos_texto_visual": true,
+  "items": [
+    {
+      "url_literal": "http://www.westonaprice.org/wp-content/uploads/1510005-1.pdf",
+      "url_transporte": "https://www.westonaprice.org/wp-content/uploads/1510005-1.pdf",
+      "catalogo_id": "21012",
+      "test_id": "1510005-1",
+      "sample_id_literal": "Oysters",
+      "sha256_pdf": "4e573c547be82c75d01fca3122dce7142d44dfcbc25a2f85338904e2aadae83a",
+      "bytes_pdf": 27829,
+      "sha256_txt": "e15e8e2d974deac4a9b688a3337d88d943ea50f2328d342b1e8ea149a68a93ac",
+      "sha256_render": "afaa1b16352d219456488e739af1f45da91746e89fc1619d07f067b2ad681013",
+      "sha256_pdfinfo": "19cfe641fda07b0416f6b46d7841638e4fd8996833de3c7e006d85a5739952d4",
+      "arquivo_original_relativo": "originais/1510005-1.pdf",
+      "arquivo_txt_relativo": "textos/1510005-1.txt",
+      "arquivo_render_relativo": "renders/1510005-1-1.png",
+      "paginas": 1,
+      "faixas_paginas_lidas": [
+        [
+          1,
+          1
+        ]
+      ],
+      "faixas_txt_lidas": [
+        [
+          1,
+          36
+        ]
+      ],
+      "txt_linhas": 36,
+      "txt_chars": 1868,
+      "idioma_observado": "inglês",
+      "instituicao_emissora_visivel": "UBE Analytical Laboratories",
+      "assinatura_visivel": "Danny Pang, Lab Mgr.",
+      "autor_metadado_literal": "e",
+      "autor_metadado_interpretacao": "Campo técnico não usado para atribuir autoria pessoal; emissor e signatário visíveis distinguidos",
+      "report_date_literal": "11/03/15",
+      "date_received_literal": "10/01/15",
+      "metadata_creation_modification": [
+        "CreationDate:    Tue Nov  3 20:38:10 2015 -02",
+        "ModDate:         Tue Nov  3 20:38:10 2015 -02"
+      ],
+      "origens": [
+        {
+          "item_id": "A059",
+          "page_url": "https://www.westonaprice.org/health-topics/cod-liver-oil/ube-test-results/",
+          "html_sha256": "40dc81b31389c42ba75f85260dd4ea4d62819046c4405c1597a9be118495968f",
+          "html_line": 419,
+          "attribute": "href",
+          "selector": ".entry-content a[href=\"http://www.westonaprice.org/wp-content/uploads/1510005-1.pdf\"]"
+        }
+      ],
+      "comparacao_versao": "Mesmo SHA256 da aquisição histórica; leitura semântica e exame visual novos sobre este objeto exato",
+      "leitura_textual": "Completa, linhas 1–36, incluindo cabeçalho, seis análises, assinatura e duas linhas finais; saída f04bc7",
+      "exame_visual": "Página única inteira em PNG de 1.800 px, cabeçalho gráfico, quadro seis linhas, rodapé e assinatura examinados em functions.exec view_image. Logo/cabeçalho em imagem contém URL comercial não presente no TXT.",
+      "leitor": "agente C, não humano",
+      "comentarios_anexos_ou_notas": "Sem páginas adicionais, notas anexadas ou arquivos de comentários visíveis; sem leitura de destinos externos",
+      "dados_contato": "Telefones, fax e endereços omitidos dos derivados de síntese; originais privados preservados",
+      "resultado": "Certificado analítico; nenhuma receita ou método culinário no objeto completo",
+      "leitura_nova": false,
+      "estado": "Remissão à prova5 já concluída; sem releitura ou nova contagem nesta frente39",
+      "prova5_sha256": "b0f27e422ec67438aad213c9eccac0225df7c17010454c4ad2055d44eac4703c",
+      "earlier_private_reading_proof": "Five-object frozen inventory referenced by SHA256; no extra reading count."
+    },
+    {
+      "url_literal": "http://www.westonaprice.org/wp-content/uploads/1510005-10.pdf",
+      "url_transporte": "https://www.westonaprice.org/wp-content/uploads/1510005-10.pdf",
+      "catalogo_id": "21021",
+      "test_id": "1510005-10",
+      "sample_id_literal": "Purity Farms Ghee",
+      "sha256_pdf": "7eed6c88c5c57d1cd642382e804c4529359bd1e3f2981ba1d53bed1ae7b1afb6",
+      "bytes_pdf": 27817,
+      "sha256_txt": "174d31eaac2c0199e59c5b68d996a2168ff9d7e53a82626933e96b8b68acd8a8",
+      "sha256_render": "01f08aa60fd11432205c59aca86844c77bcd8a3dc6cd73f68614b25aa5a1d4f0",
+      "sha256_pdfinfo": "8e3cae72a52c6205850e2db835a580bce00ba8d340aed1b92ea537bfe4d272f7",
+      "arquivo_original_relativo": "originais/1510005-10.pdf",
+      "arquivo_txt_relativo": "textos/1510005-10.txt",
+      "arquivo_render_relativo": "renders/1510005-10-1.png",
+      "paginas": 1,
+      "faixas_paginas_lidas": [
+        [
+          1,
+          1
+        ]
+      ],
+      "faixas_txt_lidas": [
+        [
+          1,
+          36
+        ]
+      ],
+      "txt_linhas": 36,
+      "txt_chars": 1873,
+      "idioma_observado": "inglês",
+      "instituicao_emissora_visivel": "UBE Analytical Laboratories",
+      "assinatura_visivel": "Danny Pang, Lab Mgr.",
+      "autor_metadado_literal": "e",
+      "autor_metadado_interpretacao": "Campo técnico não usado para atribuir autoria pessoal; emissor e signatário visíveis distinguidos",
+      "report_date_literal": "11/03/15",
+      "date_received_literal": "10/01/15",
+      "metadata_creation_modification": [
+        "CreationDate:    Tue Nov  3 20:47:44 2015 -02",
+        "ModDate:         Tue Nov  3 20:47:44 2015 -02"
+      ],
+      "origens": [
+        {
+          "item_id": "A059",
+          "page_url": "https://www.westonaprice.org/health-topics/cod-liver-oil/ube-test-results/",
+          "html_sha256": "40dc81b31389c42ba75f85260dd4ea4d62819046c4405c1597a9be118495968f",
+          "html_line": 429,
+          "attribute": "href",
+          "selector": ".entry-content a[href=\"http://www.westonaprice.org/wp-content/uploads/1510005-10.pdf\"]"
+        }
+      ],
+      "comparacao_versao": "Mesmo SHA256 da aquisição histórica; leitura semântica e exame visual novos sobre este objeto exato",
+      "leitura_textual": "Completa, linhas 1–36, incluindo cabeçalho, seis análises, assinatura e duas linhas finais; saída f04bc7",
+      "exame_visual": "Página única inteira em PNG de 1.800 px, cabeçalho gráfico, quadro seis linhas, rodapé e assinatura examinados em functions.exec view_image. Logo/cabeçalho em imagem contém URL comercial não presente no TXT.",
+      "leitor": "agente C, não humano",
+      "comentarios_anexos_ou_notas": "Sem páginas adicionais, notas anexadas ou arquivos de comentários visíveis; sem leitura de destinos externos",
+      "dados_contato": "Telefones, fax e endereços omitidos dos derivados de síntese; originais privados preservados",
+      "resultado": "Certificado analítico; nenhuma receita ou método culinário no objeto completo",
+      "leitura_nova": false,
+      "estado": "Remissão à prova5 já concluída; sem releitura ou nova contagem nesta frente39",
+      "prova5_sha256": "b0f27e422ec67438aad213c9eccac0225df7c17010454c4ad2055d44eac4703c",
+      "earlier_private_reading_proof": "Five-object frozen inventory referenced by SHA256; no extra reading count."
+    },
+    {
+      "url_literal": "http://www.westonaprice.org/wp-content/uploads/1510005-11.pdf",
+      "url_transporte": "https://www.westonaprice.org/wp-content/uploads/1510005-11.pdf",
+      "catalogo_id": "21022",
+      "test_id": "1510005-11",
+      "sample_id_literal": "Extra Virgin Butter Oil",
+      "sha256_pdf": "51e462d39daf340dc7fd17e2f1540c61e63665a2223ebffd6fa8f1bd5c565894",
+      "bytes_pdf": 27813,
+      "sha256_txt": "2d9a599888f3db17f3b5da4d1f0e28856feca14bdf4e14fbbbd0a9abeb63a7ee",
+      "sha256_render": "3a78f621b6972b396af5d6c62466554723281bcd9f142f221eaf85e285dee2dc",
+      "sha256_pdfinfo": "92aaf68843d7f645482e55ed2167d68db441877647fc1ecba282d6a0c28acbbf",
+      "arquivo_original_relativo": "originais/1510005-11.pdf",
+      "arquivo_txt_relativo": "textos/1510005-11.txt",
+      "arquivo_render_relativo": "renders/1510005-11-1.png",
+      "paginas": 1,
+      "faixas_paginas_lidas": [
+        [
+          1,
+          1
+        ]
+      ],
+      "faixas_txt_lidas": [
+        [
+          1,
+          36
+        ]
+      ],
+      "txt_linhas": 36,
+      "txt_chars": 1880,
+      "idioma_observado": "inglês",
+      "instituicao_emissora_visivel": "UBE Analytical Laboratories",
+      "assinatura_visivel": "Danny Pang, Lab Mgr.",
+      "autor_metadado_literal": "e",
+      "autor_metadado_interpretacao": "Campo técnico não usado para atribuir autoria pessoal; emissor e signatário visíveis distinguidos",
+      "report_date_literal": "11/03/15",
+      "date_received_literal": "10/01/15",
+      "metadata_creation_modification": [
+        "CreationDate:    Wed Nov  4 00:32:45 2015 -02",
+        "ModDate:         Wed Nov  4 00:32:45 2015 -02"
+      ],
+      "origens": [
+        {
+          "item_id": "A059",
+          "page_url": "https://www.westonaprice.org/health-topics/cod-liver-oil/ube-test-results/",
+          "html_sha256": "40dc81b31389c42ba75f85260dd4ea4d62819046c4405c1597a9be118495968f",
+          "html_line": 430,
+          "attribute": "href",
+          "selector": ".entry-content a[href=\"http://www.westonaprice.org/wp-content/uploads/1510005-11.pdf\"]"
+        }
+      ],
+      "comparacao_versao": "Mesmo SHA256 da aquisição histórica; leitura semântica e exame visual novos sobre este objeto exato",
+      "leitura_textual": "Completa, linhas 1–36, incluindo cabeçalho, seis análises, assinatura e duas linhas finais; saída f04bc7",
+      "exame_visual": "Página única inteira em PNG de 1.800 px, cabeçalho gráfico, quadro seis linhas, rodapé e assinatura examinados em functions.exec view_image. Logo/cabeçalho em imagem contém URL comercial não presente no TXT.",
+      "leitor": "agente C, não humano",
+      "comentarios_anexos_ou_notas": "Sem páginas adicionais, notas anexadas ou arquivos de comentários visíveis; sem leitura de destinos externos",
+      "dados_contato": "Telefones, fax e endereços omitidos dos derivados de síntese; originais privados preservados",
+      "resultado": "Certificado analítico; nenhuma receita ou método culinário no objeto completo",
+      "leitura_nova": false,
+      "estado": "Remissão à prova5 já concluída; sem releitura ou nova contagem nesta frente39",
+      "prova5_sha256": "b0f27e422ec67438aad213c9eccac0225df7c17010454c4ad2055d44eac4703c",
+      "earlier_private_reading_proof": "Five-object frozen inventory referenced by SHA256; no extra reading count."
+    },
+    {
+      "url_literal": "http://www.westonaprice.org/wp-content/uploads/1510005-12.pdf",
+      "url_transporte": "https://www.westonaprice.org/wp-content/uploads/1510005-12.pdf",
+      "catalogo_id": "21023",
+      "test_id": "1510005-12",
+      "sample_id_literal": "Blue Ice Fermented Cod Liver Oil",
+      "sha256_pdf": "aa289ef265e28e0599dca46096bf69b69292e95fc578c0d86ed1b44fac165420",
+      "bytes_pdf": 27842,
+      "sha256_txt": "ca6454088a78f970756d82721e689fed476b04c66d0d138e8d92139c65b51e74",
+      "sha256_render": "72fc3f4166ecb0a2fd93aeb652d55f8215cff34fd8ea589d621899cd56828e79",
+      "sha256_pdfinfo": "0f397d94bf2dbf96918eacb9adf0a99e49566a05ba93b70a2612dada1672a776",
+      "arquivo_original_relativo": "originais/1510005-12.pdf",
+      "arquivo_txt_relativo": "textos/1510005-12.txt",
+      "arquivo_render_relativo": "renders/1510005-12-1.png",
+      "paginas": 1,
+      "faixas_paginas_lidas": [
+        [
+          1,
+          1
+        ]
+      ],
+      "faixas_txt_lidas": [
+        [
+          1,
+          36
+        ]
+      ],
+      "txt_linhas": 36,
+      "txt_chars": 1884,
+      "idioma_observado": "inglês",
+      "instituicao_emissora_visivel": "UBE Analytical Laboratories",
+      "assinatura_visivel": "Danny Pang, Lab Mgr.",
+      "autor_metadado_literal": "e",
+      "autor_metadado_interpretacao": "Campo técnico não usado para atribuir autoria pessoal; emissor e signatário visíveis distinguidos",
+      "report_date_literal": "11/03/15",
+      "date_received_literal": "10/01/15",
+      "metadata_creation_modification": [
+        "CreationDate:    Tue Nov  3 20:49:00 2015 -02",
+        "ModDate:         Tue Nov  3 20:49:00 2015 -02"
+      ],
+      "origens": [
+        {
+          "item_id": "A059",
+          "page_url": "https://www.westonaprice.org/health-topics/cod-liver-oil/ube-test-results/",
+          "html_sha256": "40dc81b31389c42ba75f85260dd4ea4d62819046c4405c1597a9be118495968f",
+          "html_line": 431,
+          "attribute": "href",
+          "selector": ".entry-content a[href=\"http://www.westonaprice.org/wp-content/uploads/1510005-12.pdf\"]"
+        }
+      ],
+      "comparacao_versao": "Mesmo SHA256 da aquisição histórica; leitura semântica e exame visual novos sobre este objeto exato",
+      "leitura_textual": "Completa, linhas 1–36, incluindo cabeçalho, seis análises, assinatura e duas linhas finais; saída f04bc7",
+      "exame_visual": "Página única inteira em PNG de 1.800 px, cabeçalho gráfico, quadro seis linhas, rodapé e assinatura examinados em functions.exec view_image. Logo/cabeçalho em imagem contém URL comercial não presente no TXT.",
+      "leitor": "agente C, não humano",
+      "comentarios_anexos_ou_notas": "Sem páginas adicionais, notas anexadas ou arquivos de comentários visíveis; sem leitura de destinos externos",
+      "dados_contato": "Telefones, fax e endereços omitidos dos derivados de síntese; originais privados preservados",
+      "resultado": "Certificado analítico; nenhuma receita ou método culinário no objeto completo",
+      "leitura_nova": false,
+      "estado": "Remissão à prova5 já concluída; sem releitura ou nova contagem nesta frente39",
+      "prova5_sha256": "b0f27e422ec67438aad213c9eccac0225df7c17010454c4ad2055d44eac4703c",
+      "earlier_private_reading_proof": "Five-object frozen inventory referenced by SHA256; no extra reading count."
+    },
+    {
+      "url_literal": "http://www.westonaprice.org/wp-content/uploads/1510005-13.pdf",
+      "url_transporte": "https://www.westonaprice.org/wp-content/uploads/1510005-13.pdf",
+      "catalogo_id": "21024",
+      "test_id": "1510005-13",
+      "sample_id_literal": "Rosita Extra Virgin Oil",
+      "sha256_pdf": "99de2c61a13c5d54335d20138473d22f82756f8244028e61d161ab0514a95c4b",
+      "bytes_pdf": 27842,
+      "sha256_txt": "47167082eaac9b19c652375b434135a48368f13f733777ff172a93ab7160cfd9",
+      "sha256_render": "57eb7f04b4e756044ab4c26f7a128d56f48968927fa0c20c116b1b75019e71f1",
+      "sha256_pdfinfo": "25faae473622898a91a20912e5385da3ebaaf6512cf54a8fb6b0575db46b06c4",
+      "arquivo_original_relativo": "originais/1510005-13.pdf",
+      "arquivo_txt_relativo": "textos/1510005-13.txt",
+      "arquivo_render_relativo": "renders/1510005-13-1.png",
+      "paginas": 1,
+      "faixas_paginas_lidas": [
+        [
+          1,
+          1
+        ]
+      ],
+      "faixas_txt_lidas": [
+        [
+          1,
+          36
+        ]
+      ],
+      "txt_linhas": 36,
+      "txt_chars": 1876,
+      "idioma_observado": "inglês",
+      "instituicao_emissora_visivel": "UBE Analytical Laboratories",
+      "assinatura_visivel": "Danny Pang, Lab Mgr.",
+      "autor_metadado_literal": "e",
+      "autor_metadado_interpretacao": "Campo técnico não usado para atribuir autoria pessoal; emissor e signatário visíveis distinguidos",
+      "report_date_literal": "11/03/15",
+      "date_received_literal": "10/01/15",
+      "metadata_creation_modification": [
+        "CreationDate:    Tue Nov  3 20:49:41 2015 -02",
+        "ModDate:         Tue Nov  3 20:49:41 2015 -02"
+      ],
+      "origens": [
+        {
+          "item_id": "A059",
+          "page_url": "https://www.westonaprice.org/health-topics/cod-liver-oil/ube-test-results/",
+          "html_sha256": "40dc81b31389c42ba75f85260dd4ea4d62819046c4405c1597a9be118495968f",
+          "html_line": 432,
+          "attribute": "href",
+          "selector": ".entry-content a[href=\"http://www.westonaprice.org/wp-content/uploads/1510005-13.pdf\"]"
+        }
+      ],
+      "comparacao_versao": "Mesmo SHA256 da aquisição histórica; leitura semântica e exame visual novos sobre este objeto exato",
+      "leitura_textual": "Completa, linhas 1–36, incluindo cabeçalho, seis análises, assinatura e duas linhas finais; saída f04bc7",
+      "exame_visual": "Página única inteira em PNG de 1.800 px, cabeçalho gráfico, quadro seis linhas, rodapé e assinatura examinados em functions.exec view_image. Logo/cabeçalho em imagem contém URL comercial não presente no TXT.",
+      "leitor": "agente C, não humano",
+      "comentarios_anexos_ou_notas": "Sem páginas adicionais, notas anexadas ou arquivos de comentários visíveis; sem leitura de destinos externos",
+      "dados_contato": "Telefones, fax e endereços omitidos dos derivados de síntese; originais privados preservados",
+      "resultado": "Certificado analítico; nenhuma receita ou método culinário no objeto completo",
+      "leitura_nova": false,
+      "estado": "Remissão à prova5 já concluída; sem releitura ou nova contagem nesta frente39",
+      "prova5_sha256": "b0f27e422ec67438aad213c9eccac0225df7c17010454c4ad2055d44eac4703c",
+      "earlier_private_reading_proof": "Five-object frozen inventory referenced by SHA256; no extra reading count."
+    },
+    {
+      "url_literal": "http://www.westonaprice.org/wp-content/uploads/1510005-14.pdf",
+      "url_transporte": "https://www.westonaprice.org/wp-content/uploads/1510005-14.pdf",
+      "catalogo_id": "21025",
+      "sha256_pdf": "85d5c2b1e4c46b9ff566197a4389c7da3a08bd5bccd61ddb2194620ce7e73ada",
+      "bytes_pdf": 27853,
+      "sha256_txt": "2a3765633c766668dd3bfa3a86ebdd041c857a82567d951f13e76b2ba880e0c2",
+      "txt_linhas": 36,
+      "txt_chars": 1880,
+      "paginas": 1,
+      "faixas_paginas_lidas": [
+        [
+          1,
+          1
+        ]
+      ],
+      "faixas_txt_lidas": [
+        [
+          1,
+          36
+        ]
+      ],
+      "idioma_observado": "inglês",
+      "leitor": "agente C, não humano",
+      "estado": "Leitura integral textual e visual concluída nesta frente39",
+      "leitura_nova": true,
+      "saida_textual": "20acb2 objetos 1–8",
+      "exame_visual": "Todas as páginas inteiras em PNG de 1.800 px, incluindo quadro/continuações, cabeçalho, rodapé, notas disponíveis e assinatura quando presente",
+      "renders": [
+        {
+          "arquivo": "renders/1510005-14-1.png",
+          "sha256": "11a0949b9336d2ef4c75393fa95c638bb1544c863203dd8a308cbe9a90f111f0"
+        }
+      ],
+      "proveniencia_original": "originais/1510005-14.pdf",
+      "proveniencia_txt": "textos/1510005-14.txt",
+      "origens_html": [
+        {
+          "item_id": "A059",
+          "page_url": "https://www.westonaprice.org/health-topics/cod-liver-oil/ube-test-results/",
+          "html_sha256": "40dc81b31389c42ba75f85260dd4ea4d62819046c4405c1597a9be118495968f",
+          "html_line": 433,
+          "attribute": "href",
+          "selector": ".entry-content a[href=\"http://www.westonaprice.org/wp-content/uploads/1510005-14.pdf\"]"
+        }
+      ],
+      "sha256_pdfinfo": "c4fb6fd9c069ff8b3da444e0220025a97aa9e39be3b64f50981c11d6d062f5f6",
+      "metadata_author_literal": "e",
+      "metadata_dates": [
+        "CreationDate:    Tue Nov  3 20:50:15 2015 -02",
+        "ModDate:         Tue Nov  3 20:50:15 2015 -02"
+      ],
+      "metadado_upload_date": "2017-02-25T03:07:33",
+      "datas_distintas": "Data de relatório/análise, rodapé, criação técnica e upload são campos diferentes, sem harmonização",
+      "cliente_ou_remetente_visivel": "The Weston A. Price Foundation; não é declaração de quem financiou o ensaio",
+      "dados_contato": "Contatos e endereços omitidos da síntese; originais completos privados",
+      "receitas_metodos_culinarios": "Ausentes no objeto completo",
+      "notas_anexos": "Sem páginas adicionais/arquivos anexos indicados; notas disponíveis no corpo incluídas na leitura, destinos externos separados",
+      "instituicao_emissora": "UBE Analytical Laboratories",
+      "signatario_profissional_visivel": "Danny Pang, Lab Mgr.",
+      "report_date_literal": "11/03/15",
+      "date_received_literal": "10/01/15",
+      "report_no_literal": "342738-10005 (14)",
+      "sample_id_literal": "Nordic Naturals Cod LiveOil",
+      "sample_lot_literal": "14",
+      "test_id_literal": "1510005-14",
+      "quantidade_resultados_analiticos": 6,
+      "confidencialidade": "Rodapé restringe resultados aos itens testados e diz transmissão confidencial; original/TXT/render privados, sem cópia pública integral."
+    },
+    {
+      "url_literal": "http://www.westonaprice.org/wp-content/uploads/1510005-15.pdf",
+      "url_transporte": "https://www.westonaprice.org/wp-content/uploads/1510005-15.pdf",
+      "catalogo_id": "21026",
+      "sha256_pdf": "3838f97c90d55031589fa2e70e0b10640a39923811abcab481e9130ca3aab607",
+      "bytes_pdf": 27820,
+      "sha256_txt": "5c7fe30be8c449b31e53b1c37711efad5677552a081e95cbd319fb14a7c6ef10",
+      "txt_linhas": 36,
+      "txt_chars": 1889,
+      "paginas": 1,
+      "faixas_paginas_lidas": [
+        [
+          1,
+          1
+        ]
+      ],
+      "faixas_txt_lidas": [
+        [
+          1,
+          36
+        ]
+      ],
+      "idioma_observado": "inglês",
+      "leitor": "agente C, não humano",
+      "estado": "Leitura integral textual e visual concluída nesta frente39",
+      "leitura_nova": true,
+      "saida_textual": "20acb2 objetos 1–8",
+      "exame_visual": "Todas as páginas inteiras em PNG de 1.800 px, incluindo quadro/continuações, cabeçalho, rodapé, notas disponíveis e assinatura quando presente",
+      "renders": [
+        {
+          "arquivo": "renders/1510005-15-1.png",
+          "sha256": "dadc39f54554763c90ba8273aceaf8903056c5e2e019ede39e3a8185eeff7a8d"
+        }
+      ],
+      "proveniencia_original": "originais/1510005-15.pdf",
+      "proveniencia_txt": "textos/1510005-15.txt",
+      "origens_html": [
+        {
+          "item_id": "A059",
+          "page_url": "https://www.westonaprice.org/health-topics/cod-liver-oil/ube-test-results/",
+          "html_sha256": "40dc81b31389c42ba75f85260dd4ea4d62819046c4405c1597a9be118495968f",
+          "html_line": 434,
+          "attribute": "href",
+          "selector": ".entry-content a[href=\"http://www.westonaprice.org/wp-content/uploads/1510005-15.pdf\"]"
+        }
+      ],
+      "sha256_pdfinfo": "ac21621315ad02cb108eca08cd5537a5772fa8e00f8f1cb84ab42a0088a7397f",
+      "metadata_author_literal": "e",
+      "metadata_dates": [
+        "CreationDate:    Wed Nov  4 00:42:47 2015 -02",
+        "ModDate:         Wed Nov  4 00:42:47 2015 -02"
+      ],
+      "metadado_upload_date": "2017-02-25T03:07:34",
+      "datas_distintas": "Data de relatório/análise, rodapé, criação técnica e upload são campos diferentes, sem harmonização",
+      "cliente_ou_remetente_visivel": "The Weston A. Price Foundation; não é declaração de quem financiou o ensaio",
+      "dados_contato": "Contatos e endereços omitidos da síntese; originais completos privados",
+      "receitas_metodos_culinarios": "Ausentes no objeto completo",
+      "notas_anexos": "Sem páginas adicionais/arquivos anexos indicados; notas disponíveis no corpo incluídas na leitura, destinos externos separados",
+      "instituicao_emissora": "UBE Analytical Laboratories",
+      "signatario_profissional_visivel": "Danny Pang, Lab Mgr.",
+      "report_date_literal": "11/03/15",
+      "date_received_literal": "10/01/15",
+      "report_no_literal": "342738-10005 (15)",
+      "sample_id_literal": "Kraft Processed Cheese Slices",
+      "sample_lot_literal": "15",
+      "test_id_literal": "1510005-15",
+      "quantidade_resultados_analiticos": 6,
+      "confidencialidade": "Rodapé restringe resultados aos itens testados e diz transmissão confidencial; original/TXT/render privados, sem cópia pública integral."
+    },
+    {
+      "url_literal": "http://www.westonaprice.org/wp-content/uploads/1510005-16.pdf",
+      "url_transporte": "https://www.westonaprice.org/wp-content/uploads/1510005-16.pdf",
+      "catalogo_id": "21027",
+      "sha256_pdf": "6749829f4a424185ed800fd4dcbb1898b887d812c18ba3639a89de1dec758b85",
+      "bytes_pdf": 27816,
+      "sha256_txt": "8ccaccb96ff23dec731e98fe866b86bc81d0f6cc4b9a36ee9dcd6fc9ef75ebd6",
+      "txt_linhas": 36,
+      "txt_chars": 1889,
+      "paginas": 1,
+      "faixas_paginas_lidas": [
+        [
+          1,
+          1
+        ]
+      ],
+      "faixas_txt_lidas": [
+        [
+          1,
+          36
+        ]
+      ],
+      "idioma_observado": "inglês",
+      "leitor": "agente C, não humano",
+      "estado": "Leitura integral textual e visual concluída nesta frente39",
+      "leitura_nova": true,
+      "saida_textual": "20acb2 objetos 1–8",
+      "exame_visual": "Todas as páginas inteiras em PNG de 1.800 px, incluindo quadro/continuações, cabeçalho, rodapé, notas disponíveis e assinatura quando presente",
+      "renders": [
+        {
+          "arquivo": "renders/1510005-16-1.png",
+          "sha256": "2a0f342e83276832ace8aa2d38bd72ce539cdce4353f26ba363830fb1373a351"
+        }
+      ],
+      "proveniencia_original": "originais/1510005-16.pdf",
+      "proveniencia_txt": "textos/1510005-16.txt",
+      "origens_html": [
+        {
+          "item_id": "A059",
+          "page_url": "https://www.westonaprice.org/health-topics/cod-liver-oil/ube-test-results/",
+          "html_sha256": "40dc81b31389c42ba75f85260dd4ea4d62819046c4405c1597a9be118495968f",
+          "html_line": 435,
+          "attribute": "href",
+          "selector": ".entry-content a[href=\"http://www.westonaprice.org/wp-content/uploads/1510005-16.pdf\"]"
+        }
+      ],
+      "sha256_pdfinfo": "3ae55ba544dd4bce60a31ae2536b8e38d0121aa3266eb13819e6ff326a1d7833",
+      "metadata_author_literal": "e",
+      "metadata_dates": [
+        "CreationDate:    Wed Nov  4 00:42:05 2015 -02",
+        "ModDate:         Wed Nov  4 00:42:05 2015 -02"
+      ],
+      "metadado_upload_date": "2017-02-25T03:07:35",
+      "datas_distintas": "Data de relatório/análise, rodapé, criação técnica e upload são campos diferentes, sem harmonização",
+      "cliente_ou_remetente_visivel": "The Weston A. Price Foundation; não é declaração de quem financiou o ensaio",
+      "dados_contato": "Contatos e endereços omitidos da síntese; originais completos privados",
+      "receitas_metodos_culinarios": "Ausentes no objeto completo",
+      "notas_anexos": "Sem páginas adicionais/arquivos anexos indicados; notas disponíveis no corpo incluídas na leitura, destinos externos separados",
+      "instituicao_emissora": "UBE Analytical Laboratories",
+      "signatario_profissional_visivel": "Danny Pang, Lab Mgr.",
+      "report_date_literal": "11/03/15",
+      "date_received_literal": "10/01/15",
+      "report_no_literal": "342738-10005 (16)",
+      "sample_id_literal": "Cabot Extra Sharp Aged Cheddar",
+      "sample_lot_literal": "16",
+      "test_id_literal": "1510005-16",
+      "quantidade_resultados_analiticos": 6,
+      "confidencialidade": "Rodapé restringe resultados aos itens testados e diz transmissão confidencial; original/TXT/render privados, sem cópia pública integral."
+    },
+    {
+      "url_literal": "http://www.westonaprice.org/wp-content/uploads/1510005-17.pdf",
+      "url_transporte": "https://www.westonaprice.org/wp-content/uploads/1510005-17.pdf",
+      "catalogo_id": "21028",
+      "sha256_pdf": "97a0402fecb5f35272492686c4c909e9495a5d278e1b2120896bb10c419b5e83",
+      "bytes_pdf": 27817,
+      "sha256_txt": "fc1f04d02c25440e798aa64bfb1ebe4c1122bb0eb7ed5295258cce7292ba79c3",
+      "txt_linhas": 36,
+      "txt_chars": 1885,
+      "paginas": 1,
+      "faixas_paginas_lidas": [
+        [
+          1,
+          1
+        ]
+      ],
+      "faixas_txt_lidas": [
+        [
+          1,
+          36
+        ]
+      ],
+      "idioma_observado": "inglês",
+      "leitor": "agente C, não humano",
+      "estado": "Leitura integral textual e visual concluída nesta frente39",
+      "leitura_nova": true,
+      "saida_textual": "20acb2 objetos 1–8",
+      "exame_visual": "Todas as páginas inteiras em PNG de 1.800 px, incluindo quadro/continuações, cabeçalho, rodapé, notas disponíveis e assinatura quando presente",
+      "renders": [
+        {
+          "arquivo": "renders/1510005-17-1.png",
+          "sha256": "dbe51d558b6e8d7efcdb89d881527628a336cb1f81f66e32172b6c9cf6cb73e1"
+        }
+      ],
+      "proveniencia_original": "originais/1510005-17.pdf",
+      "proveniencia_txt": "textos/1510005-17.txt",
+      "origens_html": [
+        {
+          "item_id": "A059",
+          "page_url": "https://www.westonaprice.org/health-topics/cod-liver-oil/ube-test-results/",
+          "html_sha256": "40dc81b31389c42ba75f85260dd4ea4d62819046c4405c1597a9be118495968f",
+          "html_line": 436,
+          "attribute": "href",
+          "selector": ".entry-content a[href=\"http://www.westonaprice.org/wp-content/uploads/1510005-17.pdf\"]"
+        }
+      ],
+      "sha256_pdfinfo": "d39bd43eb6f15242a103b7c6b9ae15cf2590bee599a2d6e7dff61db9e7bd1fd4",
+      "metadata_author_literal": "e",
+      "metadata_dates": [
+        "CreationDate:    Wed Nov  4 00:44:08 2015 -02",
+        "ModDate:         Wed Nov  4 00:44:08 2015 -02"
+      ],
+      "metadado_upload_date": "2017-02-25T03:07:36",
+      "datas_distintas": "Data de relatório/análise, rodapé, criação técnica e upload são campos diferentes, sem harmonização",
+      "cliente_ou_remetente_visivel": "The Weston A. Price Foundation; não é declaração de quem financiou o ensaio",
+      "dados_contato": "Contatos e endereços omitidos da síntese; originais completos privados",
+      "receitas_metodos_culinarios": "Ausentes no objeto completo",
+      "notas_anexos": "Sem páginas adicionais/arquivos anexos indicados; notas disponíveis no corpo incluídas na leitura, destinos externos separados",
+      "instituicao_emissora": "UBE Analytical Laboratories",
+      "signatario_profissional_visivel": "Danny Pang, Lab Mgr.",
+      "report_date_literal": "11/03/15",
+      "date_received_literal": "10/01/15",
+      "report_no_literal": "342738-10005 (17)",
+      "sample_id_literal": "New Zealand Organic Cheese",
+      "sample_lot_literal": "17",
+      "test_id_literal": "1510005-17",
+      "quantidade_resultados_analiticos": 6,
+      "confidencialidade": "Rodapé restringe resultados aos itens testados e diz transmissão confidencial; original/TXT/render privados, sem cópia pública integral."
+    },
+    {
+      "url_literal": "http://www.westonaprice.org/wp-content/uploads/1510005-18.pdf",
+      "url_transporte": "https://www.westonaprice.org/wp-content/uploads/1510005-18.pdf",
+      "catalogo_id": "21029",
+      "sha256_pdf": "8937f85dcf840619c62cdaa3caecc01a9f4a6b521f58cfab3ef2de678dad8929",
+      "bytes_pdf": 27822,
+      "sha256_txt": "434712599a99beb0a906d5297173980db8127935177f3ae1bf1fb8d3094663c2",
+      "txt_linhas": 36,
+      "txt_chars": 1892,
+      "paginas": 1,
+      "faixas_paginas_lidas": [
+        [
+          1,
+          1
+        ]
+      ],
+      "faixas_txt_lidas": [
+        [
+          1,
+          36
+        ]
+      ],
+      "idioma_observado": "inglês",
+      "leitor": "agente C, não humano",
+      "estado": "Leitura integral textual e visual concluída nesta frente39",
+      "leitura_nova": true,
+      "saida_textual": "20acb2 objetos 1–8",
+      "exame_visual": "Todas as páginas inteiras em PNG de 1.800 px, incluindo quadro/continuações, cabeçalho, rodapé, notas disponíveis e assinatura quando presente",
+      "renders": [
+        {
+          "arquivo": "renders/1510005-18-1.png",
+          "sha256": "f83efbe7e85f7f2457a1b8f5be988811933a23ba0e0bf3bf8f232cf4124934dc"
+        }
+      ],
+      "proveniencia_original": "originais/1510005-18.pdf",
+      "proveniencia_txt": "textos/1510005-18.txt",
+      "origens_html": [
+        {
+          "item_id": "A059",
+          "page_url": "https://www.westonaprice.org/health-topics/cod-liver-oil/ube-test-results/",
+          "html_sha256": "40dc81b31389c42ba75f85260dd4ea4d62819046c4405c1597a9be118495968f",
+          "html_line": 437,
+          "attribute": "href",
+          "selector": ".entry-content a[href=\"http://www.westonaprice.org/wp-content/uploads/1510005-18.pdf\"]"
+        }
+      ],
+      "sha256_pdfinfo": "97289515ea01a248e1b81cf02e5cc0f9bf37155912cc83307cd5a30781598207",
+      "metadata_author_literal": "e",
+      "metadata_dates": [
+        "CreationDate:    Tue Nov  3 20:58:04 2015 -02",
+        "ModDate:         Tue Nov  3 20:58:04 2015 -02"
+      ],
+      "metadado_upload_date": "2017-02-25T03:07:38",
+      "datas_distintas": "Data de relatório/análise, rodapé, criação técnica e upload são campos diferentes, sem harmonização",
+      "cliente_ou_remetente_visivel": "The Weston A. Price Foundation; não é declaração de quem financiou o ensaio",
+      "dados_contato": "Contatos e endereços omitidos da síntese; originais completos privados",
+      "receitas_metodos_culinarios": "Ausentes no objeto completo",
+      "notas_anexos": "Sem páginas adicionais/arquivos anexos indicados; notas disponíveis no corpo incluídas na leitura, destinos externos separados",
+      "instituicao_emissora": "UBE Analytical Laboratories",
+      "signatario_profissional_visivel": "Danny Pang, Lab Mgr.",
+      "report_date_literal": "11/03/15",
+      "date_received_literal": "10/01/15",
+      "report_no_literal": "342738-10005 (18)",
+      "sample_id_literal": "Vermont Grafton Village Raw Cheese",
+      "sample_lot_literal": "18",
+      "test_id_literal": "1510005-18",
+      "quantidade_resultados_analiticos": 6,
+      "confidencialidade": "Rodapé restringe resultados aos itens testados e diz transmissão confidencial; original/TXT/render privados, sem cópia pública integral."
+    },
+    {
+      "url_literal": "http://www.westonaprice.org/wp-content/uploads/1510005-19.pdf",
+      "url_transporte": "https://www.westonaprice.org/wp-content/uploads/1510005-19.pdf",
+      "catalogo_id": "21030",
+      "sha256_pdf": "1970e90640e930e03477c24d3c2293f8f43d9f677956eb214257b8dc9684aeb6",
+      "bytes_pdf": 27836,
+      "sha256_txt": "49d5ec8f3ba35d73efcb155e959c471bc9596b1963fddabbafa5c57b6ee4ffc3",
+      "txt_linhas": 36,
+      "txt_chars": 1883,
+      "paginas": 1,
+      "faixas_paginas_lidas": [
+        [
+          1,
+          1
+        ]
+      ],
+      "faixas_txt_lidas": [
+        [
+          1,
+          36
+        ]
+      ],
+      "idioma_observado": "inglês",
+      "leitor": "agente C, não humano",
+      "estado": "Leitura integral textual e visual concluída nesta frente39",
+      "leitura_nova": true,
+      "saida_textual": "20acb2 objetos 1–8",
+      "exame_visual": "Todas as páginas inteiras em PNG de 1.800 px, incluindo quadro/continuações, cabeçalho, rodapé, notas disponíveis e assinatura quando presente",
+      "renders": [
+        {
+          "arquivo": "renders/1510005-19-1.png",
+          "sha256": "eb283d34299aa0b1a616e09a3906e51c5d29d6ed5048434607dd65782ea9a472"
+        }
+      ],
+      "proveniencia_original": "originais/1510005-19.pdf",
+      "proveniencia_txt": "textos/1510005-19.txt",
+      "origens_html": [
+        {
+          "item_id": "A059",
+          "page_url": "https://www.westonaprice.org/health-topics/cod-liver-oil/ube-test-results/",
+          "html_sha256": "40dc81b31389c42ba75f85260dd4ea4d62819046c4405c1597a9be118495968f",
+          "html_line": 438,
+          "attribute": "href",
+          "selector": ".entry-content a[href=\"http://www.westonaprice.org/wp-content/uploads/1510005-19.pdf\"]"
+        }
+      ],
+      "sha256_pdfinfo": "1573a7f81f2cc51956d09734d5949d484e18b9f76d20b9c673eab5809b93641e",
+      "metadata_author_literal": "e",
+      "metadata_dates": [
+        "CreationDate:    Tue Nov  3 20:58:33 2015 -02",
+        "ModDate:         Tue Nov  3 20:58:33 2015 -02"
+      ],
+      "metadado_upload_date": "2017-02-25T03:07:39",
+      "datas_distintas": "Data de relatório/análise, rodapé, criação técnica e upload são campos diferentes, sem harmonização",
+      "cliente_ou_remetente_visivel": "The Weston A. Price Foundation; não é declaração de quem financiou o ensaio",
+      "dados_contato": "Contatos e endereços omitidos da síntese; originais completos privados",
+      "receitas_metodos_culinarios": "Ausentes no objeto completo",
+      "notas_anexos": "Sem páginas adicionais/arquivos anexos indicados; notas disponíveis no corpo incluídas na leitura, destinos externos separados",
+      "instituicao_emissora": "UBE Analytical Laboratories",
+      "signatario_profissional_visivel": "Danny Pang, Lab Mgr.",
+      "report_date_literal": "11/02/15",
+      "date_received_literal": "10/01/15",
+      "report_no_literal": "342738-10005 (19)",
+      "sample_id_literal": "P A Bowen Raw Blue Cheese",
+      "sample_lot_literal": "19",
+      "test_id_literal": "1510005-19",
+      "quantidade_resultados_analiticos": 6,
+      "confidencialidade": "Rodapé restringe resultados aos itens testados e diz transmissão confidencial; original/TXT/render privados, sem cópia pública integral."
+    },
+    {
+      "url_literal": "http://www.westonaprice.org/wp-content/uploads/1510005-2.pdf",
+      "url_transporte": "https://www.westonaprice.org/wp-content/uploads/1510005-2.pdf",
+      "catalogo_id": "21013",
+      "sha256_pdf": "025c76c86873e88f5846122ec76339c72bc515ba8b17c6625ad0d7c5697d385c",
+      "bytes_pdf": 27811,
+      "sha256_txt": "2305a698c583794dc80a1e1357edd3e00f1106220174a9b898d3ff0a7570518f",
+      "txt_linhas": 36,
+      "txt_chars": 1863,
+      "paginas": 1,
+      "faixas_paginas_lidas": [
+        [
+          1,
+          1
+        ]
+      ],
+      "faixas_txt_lidas": [
+        [
+          1,
+          36
+        ]
+      ],
+      "idioma_observado": "inglês",
+      "leitor": "agente C, não humano",
+      "estado": "Leitura integral textual e visual concluída nesta frente39",
+      "leitura_nova": true,
+      "saida_textual": "20acb2 objetos 1–8",
+      "exame_visual": "Todas as páginas inteiras em PNG de 1.800 px, incluindo quadro/continuações, cabeçalho, rodapé, notas disponíveis e assinatura quando presente",
+      "renders": [
+        {
+          "arquivo": "renders/1510005-2-1.png",
+          "sha256": "f1885e20ed2d96a7233a0bc1081447facda7cbc992e344cdbd1ecf240b2756de"
+        }
+      ],
+      "proveniencia_original": "originais/1510005-2.pdf",
+      "proveniencia_txt": "textos/1510005-2.txt",
+      "origens_html": [
+        {
+          "item_id": "A059",
+          "page_url": "https://www.westonaprice.org/health-topics/cod-liver-oil/ube-test-results/",
+          "html_sha256": "40dc81b31389c42ba75f85260dd4ea4d62819046c4405c1597a9be118495968f",
+          "html_line": 420,
+          "attribute": "href",
+          "selector": ".entry-content a[href=\"http://www.westonaprice.org/wp-content/uploads/1510005-2.pdf\"]"
+        }
+      ],
+      "sha256_pdfinfo": "4ef010f0095fdc3b1a28da135c78551ef162ec55e15a1685eb8729df29443412",
+      "metadata_author_literal": "e",
+      "metadata_dates": [
+        "CreationDate:    Wed Nov  4 00:22:54 2015 -02",
+        "ModDate:         Wed Nov  4 00:22:54 2015 -02"
+      ],
+      "metadado_upload_date": "2017-02-25T03:07:21",
+      "datas_distintas": "Data de relatório/análise, rodapé, criação técnica e upload são campos diferentes, sem harmonização",
+      "cliente_ou_remetente_visivel": "The Weston A. Price Foundation; não é declaração de quem financiou o ensaio",
+      "dados_contato": "Contatos e endereços omitidos da síntese; originais completos privados",
+      "receitas_metodos_culinarios": "Ausentes no objeto completo",
+      "notas_anexos": "Sem páginas adicionais/arquivos anexos indicados; notas disponíveis no corpo incluídas na leitura, destinos externos separados",
+      "instituicao_emissora": "UBE Analytical Laboratories",
+      "signatario_profissional_visivel": "Danny Pang, Lab Mgr.",
+      "report_date_literal": "11/03/15",
+      "date_received_literal": "10/01/15",
+      "report_no_literal": "342738-10005 (2)",
+      "sample_id_literal": "Salmon Roe",
+      "sample_lot_literal": "2",
+      "test_id_literal": "1510005-2",
+      "quantidade_resultados_analiticos": 6,
+      "confidencialidade": "Rodapé restringe resultados aos itens testados e diz transmissão confidencial; original/TXT/render privados, sem cópia pública integral."
+    },
+    {
+      "url_literal": "http://www.westonaprice.org/wp-content/uploads/1510005-20.pdf",
+      "url_transporte": "https://www.westonaprice.org/wp-content/uploads/1510005-20.pdf",
+      "catalogo_id": "21031",
+      "sha256_pdf": "9b498ff50d0e9bb8873f32587e0abc02b8229444463747d0a38329681f9353db",
+      "bytes_pdf": 27870,
+      "sha256_txt": "8843f1c4e8efc4d09f3e67a9f9deef0b945e87dca61281e339b9d3e8b8ba6a3f",
+      "txt_linhas": 36,
+      "txt_chars": 1886,
+      "paginas": 1,
+      "faixas_paginas_lidas": [
+        [
+          1,
+          1
+        ]
+      ],
+      "faixas_txt_lidas": [
+        [
+          1,
+          36
+        ]
+      ],
+      "idioma_observado": "inglês",
+      "leitor": "agente C, não humano",
+      "estado": "Leitura integral textual e visual concluída nesta frente39",
+      "leitura_nova": true,
+      "saida_textual": "20acb2 objetos 1–8",
+      "exame_visual": "Todas as páginas inteiras em PNG de 1.800 px, incluindo quadro/continuações, cabeçalho, rodapé, notas disponíveis e assinatura quando presente",
+      "renders": [
+        {
+          "arquivo": "renders/1510005-20-1.png",
+          "sha256": "8dd3e69d4582b34a0c66506083e5051e066965cd3f31fbc4c07fd99dd669c221"
+        }
+      ],
+      "proveniencia_original": "originais/1510005-20.pdf",
+      "proveniencia_txt": "textos/1510005-20.txt",
+      "origens_html": [
+        {
+          "item_id": "A059",
+          "page_url": "https://www.westonaprice.org/health-topics/cod-liver-oil/ube-test-results/",
+          "html_sha256": "40dc81b31389c42ba75f85260dd4ea4d62819046c4405c1597a9be118495968f",
+          "html_line": 439,
+          "attribute": "href",
+          "selector": ".entry-content a[href=\"http://www.westonaprice.org/wp-content/uploads/1510005-20.pdf\"]"
+        }
+      ],
+      "sha256_pdfinfo": "d3f2189e04b0d4e2331e14f50ea5e75030f27ecc34051261da2c776ef4e25a21",
+      "metadata_author_literal": "e",
+      "metadata_dates": [
+        "CreationDate:    Tue Nov  3 20:54:23 2015 -02",
+        "ModDate:         Tue Nov  3 20:54:23 2015 -02"
+      ],
+      "metadado_upload_date": "2017-02-25T03:07:40",
+      "datas_distintas": "Data de relatório/análise, rodapé, criação técnica e upload são campos diferentes, sem harmonização",
+      "cliente_ou_remetente_visivel": "The Weston A. Price Foundation; não é declaração de quem financiou o ensaio",
+      "dados_contato": "Contatos e endereços omitidos da síntese; originais completos privados",
+      "receitas_metodos_culinarios": "Ausentes no objeto completo",
+      "notas_anexos": "Sem páginas adicionais/arquivos anexos indicados; notas disponíveis no corpo incluídas na leitura, destinos externos separados",
+      "instituicao_emissora": "UBE Analytical Laboratories",
+      "signatario_profissional_visivel": "Danny Pang, Lab Mgr.",
+      "report_date_literal": "11/03/15",
+      "date_received_literal": "10/01/15",
+      "report_no_literal": "342738-10005 (20)",
+      "sample_id_literal": "P A Bowen Raw Cheddar Cheese",
+      "sample_lot_literal": "20",
+      "test_id_literal": "1510005-20",
+      "quantidade_resultados_analiticos": 6,
+      "confidencialidade": "Rodapé restringe resultados aos itens testados e diz transmissão confidencial; original/TXT/render privados, sem cópia pública integral."
+    },
+    {
+      "url_literal": "http://www.westonaprice.org/wp-content/uploads/1510005-21.pdf",
+      "url_transporte": "https://www.westonaprice.org/wp-content/uploads/1510005-21.pdf",
+      "catalogo_id": "21032",
+      "sha256_pdf": "6f44a9bf390c222fb7546b5ba33b934a82cc22b69641bdf150d345f61db35818",
+      "bytes_pdf": 27872,
+      "sha256_txt": "405045ea28349caca600e0e50f70f6e93006ff9bf569384e145f2421f2bf2e1e",
+      "txt_linhas": 36,
+      "txt_chars": 1890,
+      "paginas": 1,
+      "faixas_paginas_lidas": [
+        [
+          1,
+          1
+        ]
+      ],
+      "faixas_txt_lidas": [
+        [
+          1,
+          36
+        ]
+      ],
+      "idioma_observado": "inglês",
+      "leitor": "agente C, não humano",
+      "estado": "Leitura integral textual e visual concluída nesta frente39",
+      "leitura_nova": true,
+      "saida_textual": "3498d3 objetos 9–16",
+      "exame_visual": "Todas as páginas inteiras em PNG de 1.800 px, incluindo quadro/continuações, cabeçalho, rodapé, notas disponíveis e assinatura quando presente",
+      "renders": [
+        {
+          "arquivo": "renders/1510005-21-1.png",
+          "sha256": "6854ffaa2f21810cd12afb6bf3023552ce37c344bc1978db31fa6b93c0c82b89"
+        }
+      ],
+      "proveniencia_original": "originais/1510005-21.pdf",
+      "proveniencia_txt": "textos/1510005-21.txt",
+      "origens_html": [
+        {
+          "item_id": "A059",
+          "page_url": "https://www.westonaprice.org/health-topics/cod-liver-oil/ube-test-results/",
+          "html_sha256": "40dc81b31389c42ba75f85260dd4ea4d62819046c4405c1597a9be118495968f",
+          "html_line": 440,
+          "attribute": "href",
+          "selector": ".entry-content a[href=\"http://www.westonaprice.org/wp-content/uploads/1510005-21.pdf\"]"
+        }
+      ],
+      "sha256_pdfinfo": "4f553fb9c39091aa3667c870446fae57142800e7f4320508c508489ff1d47b8e",
+      "metadata_author_literal": "e",
+      "metadata_dates": [
+        "CreationDate:    Wed Nov  4 00:46:10 2015 -02",
+        "ModDate:         Wed Nov  4 00:46:10 2015 -02"
+      ],
+      "metadado_upload_date": "2017-02-25T03:07:41",
+      "datas_distintas": "Data de relatório/análise, rodapé, criação técnica e upload são campos diferentes, sem harmonização",
+      "cliente_ou_remetente_visivel": "The Weston A. Price Foundation; não é declaração de quem financiou o ensaio",
+      "dados_contato": "Contatos e endereços omitidos da síntese; originais completos privados",
+      "receitas_metodos_culinarios": "Ausentes no objeto completo",
+      "notas_anexos": "Sem páginas adicionais/arquivos anexos indicados; notas disponíveis no corpo incluídas na leitura, destinos externos separados",
+      "instituicao_emissora": "UBE Analytical Laboratories",
+      "signatario_profissional_visivel": "Danny Pang, Lab Mgr.",
+      "report_date_literal": "11/03/15",
+      "date_received_literal": "10/01/15",
+      "report_no_literal": "342738-10005 (21)",
+      "sample_id_literal": "P A Bowen Reserve Cheddar Cheese",
+      "sample_lot_literal": "21",
+      "test_id_literal": "1510005-21",
+      "quantidade_resultados_analiticos": 6,
+      "confidencialidade": "Rodapé restringe resultados aos itens testados e diz transmissão confidencial; original/TXT/render privados, sem cópia pública integral."
+    },
+    {
+      "url_literal": "http://www.westonaprice.org/wp-content/uploads/1510005-22.pdf",
+      "url_transporte": "https://www.westonaprice.org/wp-content/uploads/1510005-22.pdf",
+      "catalogo_id": "21033",
+      "sha256_pdf": "0f453df129cea64471454ae61c112f8c4c62e38efca5568bfc3b32fdec95ff35",
+      "bytes_pdf": 27828,
+      "sha256_txt": "8c7e13548f671d562971304700283a66d0b5933b5cd9e09174398c252e5ade1b",
+      "txt_linhas": 36,
+      "txt_chars": 1875,
+      "paginas": 1,
+      "faixas_paginas_lidas": [
+        [
+          1,
+          1
+        ]
+      ],
+      "faixas_txt_lidas": [
+        [
+          1,
+          36
+        ]
+      ],
+      "idioma_observado": "inglês",
+      "leitor": "agente C, não humano",
+      "estado": "Leitura integral textual e visual concluída nesta frente39",
+      "leitura_nova": true,
+      "saida_textual": "3498d3 objetos 9–16",
+      "exame_visual": "Todas as páginas inteiras em PNG de 1.800 px, incluindo quadro/continuações, cabeçalho, rodapé, notas disponíveis e assinatura quando presente",
+      "renders": [
+        {
+          "arquivo": "renders/1510005-22-1.png",
+          "sha256": "5604e5a42345508504081b6987000112205a8366898a399d49811b443560e647"
+        }
+      ],
+      "proveniencia_original": "originais/1510005-22.pdf",
+      "proveniencia_txt": "textos/1510005-22.txt",
+      "origens_html": [
+        {
+          "item_id": "A059",
+          "page_url": "https://www.westonaprice.org/health-topics/cod-liver-oil/ube-test-results/",
+          "html_sha256": "40dc81b31389c42ba75f85260dd4ea4d62819046c4405c1597a9be118495968f",
+          "html_line": 441,
+          "attribute": "href",
+          "selector": ".entry-content a[href=\"http://www.westonaprice.org/wp-content/uploads/1510005-22.pdf\"]"
+        }
+      ],
+      "sha256_pdfinfo": "73255e3178439af521c41f7219eba13daf68b216a6fcc82f98dc98f8ce92109c",
+      "metadata_author_literal": "e",
+      "metadata_dates": [
+        "CreationDate:    Tue Nov  3 21:00:13 2015 -02",
+        "ModDate:         Tue Nov  3 21:00:13 2015 -02"
+      ],
+      "metadado_upload_date": "2017-02-25T03:07:42",
+      "datas_distintas": "Data de relatório/análise, rodapé, criação técnica e upload são campos diferentes, sem harmonização",
+      "cliente_ou_remetente_visivel": "The Weston A. Price Foundation; não é declaração de quem financiou o ensaio",
+      "dados_contato": "Contatos e endereços omitidos da síntese; originais completos privados",
+      "receitas_metodos_culinarios": "Ausentes no objeto completo",
+      "notas_anexos": "Sem páginas adicionais/arquivos anexos indicados; notas disponíveis no corpo incluídas na leitura, destinos externos separados",
+      "instituicao_emissora": "UBE Analytical Laboratories",
+      "signatario_profissional_visivel": "Danny Pang, Lab Mgr.",
+      "report_date_literal": "11/03/15",
+      "date_received_literal": "10/01/15",
+      "report_no_literal": "342738-10005 (22)",
+      "sample_id_literal": "Land O Lakes Butter",
+      "sample_lot_literal": "22",
+      "test_id_literal": "1510005-22",
+      "quantidade_resultados_analiticos": 6,
+      "confidencialidade": "Rodapé restringe resultados aos itens testados e diz transmissão confidencial; original/TXT/render privados, sem cópia pública integral."
+    },
+    {
+      "url_literal": "http://www.westonaprice.org/wp-content/uploads/1510005-23.pdf",
+      "url_transporte": "https://www.westonaprice.org/wp-content/uploads/1510005-23.pdf",
+      "catalogo_id": "21034",
+      "sha256_pdf": "e960f6cf92eea0e17f065db79df17a8e88d09f937a5a2c38c515a04c03a47aba",
+      "bytes_pdf": 27867,
+      "sha256_txt": "f4b8811e7903109b6daf0d19885b29ad79f3b02b7d95cc49ac1c7df24a7de488",
+      "txt_linhas": 36,
+      "txt_chars": 1879,
+      "paginas": 1,
+      "faixas_paginas_lidas": [
+        [
+          1,
+          1
+        ]
+      ],
+      "faixas_txt_lidas": [
+        [
+          1,
+          36
+        ]
+      ],
+      "idioma_observado": "inglês",
+      "leitor": "agente C, não humano",
+      "estado": "Leitura integral textual e visual concluída nesta frente39",
+      "leitura_nova": true,
+      "saida_textual": "3498d3 objetos 9–16",
+      "exame_visual": "Todas as páginas inteiras em PNG de 1.800 px, incluindo quadro/continuações, cabeçalho, rodapé, notas disponíveis e assinatura quando presente",
+      "renders": [
+        {
+          "arquivo": "renders/1510005-23-1.png",
+          "sha256": "6d970c6542428f568e62e5a81749ac84e9724987348ff000618ae419fe939f04"
+        }
+      ],
+      "proveniencia_original": "originais/1510005-23.pdf",
+      "proveniencia_txt": "textos/1510005-23.txt",
+      "origens_html": [
+        {
+          "item_id": "A059",
+          "page_url": "https://www.westonaprice.org/health-topics/cod-liver-oil/ube-test-results/",
+          "html_sha256": "40dc81b31389c42ba75f85260dd4ea4d62819046c4405c1597a9be118495968f",
+          "html_line": 442,
+          "attribute": "href",
+          "selector": ".entry-content a[href=\"http://www.westonaprice.org/wp-content/uploads/1510005-23.pdf\"]"
+        }
+      ],
+      "sha256_pdfinfo": "041a2e3091804ced801c5d305d9ba41c3d7fe0bc9e1c8c79f38623745a7ae264",
+      "metadata_author_literal": "e",
+      "metadata_dates": [
+        "CreationDate:    Wed Nov  4 00:48:58 2015 -02",
+        "ModDate:         Wed Nov  4 00:48:58 2015 -02"
+      ],
+      "metadado_upload_date": "2017-02-25T03:07:44",
+      "datas_distintas": "Data de relatório/análise, rodapé, criação técnica e upload são campos diferentes, sem harmonização",
+      "cliente_ou_remetente_visivel": "The Weston A. Price Foundation; não é declaração de quem financiou o ensaio",
+      "dados_contato": "Contatos e endereços omitidos da síntese; originais completos privados",
+      "receitas_metodos_culinarios": "Ausentes no objeto completo",
+      "notas_anexos": "Sem páginas adicionais/arquivos anexos indicados; notas disponíveis no corpo incluídas na leitura, destinos externos separados",
+      "instituicao_emissora": "UBE Analytical Laboratories",
+      "signatario_profissional_visivel": "Danny Pang, Lab Mgr.",
+      "report_date_literal": "11/03/15",
+      "date_received_literal": "10/01/15",
+      "report_no_literal": "342738-10005 (23)",
+      "sample_id_literal": "Organic Valley Butter",
+      "sample_lot_literal": "23",
+      "test_id_literal": "1510005-23",
+      "quantidade_resultados_analiticos": 6,
+      "confidencialidade": "Rodapé restringe resultados aos itens testados e diz transmissão confidencial; original/TXT/render privados, sem cópia pública integral."
+    },
+    {
+      "url_literal": "http://www.westonaprice.org/wp-content/uploads/1510005-24.pdf",
+      "url_transporte": "https://www.westonaprice.org/wp-content/uploads/1510005-24.pdf",
+      "catalogo_id": "21035",
+      "sha256_pdf": "1a81dbee99b33d319dbe1a0cc03ac20a9a272478217784ab1af0a78797e183c6",
+      "bytes_pdf": 27845,
+      "sha256_txt": "5d897892ef389274b85985f03481c51a39345e2d9b8f4eb94be6deebfbb84fe7",
+      "txt_linhas": 36,
+      "txt_chars": 1880,
+      "paginas": 1,
+      "faixas_paginas_lidas": [
+        [
+          1,
+          1
+        ]
+      ],
+      "faixas_txt_lidas": [
+        [
+          1,
+          36
+        ]
+      ],
+      "idioma_observado": "inglês",
+      "leitor": "agente C, não humano",
+      "estado": "Leitura integral textual e visual concluída nesta frente39",
+      "leitura_nova": true,
+      "saida_textual": "3498d3 objetos 9–16",
+      "exame_visual": "Todas as páginas inteiras em PNG de 1.800 px, incluindo quadro/continuações, cabeçalho, rodapé, notas disponíveis e assinatura quando presente",
+      "renders": [
+        {
+          "arquivo": "renders/1510005-24-1.png",
+          "sha256": "1c8b815f001dc0cee7ae515c8bdb4868369ca6b59175697576ab897170f0be71"
+        }
+      ],
+      "proveniencia_original": "originais/1510005-24.pdf",
+      "proveniencia_txt": "textos/1510005-24.txt",
+      "origens_html": [
+        {
+          "item_id": "A059",
+          "page_url": "https://www.westonaprice.org/health-topics/cod-liver-oil/ube-test-results/",
+          "html_sha256": "40dc81b31389c42ba75f85260dd4ea4d62819046c4405c1597a9be118495968f",
+          "html_line": 444,
+          "attribute": "href",
+          "selector": ".entry-content a[href=\"http://www.westonaprice.org/wp-content/uploads/1510005-24.pdf\"]"
+        }
+      ],
+      "sha256_pdfinfo": "ee36575ba44a02a4477020b3511af913df055b9e0b85b530969b3386fe3e4156",
+      "metadata_author_literal": "e",
+      "metadata_dates": [
+        "CreationDate:    Tue Nov  3 21:01:15 2015 -02",
+        "ModDate:         Tue Nov  3 21:01:15 2015 -02"
+      ],
+      "metadado_upload_date": "2017-02-25T03:07:45",
+      "datas_distintas": "Data de relatório/análise, rodapé, criação técnica e upload são campos diferentes, sem harmonização",
+      "cliente_ou_remetente_visivel": "The Weston A. Price Foundation; não é declaração de quem financiou o ensaio",
+      "dados_contato": "Contatos e endereços omitidos da síntese; originais completos privados",
+      "receitas_metodos_culinarios": "Ausentes no objeto completo",
+      "notas_anexos": "Sem páginas adicionais/arquivos anexos indicados; notas disponíveis no corpo incluídas na leitura, destinos externos separados",
+      "instituicao_emissora": "UBE Analytical Laboratories",
+      "signatario_profissional_visivel": "Danny Pang, Lab Mgr.",
+      "report_date_literal": "11/03/15",
+      "date_received_literal": "10/01/15",
+      "report_no_literal": "342738-10005 (24)",
+      "sample_id_literal": "Farm Friend Goat Butter",
+      "sample_lot_literal": "24",
+      "test_id_literal": "1510005-24",
+      "quantidade_resultados_analiticos": 6,
+      "confidencialidade": "Rodapé restringe resultados aos itens testados e diz transmissão confidencial; original/TXT/render privados, sem cópia pública integral."
+    },
+    {
+      "url_literal": "http://www.westonaprice.org/wp-content/uploads/1510005-25.pdf",
+      "url_transporte": "https://www.westonaprice.org/wp-content/uploads/1510005-25.pdf",
+      "catalogo_id": "21036",
+      "sha256_pdf": "8607f857cb230aab8b4415515b2297c895f34cc31a461bbc86475828b33b3f40",
+      "bytes_pdf": 27863,
+      "sha256_txt": "1ae239b52292ca85f2e9fc7e71d2299ef58c58b8053cf8015328028b8072a01d",
+      "txt_linhas": 36,
+      "txt_chars": 1875,
+      "paginas": 1,
+      "faixas_paginas_lidas": [
+        [
+          1,
+          1
+        ]
+      ],
+      "faixas_txt_lidas": [
+        [
+          1,
+          36
+        ]
+      ],
+      "idioma_observado": "inglês",
+      "leitor": "agente C, não humano",
+      "estado": "Leitura integral textual e visual concluída nesta frente39",
+      "leitura_nova": true,
+      "saida_textual": "3498d3 objetos 9–16",
+      "exame_visual": "Todas as páginas inteiras em PNG de 1.800 px, incluindo quadro/continuações, cabeçalho, rodapé, notas disponíveis e assinatura quando presente",
+      "renders": [
+        {
+          "arquivo": "renders/1510005-25-1.png",
+          "sha256": "a66cb675dddf4f15112f38e54afc7d3e323ba66e89e10920f67eea0c48e7d252"
+        }
+      ],
+      "proveniencia_original": "originais/1510005-25.pdf",
+      "proveniencia_txt": "textos/1510005-25.txt",
+      "origens_html": [
+        {
+          "item_id": "A059",
+          "page_url": "https://www.westonaprice.org/health-topics/cod-liver-oil/ube-test-results/",
+          "html_sha256": "40dc81b31389c42ba75f85260dd4ea4d62819046c4405c1597a9be118495968f",
+          "html_line": 445,
+          "attribute": "href",
+          "selector": ".entry-content a[href=\"http://www.westonaprice.org/wp-content/uploads/1510005-25.pdf\"]"
+        }
+      ],
+      "sha256_pdfinfo": "1ff9ccbcb72fe589e077bc340e47bac5c7b4d04be8fcb886e4f7f9a41f7eaad3",
+      "metadata_author_literal": "e",
+      "metadata_dates": [
+        "CreationDate:    Tue Nov  3 21:01:46 2015 -02",
+        "ModDate:         Tue Nov  3 21:01:46 2015 -02"
+      ],
+      "metadado_upload_date": "2017-02-25T03:07:46",
+      "datas_distintas": "Data de relatório/análise, rodapé, criação técnica e upload são campos diferentes, sem harmonização",
+      "cliente_ou_remetente_visivel": "The Weston A. Price Foundation; não é declaração de quem financiou o ensaio",
+      "dados_contato": "Contatos e endereços omitidos da síntese; originais completos privados",
+      "receitas_metodos_culinarios": "Ausentes no objeto completo",
+      "notas_anexos": "Sem páginas adicionais/arquivos anexos indicados; notas disponíveis no corpo incluídas na leitura, destinos externos separados",
+      "instituicao_emissora": "UBE Analytical Laboratories",
+      "signatario_profissional_visivel": "Danny Pang, Lab Mgr.",
+      "report_date_literal": "11/03/15",
+      "date_received_literal": "10/01/15",
+      "report_no_literal": "342738-10005 (25)",
+      "sample_id_literal": "Kerry Gold Butter",
+      "sample_lot_literal": "25",
+      "test_id_literal": "1510005-25",
+      "quantidade_resultados_analiticos": 6,
+      "confidencialidade": "Rodapé restringe resultados aos itens testados e diz transmissão confidencial; original/TXT/render privados, sem cópia pública integral."
+    },
+    {
+      "url_literal": "http://www.westonaprice.org/wp-content/uploads/1510005-26.pdf",
+      "url_transporte": "https://www.westonaprice.org/wp-content/uploads/1510005-26.pdf",
+      "catalogo_id": "21037",
+      "sha256_pdf": "4d758bbc9cf20af6f849a8fa347cf2b5c5fce85017c045288cc2ff13d39644e8",
+      "bytes_pdf": 27871,
+      "sha256_txt": "449432103c90a03ac6344c61b7b698a8d425eb8e2af38a23a67daf41ae7688b2",
+      "txt_linhas": 36,
+      "txt_chars": 1883,
+      "paginas": 1,
+      "faixas_paginas_lidas": [
+        [
+          1,
+          1
+        ]
+      ],
+      "faixas_txt_lidas": [
+        [
+          1,
+          36
+        ]
+      ],
+      "idioma_observado": "inglês",
+      "leitor": "agente C, não humano",
+      "estado": "Leitura integral textual e visual concluída nesta frente39",
+      "leitura_nova": true,
+      "saida_textual": "3498d3 objetos 9–16",
+      "exame_visual": "Todas as páginas inteiras em PNG de 1.800 px, incluindo quadro/continuações, cabeçalho, rodapé, notas disponíveis e assinatura quando presente",
+      "renders": [
+        {
+          "arquivo": "renders/1510005-26-1.png",
+          "sha256": "cc20cd3b3dd36468a7d701f5051d76d349c1719714c623f6423981933d2f012a"
+        }
+      ],
+      "proveniencia_original": "originais/1510005-26.pdf",
+      "proveniencia_txt": "textos/1510005-26.txt",
+      "origens_html": [
+        {
+          "item_id": "A059",
+          "page_url": "https://www.westonaprice.org/health-topics/cod-liver-oil/ube-test-results/",
+          "html_sha256": "40dc81b31389c42ba75f85260dd4ea4d62819046c4405c1597a9be118495968f",
+          "html_line": 446,
+          "attribute": "href",
+          "selector": ".entry-content a[href=\"http://www.westonaprice.org/wp-content/uploads/1510005-26.pdf\"]"
+        }
+      ],
+      "sha256_pdfinfo": "b0f7e55983da96cc9d5313982292de677dd036a2192cf06d1b8d2df23c5dfc25",
+      "metadata_author_literal": "e",
+      "metadata_dates": [
+        "CreationDate:    Wed Nov  4 00:50:10 2015 -02",
+        "ModDate:         Wed Nov  4 00:50:10 2015 -02"
+      ],
+      "metadado_upload_date": "2017-02-25T03:07:47",
+      "datas_distintas": "Data de relatório/análise, rodapé, criação técnica e upload são campos diferentes, sem harmonização",
+      "cliente_ou_remetente_visivel": "The Weston A. Price Foundation; não é declaração de quem financiou o ensaio",
+      "dados_contato": "Contatos e endereços omitidos da síntese; originais completos privados",
+      "receitas_metodos_culinarios": "Ausentes no objeto completo",
+      "notas_anexos": "Sem páginas adicionais/arquivos anexos indicados; notas disponíveis no corpo incluídas na leitura, destinos externos separados",
+      "instituicao_emissora": "UBE Analytical Laboratories",
+      "signatario_profissional_visivel": "Danny Pang, Lab Mgr.",
+      "report_date_literal": "11/03/15",
+      "date_received_literal": "10/01/15",
+      "report_no_literal": "342738-10005 (26)",
+      "sample_id_literal": "Trickling Springs Butter",
+      "sample_lot_literal": "26",
+      "test_id_literal": "1510005-26",
+      "quantidade_resultados_analiticos": 6,
+      "confidencialidade": "Rodapé restringe resultados aos itens testados e diz transmissão confidencial; original/TXT/render privados, sem cópia pública integral."
+    },
+    {
+      "url_literal": "http://www.westonaprice.org/wp-content/uploads/1510005-27.pdf",
+      "url_transporte": "https://www.westonaprice.org/wp-content/uploads/1510005-27.pdf",
+      "catalogo_id": "21038",
+      "sha256_pdf": "3eb538f6ddc8ac63c80f8063a3d6d4940184485b688fb8524fa8e9b8d412a348",
+      "bytes_pdf": 27873,
+      "sha256_txt": "23e3f24539871c914f4efaa2701f496b8a9a96161f160c7c21dd6dda219aced0",
+      "txt_linhas": 36,
+      "txt_chars": 1874,
+      "paginas": 1,
+      "faixas_paginas_lidas": [
+        [
+          1,
+          1
+        ]
+      ],
+      "faixas_txt_lidas": [
+        [
+          1,
+          36
+        ]
+      ],
+      "idioma_observado": "inglês",
+      "leitor": "agente C, não humano",
+      "estado": "Leitura integral textual e visual concluída nesta frente39",
+      "leitura_nova": true,
+      "saida_textual": "3498d3 objetos 9–16",
+      "exame_visual": "Todas as páginas inteiras em PNG de 1.800 px, incluindo quadro/continuações, cabeçalho, rodapé, notas disponíveis e assinatura quando presente",
+      "renders": [
+        {
+          "arquivo": "renders/1510005-27-1.png",
+          "sha256": "3576fcc121ebcb54148dcc765a6cc52b367be9a04a6ab1e72611a80ea6afe445"
+        }
+      ],
+      "proveniencia_original": "originais/1510005-27.pdf",
+      "proveniencia_txt": "textos/1510005-27.txt",
+      "origens_html": [
+        {
+          "item_id": "A059",
+          "page_url": "https://www.westonaprice.org/health-topics/cod-liver-oil/ube-test-results/",
+          "html_sha256": "40dc81b31389c42ba75f85260dd4ea4d62819046c4405c1597a9be118495968f",
+          "html_line": 447,
+          "attribute": "href",
+          "selector": ".entry-content a[href=\"http://www.westonaprice.org/wp-content/uploads/1510005-27.pdf\"]"
+        }
+      ],
+      "sha256_pdfinfo": "b176c44e760dd1d6e9e56872702fff9a13d26afb2272f35bcc8e6c50ab30081e",
+      "metadata_author_literal": "e",
+      "metadata_dates": [
+        "CreationDate:    Wed Nov  4 00:50:45 2015 -02",
+        "ModDate:         Wed Nov  4 00:50:45 2015 -02"
+      ],
+      "metadado_upload_date": "2017-02-25T03:07:48",
+      "datas_distintas": "Data de relatório/análise, rodapé, criação técnica e upload são campos diferentes, sem harmonização",
+      "cliente_ou_remetente_visivel": "The Weston A. Price Foundation; não é declaração de quem financiou o ensaio",
+      "dados_contato": "Contatos e endereços omitidos da síntese; originais completos privados",
+      "receitas_metodos_culinarios": "Ausentes no objeto completo",
+      "notas_anexos": "Sem páginas adicionais/arquivos anexos indicados; notas disponíveis no corpo incluídas na leitura, destinos externos separados",
+      "instituicao_emissora": "UBE Analytical Laboratories",
+      "signatario_profissional_visivel": "Danny Pang, Lab Mgr.",
+      "report_date_literal": "11/03/15",
+      "date_received_literal": "10/01/15",
+      "report_no_literal": "342738-10005 (27)",
+      "sample_id_literal": "Amish Raw Butter",
+      "sample_lot_literal": "27",
+      "test_id_literal": "1510005-27",
+      "quantidade_resultados_analiticos": 6,
+      "confidencialidade": "Rodapé restringe resultados aos itens testados e diz transmissão confidencial; original/TXT/render privados, sem cópia pública integral."
+    },
+    {
+      "url_literal": "http://www.westonaprice.org/wp-content/uploads/1510005-28.pdf",
+      "url_transporte": "https://www.westonaprice.org/wp-content/uploads/1510005-28.pdf",
+      "catalogo_id": "21039",
+      "sha256_pdf": "c4bccc1efb8d46ad23dfbeaf0f71db2bdbef71a15156f5d58a6fe1ad872cc03e",
+      "bytes_pdf": 27865,
+      "sha256_txt": "ae6c474627e0dbf68336b79cb1b11cc688af6cf8682bebb08bb4006fc3ab24e0",
+      "txt_linhas": 36,
+      "txt_chars": 1884,
+      "paginas": 1,
+      "faixas_paginas_lidas": [
+        [
+          1,
+          1
+        ]
+      ],
+      "faixas_txt_lidas": [
+        [
+          1,
+          36
+        ]
+      ],
+      "idioma_observado": "inglês",
+      "leitor": "agente C, não humano",
+      "estado": "Leitura integral textual e visual concluída nesta frente39",
+      "leitura_nova": true,
+      "saida_textual": "3498d3 objetos 9–16",
+      "exame_visual": "Todas as páginas inteiras em PNG de 1.800 px, incluindo quadro/continuações, cabeçalho, rodapé, notas disponíveis e assinatura quando presente",
+      "renders": [
+        {
+          "arquivo": "renders/1510005-28-1.png",
+          "sha256": "15a1f80a244d62043f0dbf0d6d52ffb4d51e2cb229be797d11619a52c34a215e"
+        }
+      ],
+      "proveniencia_original": "originais/1510005-28.pdf",
+      "proveniencia_txt": "textos/1510005-28.txt",
+      "origens_html": [
+        {
+          "item_id": "A059",
+          "page_url": "https://www.westonaprice.org/health-topics/cod-liver-oil/ube-test-results/",
+          "html_sha256": "40dc81b31389c42ba75f85260dd4ea4d62819046c4405c1597a9be118495968f",
+          "html_line": 448,
+          "attribute": "href",
+          "selector": ".entry-content a[href=\"http://www.westonaprice.org/wp-content/uploads/1510005-28.pdf\"]"
+        }
+      ],
+      "sha256_pdfinfo": "40b495f02e3600ce15e17f06ca713094e3f8fe9b667df6252de155468e74fe54",
+      "metadata_author_literal": "e",
+      "metadata_dates": [
+        "CreationDate:    Tue Nov  3 21:03:26 2015 -02",
+        "ModDate:         Tue Nov  3 21:03:26 2015 -02"
+      ],
+      "metadado_upload_date": "2017-02-25T03:07:49",
+      "datas_distintas": "Data de relatório/análise, rodapé, criação técnica e upload são campos diferentes, sem harmonização",
+      "cliente_ou_remetente_visivel": "The Weston A. Price Foundation; não é declaração de quem financiou o ensaio",
+      "dados_contato": "Contatos e endereços omitidos da síntese; originais completos privados",
+      "receitas_metodos_culinarios": "Ausentes no objeto completo",
+      "notas_anexos": "Sem páginas adicionais/arquivos anexos indicados; notas disponíveis no corpo incluídas na leitura, destinos externos separados",
+      "instituicao_emissora": "UBE Analytical Laboratories",
+      "signatario_profissional_visivel": "Danny Pang, Lab Mgr.",
+      "report_date_literal": "11/03/15",
+      "date_received_literal": "10/01/15",
+      "report_no_literal": "342738-10005 (28)",
+      "sample_id_literal": "Amish Raw Cultured Butter",
+      "sample_lot_literal": "28",
+      "test_id_literal": "1510005-28",
+      "quantidade_resultados_analiticos": 6,
+      "confidencialidade": "Rodapé restringe resultados aos itens testados e diz transmissão confidencial; original/TXT/render privados, sem cópia pública integral."
+    },
+    {
+      "url_literal": "http://www.westonaprice.org/wp-content/uploads/1510005-29.pdf",
+      "url_transporte": "https://www.westonaprice.org/wp-content/uploads/1510005-29.pdf",
+      "catalogo_id": "21040",
+      "sha256_pdf": "11c052a5d64ccb71af691e06fcd0614309c41b475b3a512779288b3a8ee1cdbc",
+      "bytes_pdf": 27870,
+      "sha256_txt": "14be704ec947f1bf68980eb92439db9f84db7b6eb25e2537a23c599cb5542775",
+      "txt_linhas": 36,
+      "txt_chars": 1880,
+      "paginas": 1,
+      "faixas_paginas_lidas": [
+        [
+          1,
+          1
+        ]
+      ],
+      "faixas_txt_lidas": [
+        [
+          1,
+          36
+        ]
+      ],
+      "idioma_observado": "inglês",
+      "leitor": "agente C, não humano",
+      "estado": "Leitura integral textual e visual concluída nesta frente39",
+      "leitura_nova": true,
+      "saida_textual": "083b07 objetos 17–24",
+      "exame_visual": "Todas as páginas inteiras em PNG de 1.800 px, incluindo quadro/continuações, cabeçalho, rodapé, notas disponíveis e assinatura quando presente",
+      "renders": [
+        {
+          "arquivo": "renders/1510005-29-1.png",
+          "sha256": "4b2c9008eab05f2a93ddf37fd93f048eb9fd06c11230bcdb248789c039df601a"
+        }
+      ],
+      "proveniencia_original": "originais/1510005-29.pdf",
+      "proveniencia_txt": "textos/1510005-29.txt",
+      "origens_html": [
+        {
+          "item_id": "A059",
+          "page_url": "https://www.westonaprice.org/health-topics/cod-liver-oil/ube-test-results/",
+          "html_sha256": "40dc81b31389c42ba75f85260dd4ea4d62819046c4405c1597a9be118495968f",
+          "html_line": 449,
+          "attribute": "href",
+          "selector": ".entry-content a[href=\"http://www.westonaprice.org/wp-content/uploads/1510005-29.pdf\"]"
+        }
+      ],
+      "sha256_pdfinfo": "69171301f04774b0fc1b8e77a9ecefd85748bc3ea0ccb0b9627c829ba4f8e7a7",
+      "metadata_author_literal": "e",
+      "metadata_dates": [
+        "CreationDate:    Tue Nov  3 21:03:50 2015 -02",
+        "ModDate:         Tue Nov  3 21:03:50 2015 -02"
+      ],
+      "metadado_upload_date": "2017-02-25T03:07:51",
+      "datas_distintas": "Data de relatório/análise, rodapé, criação técnica e upload são campos diferentes, sem harmonização",
+      "cliente_ou_remetente_visivel": "The Weston A. Price Foundation; não é declaração de quem financiou o ensaio",
+      "dados_contato": "Contatos e endereços omitidos da síntese; originais completos privados",
+      "receitas_metodos_culinarios": "Ausentes no objeto completo",
+      "notas_anexos": "Sem páginas adicionais/arquivos anexos indicados; notas disponíveis no corpo incluídas na leitura, destinos externos separados",
+      "instituicao_emissora": "UBE Analytical Laboratories",
+      "signatario_profissional_visivel": "Danny Pang, Lab Mgr.",
+      "report_date_literal": "11/03/15",
+      "date_received_literal": "10/01/15",
+      "report_no_literal": "342738-10005 (29)",
+      "sample_id_literal": "Egg Yolks, Conventional",
+      "sample_lot_literal": "29",
+      "test_id_literal": "1510005-29",
+      "quantidade_resultados_analiticos": 6,
+      "confidencialidade": "Rodapé restringe resultados aos itens testados e diz transmissão confidencial; original/TXT/render privados, sem cópia pública integral."
+    },
+    {
+      "url_literal": "http://www.westonaprice.org/wp-content/uploads/1510005-3.pdf",
+      "url_transporte": "https://www.westonaprice.org/wp-content/uploads/1510005-3.pdf",
+      "catalogo_id": "21014",
+      "sha256_pdf": "59d8a311b9ca62a77c0f89eee2e0161ad6f0d09cc3ca9804347cdd590549970d",
+      "bytes_pdf": 27831,
+      "sha256_txt": "bd967ccc8b25736c5d21d86cdec4d3d613cd30135e5a49b0ef128e3f12da2ddb",
+      "txt_linhas": 36,
+      "txt_chars": 1867,
+      "paginas": 1,
+      "faixas_paginas_lidas": [
+        [
+          1,
+          1
+        ]
+      ],
+      "faixas_txt_lidas": [
+        [
+          1,
+          36
+        ]
+      ],
+      "idioma_observado": "inglês",
+      "leitor": "agente C, não humano",
+      "estado": "Leitura integral textual e visual concluída nesta frente39",
+      "leitura_nova": true,
+      "saida_textual": "083b07 objetos 17–24",
+      "exame_visual": "Todas as páginas inteiras em PNG de 1.800 px, incluindo quadro/continuações, cabeçalho, rodapé, notas disponíveis e assinatura quando presente",
+      "renders": [
+        {
+          "arquivo": "renders/1510005-3-1.png",
+          "sha256": "8605fdcf5dcd5bb1aaabdfa8460a5dbb647a98e31800fbe73fd0f5b3443bb870"
+        }
+      ],
+      "proveniencia_original": "originais/1510005-3.pdf",
+      "proveniencia_txt": "textos/1510005-3.txt",
+      "origens_html": [
+        {
+          "item_id": "A059",
+          "page_url": "https://www.westonaprice.org/health-topics/cod-liver-oil/ube-test-results/",
+          "html_sha256": "40dc81b31389c42ba75f85260dd4ea4d62819046c4405c1597a9be118495968f",
+          "html_line": 421,
+          "attribute": "href",
+          "selector": ".entry-content a[href=\"http://www.westonaprice.org/wp-content/uploads/1510005-3.pdf\"]"
+        }
+      ],
+      "sha256_pdfinfo": "99a0408539fb494b7060bf2c2d25a0d6a6d8602961d23bc832e3820d1be70c3e",
+      "metadata_author_literal": "e",
+      "metadata_dates": [
+        "CreationDate:    Tue Nov  3 20:39:34 2015 -02",
+        "ModDate:         Tue Nov  3 20:39:34 2015 -02"
+      ],
+      "metadado_upload_date": "2017-02-25T03:07:22",
+      "datas_distintas": "Data de relatório/análise, rodapé, criação técnica e upload são campos diferentes, sem harmonização",
+      "cliente_ou_remetente_visivel": "The Weston A. Price Foundation; não é declaração de quem financiou o ensaio",
+      "dados_contato": "Contatos e endereços omitidos da síntese; originais completos privados",
+      "receitas_metodos_culinarios": "Ausentes no objeto completo",
+      "notas_anexos": "Sem páginas adicionais/arquivos anexos indicados; notas disponíveis no corpo incluídas na leitura, destinos externos separados",
+      "instituicao_emissora": "UBE Analytical Laboratories",
+      "signatario_profissional_visivel": "Danny Pang, Lab Mgr.",
+      "report_date_literal": "11/03/15",
+      "date_received_literal": "10/01/15",
+      "report_no_literal": "342738-10005 (3)",
+      "sample_id_literal": "Whitefish Roe",
+      "sample_lot_literal": "3",
+      "test_id_literal": "1510005-3",
+      "quantidade_resultados_analiticos": 6,
+      "confidencialidade": "Rodapé restringe resultados aos itens testados e diz transmissão confidencial; original/TXT/render privados, sem cópia pública integral."
+    },
+    {
+      "url_literal": "http://www.westonaprice.org/wp-content/uploads/1510005-30.pdf",
+      "url_transporte": "https://www.westonaprice.org/wp-content/uploads/1510005-30.pdf",
+      "catalogo_id": "21041",
+      "sha256_pdf": "d6c36e07996c740acf11c18d501c0becd5517ecd0776a44732dbe926cba9f08b",
+      "bytes_pdf": 27893,
+      "sha256_txt": "ccacac765b425080b36bf173b0e371d2a4ba6e4b80a70ed1ed3198ecfd181c08",
+      "txt_linhas": 36,
+      "txt_chars": 1875,
+      "paginas": 1,
+      "faixas_paginas_lidas": [
+        [
+          1,
+          1
+        ]
+      ],
+      "faixas_txt_lidas": [
+        [
+          1,
+          36
+        ]
+      ],
+      "idioma_observado": "inglês",
+      "leitor": "agente C, não humano",
+      "estado": "Leitura integral textual e visual concluída nesta frente39",
+      "leitura_nova": true,
+      "saida_textual": "083b07 objetos 17–24",
+      "exame_visual": "Todas as páginas inteiras em PNG de 1.800 px, incluindo quadro/continuações, cabeçalho, rodapé, notas disponíveis e assinatura quando presente",
+      "renders": [
+        {
+          "arquivo": "renders/1510005-30-1.png",
+          "sha256": "c1babbcdcda4c6763e92d2fe38908dfb85f050e13ffa57e04d1f67aa444e6334"
+        }
+      ],
+      "proveniencia_original": "originais/1510005-30.pdf",
+      "proveniencia_txt": "textos/1510005-30.txt",
+      "origens_html": [
+        {
+          "item_id": "A059",
+          "page_url": "https://www.westonaprice.org/health-topics/cod-liver-oil/ube-test-results/",
+          "html_sha256": "40dc81b31389c42ba75f85260dd4ea4d62819046c4405c1597a9be118495968f",
+          "html_line": 450,
+          "attribute": "href",
+          "selector": ".entry-content a[href=\"http://www.westonaprice.org/wp-content/uploads/1510005-30.pdf\"]"
+        }
+      ],
+      "sha256_pdfinfo": "99ea2ad1f02b5d2863b3c22c1a36829e58ce4859598e3e8567f68dafde44a779",
+      "metadata_author_literal": "e",
+      "metadata_dates": [
+        "CreationDate:    Wed Nov  4 00:52:02 2015 -02",
+        "ModDate:         Wed Nov  4 00:52:02 2015 -02"
+      ],
+      "metadado_upload_date": "2017-02-25T03:07:52",
+      "datas_distintas": "Data de relatório/análise, rodapé, criação técnica e upload são campos diferentes, sem harmonização",
+      "cliente_ou_remetente_visivel": "The Weston A. Price Foundation; não é declaração de quem financiou o ensaio",
+      "dados_contato": "Contatos e endereços omitidos da síntese; originais completos privados",
+      "receitas_metodos_culinarios": "Ausentes no objeto completo",
+      "notas_anexos": "Sem páginas adicionais/arquivos anexos indicados; notas disponíveis no corpo incluídas na leitura, destinos externos separados",
+      "instituicao_emissora": "UBE Analytical Laboratories",
+      "signatario_profissional_visivel": "Danny Pang, Lab Mgr.",
+      "report_date_literal": "11/03/15",
+      "date_received_literal": "10/01/15",
+      "report_no_literal": "342738-10005 (30)",
+      "sample_id_literal": "Egg Yolks, Organic",
+      "sample_lot_literal": "30",
+      "test_id_literal": "1510005-30",
+      "quantidade_resultados_analiticos": 6,
+      "confidencialidade": "Rodapé restringe resultados aos itens testados e diz transmissão confidencial; original/TXT/render privados, sem cópia pública integral."
+    },
+    {
+      "url_literal": "http://www.westonaprice.org/wp-content/uploads/1510005-31.pdf",
+      "url_transporte": "https://www.westonaprice.org/wp-content/uploads/1510005-31.pdf",
+      "catalogo_id": "21042",
+      "sha256_pdf": "48f3b61dc234b4248da5cee6403c97fdfe8e3461b1d5f1f3cf378aa225ab1b81",
+      "bytes_pdf": 27883,
+      "sha256_txt": "6b93b392ce1c9bf708fb3245c7246c6190930963123b3b18f7adf6c7665001ab",
+      "txt_linhas": 36,
+      "txt_chars": 1876,
+      "paginas": 1,
+      "faixas_paginas_lidas": [
+        [
+          1,
+          1
+        ]
+      ],
+      "faixas_txt_lidas": [
+        [
+          1,
+          36
+        ]
+      ],
+      "idioma_observado": "inglês",
+      "leitor": "agente C, não humano",
+      "estado": "Leitura integral textual e visual concluída nesta frente39",
+      "leitura_nova": true,
+      "saida_textual": "083b07 objetos 17–24",
+      "exame_visual": "Todas as páginas inteiras em PNG de 1.800 px, incluindo quadro/continuações, cabeçalho, rodapé, notas disponíveis e assinatura quando presente",
+      "renders": [
+        {
+          "arquivo": "renders/1510005-31-1.png",
+          "sha256": "20a09719e3f3a7d863ccfbb754f011faa85ecc699d5c64e64e490d13f518dcad"
+        }
+      ],
+      "proveniencia_original": "originais/1510005-31.pdf",
+      "proveniencia_txt": "textos/1510005-31.txt",
+      "origens_html": [
+        {
+          "item_id": "A059",
+          "page_url": "https://www.westonaprice.org/health-topics/cod-liver-oil/ube-test-results/",
+          "html_sha256": "40dc81b31389c42ba75f85260dd4ea4d62819046c4405c1597a9be118495968f",
+          "html_line": 451,
+          "attribute": "href",
+          "selector": ".entry-content a[href=\"http://www.westonaprice.org/wp-content/uploads/1510005-31.pdf\"]"
+        }
+      ],
+      "sha256_pdfinfo": "20b28ff874495515d4880fc0395ae3b32b9d3a40bf9ff7120aeef2496c028d89",
+      "metadata_author_literal": "e",
+      "metadata_dates": [
+        "CreationDate:    Wed Nov  4 00:52:51 2015 -02",
+        "ModDate:         Wed Nov  4 00:52:51 2015 -02"
+      ],
+      "metadado_upload_date": "2017-02-25T03:07:53",
+      "datas_distintas": "Data de relatório/análise, rodapé, criação técnica e upload são campos diferentes, sem harmonização",
+      "cliente_ou_remetente_visivel": "The Weston A. Price Foundation; não é declaração de quem financiou o ensaio",
+      "dados_contato": "Contatos e endereços omitidos da síntese; originais completos privados",
+      "receitas_metodos_culinarios": "Ausentes no objeto completo",
+      "notas_anexos": "Sem páginas adicionais/arquivos anexos indicados; notas disponíveis no corpo incluídas na leitura, destinos externos separados",
+      "instituicao_emissora": "UBE Analytical Laboratories",
+      "signatario_profissional_visivel": "Danny Pang, Lab Mgr.",
+      "report_date_literal": "11/03/15",
+      "date_received_literal": "10/01/15",
+      "report_no_literal": "342738-10005 (31)",
+      "sample_id_literal": "Egg Yolks, Pastured",
+      "sample_lot_literal": "31",
+      "test_id_literal": "1510005-31",
+      "quantidade_resultados_analiticos": 6,
+      "confidencialidade": "Rodapé restringe resultados aos itens testados e diz transmissão confidencial; original/TXT/render privados, sem cópia pública integral."
+    },
+    {
+      "url_literal": "http://www.westonaprice.org/wp-content/uploads/1510005-32.pdf",
+      "url_transporte": "https://www.westonaprice.org/wp-content/uploads/1510005-32.pdf",
+      "catalogo_id": "21043",
+      "sha256_pdf": "9ee7117b3c3a6cb500d90b4173bea3a0ea3be469148b5f843d8b9c6243ab54f9",
+      "bytes_pdf": 27814,
+      "sha256_txt": "8942764a51a2542b5d2e34b5cac5edb83f56e481f3f6643f6c8ad1e4e1c46fbd",
+      "txt_linhas": 36,
+      "txt_chars": 1880,
+      "paginas": 1,
+      "faixas_paginas_lidas": [
+        [
+          1,
+          1
+        ]
+      ],
+      "faixas_txt_lidas": [
+        [
+          1,
+          36
+        ]
+      ],
+      "idioma_observado": "inglês",
+      "leitor": "agente C, não humano",
+      "estado": "Leitura integral textual e visual concluída nesta frente39",
+      "leitura_nova": true,
+      "saida_textual": "083b07 objetos 17–24",
+      "exame_visual": "Todas as páginas inteiras em PNG de 1.800 px, incluindo quadro/continuações, cabeçalho, rodapé, notas disponíveis e assinatura quando presente",
+      "renders": [
+        {
+          "arquivo": "renders/1510005-32-1.png",
+          "sha256": "6f63fa34f74cbcb9d1a6307a9b427d1b8f6eb92e2f1c9549cb524545eba69998"
+        }
+      ],
+      "proveniencia_original": "originais/1510005-32.pdf",
+      "proveniencia_txt": "textos/1510005-32.txt",
+      "origens_html": [
+        {
+          "item_id": "A059",
+          "page_url": "https://www.westonaprice.org/health-topics/cod-liver-oil/ube-test-results/",
+          "html_sha256": "40dc81b31389c42ba75f85260dd4ea4d62819046c4405c1597a9be118495968f",
+          "html_line": 453,
+          "attribute": "href",
+          "selector": ".entry-content a[href=\"http://www.westonaprice.org/wp-content/uploads/1510005-32.pdf\"]"
+        }
+      ],
+      "sha256_pdfinfo": "b882a5c52bc0206114d78e4f7e889fd4037daeed17537f1eb4a48ae0fc00f9a5",
+      "metadata_author_literal": "e",
+      "metadata_dates": [
+        "CreationDate:    Tue Nov  3 21:05:04 2015 -02",
+        "ModDate:         Tue Nov  3 21:05:04 2015 -02"
+      ],
+      "metadado_upload_date": "2017-02-25T03:07:54",
+      "datas_distintas": "Data de relatório/análise, rodapé, criação técnica e upload são campos diferentes, sem harmonização",
+      "cliente_ou_remetente_visivel": "The Weston A. Price Foundation; não é declaração de quem financiou o ensaio",
+      "dados_contato": "Contatos e endereços omitidos da síntese; originais completos privados",
+      "receitas_metodos_culinarios": "Ausentes no objeto completo",
+      "notas_anexos": "Sem páginas adicionais/arquivos anexos indicados; notas disponíveis no corpo incluídas na leitura, destinos externos separados",
+      "instituicao_emissora": "UBE Analytical Laboratories",
+      "signatario_profissional_visivel": "Danny Pang, Lab Mgr.",
+      "report_date_literal": "11/03/15",
+      "date_received_literal": "10/01/15",
+      "report_no_literal": "342738-10005 (32)",
+      "sample_id_literal": "Tallow, Conventional",
+      "sample_lot_literal": "32",
+      "test_id_literal": "1510005-32",
+      "quantidade_resultados_analiticos": 6,
+      "confidencialidade": "Rodapé restringe resultados aos itens testados e diz transmissão confidencial; original/TXT/render privados, sem cópia pública integral."
+    },
+    {
+      "url_literal": "http://www.westonaprice.org/wp-content/uploads/1510005-33.pdf",
+      "url_transporte": "https://www.westonaprice.org/wp-content/uploads/1510005-33.pdf",
+      "catalogo_id": "21044",
+      "sha256_pdf": "20925920dd55a6e4b87d960a62535ca327dbf41ef64bbb47fd609c7086bbfbce",
+      "bytes_pdf": 27838,
+      "sha256_txt": "82a35b3357eae65f559ba7d1fa85f327eb53bebd755c0ec6e13d0adf6495d919",
+      "txt_linhas": 36,
+      "txt_chars": 1876,
+      "paginas": 1,
+      "faixas_paginas_lidas": [
+        [
+          1,
+          1
+        ]
+      ],
+      "faixas_txt_lidas": [
+        [
+          1,
+          36
+        ]
+      ],
+      "idioma_observado": "inglês",
+      "leitor": "agente C, não humano",
+      "estado": "Leitura integral textual e visual concluída nesta frente39",
+      "leitura_nova": true,
+      "saida_textual": "083b07 objetos 17–24",
+      "exame_visual": "Todas as páginas inteiras em PNG de 1.800 px, incluindo quadro/continuações, cabeçalho, rodapé, notas disponíveis e assinatura quando presente",
+      "renders": [
+        {
+          "arquivo": "renders/1510005-33-1.png",
+          "sha256": "5e0254184262ffa0dc207eae75a9c93eedb6b5ec10bc5a0ff739b84d974715fb"
+        }
+      ],
+      "proveniencia_original": "originais/1510005-33.pdf",
+      "proveniencia_txt": "textos/1510005-33.txt",
+      "origens_html": [
+        {
+          "item_id": "A059",
+          "page_url": "https://www.westonaprice.org/health-topics/cod-liver-oil/ube-test-results/",
+          "html_sha256": "40dc81b31389c42ba75f85260dd4ea4d62819046c4405c1597a9be118495968f",
+          "html_line": 454,
+          "attribute": "href",
+          "selector": ".entry-content a[href=\"http://www.westonaprice.org/wp-content/uploads/1510005-33.pdf\"]"
+        }
+      ],
+      "sha256_pdfinfo": "2c6dcd17cb4cab029069abacd1175d02338b8f1962a0d811054c1fc16d2b45b3",
+      "metadata_author_literal": "e",
+      "metadata_dates": [
+        "CreationDate:    Tue Nov  3 21:06:03 2015 -02",
+        "ModDate:         Tue Nov  3 21:06:03 2015 -02"
+      ],
+      "metadado_upload_date": "2017-02-25T03:07:55",
+      "datas_distintas": "Data de relatório/análise, rodapé, criação técnica e upload são campos diferentes, sem harmonização",
+      "cliente_ou_remetente_visivel": "The Weston A. Price Foundation; não é declaração de quem financiou o ensaio",
+      "dados_contato": "Contatos e endereços omitidos da síntese; originais completos privados",
+      "receitas_metodos_culinarios": "Ausentes no objeto completo",
+      "notas_anexos": "Sem páginas adicionais/arquivos anexos indicados; notas disponíveis no corpo incluídas na leitura, destinos externos separados",
+      "instituicao_emissora": "UBE Analytical Laboratories",
+      "signatario_profissional_visivel": "Danny Pang, Lab Mgr.",
+      "report_date_literal": "11/03/15",
+      "date_received_literal": "10/01/15",
+      "report_no_literal": "342738-10005 (33)",
+      "sample_id_literal": "Tallow, Pastured",
+      "sample_lot_literal": "33",
+      "test_id_literal": "1510005-33",
+      "quantidade_resultados_analiticos": 6,
+      "confidencialidade": "Rodapé restringe resultados aos itens testados e diz transmissão confidencial; original/TXT/render privados, sem cópia pública integral."
+    },
+    {
+      "url_literal": "http://www.westonaprice.org/wp-content/uploads/1510005-34.pdf",
+      "url_transporte": "https://www.westonaprice.org/wp-content/uploads/1510005-34.pdf",
+      "catalogo_id": "21045",
+      "sha256_pdf": "0f8c3ed04d19e15ffca5928798910578270a35793fa5e4545399f14ac16d0ace",
+      "bytes_pdf": 27843,
+      "sha256_txt": "8698aee529084af5516faa0628dc2b71b4697c5e7d9361bfc817c21bec67485b",
+      "txt_linhas": 36,
+      "txt_chars": 1874,
+      "paginas": 1,
+      "faixas_paginas_lidas": [
+        [
+          1,
+          1
+        ]
+      ],
+      "faixas_txt_lidas": [
+        [
+          1,
+          36
+        ]
+      ],
+      "idioma_observado": "inglês",
+      "leitor": "agente C, não humano",
+      "estado": "Leitura integral textual e visual concluída nesta frente39",
+      "leitura_nova": true,
+      "saida_textual": "083b07 objetos 17–24",
+      "exame_visual": "Todas as páginas inteiras em PNG de 1.800 px, incluindo quadro/continuações, cabeçalho, rodapé, notas disponíveis e assinatura quando presente",
+      "renders": [
+        {
+          "arquivo": "renders/1510005-34-1.png",
+          "sha256": "9b208a582cb355ba2760980cdd1820e1416cf6f439a08e66fa6e8446af167d89"
+        }
+      ],
+      "proveniencia_original": "originais/1510005-34.pdf",
+      "proveniencia_txt": "textos/1510005-34.txt",
+      "origens_html": [
+        {
+          "item_id": "A059",
+          "page_url": "https://www.westonaprice.org/health-topics/cod-liver-oil/ube-test-results/",
+          "html_sha256": "40dc81b31389c42ba75f85260dd4ea4d62819046c4405c1597a9be118495968f",
+          "html_line": 455,
+          "attribute": "href",
+          "selector": ".entry-content a[href=\"http://www.westonaprice.org/wp-content/uploads/1510005-34.pdf\"]"
+        }
+      ],
+      "sha256_pdfinfo": "cf4f33dfae3c2cad8a97a1378c69e1ba5584035363ff673cb03f54b32aa35e21",
+      "metadata_author_literal": "e",
+      "metadata_dates": [
+        "CreationDate:    Tue Nov  3 21:06:28 2015 -02",
+        "ModDate:         Tue Nov  3 21:06:28 2015 -02"
+      ],
+      "metadado_upload_date": "2017-02-25T03:07:56",
+      "datas_distintas": "Data de relatório/análise, rodapé, criação técnica e upload são campos diferentes, sem harmonização",
+      "cliente_ou_remetente_visivel": "The Weston A. Price Foundation; não é declaração de quem financiou o ensaio",
+      "dados_contato": "Contatos e endereços omitidos da síntese; originais completos privados",
+      "receitas_metodos_culinarios": "Ausentes no objeto completo",
+      "notas_anexos": "Sem páginas adicionais/arquivos anexos indicados; notas disponíveis no corpo incluídas na leitura, destinos externos separados",
+      "instituicao_emissora": "UBE Analytical Laboratories",
+      "signatario_profissional_visivel": "Danny Pang, Lab Mgr.",
+      "report_date_literal": "11/03/15",
+      "date_received_literal": "10/01/15",
+      "report_no_literal": "342738-10005 (34)",
+      "sample_id_literal": "Lard, Smithfield",
+      "sample_lot_literal": "34",
+      "test_id_literal": "1510005-34",
+      "quantidade_resultados_analiticos": 6,
+      "confidencialidade": "Rodapé restringe resultados aos itens testados e diz transmissão confidencial; original/TXT/render privados, sem cópia pública integral."
+    },
+    {
+      "url_literal": "http://www.westonaprice.org/wp-content/uploads/1510005-35.pdf",
+      "url_transporte": "https://www.westonaprice.org/wp-content/uploads/1510005-35.pdf",
+      "catalogo_id": "21046",
+      "sha256_pdf": "2efddae46106d1fda315f518568ab3bc41812036b208ef175db6502fe4ffb97b",
+      "bytes_pdf": 27849,
+      "sha256_txt": "086c9cec3287690bf6cb8dc82831393247ce07491cb286a1c0867bde3e250853",
+      "txt_linhas": 36,
+      "txt_chars": 1872,
+      "paginas": 1,
+      "faixas_paginas_lidas": [
+        [
+          1,
+          1
+        ]
+      ],
+      "faixas_txt_lidas": [
+        [
+          1,
+          36
+        ]
+      ],
+      "idioma_observado": "inglês",
+      "leitor": "agente C, não humano",
+      "estado": "Leitura integral textual e visual concluída nesta frente39",
+      "leitura_nova": true,
+      "saida_textual": "083b07 objetos 17–24",
+      "exame_visual": "Todas as páginas inteiras em PNG de 1.800 px, incluindo quadro/continuações, cabeçalho, rodapé, notas disponíveis e assinatura quando presente",
+      "renders": [
+        {
+          "arquivo": "renders/1510005-35-1.png",
+          "sha256": "d7528997998bde1852fa08f1be9900e9b3f7077f905fa85883d9bdcceac20b17"
+        }
+      ],
+      "proveniencia_original": "originais/1510005-35.pdf",
+      "proveniencia_txt": "textos/1510005-35.txt",
+      "origens_html": [
+        {
+          "item_id": "A059",
+          "page_url": "https://www.westonaprice.org/health-topics/cod-liver-oil/ube-test-results/",
+          "html_sha256": "40dc81b31389c42ba75f85260dd4ea4d62819046c4405c1597a9be118495968f",
+          "html_line": 456,
+          "attribute": "href",
+          "selector": ".entry-content a[href=\"http://www.westonaprice.org/wp-content/uploads/1510005-35.pdf\"]"
+        }
+      ],
+      "sha256_pdfinfo": "d48ccf0f6be2919a0443d77a5ae8a278b7188d93b7796a4935c5792e71b7c19d",
+      "metadata_author_literal": "e",
+      "metadata_dates": [
+        "CreationDate:    Wed Nov  4 00:54:18 2015 -02",
+        "ModDate:         Wed Nov  4 00:54:18 2015 -02"
+      ],
+      "metadado_upload_date": "2017-02-25T03:07:57",
+      "datas_distintas": "Data de relatório/análise, rodapé, criação técnica e upload são campos diferentes, sem harmonização",
+      "cliente_ou_remetente_visivel": "The Weston A. Price Foundation; não é declaração de quem financiou o ensaio",
+      "dados_contato": "Contatos e endereços omitidos da síntese; originais completos privados",
+      "receitas_metodos_culinarios": "Ausentes no objeto completo",
+      "notas_anexos": "Sem páginas adicionais/arquivos anexos indicados; notas disponíveis no corpo incluídas na leitura, destinos externos separados",
+      "instituicao_emissora": "UBE Analytical Laboratories",
+      "signatario_profissional_visivel": "Danny Pang, Lab Mgr.",
+      "report_date_literal": "11/03/15",
+      "date_received_literal": "10/01/15",
+      "report_no_literal": "342738-10005 (35)",
+      "sample_id_literal": "Lard, Pastured",
+      "sample_lot_literal": "35",
+      "test_id_literal": "1510005-35",
+      "quantidade_resultados_analiticos": 6,
+      "confidencialidade": "Rodapé restringe resultados aos itens testados e diz transmissão confidencial; original/TXT/render privados, sem cópia pública integral."
+    },
+    {
+      "url_literal": "http://www.westonaprice.org/wp-content/uploads/1510005-36.pdf",
+      "url_transporte": "https://www.westonaprice.org/wp-content/uploads/1510005-36.pdf",
+      "catalogo_id": "21047",
+      "sha256_pdf": "86c7e85a2cb61618cce43709f637d0f353dfedfa65d1a4de250ad22270a51820",
+      "bytes_pdf": 27865,
+      "sha256_txt": "99d4e0cbaf113c7a09edf65505b4c2dd7b56e2e3f55ad41e7853d1eef9d29e84",
+      "txt_linhas": 36,
+      "txt_chars": 1880,
+      "paginas": 1,
+      "faixas_paginas_lidas": [
+        [
+          1,
+          1
+        ]
+      ],
+      "faixas_txt_lidas": [
+        [
+          1,
+          36
+        ]
+      ],
+      "idioma_observado": "inglês",
+      "leitor": "agente C, não humano",
+      "estado": "Leitura integral textual e visual concluída nesta frente39",
+      "leitura_nova": true,
+      "saida_textual": "26b3d3 objetos 25–32",
+      "exame_visual": "Todas as páginas inteiras em PNG de 1.800 px, incluindo quadro/continuações, cabeçalho, rodapé, notas disponíveis e assinatura quando presente",
+      "renders": [
+        {
+          "arquivo": "renders/1510005-36-1.png",
+          "sha256": "9096d4f13d74923dca0e9e44250637d753eb3cb1b5b9ab7be5ce5ca69d726bcc"
+        }
+      ],
+      "proveniencia_original": "originais/1510005-36.pdf",
+      "proveniencia_txt": "textos/1510005-36.txt",
+      "origens_html": [
+        {
+          "item_id": "A059",
+          "page_url": "https://www.westonaprice.org/health-topics/cod-liver-oil/ube-test-results/",
+          "html_sha256": "40dc81b31389c42ba75f85260dd4ea4d62819046c4405c1597a9be118495968f",
+          "html_line": 458,
+          "attribute": "href",
+          "selector": ".entry-content a[href=\"http://www.westonaprice.org/wp-content/uploads/1510005-36.pdf\"]"
+        }
+      ],
+      "sha256_pdfinfo": "6833a7ab28c253142746f7aa07e45d84306876c3b00d601dacab7579365560a7",
+      "metadata_author_literal": "e",
+      "metadata_dates": [
+        "CreationDate:    Wed Nov  4 00:55:33 2015 -02",
+        "ModDate:         Wed Nov  4 00:55:33 2015 -02"
+      ],
+      "metadado_upload_date": "2017-02-25T03:07:58",
+      "datas_distintas": "Data de relatório/análise, rodapé, criação técnica e upload são campos diferentes, sem harmonização",
+      "cliente_ou_remetente_visivel": "The Weston A. Price Foundation; não é declaração de quem financiou o ensaio",
+      "dados_contato": "Contatos e endereços omitidos da síntese; originais completos privados",
+      "receitas_metodos_culinarios": "Ausentes no objeto completo",
+      "notas_anexos": "Sem páginas adicionais/arquivos anexos indicados; notas disponíveis no corpo incluídas na leitura, destinos externos separados",
+      "instituicao_emissora": "UBE Analytical Laboratories",
+      "signatario_profissional_visivel": "Danny Pang, Lab Mgr.",
+      "report_date_literal": "11/03/15",
+      "date_received_literal": "10/01/15",
+      "report_no_literal": "342738-10005 (36)",
+      "sample_id_literal": "Duck Fat, Free Range",
+      "sample_lot_literal": "36",
+      "test_id_literal": "1510005-36",
+      "quantidade_resultados_analiticos": 6,
+      "confidencialidade": "Rodapé restringe resultados aos itens testados e diz transmissão confidencial; original/TXT/render privados, sem cópia pública integral."
+    },
+    {
+      "url_literal": "http://www.westonaprice.org/wp-content/uploads/1510005-37.pdf",
+      "url_transporte": "https://www.westonaprice.org/wp-content/uploads/1510005-37.pdf",
+      "catalogo_id": "21048",
+      "sha256_pdf": "3f08b739d4e5fb6b1e2e354932ae6e98458774e270b2a03d43ac63e3ee0acb1b",
+      "bytes_pdf": 27815,
+      "sha256_txt": "2891bed88df464ec691d651c4d14ff927c549c32a62b1d16513e6e55c96e90a6",
+      "txt_linhas": 36,
+      "txt_chars": 1865,
+      "paginas": 1,
+      "faixas_paginas_lidas": [
+        [
+          1,
+          1
+        ]
+      ],
+      "faixas_txt_lidas": [
+        [
+          1,
+          36
+        ]
+      ],
+      "idioma_observado": "inglês",
+      "leitor": "agente C, não humano",
+      "estado": "Leitura integral textual e visual concluída nesta frente39",
+      "leitura_nova": true,
+      "saida_textual": "26b3d3 objetos 25–32",
+      "exame_visual": "Todas as páginas inteiras em PNG de 1.800 px, incluindo quadro/continuações, cabeçalho, rodapé, notas disponíveis e assinatura quando presente",
+      "renders": [
+        {
+          "arquivo": "renders/1510005-37-1.png",
+          "sha256": "8f93b598b753616ca84e7ee5d8acd7a494f92207b4ee402d746852980511a9ba"
+        }
+      ],
+      "proveniencia_original": "originais/1510005-37.pdf",
+      "proveniencia_txt": "textos/1510005-37.txt",
+      "origens_html": [
+        {
+          "item_id": "A059",
+          "page_url": "https://www.westonaprice.org/health-topics/cod-liver-oil/ube-test-results/",
+          "html_sha256": "40dc81b31389c42ba75f85260dd4ea4d62819046c4405c1597a9be118495968f",
+          "html_line": 459,
+          "attribute": "href",
+          "selector": ".entry-content a[href=\"http://www.westonaprice.org/wp-content/uploads/1510005-37.pdf\"]"
+        }
+      ],
+      "sha256_pdfinfo": "6158b4f099681d1f8f18e2bee9ab333e9408b6590c76584c999a64ce502d92f6",
+      "metadata_author_literal": "e",
+      "metadata_dates": [
+        "CreationDate:    Tue Nov  3 21:07:39 2015 -02",
+        "ModDate:         Tue Nov  3 21:07:39 2015 -02"
+      ],
+      "metadado_upload_date": "2017-02-25T03:07:59",
+      "datas_distintas": "Data de relatório/análise, rodapé, criação técnica e upload são campos diferentes, sem harmonização",
+      "cliente_ou_remetente_visivel": "The Weston A. Price Foundation; não é declaração de quem financiou o ensaio",
+      "dados_contato": "Contatos e endereços omitidos da síntese; originais completos privados",
+      "receitas_metodos_culinarios": "Ausentes no objeto completo",
+      "notas_anexos": "Sem páginas adicionais/arquivos anexos indicados; notas disponíveis no corpo incluídas na leitura, destinos externos separados",
+      "instituicao_emissora": "UBE Analytical Laboratories",
+      "signatario_profissional_visivel": "Danny Pang, Lab Mgr.",
+      "report_date_literal": "11/03/15",
+      "date_received_literal": "10/01/15",
+      "report_no_literal": "342738-10005 (37)",
+      "sample_id_literal": "Emu Oil",
+      "sample_lot_literal": "37",
+      "test_id_literal": "1510005-37",
+      "quantidade_resultados_analiticos": 6,
+      "confidencialidade": "Rodapé restringe resultados aos itens testados e diz transmissão confidencial; original/TXT/render privados, sem cópia pública integral."
+    },
+    {
+      "url_literal": "http://www.westonaprice.org/wp-content/uploads/1510005-4.pdf",
+      "url_transporte": "https://www.westonaprice.org/wp-content/uploads/1510005-4.pdf",
+      "catalogo_id": "21015",
+      "sha256_pdf": "ef267d0d50c059c895090ffc90365aec30d07a3d9d5726b76eac7a02c7b98e43",
+      "bytes_pdf": 27794,
+      "sha256_txt": "0ec3c1c177b939df8e641b9a58bc81bcc490b5cc8a29e312a4d66d817465939d",
+      "txt_linhas": 36,
+      "txt_chars": 1869,
+      "paginas": 1,
+      "faixas_paginas_lidas": [
+        [
+          1,
+          1
+        ]
+      ],
+      "faixas_txt_lidas": [
+        [
+          1,
+          36
+        ]
+      ],
+      "idioma_observado": "inglês",
+      "leitor": "agente C, não humano",
+      "estado": "Leitura integral textual e visual concluída nesta frente39",
+      "leitura_nova": true,
+      "saida_textual": "26b3d3 objetos 25–32",
+      "exame_visual": "Todas as páginas inteiras em PNG de 1.800 px, incluindo quadro/continuações, cabeçalho, rodapé, notas disponíveis e assinatura quando presente",
+      "renders": [
+        {
+          "arquivo": "renders/1510005-4-1.png",
+          "sha256": "0c1d0dde50d966e2e292788c6aa879819972a642038410c7f95422a0e9d4accd"
+        }
+      ],
+      "proveniencia_original": "originais/1510005-4.pdf",
+      "proveniencia_txt": "textos/1510005-4.txt",
+      "origens_html": [
+        {
+          "item_id": "A059",
+          "page_url": "https://www.westonaprice.org/health-topics/cod-liver-oil/ube-test-results/",
+          "html_sha256": "40dc81b31389c42ba75f85260dd4ea4d62819046c4405c1597a9be118495968f",
+          "html_line": 423,
+          "attribute": "href",
+          "selector": ".entry-content a[href=\"http://www.westonaprice.org/wp-content/uploads/1510005-4.pdf\"]"
+        }
+      ],
+      "sha256_pdfinfo": "d10ce81f3d033ea1f76dad7a277d7963864810d933abcbae2f070b53c9944660",
+      "metadata_author_literal": "e",
+      "metadata_dates": [
+        "CreationDate:    Tue Nov  3 20:40:02 2015 -02",
+        "ModDate:         Tue Nov  3 20:40:02 2015 -02"
+      ],
+      "metadado_upload_date": "2017-02-25T03:07:23",
+      "datas_distintas": "Data de relatório/análise, rodapé, criação técnica e upload são campos diferentes, sem harmonização",
+      "cliente_ou_remetente_visivel": "The Weston A. Price Foundation; não é declaração de quem financiou o ensaio",
+      "dados_contato": "Contatos e endereços omitidos da síntese; originais completos privados",
+      "receitas_metodos_culinarios": "Ausentes no objeto completo",
+      "notas_anexos": "Sem páginas adicionais/arquivos anexos indicados; notas disponíveis no corpo incluídas na leitura, destinos externos separados",
+      "instituicao_emissora": "UBE Analytical Laboratories",
+      "signatario_profissional_visivel": "Danny Pang, Lab Mgr.",
+      "report_date_literal": "11/03/15",
+      "date_received_literal": "10/01/15",
+      "report_no_literal": "342738-10005 (4)",
+      "sample_id_literal": "Shrimp, wild",
+      "sample_lot_literal": "4",
+      "test_id_literal": "1510005-4",
+      "quantidade_resultados_analiticos": 6,
+      "confidencialidade": "Rodapé restringe resultados aos itens testados e diz transmissão confidencial; original/TXT/render privados, sem cópia pública integral."
+    },
+    {
+      "url_literal": "http://www.westonaprice.org/wp-content/uploads/1510005-5.pdf",
+      "url_transporte": "https://www.westonaprice.org/wp-content/uploads/1510005-5.pdf",
+      "catalogo_id": "21016",
+      "sha256_pdf": "bf60ff4f4a75be6e2879f734b2a5799cffaf6a29c7a7e36b9eca43c299a2f2df",
+      "bytes_pdf": 27873,
+      "sha256_txt": "9c4a98bea8eb40cb32b9afb41dfcd2f46eb7d5a71591ecb28adf773e00483b12",
+      "txt_linhas": 36,
+      "txt_chars": 1875,
+      "paginas": 1,
+      "faixas_paginas_lidas": [
+        [
+          1,
+          1
+        ]
+      ],
+      "faixas_txt_lidas": [
+        [
+          1,
+          36
+        ]
+      ],
+      "idioma_observado": "inglês",
+      "leitor": "agente C, não humano",
+      "estado": "Leitura integral textual e visual concluída nesta frente39",
+      "leitura_nova": true,
+      "saida_textual": "26b3d3 objetos 25–32",
+      "exame_visual": "Todas as páginas inteiras em PNG de 1.800 px, incluindo quadro/continuações, cabeçalho, rodapé, notas disponíveis e assinatura quando presente",
+      "renders": [
+        {
+          "arquivo": "renders/1510005-5-1.png",
+          "sha256": "c49ce2b2953ba3b06d207ac4d9fcc0cf59cc57b6cdf1512a4c29a840ddc92c03"
+        }
+      ],
+      "proveniencia_original": "originais/1510005-5.pdf",
+      "proveniencia_txt": "textos/1510005-5.txt",
+      "origens_html": [
+        {
+          "item_id": "A059",
+          "page_url": "https://www.westonaprice.org/health-topics/cod-liver-oil/ube-test-results/",
+          "html_sha256": "40dc81b31389c42ba75f85260dd4ea4d62819046c4405c1597a9be118495968f",
+          "html_line": 424,
+          "attribute": "href",
+          "selector": ".entry-content a[href=\"http://www.westonaprice.org/wp-content/uploads/1510005-5.pdf\"]"
+        }
+      ],
+      "sha256_pdfinfo": "e0054589cc985724234b5df560edf95bb4947655ada4cf4d9dbd8f50b297802d",
+      "metadata_author_literal": "e",
+      "metadata_dates": [
+        "CreationDate:    Wed Nov  4 00:25:48 2015 -02",
+        "ModDate:         Wed Nov  4 00:25:48 2015 -02"
+      ],
+      "metadado_upload_date": "2017-02-25T03:07:25",
+      "datas_distintas": "Data de relatório/análise, rodapé, criação técnica e upload são campos diferentes, sem harmonização",
+      "cliente_ou_remetente_visivel": "The Weston A. Price Foundation; não é declaração de quem financiou o ensaio",
+      "dados_contato": "Contatos e endereços omitidos da síntese; originais completos privados",
+      "receitas_metodos_culinarios": "Ausentes no objeto completo",
+      "notas_anexos": "Sem páginas adicionais/arquivos anexos indicados; notas disponíveis no corpo incluídas na leitura, destinos externos separados",
+      "instituicao_emissora": "UBE Analytical Laboratories",
+      "signatario_profissional_visivel": "Danny Pang, Lab Mgr.",
+      "report_date_literal": "11/03/15",
+      "date_received_literal": "10/01/15",
+      "report_no_literal": "342738-10005 (5)",
+      "sample_id_literal": "Chicken Liver,conventional",
+      "sample_lot_literal": "5",
+      "test_id_literal": "1510005-5",
+      "quantidade_resultados_analiticos": 6,
+      "confidencialidade": "Rodapé restringe resultados aos itens testados e diz transmissão confidencial; original/TXT/render privados, sem cópia pública integral."
+    },
+    {
+      "url_literal": "http://www.westonaprice.org/wp-content/uploads/1510005-6.pdf",
+      "url_transporte": "https://www.westonaprice.org/wp-content/uploads/1510005-6.pdf",
+      "catalogo_id": "21017",
+      "sha256_pdf": "daf692a2913df70210927118f537db52434b1fd6b3383b0d6aa4fc9d762f506e",
+      "bytes_pdf": 27887,
+      "sha256_txt": "e6b487476282a702582b1ed03b97a166e263f0d7e1d971378c79ff6363b783e7",
+      "txt_linhas": 36,
+      "txt_chars": 1871,
+      "paginas": 1,
+      "faixas_paginas_lidas": [
+        [
+          1,
+          1
+        ]
+      ],
+      "faixas_txt_lidas": [
+        [
+          1,
+          36
+        ]
+      ],
+      "idioma_observado": "inglês",
+      "leitor": "agente C, não humano",
+      "estado": "Leitura integral textual e visual concluída nesta frente39",
+      "leitura_nova": true,
+      "saida_textual": "26b3d3 objetos 25–32",
+      "exame_visual": "Todas as páginas inteiras em PNG de 1.800 px, incluindo quadro/continuações, cabeçalho, rodapé, notas disponíveis e assinatura quando presente",
+      "renders": [
+        {
+          "arquivo": "renders/1510005-6-1.png",
+          "sha256": "e2da777871208d4fd279113ec1fa981f0668a4c5bc9a8e883f29ad7228374009"
+        }
+      ],
+      "proveniencia_original": "originais/1510005-6.pdf",
+      "proveniencia_txt": "textos/1510005-6.txt",
+      "origens_html": [
+        {
+          "item_id": "A059",
+          "page_url": "https://www.westonaprice.org/health-topics/cod-liver-oil/ube-test-results/",
+          "html_sha256": "40dc81b31389c42ba75f85260dd4ea4d62819046c4405c1597a9be118495968f",
+          "html_line": 425,
+          "attribute": "href",
+          "selector": ".entry-content a[href=\"http://www.westonaprice.org/wp-content/uploads/1510005-6.pdf\"]"
+        }
+      ],
+      "sha256_pdfinfo": "4105d26e64e35f116e8e8e68a65b461963a730cfe723fd260e5aa77c2f1e5077",
+      "metadata_author_literal": "e",
+      "metadata_dates": [
+        "CreationDate:    Tue Nov  3 20:41:18 2015 -02",
+        "ModDate:         Tue Nov  3 20:41:18 2015 -02"
+      ],
+      "metadado_upload_date": "2017-02-25T03:07:26",
+      "datas_distintas": "Data de relatório/análise, rodapé, criação técnica e upload são campos diferentes, sem harmonização",
+      "cliente_ou_remetente_visivel": "The Weston A. Price Foundation; não é declaração de quem financiou o ensaio",
+      "dados_contato": "Contatos e endereços omitidos da síntese; originais completos privados",
+      "receitas_metodos_culinarios": "Ausentes no objeto completo",
+      "notas_anexos": "Sem páginas adicionais/arquivos anexos indicados; notas disponíveis no corpo incluídas na leitura, destinos externos separados",
+      "instituicao_emissora": "UBE Analytical Laboratories",
+      "signatario_profissional_visivel": "Danny Pang, Lab Mgr.",
+      "report_date_literal": "11/03/15",
+      "date_received_literal": "10/01/15",
+      "report_no_literal": "342738-10005 (6)",
+      "sample_id_literal": "Chicken Liver, Pastured",
+      "sample_lot_literal": "6",
+      "test_id_literal": "1510005-6",
+      "quantidade_resultados_analiticos": 6,
+      "confidencialidade": "Rodapé restringe resultados aos itens testados e diz transmissão confidencial; original/TXT/render privados, sem cópia pública integral."
+    },
+    {
+      "url_literal": "http://www.westonaprice.org/wp-content/uploads/1510005-7.pdf",
+      "url_transporte": "https://www.westonaprice.org/wp-content/uploads/1510005-7.pdf",
+      "catalogo_id": "21018",
+      "sha256_pdf": "5c0f9fd2267e48d1367a581fec143a67e4461a06c56681683b42e89568c3f066",
+      "bytes_pdf": 27789,
+      "sha256_txt": "b3c6d40d98551e2efda9910acabcc089ea7278d119aa93c9446457e11ee2db46",
+      "txt_linhas": 36,
+      "txt_chars": 1868,
+      "paginas": 1,
+      "faixas_paginas_lidas": [
+        [
+          1,
+          1
+        ]
+      ],
+      "faixas_txt_lidas": [
+        [
+          1,
+          36
+        ]
+      ],
+      "idioma_observado": "inglês",
+      "leitor": "agente C, não humano",
+      "estado": "Leitura integral textual e visual concluída nesta frente39",
+      "leitura_nova": true,
+      "saida_textual": "26b3d3 objetos 25–32",
+      "exame_visual": "Todas as páginas inteiras em PNG de 1.800 px, incluindo quadro/continuações, cabeçalho, rodapé, notas disponíveis e assinatura quando presente",
+      "renders": [
+        {
+          "arquivo": "renders/1510005-7-1.png",
+          "sha256": "51ad86acaf43437fb068b7912158c942906f1024196708b50a2a4970dc0bc779"
+        }
+      ],
+      "proveniencia_original": "originais/1510005-7.pdf",
+      "proveniencia_txt": "textos/1510005-7.txt",
+      "origens_html": [
+        {
+          "item_id": "A059",
+          "page_url": "https://www.westonaprice.org/health-topics/cod-liver-oil/ube-test-results/",
+          "html_sha256": "40dc81b31389c42ba75f85260dd4ea4d62819046c4405c1597a9be118495968f",
+          "html_line": 426,
+          "attribute": "href",
+          "selector": ".entry-content a[href=\"http://www.westonaprice.org/wp-content/uploads/1510005-7.pdf\"]"
+        }
+      ],
+      "sha256_pdfinfo": "9093878c9e7f9a7564157ffa918f44f2627f7008be3c80d44ec6eca197e01289",
+      "metadata_author_literal": "e",
+      "metadata_dates": [
+        "CreationDate:    Tue Nov  3 20:41:41 2015 -02",
+        "ModDate:         Tue Nov  3 20:41:41 2015 -02"
+      ],
+      "metadado_upload_date": "2017-02-25T03:07:27",
+      "datas_distintas": "Data de relatório/análise, rodapé, criação técnica e upload são campos diferentes, sem harmonização",
+      "cliente_ou_remetente_visivel": "The Weston A. Price Foundation; não é declaração de quem financiou o ensaio",
+      "dados_contato": "Contatos e endereços omitidos da síntese; originais completos privados",
+      "receitas_metodos_culinarios": "Ausentes no objeto completo",
+      "notas_anexos": "Sem páginas adicionais/arquivos anexos indicados; notas disponíveis no corpo incluídas na leitura, destinos externos separados",
+      "instituicao_emissora": "UBE Analytical Laboratories",
+      "signatario_profissional_visivel": "Danny Pang, Lab Mgr.",
+      "report_date_literal": "11/03/15",
+      "date_received_literal": "10/01/15",
+      "report_no_literal": "342738-10005 (7)",
+      "sample_id_literal": "Chicken Blood",
+      "sample_lot_literal": "7",
+      "test_id_literal": "1510005-7",
+      "quantidade_resultados_analiticos": 6,
+      "confidencialidade": "Rodapé restringe resultados aos itens testados e diz transmissão confidencial; original/TXT/render privados, sem cópia pública integral."
+    },
+    {
+      "url_literal": "http://www.westonaprice.org/wp-content/uploads/1510005-8.pdf",
+      "url_transporte": "https://www.westonaprice.org/wp-content/uploads/1510005-8.pdf",
+      "catalogo_id": "21019",
+      "sha256_pdf": "9d2a9414decc1ab15eeeb979d5a51823f1212c0fe80e06a03a2b5fe4b9f31337",
+      "bytes_pdf": 27805,
+      "sha256_txt": "3f8d653535cb1cdc3b70608d797f5c46694f39b64bcd0db2cc860107895c5314",
+      "txt_linhas": 36,
+      "txt_chars": 1878,
+      "paginas": 1,
+      "faixas_paginas_lidas": [
+        [
+          1,
+          1
+        ]
+      ],
+      "faixas_txt_lidas": [
+        [
+          1,
+          36
+        ]
+      ],
+      "idioma_observado": "inglês",
+      "leitor": "agente C, não humano",
+      "estado": "Leitura integral textual e visual concluída nesta frente39",
+      "leitura_nova": true,
+      "saida_textual": "26b3d3 objetos 25–32",
+      "exame_visual": "Todas as páginas inteiras em PNG de 1.800 px, incluindo quadro/continuações, cabeçalho, rodapé, notas disponíveis e assinatura quando presente",
+      "renders": [
+        {
+          "arquivo": "renders/1510005-8-1.png",
+          "sha256": "e61756b07f9ca146a20cce21680a1558aafecd6da893aa8ac661bd8d1d35bb80"
+        }
+      ],
+      "proveniencia_original": "originais/1510005-8.pdf",
+      "proveniencia_txt": "textos/1510005-8.txt",
+      "origens_html": [
+        {
+          "item_id": "A059",
+          "page_url": "https://www.westonaprice.org/health-topics/cod-liver-oil/ube-test-results/",
+          "html_sha256": "40dc81b31389c42ba75f85260dd4ea4d62819046c4405c1597a9be118495968f",
+          "html_line": 427,
+          "attribute": "href",
+          "selector": ".entry-content a[href=\"http://www.westonaprice.org/wp-content/uploads/1510005-8.pdf\"]"
+        }
+      ],
+      "sha256_pdfinfo": "7e3ddc55c28b560429c9f8ac8b3cf3edbe56d98a5ee505a3ec0c0556d8fae387",
+      "metadata_author_literal": "e",
+      "metadata_dates": [
+        "CreationDate:    Tue Nov  3 20:42:19 2015 -02",
+        "ModDate:         Tue Nov  3 20:42:19 2015 -02"
+      ],
+      "metadado_upload_date": "2017-02-25T03:07:28",
+      "datas_distintas": "Data de relatório/análise, rodapé, criação técnica e upload são campos diferentes, sem harmonização",
+      "cliente_ou_remetente_visivel": "The Weston A. Price Foundation; não é declaração de quem financiou o ensaio",
+      "dados_contato": "Contatos e endereços omitidos da síntese; originais completos privados",
+      "receitas_metodos_culinarios": "Ausentes no objeto completo",
+      "notas_anexos": "Sem páginas adicionais/arquivos anexos indicados; notas disponíveis no corpo incluídas na leitura, destinos externos separados",
+      "instituicao_emissora": "UBE Analytical Laboratories",
+      "signatario_profissional_visivel": "Danny Pang, Lab Mgr.",
+      "report_date_literal": "11/03/15",
+      "date_received_literal": "10/01/15",
+      "report_no_literal": "342738-10005 (8)",
+      "sample_id_literal": "Green Pastures Butter Oil",
+      "sample_lot_literal": "8",
+      "test_id_literal": "1510005-8",
+      "quantidade_resultados_analiticos": 6,
+      "confidencialidade": "Rodapé restringe resultados aos itens testados e diz transmissão confidencial; original/TXT/render privados, sem cópia pública integral."
+    },
+    {
+      "url_literal": "http://www.westonaprice.org/wp-content/uploads/1510005-9.pdf",
+      "url_transporte": "https://www.westonaprice.org/wp-content/uploads/1510005-9.pdf",
+      "catalogo_id": "21020",
+      "sha256_pdf": "5004c01613438af4ce6a0d60ef7795fbc019b6428ea0d70ed098eefccb8f71bd",
+      "bytes_pdf": 27829,
+      "sha256_txt": "7cebd440554c3446ee181d559f26f74b6e672300fba5fad62646477948b1bd49",
+      "txt_linhas": 36,
+      "txt_chars": 1869,
+      "paginas": 1,
+      "faixas_paginas_lidas": [
+        [
+          1,
+          1
+        ]
+      ],
+      "faixas_txt_lidas": [
+        [
+          1,
+          36
+        ]
+      ],
+      "idioma_observado": "inglês",
+      "leitor": "agente C, não humano",
+      "estado": "Leitura integral textual e visual concluída nesta frente39",
+      "leitura_nova": true,
+      "saida_textual": "26b3d3 objetos 25–32",
+      "exame_visual": "Todas as páginas inteiras em PNG de 1.800 px, incluindo quadro/continuações, cabeçalho, rodapé, notas disponíveis e assinatura quando presente",
+      "renders": [
+        {
+          "arquivo": "renders/1510005-9-1.png",
+          "sha256": "b32b759984de59a82cd67da0f8d1a701554e2276c721091bb718b3a8f73bdfad"
+        }
+      ],
+      "proveniencia_original": "originais/1510005-9.pdf",
+      "proveniencia_txt": "textos/1510005-9.txt",
+      "origens_html": [
+        {
+          "item_id": "A059",
+          "page_url": "https://www.westonaprice.org/health-topics/cod-liver-oil/ube-test-results/",
+          "html_sha256": "40dc81b31389c42ba75f85260dd4ea4d62819046c4405c1597a9be118495968f",
+          "html_line": 428,
+          "attribute": "href",
+          "selector": ".entry-content a[href=\"http://www.westonaprice.org/wp-content/uploads/1510005-9.pdf\"]"
+        }
+      ],
+      "sha256_pdfinfo": "244b2fd46f133392abad03ab60406d2a671d62b295d8b8acdf45c6d5e8f53dd1",
+      "metadata_author_literal": "e",
+      "metadata_dates": [
+        "CreationDate:    Tue Nov  3 20:47:09 2015 -02",
+        "ModDate:         Tue Nov  3 20:47:09 2015 -02"
+      ],
+      "metadado_upload_date": "2017-02-25T03:07:28",
+      "datas_distintas": "Data de relatório/análise, rodapé, criação técnica e upload são campos diferentes, sem harmonização",
+      "cliente_ou_remetente_visivel": "The Weston A. Price Foundation; não é declaração de quem financiou o ensaio",
+      "dados_contato": "Contatos e endereços omitidos da síntese; originais completos privados",
+      "receitas_metodos_culinarios": "Ausentes no objeto completo",
+      "notas_anexos": "Sem páginas adicionais/arquivos anexos indicados; notas disponíveis no corpo incluídas na leitura, destinos externos separados",
+      "instituicao_emissora": "UBE Analytical Laboratories",
+      "signatario_profissional_visivel": "Danny Pang, Lab Mgr.",
+      "report_date_literal": "11/03/15",
+      "date_received_literal": "10/01/15",
+      "report_no_literal": "342738-10005 (9)",
+      "sample_id_literal": "Pure Indian Ghee",
+      "sample_lot_literal": "9",
+      "test_id_literal": "1510005-9",
+      "quantidade_resultados_analiticos": 6,
+      "confidencialidade": "Rodapé restringe resultados aos itens testados e diz transmissão confidencial; original/TXT/render privados, sem cópia pública integral."
+    },
+    {
+      "url_literal": "http://www.westonaprice.org/wp-content/uploads/1511025-23a.pdf",
+      "url_transporte": "https://www.westonaprice.org/wp-content/uploads/1511025-23a.pdf",
+      "catalogo_id": "21050",
+      "sha256_pdf": "8481ebe873ace3ae3e53b58dd99bacaf8f15c91e9fdbdeabbe0ebf30c96d0f45",
+      "bytes_pdf": 27513,
+      "sha256_txt": "dd53c10955f304d92a36257619ce369f6fb55e1383deaaec02620264463fe241",
+      "txt_linhas": 34,
+      "txt_chars": 1729,
+      "paginas": 1,
+      "faixas_paginas_lidas": [
+        [
+          1,
+          1
+        ]
+      ],
+      "faixas_txt_lidas": [
+        [
+          1,
+          34
+        ]
+      ],
+      "idioma_observado": "inglês",
+      "leitor": "agente C, não humano",
+      "estado": "Leitura integral textual e visual concluída nesta frente39",
+      "leitura_nova": true,
+      "saida_textual": "0022c2 objetos 33–36",
+      "exame_visual": "Todas as páginas inteiras em PNG de 1.800 px, incluindo quadro/continuações, cabeçalho, rodapé, notas disponíveis e assinatura quando presente",
+      "renders": [
+        {
+          "arquivo": "renders/1511025-23a-1.png",
+          "sha256": "d9cd8db0f7fa74176bab2069f1e0fd2d4a3b3a43e3ce084f341d688fd7eaae43"
+        }
+      ],
+      "proveniencia_original": "originais/1511025-23a.pdf",
+      "proveniencia_txt": "textos/1511025-23a.txt",
+      "origens_html": [
+        {
+          "item_id": "A059",
+          "page_url": "https://www.westonaprice.org/health-topics/cod-liver-oil/ube-test-results/",
+          "html_sha256": "40dc81b31389c42ba75f85260dd4ea4d62819046c4405c1597a9be118495968f",
+          "html_line": 443,
+          "attribute": "href",
+          "selector": ".entry-content a[href=\"http://www.westonaprice.org/wp-content/uploads/1511025-23a.pdf\"]"
+        }
+      ],
+      "sha256_pdfinfo": "d16248c7b16ce46717ead3b7567c2de495cc404b6a9d70e1af4b8119f0503312",
+      "metadata_author_literal": "e",
+      "metadata_dates": [
+        "CreationDate:    Fri Nov 13 18:02:23 2015 -02",
+        "ModDate:         Fri Nov 13 18:02:23 2015 -02"
+      ],
+      "metadado_upload_date": "2017-02-25T03:08:02",
+      "datas_distintas": "Data de relatório/análise, rodapé, criação técnica e upload são campos diferentes, sem harmonização",
+      "cliente_ou_remetente_visivel": "The Weston A. Price Foundation; não é declaração de quem financiou o ensaio",
+      "dados_contato": "Contatos e endereços omitidos da síntese; originais completos privados",
+      "receitas_metodos_culinarios": "Ausentes no objeto completo",
+      "notas_anexos": "Sem páginas adicionais/arquivos anexos indicados; notas disponíveis no corpo incluídas na leitura, destinos externos separados",
+      "instituicao_emissora": "UBE Analytical Laboratories",
+      "signatario_profissional_visivel": "Danny Pang, Lab Mgr.",
+      "report_date_literal": "11/13/15",
+      "date_received_literal": "11/06/15",
+      "report_no_literal": "342781-11025 (23)",
+      "sample_id_literal": "Butter",
+      "sample_lot_literal": "23",
+      "test_id_literal": "1511025-23",
+      "quantidade_resultados_analiticos": 5,
+      "confidencialidade": "Rodapé restringe resultados aos itens testados e diz transmissão confidencial; original/TXT/render privados, sem cópia pública integral."
+    },
+    {
+      "url_literal": "http://www.westonaprice.org/wp-content/uploads/1511025-31a.pdf",
+      "url_transporte": "https://www.westonaprice.org/wp-content/uploads/1511025-31a.pdf",
+      "catalogo_id": "21051",
+      "sha256_pdf": "fc6edec0d50d05729fa547cc58661165594f200eaa306a0e53b00ab54c52a915",
+      "bytes_pdf": 27511,
+      "sha256_txt": "2f06823015e46cda7ecd28a08e1d119566a434587cf4ffaa43431088b7925583",
+      "txt_linhas": 34,
+      "txt_chars": 1731,
+      "paginas": 1,
+      "faixas_paginas_lidas": [
+        [
+          1,
+          1
+        ]
+      ],
+      "faixas_txt_lidas": [
+        [
+          1,
+          34
+        ]
+      ],
+      "idioma_observado": "inglês",
+      "leitor": "agente C, não humano",
+      "estado": "Leitura integral textual e visual concluída nesta frente39",
+      "leitura_nova": true,
+      "saida_textual": "0022c2 objetos 33–36",
+      "exame_visual": "Todas as páginas inteiras em PNG de 1.800 px, incluindo quadro/continuações, cabeçalho, rodapé, notas disponíveis e assinatura quando presente",
+      "renders": [
+        {
+          "arquivo": "renders/1511025-31a-1.png",
+          "sha256": "fb7dadbe9abc623b35b353b999e56f91a05242a05be3d104720ddb473ca076e2"
+        }
+      ],
+      "proveniencia_original": "originais/1511025-31a.pdf",
+      "proveniencia_txt": "textos/1511025-31a.txt",
+      "origens_html": [
+        {
+          "item_id": "A059",
+          "page_url": "https://www.westonaprice.org/health-topics/cod-liver-oil/ube-test-results/",
+          "html_sha256": "40dc81b31389c42ba75f85260dd4ea4d62819046c4405c1597a9be118495968f",
+          "html_line": 452,
+          "attribute": "href",
+          "selector": ".entry-content a[href=\"http://www.westonaprice.org/wp-content/uploads/1511025-31a.pdf\"]"
+        }
+      ],
+      "sha256_pdfinfo": "ba0b93cbc4cef3cbfa1b7da97f8a78d4220245a0783ba18bd974217abc66dad4",
+      "metadata_author_literal": "e",
+      "metadata_dates": [
+        "CreationDate:    Fri Nov 13 17:59:54 2015 -02",
+        "ModDate:         Fri Nov 13 17:59:54 2015 -02"
+      ],
+      "metadado_upload_date": "2017-02-25T03:08:04",
+      "datas_distintas": "Data de relatório/análise, rodapé, criação técnica e upload são campos diferentes, sem harmonização",
+      "cliente_ou_remetente_visivel": "The Weston A. Price Foundation; não é declaração de quem financiou o ensaio",
+      "dados_contato": "Contatos e endereços omitidos da síntese; originais completos privados",
+      "receitas_metodos_culinarios": "Ausentes no objeto completo",
+      "notas_anexos": "Sem páginas adicionais/arquivos anexos indicados; notas disponíveis no corpo incluídas na leitura, destinos externos separados",
+      "instituicao_emissora": "UBE Analytical Laboratories",
+      "signatario_profissional_visivel": "Danny Pang, Lab Mgr.",
+      "report_date_literal": "11/13/15",
+      "date_received_literal": "11/06/15",
+      "report_no_literal": "342781-11025 (31)",
+      "sample_id_literal": "Egg Yolks",
+      "sample_lot_literal": "31",
+      "test_id_literal": "1511025-31",
+      "quantidade_resultados_analiticos": 5,
+      "confidencialidade": "Rodapé restringe resultados aos itens testados e diz transmissão confidencial; original/TXT/render privados, sem cópia pública integral."
+    },
+    {
+      "url_literal": "http://www.westonaprice.org/wp-content/uploads/1511025-35a.pdf",
+      "url_transporte": "https://www.westonaprice.org/wp-content/uploads/1511025-35a.pdf",
+      "catalogo_id": "21052",
+      "sha256_pdf": "82b109cde7c350ef26cfbb00e822c5d50ff4b0d4242b79b721fab62b72b65dfc",
+      "bytes_pdf": 26148,
+      "sha256_txt": "b670d0c2bc4265bc6310204755cac48f54db02e4fcb43d9eae21c5d062e1a5d2",
+      "txt_linhas": 26,
+      "txt_chars": 1184,
+      "paginas": 1,
+      "faixas_paginas_lidas": [
+        [
+          1,
+          1
+        ]
+      ],
+      "faixas_txt_lidas": [
+        [
+          1,
+          26
+        ]
+      ],
+      "idioma_observado": "inglês",
+      "leitor": "agente C, não humano",
+      "estado": "Leitura integral textual e visual concluída nesta frente39",
+      "leitura_nova": true,
+      "saida_textual": "0022c2 objetos 33–36",
+      "exame_visual": "Todas as páginas inteiras em PNG de 1.800 px, incluindo quadro/continuações, cabeçalho, rodapé, notas disponíveis e assinatura quando presente",
+      "renders": [
+        {
+          "arquivo": "renders/1511025-35a-1.png",
+          "sha256": "05bd29ae121207600a48062ea80d2fcffb49d995dbc420b8e85d20c3653adea6"
+        }
+      ],
+      "proveniencia_original": "originais/1511025-35a.pdf",
+      "proveniencia_txt": "textos/1511025-35a.txt",
+      "origens_html": [
+        {
+          "item_id": "A059",
+          "page_url": "https://www.westonaprice.org/health-topics/cod-liver-oil/ube-test-results/",
+          "html_sha256": "40dc81b31389c42ba75f85260dd4ea4d62819046c4405c1597a9be118495968f",
+          "html_line": 457,
+          "attribute": "href",
+          "selector": ".entry-content a[href=\"http://www.westonaprice.org/wp-content/uploads/1511025-35a.pdf\"]"
+        }
+      ],
+      "sha256_pdfinfo": "7da19bcf1f5cdc8fd9ebd657e845fa877d11e2409bf8a3c481e7fb05e7d31350",
+      "metadata_author_literal": "e",
+      "metadata_dates": [
+        "CreationDate:    Fri Nov 13 17:38:39 2015 -02",
+        "ModDate:         Fri Nov 13 17:38:39 2015 -02"
+      ],
+      "metadado_upload_date": "2017-02-25T03:08:05",
+      "datas_distintas": "Data de relatório/análise, rodapé, criação técnica e upload são campos diferentes, sem harmonização",
+      "cliente_ou_remetente_visivel": "The Weston A. Price Foundation; não é declaração de quem financiou o ensaio",
+      "dados_contato": "Contatos e endereços omitidos da síntese; originais completos privados",
+      "receitas_metodos_culinarios": "Ausentes no objeto completo",
+      "notas_anexos": "Sem páginas adicionais/arquivos anexos indicados; notas disponíveis no corpo incluídas na leitura, destinos externos separados",
+      "instituicao_emissora": "UBE Analytical Laboratories",
+      "signatario_profissional_visivel": "Danny Pang, Lab Mgr.",
+      "report_date_literal": "11/13/15",
+      "date_received_literal": "11/06/15",
+      "report_no_literal": "342781-11025 (35)",
+      "sample_id_literal": "Lard",
+      "sample_lot_literal": "35",
+      "test_id_literal": "151105-35",
+      "quantidade_resultados_analiticos": 1,
+      "confidencialidade": "Rodapé restringe resultados aos itens testados e diz transmissão confidencial; original/TXT/render privados, sem cópia pública integral."
+    },
+    {
+      "url_literal": "http://www.westonaprice.org/wp-content/uploads/1511025-3a.pdf",
+      "url_transporte": "https://www.westonaprice.org/wp-content/uploads/1511025-3a.pdf",
+      "catalogo_id": "21049",
+      "sha256_pdf": "d3d9c3d550dabb751793cd471e5f3fba87157cb4f84cef5ccafe4a3e6ca68510",
+      "bytes_pdf": 27858,
+      "sha256_txt": "c597283df15f80959076470e851699640046411e6639776427d6ed00181fed8a",
+      "txt_linhas": 36,
+      "txt_chars": 1859,
+      "paginas": 1,
+      "faixas_paginas_lidas": [
+        [
+          1,
+          1
+        ]
+      ],
+      "faixas_txt_lidas": [
+        [
+          1,
+          36
+        ]
+      ],
+      "idioma_observado": "inglês",
+      "leitor": "agente C, não humano",
+      "estado": "Leitura integral textual e visual concluída nesta frente39",
+      "leitura_nova": true,
+      "saida_textual": "0022c2 objetos 33–36",
+      "exame_visual": "Todas as páginas inteiras em PNG de 1.800 px, incluindo quadro/continuações, cabeçalho, rodapé, notas disponíveis e assinatura quando presente",
+      "renders": [
+        {
+          "arquivo": "renders/1511025-3a-1.png",
+          "sha256": "31ed6b498d04c9672dd23aa22086f4b39b55f2bf1161680eceb93e245e7d7f63"
+        }
+      ],
+      "proveniencia_original": "originais/1511025-3a.pdf",
+      "proveniencia_txt": "textos/1511025-3a.txt",
+      "origens_html": [
+        {
+          "item_id": "A059",
+          "page_url": "https://www.westonaprice.org/health-topics/cod-liver-oil/ube-test-results/",
+          "html_sha256": "40dc81b31389c42ba75f85260dd4ea4d62819046c4405c1597a9be118495968f",
+          "html_line": 422,
+          "attribute": "href",
+          "selector": ".entry-content a[href=\"http://www.westonaprice.org/wp-content/uploads/1511025-3a.pdf\"]"
+        }
+      ],
+      "sha256_pdfinfo": "0e549bbb0f7e10bba58df03e2e2fe220e655b3e4c5f0a3c93c674c5a91683215",
+      "metadata_author_literal": "e",
+      "metadata_dates": [
+        "CreationDate:    Fri Nov 13 17:55:10 2015 -02",
+        "ModDate:         Fri Nov 13 17:55:10 2015 -02"
+      ],
+      "metadado_upload_date": "2017-02-25T03:08:01",
+      "datas_distintas": "Data de relatório/análise, rodapé, criação técnica e upload são campos diferentes, sem harmonização",
+      "cliente_ou_remetente_visivel": "The Weston A. Price Foundation; não é declaração de quem financiou o ensaio",
+      "dados_contato": "Contatos e endereços omitidos da síntese; originais completos privados",
+      "receitas_metodos_culinarios": "Ausentes no objeto completo",
+      "notas_anexos": "Sem páginas adicionais/arquivos anexos indicados; notas disponíveis no corpo incluídas na leitura, destinos externos separados",
+      "instituicao_emissora": "UBE Analytical Laboratories",
+      "signatario_profissional_visivel": "Danny Pang, Lab Mgr.",
+      "report_date_literal": "11/13/15",
+      "date_received_literal": "11/6/15",
+      "report_no_literal": "342781-11025 (3)",
+      "sample_id_literal": "Caviar",
+      "sample_lot_literal": "3",
+      "test_id_literal": "1511025-3",
+      "quantidade_resultados_analiticos": 6,
+      "confidencialidade": "Rodapé restringe resultados aos itens testados e diz transmissão confidencial; original/TXT/render privados, sem cópia pública integral."
+    },
+    {
+      "url_literal": "https://www.westonaprice.org/wp-content/uploads/minKMeasurements021015-WestonPriceFoundation-foodsamples.pdf",
+      "url_transporte": "https://www.westonaprice.org/wp-content/uploads/minKMeasurements021015-WestonPriceFoundation-foodsamples.pdf",
+      "catalogo_id": "44937",
+      "sha256_pdf": "491a389fc3d4602023b33f74f9a484ab25504d140fb7e2cc38fbd8cb934e320e",
+      "bytes_pdf": 129753,
+      "sha256_txt": "98f2e6d7cc5d070776655ab1198507c18e0f1624f05190f1f70bdb592dcea7b4",
+      "txt_linhas": 92,
+      "txt_chars": 5410,
+      "paginas": 2,
+      "faixas_paginas_lidas": [
+        [
+          1,
+          2
+        ]
+      ],
+      "faixas_txt_lidas": [
+        [
+          1,
+          92
+        ]
+      ],
+      "idioma_observado": "inglês",
+      "leitor": "agente C, não humano",
+      "estado": "Leitura integral textual e visual concluída nesta frente39",
+      "leitura_nova": true,
+      "saida_textual": "b41be0 objetos 37–39",
+      "exame_visual": "Todas as páginas inteiras em PNG de 1.800 px, incluindo quadro/continuações, cabeçalho, rodapé, notas disponíveis e assinatura quando presente",
+      "renders": [
+        {
+          "arquivo": "renders/minKMeasurements021015-WestonPriceFoundation-foodsamples-1.png",
+          "sha256": "8e653360afdfb14f6bb40c61cd5ef5419e027b636e2227175511134b11d59b7d"
+        },
+        {
+          "arquivo": "renders/minKMeasurements021015-WestonPriceFoundation-foodsamples-2.png",
+          "sha256": "d7841e4e493974a3a89cec7a79048047148c6318ff84fcf35b00e1aa6188a9f9"
+        }
+      ],
+      "proveniencia_original": "originais/minKMeasurements021015-WestonPriceFoundation-foodsamples.pdf",
+      "proveniencia_txt": "textos/minKMeasurements021015-WestonPriceFoundation-foodsamples.txt",
+      "origens_html": [
+        {
+          "item_id": "A060",
+          "page_url": "https://www.westonaprice.org/health-topics/cod-liver-oil/vitak-test-results/",
+          "html_sha256": "6843b8ede2e3e59d3cac4cc830d05ac99224b574fc64d1ea11a9b162fe95de68",
+          "html_line": 417,
+          "attribute": "href",
+          "selector": ".entry-content a[href=\"https://www.westonaprice.org/wp-content/uploads/minKMeasurements021015-WestonPriceFoundation-foodsamples.pdf\"]"
+        }
+      ],
+      "sha256_pdfinfo": "0b634d3923214b34dd03762ee744ea53ce4d62566754709aff6785d976964bda",
+      "metadata_author_literal": "Pathologie",
+      "metadata_dates": [
+        "CreationDate:    Tue Jan 23 11:48:24 2024 -03",
+        "ModDate:         Tue Jan 23 11:48:24 2024 -03"
+      ],
+      "metadado_upload_date": "2024-01-23T10:27:20",
+      "datas_distintas": "Data de relatório/análise, rodapé, criação técnica e upload são campos diferentes, sem harmonização",
+      "cliente_ou_remetente_visivel": "The Weston A. Price Foundation; não é declaração de quem financiou o ensaio",
+      "dados_contato": "Contatos e endereços omitidos da síntese; originais completos privados",
+      "receitas_metodos_culinarios": "Ausentes no objeto completo",
+      "notas_anexos": "Sem páginas adicionais/arquivos anexos indicados; notas disponíveis no corpo incluídas na leitura, destinos externos separados",
+      "instituicao_emissora": "VitaK BV",
+      "responsavel_tecnico_profissional_visivel": "Cynthia van ’t Hoofd",
+      "report_date_literal": "13-11-2015",
+      "sample_code_literal": "021015-WestonPriceFoundation-food samples",
+      "data_analyzed_literal": "11-11-2015 till 13-11-2015",
+      "date_run_HPLC_literal": "04-10-2015 till 11-11-2015",
+      "HPLC_field_literal": "3",
+      "sample_amount_declared": 8,
+      "replicacao_declarada": "duplicate",
+      "rodape_datas_literais": [
+        "23-1-2024"
+      ],
+      "nomes_observados_na_tabela": 8,
+      "linhas_medicoes": 16,
+      "colunas_medidas": 8,
+      "confidencialidade": "Sem a frase UBE de transmissão confidencial neste formulário; clientes/contatos aparecem, originais e contatos permanecem privados por escopo."
+    },
+    {
+      "url_literal": "https://www.westonaprice.org/wp-content/uploads/minKMeasurements120315-WestonPriceFoundation-foodsamples.pdf",
+      "url_transporte": "https://www.westonaprice.org/wp-content/uploads/minKMeasurements120315-WestonPriceFoundation-foodsamples.pdf",
+      "catalogo_id": "44938",
+      "sha256_pdf": "2df4b009f209708c3a34267ee3d8dbd5a36227d0141c4974dfbd8cabf1b7f1b4",
+      "bytes_pdf": 201597,
+      "sha256_txt": "f15f15f30999108ac36f76d117ed50be3a40290398ecaa23e85011867fc866d9",
+      "txt_linhas": 123,
+      "txt_chars": 8013,
+      "paginas": 3,
+      "faixas_paginas_lidas": [
+        [
+          1,
+          3
+        ]
+      ],
+      "faixas_txt_lidas": [
+        [
+          1,
+          123
+        ]
+      ],
+      "idioma_observado": "inglês",
+      "leitor": "agente C, não humano",
+      "estado": "Leitura integral textual e visual concluída nesta frente39",
+      "leitura_nova": true,
+      "saida_textual": "b41be0 objetos 37–39",
+      "exame_visual": "Todas as páginas inteiras em PNG de 1.800 px, incluindo quadro/continuações, cabeçalho, rodapé, notas disponíveis e assinatura quando presente",
+      "renders": [
+        {
+          "arquivo": "renders/minKMeasurements120315-WestonPriceFoundation-foodsamples-1.png",
+          "sha256": "3656927a696c678b0d79f7c828f8025a1a1c3b52ebe5df82566b0937d9b163c5"
+        },
+        {
+          "arquivo": "renders/minKMeasurements120315-WestonPriceFoundation-foodsamples-2.png",
+          "sha256": "c6e35aa78516eee043fea8860c7b55b0765d29290dd41578bce8854440e3557b"
+        },
+        {
+          "arquivo": "renders/minKMeasurements120315-WestonPriceFoundation-foodsamples-3.png",
+          "sha256": "832523aca7bb4c6537729ddc5d885eee40c46d63a3e4554513f65c571360336b"
+        }
+      ],
+      "proveniencia_original": "originais/minKMeasurements120315-WestonPriceFoundation-foodsamples.pdf",
+      "proveniencia_txt": "textos/minKMeasurements120315-WestonPriceFoundation-foodsamples.txt",
+      "origens_html": [
+        {
+          "item_id": "A060",
+          "page_url": "https://www.westonaprice.org/health-topics/cod-liver-oil/vitak-test-results/",
+          "html_sha256": "6843b8ede2e3e59d3cac4cc830d05ac99224b574fc64d1ea11a9b162fe95de68",
+          "html_line": 420,
+          "attribute": "href",
+          "selector": ".entry-content a[href=\"https://www.westonaprice.org/wp-content/uploads/minKMeasurements120315-WestonPriceFoundation-foodsamples.pdf\"]"
+        }
+      ],
+      "sha256_pdfinfo": "302668ea357f6fbd6a68f87ec668f6f9618d3dab7894f02f8dde23b3a97e592b",
+      "metadata_author_literal": "Pathologie",
+      "metadata_dates": [
+        "CreationDate:    Tue Jan 23 11:49:12 2024 -03",
+        "ModDate:         Tue Jan 23 11:49:12 2024 -03"
+      ],
+      "metadado_upload_date": "2024-01-23T10:27:34",
+      "datas_distintas": "Data de relatório/análise, rodapé, criação técnica e upload são campos diferentes, sem harmonização",
+      "cliente_ou_remetente_visivel": "The Weston A. Price Foundation; não é declaração de quem financiou o ensaio",
+      "dados_contato": "Contatos e endereços omitidos da síntese; originais completos privados",
+      "receitas_metodos_culinarios": "Ausentes no objeto completo",
+      "notas_anexos": "Sem páginas adicionais/arquivos anexos indicados; notas disponíveis no corpo incluídas na leitura, destinos externos separados",
+      "instituicao_emissora": "VitaK BV",
+      "responsavel_tecnico_profissional_visivel": "Cynthia van ’t Hoofd",
+      "report_date_literal": "28-04-2015",
+      "sample_code_literal": "120315-WestonPriceFoundation-food samples",
+      "data_analyzed_literal": "28-04-2015",
+      "date_run_HPLC_literal": "17-03-2015 till 28-04-2015",
+      "HPLC_field_literal": "",
+      "sample_amount_declared": 16,
+      "replicacao_declarada": "duplicate",
+      "rodape_datas_literais": [
+        "23-1-2024"
+      ],
+      "nomes_observados_na_tabela": 17,
+      "linhas_medicoes": 34,
+      "colunas_medidas": 8,
+      "confidencialidade": "Sem a frase UBE de transmissão confidencial neste formulário; clientes/contatos aparecem, originais e contatos permanecem privados por escopo."
+    },
+    {
+      "url_literal": "https://www.westonaprice.org/wp-content/uploads/minKMeasurements120315-WestonPriceFoundation-foodsamples1.pdf",
+      "url_transporte": "https://www.westonaprice.org/wp-content/uploads/minKMeasurements120315-WestonPriceFoundation-foodsamples1.pdf",
+      "catalogo_id": "44939",
+      "sha256_pdf": "4cb59ac41892d20fd7b249ddaa9c42f6559d74f91d1364edd0af920b73e5ccf9",
+      "bytes_pdf": 147442,
+      "sha256_txt": "03bb999de37ca4fa311bc5cc1722ca868d775ca1815651be9c3c465cc4a854ce",
+      "txt_linhas": 119,
+      "txt_chars": 7650,
+      "paginas": 3,
+      "faixas_paginas_lidas": [
+        [
+          1,
+          3
+        ]
+      ],
+      "faixas_txt_lidas": [
+        [
+          1,
+          119
+        ]
+      ],
+      "idioma_observado": "inglês",
+      "leitor": "agente C, não humano",
+      "estado": "Leitura integral textual e visual concluída nesta frente39",
+      "leitura_nova": true,
+      "saida_textual": "b41be0 objetos 37–39",
+      "exame_visual": "Todas as páginas inteiras em PNG de 1.800 px, incluindo quadro/continuações, cabeçalho, rodapé, notas disponíveis e assinatura quando presente",
+      "renders": [
+        {
+          "arquivo": "renders/minKMeasurements120315-WestonPriceFoundation-foodsamples1-1.png",
+          "sha256": "309e814048013bac367fcf9ce4deb05705616ef54a97f46d6cfb52fc8fe9e254"
+        },
+        {
+          "arquivo": "renders/minKMeasurements120315-WestonPriceFoundation-foodsamples1-2.png",
+          "sha256": "84998d3aa29d2d8af0a550a435c2d49065204924701633fca2a67af2d32543d6"
+        },
+        {
+          "arquivo": "renders/minKMeasurements120315-WestonPriceFoundation-foodsamples1-3.png",
+          "sha256": "a1a330c34c71a97582cabd6677fa775f6805af8cccb63d4bd90ec09c3e9f8bed"
+        }
+      ],
+      "proveniencia_original": "originais/minKMeasurements120315-WestonPriceFoundation-foodsamples1.pdf",
+      "proveniencia_txt": "textos/minKMeasurements120315-WestonPriceFoundation-foodsamples1.txt",
+      "origens_html": [
+        {
+          "item_id": "A060",
+          "page_url": "https://www.westonaprice.org/health-topics/cod-liver-oil/vitak-test-results/",
+          "html_sha256": "6843b8ede2e3e59d3cac4cc830d05ac99224b574fc64d1ea11a9b162fe95de68",
+          "html_line": 423,
+          "attribute": "href",
+          "selector": ".entry-content a[href=\"https://www.westonaprice.org/wp-content/uploads/minKMeasurements120315-WestonPriceFoundation-foodsamples1.pdf\"]"
+        }
+      ],
+      "sha256_pdfinfo": "e1d81094ae5b4884c7a825fc156cf21a31254eee3dedff5fef996774338c9746",
+      "metadata_author_literal": "Pathologie",
+      "metadata_dates": [
+        "CreationDate:    Tue Jan 17 12:28:08 2023 -03",
+        "ModDate:         Tue Jan 17 12:28:08 2023 -03"
+      ],
+      "metadado_upload_date": "2024-01-23T10:27:46",
+      "datas_distintas": "Data de relatório/análise, rodapé, criação técnica e upload são campos diferentes, sem harmonização",
+      "cliente_ou_remetente_visivel": "The Weston A. Price Foundation; não é declaração de quem financiou o ensaio",
+      "dados_contato": "Contatos e endereços omitidos da síntese; originais completos privados",
+      "receitas_metodos_culinarios": "Ausentes no objeto completo",
+      "notas_anexos": "Sem páginas adicionais/arquivos anexos indicados; notas disponíveis no corpo incluídas na leitura, destinos externos separados",
+      "instituicao_emissora": "VitaK BV",
+      "responsavel_tecnico_profissional_visivel": "Cynthia van ’t Hoofd",
+      "report_date_literal": "25-06-2015",
+      "sample_code_literal": "120315-WestonPriceFoundation-food samples 1",
+      "data_analyzed_literal": "25-06-2015",
+      "date_run_HPLC_literal": "05-06-2015 till 24-06-2015",
+      "HPLC_field_literal": "1",
+      "sample_amount_declared": 15,
+      "replicacao_declarada": "duplicate",
+      "rodape_datas_literais": [
+        "17-1-2023"
+      ],
+      "nomes_observados_na_tabela": 15,
+      "linhas_medicoes": 30,
+      "colunas_medidas": 8,
+      "confidencialidade": "Sem a frase UBE de transmissão confidencial neste formulário; clientes/contatos aparecem, originais e contatos permanecem privados por escopo."
+    }
+  ],
+  "private_frozen_manifest_sha256": "c58d529aa2e8ac535552974a5a3e336082390bf84b0658f8e7bf058d53fd2f59",
+  "root_revalidation": {
+    "original_PDF_hashes": 44,
+    "extracted_TXT_hashes": 44,
+    "render_hashes": 49,
+    "full_page_and_text_ranges_verified": true,
+    "unique_PDF_hashes": 44,
+    "UBE_rows_compared": 239,
+    "VitaK_cells_compared": 640,
+    "UBE_source_row_mismatches": [],
+    "whole_originals_reread_by_root": false,
+    "root_derivative_review": "Full source note,39culinary decisions+critical matrix,five prior culinary decisions,239UBEresults,80VitaKmeasurements/metadata and divergence note read.",
+    "root_focal_visual_pages": [
+      "1511025-3a page1: entire caviar certificate",
+      "1510005-12 page1: entire D2/D3 certificate",
+      "minKMeasurements120315-WestonPriceFoundation-foodsamples page3: continuation/results/date"
+    ]
+  },
+  "scope": "Exact44PDF catalogue,49physical pages read in text/visual by agent. Five earlier private readings referenced,39new readings; not all site PDFs or studies."
+}

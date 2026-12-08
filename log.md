@@ -1350,3 +1350,7 @@ Publicados [seis anexos](wiki/fontes/wapf-anexos-a-seis.md),475páginas/slides l
 ## [2026-12-08] ingestão | Dez ASRs EN e método parcial na slow cooker
 
 Publicado [lote10B](wiki/fontes/wapf-audio-en10b-leituras.md),4738linhas/432.333caracteres completos por agente,40originais conferidos e derivações/focais revistos. [Caderno](wiki/temas/receitas-wapf-audio-en10b.md) preserva partes/variantes e lacunas, melaço e suplementos comerciais. Relatos e alegações de imunidade/rugas/detox não viram ensaio de caldo.67GUIDs/70versões com prova, sem retranscrição/escuta; erros do ASR registrados.
+
+## [2026-12-08] ingestão | 44laudos de vitaminas e unidade do caviar
+
+Publicados [inventário/síntese44](wiki/fontes/wapf-laudos44-vitaminas.md) e [tabelas completas](wiki/temas/resultados-wapf-laudos44.md):49páginas textuais/visuais por agente,39novos/5remissões. Revisor44PDFs/TXTs/49renders porhash,239linhas/640células contraTXT e3páginas focais. ND/zero/ausente, painéis diferentes, duplicatas e datas mantidos; não se criou média ou vitaminaKtotal. Laudos de caviar emIU/100g não confirmam alegação porcolher da apresentação; nenhuma amostra é caldo. Contatos/cópias protegidas não publicados.

@@ -1,0 +1,2443 @@
+{
+  "tipo": "Resultados factuais das oito formas medidas, sem totais/médias inventados",
+  "relatorios": 3,
+  "nomes_amostra_total": 40,
+  "medicoes_total": 80,
+  "celulas_numericas": 640,
+  "items": [
+    {
+      "id_arquivo": "minKMeasurements021015-WestonPriceFoundation-foodsamples",
+      "sample_code_literal": "021015-WestonPriceFoundation-food samples",
+      "date_literal": "13-11-2015",
+      "data_analyzed_literal": "11-11-2015 till 13-11-2015",
+      "HPLC_run_literal": "04-10-2015 till 11-11-2015",
+      "HPLC_field_literal": "3",
+      "amostras_declaradas": 8,
+      "nomes_na_tabela": 8,
+      "descricao_amostras_literal": "8 nomes descritos no cabeçalho e na tabela",
+      "campo_unidade_declara_entrada": "unknown",
+      "unidade_resultado": "ng/g em cada uma das oito colunas",
+      "replicacao_declarada": "duplicate",
+      "colunas_ordem": [
+        "Menaquinone-4",
+        "Menaquinone-5",
+        "Phylloquinone",
+        "Menaquinone-6",
+        "Menaquinone-7",
+        "Menaquinone-8",
+        "Menaquinone-9",
+        "Menaquinone-10"
+      ],
+      "linhas_medicoes": [
+        {
+          "amostra_literal": "1. Emu Oil",
+          "medicao": 1,
+          "valores_ng_g_literais": [
+            "3918,04",
+            "0,00",
+            "1,34",
+            "0,00",
+            "1,88",
+            "0,00",
+            "0,00",
+            "0,00"
+          ],
+          "colunas_ordem": [
+            "Menaquinone-4",
+            "Menaquinone-5",
+            "Phylloquinone",
+            "Menaquinone-6",
+            "Menaquinone-7",
+            "Menaquinone-8",
+            "Menaquinone-9",
+            "Menaquinone-10"
+          ],
+          "unidade": "ng/g",
+          "pagina": 2,
+          "linha_txt": 73,
+          "continua_amostra_da_linha_anterior": false,
+          "anotacao_lote_literal": null
+        },
+        {
+          "amostra_literal": "1. Emu Oil",
+          "medicao": 2,
+          "valores_ng_g_literais": [
+            "4407,21",
+            "0,00",
+            "1,31",
+            "0,00",
+            "2,24",
+            "0,00",
+            "0,00",
+            "0,00"
+          ],
+          "colunas_ordem": [
+            "Menaquinone-4",
+            "Menaquinone-5",
+            "Phylloquinone",
+            "Menaquinone-6",
+            "Menaquinone-7",
+            "Menaquinone-8",
+            "Menaquinone-9",
+            "Menaquinone-10"
+          ],
+          "unidade": "ng/g",
+          "pagina": 2,
+          "linha_txt": 74,
+          "continua_amostra_da_linha_anterior": true,
+          "anotacao_lote_literal": null
+        },
+        {
+          "amostra_literal": "2. Oysters",
+          "medicao": 1,
+          "valores_ng_g_literais": [
+            "1,21",
+            "0,00",
+            "11,14",
+            "1,57",
+            "1,68",
+            "0,00",
+            "0,00",
+            "0,00"
+          ],
+          "colunas_ordem": [
+            "Menaquinone-4",
+            "Menaquinone-5",
+            "Phylloquinone",
+            "Menaquinone-6",
+            "Menaquinone-7",
+            "Menaquinone-8",
+            "Menaquinone-9",
+            "Menaquinone-10"
+          ],
+          "unidade": "ng/g",
+          "pagina": 2,
+          "linha_txt": 75,
+          "continua_amostra_da_linha_anterior": false,
+          "anotacao_lote_literal": null
+        },
+        {
+          "amostra_literal": "2. Oysters",
+          "medicao": 2,
+          "valores_ng_g_literais": [
+            "1,24",
+            "0,00",
+            "12,34",
+            "1,91",
+            "2,33",
+            "0,00",
+            "0,00",
+            "0,00"
+          ],
+          "colunas_ordem": [
+            "Menaquinone-4",
+            "Menaquinone-5",
+            "Phylloquinone",
+            "Menaquinone-6",
+            "Menaquinone-7",
+            "Menaquinone-8",
+            "Menaquinone-9",
+            "Menaquinone-10"
+          ],
+          "unidade": "ng/g",
+          "pagina": 2,
+          "linha_txt": 76,
+          "continua_amostra_da_linha_anterior": true,
+          "anotacao_lote_literal": null
+        },
+        {
+          "amostra_literal": "3. Salmon Roe",
+          "medicao": 1,
+          "valores_ng_g_literais": [
+            "4,31",
+            "0,00",
+            "3,58",
+            "0,22",
+            "0,00",
+            "0,00",
+            "0,00",
+            "0,00"
+          ],
+          "colunas_ordem": [
+            "Menaquinone-4",
+            "Menaquinone-5",
+            "Phylloquinone",
+            "Menaquinone-6",
+            "Menaquinone-7",
+            "Menaquinone-8",
+            "Menaquinone-9",
+            "Menaquinone-10"
+          ],
+          "unidade": "ng/g",
+          "pagina": 2,
+          "linha_txt": 77,
+          "continua_amostra_da_linha_anterior": false,
+          "anotacao_lote_literal": null
+        },
+        {
+          "amostra_literal": "3. Salmon Roe",
+          "medicao": 2,
+          "valores_ng_g_literais": [
+            "3,47",
+            "0,00",
+            "3,12",
+            "0,22",
+            "0,00",
+            "0,00",
+            "0,00",
+            "0,00"
+          ],
+          "colunas_ordem": [
+            "Menaquinone-4",
+            "Menaquinone-5",
+            "Phylloquinone",
+            "Menaquinone-6",
+            "Menaquinone-7",
+            "Menaquinone-8",
+            "Menaquinone-9",
+            "Menaquinone-10"
+          ],
+          "unidade": "ng/g",
+          "pagina": 2,
+          "linha_txt": 78,
+          "continua_amostra_da_linha_anterior": true,
+          "anotacao_lote_literal": null
+        },
+        {
+          "amostra_literal": "4. Whitefish Roe",
+          "medicao": 1,
+          "valores_ng_g_literais": [
+            "0,96",
+            "0,00",
+            "2,94",
+            "0,00",
+            "0,00",
+            "0,00",
+            "0,00",
+            "0,00"
+          ],
+          "colunas_ordem": [
+            "Menaquinone-4",
+            "Menaquinone-5",
+            "Phylloquinone",
+            "Menaquinone-6",
+            "Menaquinone-7",
+            "Menaquinone-8",
+            "Menaquinone-9",
+            "Menaquinone-10"
+          ],
+          "unidade": "ng/g",
+          "pagina": 2,
+          "linha_txt": 79,
+          "continua_amostra_da_linha_anterior": false,
+          "anotacao_lote_literal": null
+        },
+        {
+          "amostra_literal": "4. Whitefish Roe",
+          "medicao": 2,
+          "valores_ng_g_literais": [
+            "0,76",
+            "0,00",
+            "3,45",
+            "0,00",
+            "0,00",
+            "0,00",
+            "0,00",
+            "0,00"
+          ],
+          "colunas_ordem": [
+            "Menaquinone-4",
+            "Menaquinone-5",
+            "Phylloquinone",
+            "Menaquinone-6",
+            "Menaquinone-7",
+            "Menaquinone-8",
+            "Menaquinone-9",
+            "Menaquinone-10"
+          ],
+          "unidade": "ng/g",
+          "pagina": 2,
+          "linha_txt": 80,
+          "continua_amostra_da_linha_anterior": true,
+          "anotacao_lote_literal": null
+        },
+        {
+          "amostra_literal": "5. Shrimp wild",
+          "medicao": 1,
+          "valores_ng_g_literais": [
+            "0,15",
+            "0,00",
+            "0,43",
+            "0,00",
+            "12,00",
+            "0,00",
+            "0,00",
+            "0,00"
+          ],
+          "colunas_ordem": [
+            "Menaquinone-4",
+            "Menaquinone-5",
+            "Phylloquinone",
+            "Menaquinone-6",
+            "Menaquinone-7",
+            "Menaquinone-8",
+            "Menaquinone-9",
+            "Menaquinone-10"
+          ],
+          "unidade": "ng/g",
+          "pagina": 2,
+          "linha_txt": 81,
+          "continua_amostra_da_linha_anterior": false,
+          "anotacao_lote_literal": null
+        },
+        {
+          "amostra_literal": "5. Shrimp wild",
+          "medicao": 2,
+          "valores_ng_g_literais": [
+            "0,19",
+            "0,00",
+            "0,44",
+            "0,00",
+            "10,19",
+            "0,00",
+            "0,00",
+            "0,00"
+          ],
+          "colunas_ordem": [
+            "Menaquinone-4",
+            "Menaquinone-5",
+            "Phylloquinone",
+            "Menaquinone-6",
+            "Menaquinone-7",
+            "Menaquinone-8",
+            "Menaquinone-9",
+            "Menaquinone-10"
+          ],
+          "unidade": "ng/g",
+          "pagina": 2,
+          "linha_txt": 82,
+          "continua_amostra_da_linha_anterior": true,
+          "anotacao_lote_literal": null
+        },
+        {
+          "amostra_literal": "6. Chicken liver (Farm)",
+          "medicao": 1,
+          "valores_ng_g_literais": [
+            "98,49",
+            "0,00",
+            "1,57",
+            "0,00",
+            "0,77",
+            "5,83",
+            "3,06",
+            "0,00"
+          ],
+          "colunas_ordem": [
+            "Menaquinone-4",
+            "Menaquinone-5",
+            "Phylloquinone",
+            "Menaquinone-6",
+            "Menaquinone-7",
+            "Menaquinone-8",
+            "Menaquinone-9",
+            "Menaquinone-10"
+          ],
+          "unidade": "ng/g",
+          "pagina": 2,
+          "linha_txt": 83,
+          "continua_amostra_da_linha_anterior": false,
+          "anotacao_lote_literal": null
+        },
+        {
+          "amostra_literal": "6. Chicken liver (Farm)",
+          "medicao": 2,
+          "valores_ng_g_literais": [
+            "106,42",
+            "0,00",
+            "1,72",
+            "0,00",
+            "0,84",
+            "6,74",
+            "3,29",
+            "0,00"
+          ],
+          "colunas_ordem": [
+            "Menaquinone-4",
+            "Menaquinone-5",
+            "Phylloquinone",
+            "Menaquinone-6",
+            "Menaquinone-7",
+            "Menaquinone-8",
+            "Menaquinone-9",
+            "Menaquinone-10"
+          ],
+          "unidade": "ng/g",
+          "pagina": 2,
+          "linha_txt": 84,
+          "continua_amostra_da_linha_anterior": true,
+          "anotacao_lote_literal": null
+        },
+        {
+          "amostra_literal": "7. Chicken liver (Conventional)",
+          "medicao": 1,
+          "valores_ng_g_literais": [
+            "35,64",
+            "0,00",
+            "0,94",
+            "2,27",
+            "11,20",
+            "11,17",
+            "7,45",
+            "0,00"
+          ],
+          "colunas_ordem": [
+            "Menaquinone-4",
+            "Menaquinone-5",
+            "Phylloquinone",
+            "Menaquinone-6",
+            "Menaquinone-7",
+            "Menaquinone-8",
+            "Menaquinone-9",
+            "Menaquinone-10"
+          ],
+          "unidade": "ng/g",
+          "pagina": 2,
+          "linha_txt": 85,
+          "continua_amostra_da_linha_anterior": false,
+          "anotacao_lote_literal": null
+        },
+        {
+          "amostra_literal": "7. Chicken liver (Conventional)",
+          "medicao": 2,
+          "valores_ng_g_literais": [
+            "33,11",
+            "0,00",
+            "0,96",
+            "2,30",
+            "10,89",
+            "9,92",
+            "6,59",
+            "0,00"
+          ],
+          "colunas_ordem": [
+            "Menaquinone-4",
+            "Menaquinone-5",
+            "Phylloquinone",
+            "Menaquinone-6",
+            "Menaquinone-7",
+            "Menaquinone-8",
+            "Menaquinone-9",
+            "Menaquinone-10"
+          ],
+          "unidade": "ng/g",
+          "pagina": 2,
+          "linha_txt": 86,
+          "continua_amostra_da_linha_anterior": true,
+          "anotacao_lote_literal": null
+        },
+        {
+          "amostra_literal": "8. Green Pastures Butter oil",
+          "medicao": 1,
+          "valores_ng_g_literais": [
+            "771,77",
+            "0,00",
+            "239,81",
+            "17,37",
+            "0,00",
+            "0,00",
+            "0,00",
+            "0,00"
+          ],
+          "colunas_ordem": [
+            "Menaquinone-4",
+            "Menaquinone-5",
+            "Phylloquinone",
+            "Menaquinone-6",
+            "Menaquinone-7",
+            "Menaquinone-8",
+            "Menaquinone-9",
+            "Menaquinone-10"
+          ],
+          "unidade": "ng/g",
+          "pagina": 2,
+          "linha_txt": 87,
+          "continua_amostra_da_linha_anterior": false,
+          "anotacao_lote_literal": null
+        },
+        {
+          "amostra_literal": "8. Green Pastures Butter oil",
+          "medicao": 2,
+          "valores_ng_g_literais": [
+            "821,51",
+            "0,00",
+            "252,92",
+            "19,19",
+            "0,00",
+            "0,00",
+            "0,00",
+            "0,00"
+          ],
+          "colunas_ordem": [
+            "Menaquinone-4",
+            "Menaquinone-5",
+            "Phylloquinone",
+            "Menaquinone-6",
+            "Menaquinone-7",
+            "Menaquinone-8",
+            "Menaquinone-9",
+            "Menaquinone-10"
+          ],
+          "unidade": "ng/g",
+          "pagina": 2,
+          "linha_txt": 88,
+          "continua_amostra_da_linha_anterior": false,
+          "anotacao_lote_literal": "Lot number: 15821"
+        }
+      ],
+      "nao_calculamos": [
+        "Média das duas medições",
+        "Vitamina K total",
+        "Conversão para IU ou dose alimentar",
+        "Equivalência a amostras UBE com nomes parecidos"
+      ],
+      "limites": [
+        "Duas medições analíticas não comprovam duas amostras biológicas independentes",
+        "0,00 mantido literalmente; sem limite de quantificação, não afirmar ausência absoluta",
+        "HPLC é mencionado, mas procedimento de preparo/extrator/calibração/validação não apresentado",
+        "Datas do relatório 2015 e rodapé 2023/2024 preservadas como objetos distintos"
+      ]
+    },
+    {
+      "id_arquivo": "minKMeasurements120315-WestonPriceFoundation-foodsamples",
+      "sample_code_literal": "120315-WestonPriceFoundation-food samples",
+      "date_literal": "28-04-2015",
+      "data_analyzed_literal": "28-04-2015",
+      "HPLC_run_literal": "17-03-2015 till 28-04-2015",
+      "HPLC_field_literal": "",
+      "amostras_declaradas": 16,
+      "nomes_na_tabela": 17,
+      "descricao_amostras_literal": "Nr 1 till 15",
+      "campo_unidade_declara_entrada": "unknown",
+      "unidade_resultado": "ng/g em cada uma das oito colunas",
+      "replicacao_declarada": "duplicate",
+      "colunas_ordem": [
+        "Menaquinone-4",
+        "Menaquinone-5",
+        "Phylloquinone",
+        "Menaquinone-6",
+        "Menaquinone-7",
+        "Menaquinone-8",
+        "Menaquinone-9",
+        "Menaquinone-10"
+      ],
+      "linhas_medicoes": [
+        {
+          "amostra_literal": "1. Kraft Processed cheese slices",
+          "medicao": 1,
+          "valores_ng_g_literais": [
+            "38,38",
+            "1,10",
+            "14,29",
+            "1,09",
+            "3,45",
+            "7,26",
+            "16,47",
+            "0,00"
+          ],
+          "colunas_ordem": [
+            "Menaquinone-4",
+            "Menaquinone-5",
+            "Phylloquinone",
+            "Menaquinone-6",
+            "Menaquinone-7",
+            "Menaquinone-8",
+            "Menaquinone-9",
+            "Menaquinone-10"
+          ],
+          "unidade": "ng/g",
+          "pagina": 2,
+          "linha_txt": 70,
+          "continua_amostra_da_linha_anterior": false,
+          "anotacao_lote_literal": null
+        },
+        {
+          "amostra_literal": "1. Kraft Processed cheese slices",
+          "medicao": 2,
+          "valores_ng_g_literais": [
+            "37,13",
+            "1,16",
+            "14,33",
+            "1,00",
+            "3,29",
+            "6,70",
+            "16,64",
+            "0,00"
+          ],
+          "colunas_ordem": [
+            "Menaquinone-4",
+            "Menaquinone-5",
+            "Phylloquinone",
+            "Menaquinone-6",
+            "Menaquinone-7",
+            "Menaquinone-8",
+            "Menaquinone-9",
+            "Menaquinone-10"
+          ],
+          "unidade": "ng/g",
+          "pagina": 2,
+          "linha_txt": 71,
+          "continua_amostra_da_linha_anterior": true,
+          "anotacao_lote_literal": null
+        },
+        {
+          "amostra_literal": "2. Cabot Extra Sharp Aged cheddar",
+          "medicao": 1,
+          "valores_ng_g_literais": [
+            "97,18",
+            "2,04",
+            "21,46",
+            "3,29",
+            "11,84",
+            "70,55",
+            "290,07",
+            "20,32"
+          ],
+          "colunas_ordem": [
+            "Menaquinone-4",
+            "Menaquinone-5",
+            "Phylloquinone",
+            "Menaquinone-6",
+            "Menaquinone-7",
+            "Menaquinone-8",
+            "Menaquinone-9",
+            "Menaquinone-10"
+          ],
+          "unidade": "ng/g",
+          "pagina": 2,
+          "linha_txt": 72,
+          "continua_amostra_da_linha_anterior": false,
+          "anotacao_lote_literal": null
+        },
+        {
+          "amostra_literal": "2. Cabot Extra Sharp Aged cheddar",
+          "medicao": 2,
+          "valores_ng_g_literais": [
+            "100,50",
+            "1,51",
+            "23,01",
+            "2,48",
+            "8,94",
+            "52,74",
+            "216,01",
+            "15,64"
+          ],
+          "colunas_ordem": [
+            "Menaquinone-4",
+            "Menaquinone-5",
+            "Phylloquinone",
+            "Menaquinone-6",
+            "Menaquinone-7",
+            "Menaquinone-8",
+            "Menaquinone-9",
+            "Menaquinone-10"
+          ],
+          "unidade": "ng/g",
+          "pagina": 2,
+          "linha_txt": 73,
+          "continua_amostra_da_linha_anterior": true,
+          "anotacao_lote_literal": null
+        },
+        {
+          "amostra_literal": "3. Nature's Promise Organic sharp cheddar",
+          "medicao": 1,
+          "valores_ng_g_literais": [
+            "91,97",
+            "2,21",
+            "21,54",
+            "2,10",
+            "6,89",
+            "45,38",
+            "182,95",
+            "12,76"
+          ],
+          "colunas_ordem": [
+            "Menaquinone-4",
+            "Menaquinone-5",
+            "Phylloquinone",
+            "Menaquinone-6",
+            "Menaquinone-7",
+            "Menaquinone-8",
+            "Menaquinone-9",
+            "Menaquinone-10"
+          ],
+          "unidade": "ng/g",
+          "pagina": 2,
+          "linha_txt": 74,
+          "continua_amostra_da_linha_anterior": false,
+          "anotacao_lote_literal": null
+        },
+        {
+          "amostra_literal": "3. Nature's Promise Organic sharp cheddar",
+          "medicao": 2,
+          "valores_ng_g_literais": [
+            "89,71",
+            "2,19",
+            "22,97",
+            "1,98",
+            "6,29",
+            "38,60",
+            "144,80",
+            "9,76"
+          ],
+          "colunas_ordem": [
+            "Menaquinone-4",
+            "Menaquinone-5",
+            "Phylloquinone",
+            "Menaquinone-6",
+            "Menaquinone-7",
+            "Menaquinone-8",
+            "Menaquinone-9",
+            "Menaquinone-10"
+          ],
+          "unidade": "ng/g",
+          "pagina": 2,
+          "linha_txt": 75,
+          "continua_amostra_da_linha_anterior": true,
+          "anotacao_lote_literal": null
+        },
+        {
+          "amostra_literal": "4. PA Bowen Farmstead raw blue cheese",
+          "medicao": 1,
+          "valores_ng_g_literais": [
+            "41,92",
+            "6,46",
+            "33,74",
+            "5,29",
+            "10,93",
+            "58,20",
+            "197,90",
+            "12,38"
+          ],
+          "colunas_ordem": [
+            "Menaquinone-4",
+            "Menaquinone-5",
+            "Phylloquinone",
+            "Menaquinone-6",
+            "Menaquinone-7",
+            "Menaquinone-8",
+            "Menaquinone-9",
+            "Menaquinone-10"
+          ],
+          "unidade": "ng/g",
+          "pagina": 2,
+          "linha_txt": 76,
+          "continua_amostra_da_linha_anterior": false,
+          "anotacao_lote_literal": null
+        },
+        {
+          "amostra_literal": "4. PA Bowen Farmstead raw blue cheese",
+          "medicao": 2,
+          "valores_ng_g_literais": [
+            "41,42",
+            "6,38",
+            "33,97",
+            "6,64",
+            "10,51",
+            "56,20",
+            "193,16",
+            "11,34"
+          ],
+          "colunas_ordem": [
+            "Menaquinone-4",
+            "Menaquinone-5",
+            "Phylloquinone",
+            "Menaquinone-6",
+            "Menaquinone-7",
+            "Menaquinone-8",
+            "Menaquinone-9",
+            "Menaquinone-10"
+          ],
+          "unidade": "ng/g",
+          "pagina": 2,
+          "linha_txt": 77,
+          "continua_amostra_da_linha_anterior": true,
+          "anotacao_lote_literal": null
+        },
+        {
+          "amostra_literal": "5. PA Bowen Farmstead raw cheddar",
+          "medicao": 1,
+          "valores_ng_g_literais": [
+            "34,68",
+            "1,84",
+            "37,47",
+            "1,78",
+            "4,58",
+            "22,39",
+            "74,31",
+            "11,76"
+          ],
+          "colunas_ordem": [
+            "Menaquinone-4",
+            "Menaquinone-5",
+            "Phylloquinone",
+            "Menaquinone-6",
+            "Menaquinone-7",
+            "Menaquinone-8",
+            "Menaquinone-9",
+            "Menaquinone-10"
+          ],
+          "unidade": "ng/g",
+          "pagina": 2,
+          "linha_txt": 78,
+          "continua_amostra_da_linha_anterior": false,
+          "anotacao_lote_literal": null
+        },
+        {
+          "amostra_literal": "5. PA Bowen Farmstead raw cheddar",
+          "medicao": 2,
+          "valores_ng_g_literais": [
+            "36,77",
+            "1,90",
+            "36,93",
+            "2,53",
+            "4,58",
+            "20,94",
+            "69,13",
+            "13,13"
+          ],
+          "colunas_ordem": [
+            "Menaquinone-4",
+            "Menaquinone-5",
+            "Phylloquinone",
+            "Menaquinone-6",
+            "Menaquinone-7",
+            "Menaquinone-8",
+            "Menaquinone-9",
+            "Menaquinone-10"
+          ],
+          "unidade": "ng/g",
+          "pagina": 2,
+          "linha_txt": 79,
+          "continua_amostra_da_linha_anterior": true,
+          "anotacao_lote_literal": null
+        },
+        {
+          "amostra_literal": "6. PA Bowen Farmstead reserve cheddar",
+          "medicao": 1,
+          "valores_ng_g_literais": [
+            "76,23",
+            "10,60",
+            "41,58",
+            "6,64",
+            "11,61",
+            "56,33",
+            "154,55",
+            "0,00"
+          ],
+          "colunas_ordem": [
+            "Menaquinone-4",
+            "Menaquinone-5",
+            "Phylloquinone",
+            "Menaquinone-6",
+            "Menaquinone-7",
+            "Menaquinone-8",
+            "Menaquinone-9",
+            "Menaquinone-10"
+          ],
+          "unidade": "ng/g",
+          "pagina": 2,
+          "linha_txt": 80,
+          "continua_amostra_da_linha_anterior": false,
+          "anotacao_lote_literal": null
+        },
+        {
+          "amostra_literal": "6. PA Bowen Farmstead reserve cheddar",
+          "medicao": 2,
+          "valores_ng_g_literais": [
+            "73,46",
+            "9,04",
+            "40,41",
+            "6,28",
+            "11,06",
+            "54,04",
+            "161,84",
+            "0,00"
+          ],
+          "colunas_ordem": [
+            "Menaquinone-4",
+            "Menaquinone-5",
+            "Phylloquinone",
+            "Menaquinone-6",
+            "Menaquinone-7",
+            "Menaquinone-8",
+            "Menaquinone-9",
+            "Menaquinone-10"
+          ],
+          "unidade": "ng/g",
+          "pagina": 2,
+          "linha_txt": 81,
+          "continua_amostra_da_linha_anterior": true,
+          "anotacao_lote_literal": null
+        },
+        {
+          "amostra_literal": "7.1 Little Milk Company aged raw cheese Vintage",
+          "medicao": 1,
+          "valores_ng_g_literais": [
+            "143,76",
+            "6,50",
+            "48,33",
+            "8,52",
+            "8,67",
+            "54,47",
+            "216,55",
+            "0,00"
+          ],
+          "colunas_ordem": [
+            "Menaquinone-4",
+            "Menaquinone-5",
+            "Phylloquinone",
+            "Menaquinone-6",
+            "Menaquinone-7",
+            "Menaquinone-8",
+            "Menaquinone-9",
+            "Menaquinone-10"
+          ],
+          "unidade": "ng/g",
+          "pagina": 2,
+          "linha_txt": 82,
+          "continua_amostra_da_linha_anterior": false,
+          "anotacao_lote_literal": null
+        },
+        {
+          "amostra_literal": "7.1 Little Milk Company aged raw cheese Vintage",
+          "medicao": 2,
+          "valores_ng_g_literais": [
+            "116,75",
+            "6,29",
+            "43,35",
+            "7,31",
+            "10,95",
+            "77,45",
+            "293,33",
+            "0,00"
+          ],
+          "colunas_ordem": [
+            "Menaquinone-4",
+            "Menaquinone-5",
+            "Phylloquinone",
+            "Menaquinone-6",
+            "Menaquinone-7",
+            "Menaquinone-8",
+            "Menaquinone-9",
+            "Menaquinone-10"
+          ],
+          "unidade": "ng/g",
+          "pagina": 2,
+          "linha_txt": 83,
+          "continua_amostra_da_linha_anterior": true,
+          "anotacao_lote_literal": null
+        },
+        {
+          "amostra_literal": "7.2 Little Milk Company aged raw cheese Mature",
+          "medicao": 1,
+          "valores_ng_g_literais": [
+            "178,01",
+            "9,43",
+            "52,10",
+            "12,44",
+            "11,26",
+            "60,54",
+            "224,60",
+            "0,00"
+          ],
+          "colunas_ordem": [
+            "Menaquinone-4",
+            "Menaquinone-5",
+            "Phylloquinone",
+            "Menaquinone-6",
+            "Menaquinone-7",
+            "Menaquinone-8",
+            "Menaquinone-9",
+            "Menaquinone-10"
+          ],
+          "unidade": "ng/g",
+          "pagina": 2,
+          "linha_txt": 84,
+          "continua_amostra_da_linha_anterior": false,
+          "anotacao_lote_literal": null
+        },
+        {
+          "amostra_literal": "7.2 Little Milk Company aged raw cheese Mature",
+          "medicao": 2,
+          "valores_ng_g_literais": [
+            "152,85",
+            "7,41",
+            "47,66",
+            "17,49",
+            "11,73",
+            "74,44",
+            "323,81",
+            "0,00"
+          ],
+          "colunas_ordem": [
+            "Menaquinone-4",
+            "Menaquinone-5",
+            "Phylloquinone",
+            "Menaquinone-6",
+            "Menaquinone-7",
+            "Menaquinone-8",
+            "Menaquinone-9",
+            "Menaquinone-10"
+          ],
+          "unidade": "ng/g",
+          "pagina": 2,
+          "linha_txt": 85,
+          "continua_amostra_da_linha_anterior": true,
+          "anotacao_lote_literal": null
+        },
+        {
+          "amostra_literal": "8.Land O Lakes Butter",
+          "medicao": 1,
+          "valores_ng_g_literais": [
+            "237,43",
+            "0,00",
+            "57,28",
+            "0,00",
+            "0,00",
+            "0,00",
+            "0,00",
+            "0,00"
+          ],
+          "colunas_ordem": [
+            "Menaquinone-4",
+            "Menaquinone-5",
+            "Phylloquinone",
+            "Menaquinone-6",
+            "Menaquinone-7",
+            "Menaquinone-8",
+            "Menaquinone-9",
+            "Menaquinone-10"
+          ],
+          "unidade": "ng/g",
+          "pagina": 2,
+          "linha_txt": 86,
+          "continua_amostra_da_linha_anterior": false,
+          "anotacao_lote_literal": null
+        },
+        {
+          "amostra_literal": "8.Land O Lakes Butter",
+          "medicao": 2,
+          "valores_ng_g_literais": [
+            "194,24",
+            "0,00",
+            "53,14",
+            "0,00",
+            "0,00",
+            "0,00",
+            "0,00",
+            "0,00"
+          ],
+          "colunas_ordem": [
+            "Menaquinone-4",
+            "Menaquinone-5",
+            "Phylloquinone",
+            "Menaquinone-6",
+            "Menaquinone-7",
+            "Menaquinone-8",
+            "Menaquinone-9",
+            "Menaquinone-10"
+          ],
+          "unidade": "ng/g",
+          "pagina": 3,
+          "linha_txt": 101,
+          "continua_amostra_da_linha_anterior": true,
+          "anotacao_lote_literal": null
+        },
+        {
+          "amostra_literal": "9. Organic Valley Butter",
+          "medicao": 1,
+          "valores_ng_g_literais": [
+            "199,03",
+            "0,00",
+            "79,75",
+            "0,00",
+            "0,00",
+            "0,00",
+            "0,00",
+            "0,00"
+          ],
+          "colunas_ordem": [
+            "Menaquinone-4",
+            "Menaquinone-5",
+            "Phylloquinone",
+            "Menaquinone-6",
+            "Menaquinone-7",
+            "Menaquinone-8",
+            "Menaquinone-9",
+            "Menaquinone-10"
+          ],
+          "unidade": "ng/g",
+          "pagina": 3,
+          "linha_txt": 102,
+          "continua_amostra_da_linha_anterior": false,
+          "anotacao_lote_literal": null
+        },
+        {
+          "amostra_literal": "9. Organic Valley Butter",
+          "medicao": 2,
+          "valores_ng_g_literais": [
+            "210,49",
+            "0,00",
+            "82,47",
+            "0,00",
+            "0,00",
+            "0,00",
+            "0,00",
+            "0,00"
+          ],
+          "colunas_ordem": [
+            "Menaquinone-4",
+            "Menaquinone-5",
+            "Phylloquinone",
+            "Menaquinone-6",
+            "Menaquinone-7",
+            "Menaquinone-8",
+            "Menaquinone-9",
+            "Menaquinone-10"
+          ],
+          "unidade": "ng/g",
+          "pagina": 3,
+          "linha_txt": 103,
+          "continua_amostra_da_linha_anterior": true,
+          "anotacao_lote_literal": null
+        },
+        {
+          "amostra_literal": "10. Nature’s Promise Butter",
+          "medicao": 1,
+          "valores_ng_g_literais": [
+            "239,66",
+            "0,00",
+            "63,88",
+            "0,00",
+            "0,00",
+            "0,00",
+            "0,00",
+            "0,00"
+          ],
+          "colunas_ordem": [
+            "Menaquinone-4",
+            "Menaquinone-5",
+            "Phylloquinone",
+            "Menaquinone-6",
+            "Menaquinone-7",
+            "Menaquinone-8",
+            "Menaquinone-9",
+            "Menaquinone-10"
+          ],
+          "unidade": "ng/g",
+          "pagina": 3,
+          "linha_txt": 104,
+          "continua_amostra_da_linha_anterior": false,
+          "anotacao_lote_literal": null
+        },
+        {
+          "amostra_literal": "10. Nature’s Promise Butter",
+          "medicao": 2,
+          "valores_ng_g_literais": [
+            "197,77",
+            "0,00",
+            "56,67",
+            "0,00",
+            "0,00",
+            "0,00",
+            "0,00",
+            "0,00"
+          ],
+          "colunas_ordem": [
+            "Menaquinone-4",
+            "Menaquinone-5",
+            "Phylloquinone",
+            "Menaquinone-6",
+            "Menaquinone-7",
+            "Menaquinone-8",
+            "Menaquinone-9",
+            "Menaquinone-10"
+          ],
+          "unidade": "ng/g",
+          "pagina": 3,
+          "linha_txt": 105,
+          "continua_amostra_da_linha_anterior": true,
+          "anotacao_lote_literal": null
+        },
+        {
+          "amostra_literal": "11. FarmFriend Goat Butter",
+          "medicao": 1,
+          "valores_ng_g_literais": [
+            "110,43",
+            "0,00",
+            "89,25",
+            "0,00",
+            "0,00",
+            "0,00",
+            "0,00",
+            "0,00"
+          ],
+          "colunas_ordem": [
+            "Menaquinone-4",
+            "Menaquinone-5",
+            "Phylloquinone",
+            "Menaquinone-6",
+            "Menaquinone-7",
+            "Menaquinone-8",
+            "Menaquinone-9",
+            "Menaquinone-10"
+          ],
+          "unidade": "ng/g",
+          "pagina": 3,
+          "linha_txt": 106,
+          "continua_amostra_da_linha_anterior": false,
+          "anotacao_lote_literal": null
+        },
+        {
+          "amostra_literal": "11. FarmFriend Goat Butter",
+          "medicao": 2,
+          "valores_ng_g_literais": [
+            "111,20",
+            "0,00",
+            "94,86",
+            "0,00",
+            "0,00",
+            "0,00",
+            "0,00",
+            "0,00"
+          ],
+          "colunas_ordem": [
+            "Menaquinone-4",
+            "Menaquinone-5",
+            "Phylloquinone",
+            "Menaquinone-6",
+            "Menaquinone-7",
+            "Menaquinone-8",
+            "Menaquinone-9",
+            "Menaquinone-10"
+          ],
+          "unidade": "ng/g",
+          "pagina": 3,
+          "linha_txt": 107,
+          "continua_amostra_da_linha_anterior": true,
+          "anotacao_lote_literal": null
+        },
+        {
+          "amostra_literal": "12. Kerry Gold Butter",
+          "medicao": 1,
+          "valores_ng_g_literais": [
+            "134,84",
+            "0,00",
+            "83,90",
+            "0,00",
+            "0,00",
+            "0,00",
+            "0,00",
+            "0,00"
+          ],
+          "colunas_ordem": [
+            "Menaquinone-4",
+            "Menaquinone-5",
+            "Phylloquinone",
+            "Menaquinone-6",
+            "Menaquinone-7",
+            "Menaquinone-8",
+            "Menaquinone-9",
+            "Menaquinone-10"
+          ],
+          "unidade": "ng/g",
+          "pagina": 3,
+          "linha_txt": 108,
+          "continua_amostra_da_linha_anterior": false,
+          "anotacao_lote_literal": null
+        },
+        {
+          "amostra_literal": "12. Kerry Gold Butter",
+          "medicao": 2,
+          "valores_ng_g_literais": [
+            "138,05",
+            "0,00",
+            "84,94",
+            "0,00",
+            "0,00",
+            "0,00",
+            "0,00",
+            "0,00"
+          ],
+          "colunas_ordem": [
+            "Menaquinone-4",
+            "Menaquinone-5",
+            "Phylloquinone",
+            "Menaquinone-6",
+            "Menaquinone-7",
+            "Menaquinone-8",
+            "Menaquinone-9",
+            "Menaquinone-10"
+          ],
+          "unidade": "ng/g",
+          "pagina": 3,
+          "linha_txt": 109,
+          "continua_amostra_da_linha_anterior": true,
+          "anotacao_lote_literal": null
+        },
+        {
+          "amostra_literal": "13. Trickling springs Butter",
+          "medicao": 1,
+          "valores_ng_g_literais": [
+            "133,02",
+            "0,00",
+            "102,57",
+            "0,00",
+            "0,00",
+            "0,00",
+            "0,00",
+            "0,00"
+          ],
+          "colunas_ordem": [
+            "Menaquinone-4",
+            "Menaquinone-5",
+            "Phylloquinone",
+            "Menaquinone-6",
+            "Menaquinone-7",
+            "Menaquinone-8",
+            "Menaquinone-9",
+            "Menaquinone-10"
+          ],
+          "unidade": "ng/g",
+          "pagina": 3,
+          "linha_txt": 110,
+          "continua_amostra_da_linha_anterior": false,
+          "anotacao_lote_literal": null
+        },
+        {
+          "amostra_literal": "13. Trickling springs Butter",
+          "medicao": 2,
+          "valores_ng_g_literais": [
+            "138,31",
+            "0,00",
+            "102,94",
+            "0,00",
+            "0,00",
+            "0,00",
+            "0,00",
+            "0,00"
+          ],
+          "colunas_ordem": [
+            "Menaquinone-4",
+            "Menaquinone-5",
+            "Phylloquinone",
+            "Menaquinone-6",
+            "Menaquinone-7",
+            "Menaquinone-8",
+            "Menaquinone-9",
+            "Menaquinone-10"
+          ],
+          "unidade": "ng/g",
+          "pagina": 3,
+          "linha_txt": 111,
+          "continua_amostra_da_linha_anterior": true,
+          "anotacao_lote_literal": null
+        },
+        {
+          "amostra_literal": "14. Conventional egg yolks",
+          "medicao": 1,
+          "valores_ng_g_literais": [
+            "323,31",
+            "0,00",
+            "0,00",
+            "0,00",
+            "0,00",
+            "0,00",
+            "0,00",
+            "0,00"
+          ],
+          "colunas_ordem": [
+            "Menaquinone-4",
+            "Menaquinone-5",
+            "Phylloquinone",
+            "Menaquinone-6",
+            "Menaquinone-7",
+            "Menaquinone-8",
+            "Menaquinone-9",
+            "Menaquinone-10"
+          ],
+          "unidade": "ng/g",
+          "pagina": 3,
+          "linha_txt": 112,
+          "continua_amostra_da_linha_anterior": false,
+          "anotacao_lote_literal": null
+        },
+        {
+          "amostra_literal": "14. Conventional egg yolks",
+          "medicao": 2,
+          "valores_ng_g_literais": [
+            "310,91",
+            "0,00",
+            "0,00",
+            "0,00",
+            "0,00",
+            "0,00",
+            "0,00",
+            "0,00"
+          ],
+          "colunas_ordem": [
+            "Menaquinone-4",
+            "Menaquinone-5",
+            "Phylloquinone",
+            "Menaquinone-6",
+            "Menaquinone-7",
+            "Menaquinone-8",
+            "Menaquinone-9",
+            "Menaquinone-10"
+          ],
+          "unidade": "ng/g",
+          "pagina": 3,
+          "linha_txt": 113,
+          "continua_amostra_da_linha_anterior": true,
+          "anotacao_lote_literal": null
+        },
+        {
+          "amostra_literal": "15.Organic egg yolks",
+          "medicao": 1,
+          "valores_ng_g_literais": [
+            "302,40",
+            "14,60",
+            "61,85",
+            "0,00",
+            "0,00",
+            "0,00",
+            "0,00",
+            "0,00"
+          ],
+          "colunas_ordem": [
+            "Menaquinone-4",
+            "Menaquinone-5",
+            "Phylloquinone",
+            "Menaquinone-6",
+            "Menaquinone-7",
+            "Menaquinone-8",
+            "Menaquinone-9",
+            "Menaquinone-10"
+          ],
+          "unidade": "ng/g",
+          "pagina": 3,
+          "linha_txt": 114,
+          "continua_amostra_da_linha_anterior": false,
+          "anotacao_lote_literal": null
+        },
+        {
+          "amostra_literal": "15.Organic egg yolks",
+          "medicao": 2,
+          "valores_ng_g_literais": [
+            "337,61",
+            "15,33",
+            "63,50",
+            "0,00",
+            "0,00",
+            "0,00",
+            "0,00",
+            "0,00"
+          ],
+          "colunas_ordem": [
+            "Menaquinone-4",
+            "Menaquinone-5",
+            "Phylloquinone",
+            "Menaquinone-6",
+            "Menaquinone-7",
+            "Menaquinone-8",
+            "Menaquinone-9",
+            "Menaquinone-10"
+          ],
+          "unidade": "ng/g",
+          "pagina": 3,
+          "linha_txt": 115,
+          "continua_amostra_da_linha_anterior": true,
+          "anotacao_lote_literal": null
+        },
+        {
+          "amostra_literal": "16. PA Bowen Pasture Fed egg yolks",
+          "medicao": 1,
+          "valores_ng_g_literais": [
+            "353,48",
+            "14,96",
+            "55,84",
+            "7,38",
+            "0,00",
+            "0,00",
+            "0,00",
+            "0,00"
+          ],
+          "colunas_ordem": [
+            "Menaquinone-4",
+            "Menaquinone-5",
+            "Phylloquinone",
+            "Menaquinone-6",
+            "Menaquinone-7",
+            "Menaquinone-8",
+            "Menaquinone-9",
+            "Menaquinone-10"
+          ],
+          "unidade": "ng/g",
+          "pagina": 3,
+          "linha_txt": 116,
+          "continua_amostra_da_linha_anterior": false,
+          "anotacao_lote_literal": null
+        },
+        {
+          "amostra_literal": "16. PA Bowen Pasture Fed egg yolks",
+          "medicao": 2,
+          "valores_ng_g_literais": [
+            "349,62",
+            "16,10",
+            "56,52",
+            "7,60",
+            "0,00",
+            "0,00",
+            "0,00",
+            "0,00"
+          ],
+          "colunas_ordem": [
+            "Menaquinone-4",
+            "Menaquinone-5",
+            "Phylloquinone",
+            "Menaquinone-6",
+            "Menaquinone-7",
+            "Menaquinone-8",
+            "Menaquinone-9",
+            "Menaquinone-10"
+          ],
+          "unidade": "ng/g",
+          "pagina": 3,
+          "linha_txt": 117,
+          "continua_amostra_da_linha_anterior": true,
+          "anotacao_lote_literal": null
+        }
+      ],
+      "nao_calculamos": [
+        "Média das duas medições",
+        "Vitamina K total",
+        "Conversão para IU ou dose alimentar",
+        "Equivalência a amostras UBE com nomes parecidos"
+      ],
+      "limites": [
+        "Duas medições analíticas não comprovam duas amostras biológicas independentes",
+        "0,00 mantido literalmente; sem limite de quantificação, não afirmar ausência absoluta",
+        "HPLC é mencionado, mas procedimento de preparo/extrator/calibração/validação não apresentado",
+        "Datas do relatório 2015 e rodapé 2023/2024 preservadas como objetos distintos"
+      ]
+    },
+    {
+      "id_arquivo": "minKMeasurements120315-WestonPriceFoundation-foodsamples1",
+      "sample_code_literal": "120315-WestonPriceFoundation-food samples 1",
+      "date_literal": "25-06-2015",
+      "data_analyzed_literal": "25-06-2015",
+      "HPLC_run_literal": "05-06-2015 till 24-06-2015",
+      "HPLC_field_literal": "1",
+      "amostras_declaradas": 15,
+      "nomes_na_tabela": 15,
+      "descricao_amostras_literal": "Nr 1 till 15",
+      "campo_unidade_declara_entrada": "unknown",
+      "unidade_resultado": "ng/g em cada uma das oito colunas",
+      "replicacao_declarada": "duplicate",
+      "colunas_ordem": [
+        "Menaquinone-4",
+        "Menaquinone-5",
+        "Phylloquinone",
+        "Menaquinone-6",
+        "Menaquinone-7",
+        "Menaquinone-8",
+        "Menaquinone-9",
+        "Menaquinone-10"
+      ],
+      "linhas_medicoes": [
+        {
+          "amostra_literal": "1. Tallow,Convential",
+          "medicao": 1,
+          "valores_ng_g_literais": [
+            "66,60",
+            "0,00",
+            "26,31",
+            "0,00",
+            "0,00",
+            "0,00",
+            "0,00",
+            "0,00"
+          ],
+          "colunas_ordem": [
+            "Menaquinone-4",
+            "Menaquinone-5",
+            "Phylloquinone",
+            "Menaquinone-6",
+            "Menaquinone-7",
+            "Menaquinone-8",
+            "Menaquinone-9",
+            "Menaquinone-10"
+          ],
+          "unidade": "ng/g",
+          "pagina": 2,
+          "linha_txt": 70,
+          "continua_amostra_da_linha_anterior": false,
+          "anotacao_lote_literal": null
+        },
+        {
+          "amostra_literal": "1. Tallow,Convential",
+          "medicao": 2,
+          "valores_ng_g_literais": [
+            "50,65",
+            "0,00",
+            "24,76",
+            "0,00",
+            "0,00",
+            "0,00",
+            "0,00",
+            "0,00"
+          ],
+          "colunas_ordem": [
+            "Menaquinone-4",
+            "Menaquinone-5",
+            "Phylloquinone",
+            "Menaquinone-6",
+            "Menaquinone-7",
+            "Menaquinone-8",
+            "Menaquinone-9",
+            "Menaquinone-10"
+          ],
+          "unidade": "ng/g",
+          "pagina": 2,
+          "linha_txt": 71,
+          "continua_amostra_da_linha_anterior": true,
+          "anotacao_lote_literal": null
+        },
+        {
+          "amostra_literal": "2. Tallow, Pastured",
+          "medicao": 1,
+          "valores_ng_g_literais": [
+            "95,86",
+            "0,00",
+            "127,33",
+            "0,00",
+            "0,00",
+            "0,00",
+            "0,00",
+            "0,00"
+          ],
+          "colunas_ordem": [
+            "Menaquinone-4",
+            "Menaquinone-5",
+            "Phylloquinone",
+            "Menaquinone-6",
+            "Menaquinone-7",
+            "Menaquinone-8",
+            "Menaquinone-9",
+            "Menaquinone-10"
+          ],
+          "unidade": "ng/g",
+          "pagina": 2,
+          "linha_txt": 72,
+          "continua_amostra_da_linha_anterior": false,
+          "anotacao_lote_literal": null
+        },
+        {
+          "amostra_literal": "2. Tallow, Pastured",
+          "medicao": 2,
+          "valores_ng_g_literais": [
+            "67,40",
+            "0,00",
+            "91,39",
+            "0,00",
+            "0,00",
+            "0,00",
+            "0,00",
+            "0,00"
+          ],
+          "colunas_ordem": [
+            "Menaquinone-4",
+            "Menaquinone-5",
+            "Phylloquinone",
+            "Menaquinone-6",
+            "Menaquinone-7",
+            "Menaquinone-8",
+            "Menaquinone-9",
+            "Menaquinone-10"
+          ],
+          "unidade": "ng/g",
+          "pagina": 2,
+          "linha_txt": 73,
+          "continua_amostra_da_linha_anterior": true,
+          "anotacao_lote_literal": null
+        },
+        {
+          "amostra_literal": "3. Duck Fat, Free range",
+          "medicao": 1,
+          "valores_ng_g_literais": [
+            "1173,34",
+            "0,00",
+            "0,00",
+            "0,00",
+            "0,00",
+            "0,00",
+            "0,00",
+            "0,00"
+          ],
+          "colunas_ordem": [
+            "Menaquinone-4",
+            "Menaquinone-5",
+            "Phylloquinone",
+            "Menaquinone-6",
+            "Menaquinone-7",
+            "Menaquinone-8",
+            "Menaquinone-9",
+            "Menaquinone-10"
+          ],
+          "unidade": "ng/g",
+          "pagina": 2,
+          "linha_txt": 74,
+          "continua_amostra_da_linha_anterior": false,
+          "anotacao_lote_literal": null
+        },
+        {
+          "amostra_literal": "3. Duck Fat, Free range",
+          "medicao": 2,
+          "valores_ng_g_literais": [
+            "1181,66",
+            "0,00",
+            "0,00",
+            "0,00",
+            "0,00",
+            "0,00",
+            "0,00",
+            "0,00"
+          ],
+          "colunas_ordem": [
+            "Menaquinone-4",
+            "Menaquinone-5",
+            "Phylloquinone",
+            "Menaquinone-6",
+            "Menaquinone-7",
+            "Menaquinone-8",
+            "Menaquinone-9",
+            "Menaquinone-10"
+          ],
+          "unidade": "ng/g",
+          "pagina": 2,
+          "linha_txt": 75,
+          "continua_amostra_da_linha_anterior": true,
+          "anotacao_lote_literal": null
+        },
+        {
+          "amostra_literal": "4. Lard, Smithfield",
+          "medicao": 1,
+          "valores_ng_g_literais": [
+            "130,69",
+            "0,00",
+            "6,20",
+            "0,00",
+            "0,00",
+            "0,00",
+            "0,00",
+            "0,00"
+          ],
+          "colunas_ordem": [
+            "Menaquinone-4",
+            "Menaquinone-5",
+            "Phylloquinone",
+            "Menaquinone-6",
+            "Menaquinone-7",
+            "Menaquinone-8",
+            "Menaquinone-9",
+            "Menaquinone-10"
+          ],
+          "unidade": "ng/g",
+          "pagina": 2,
+          "linha_txt": 76,
+          "continua_amostra_da_linha_anterior": false,
+          "anotacao_lote_literal": null
+        },
+        {
+          "amostra_literal": "4. Lard, Smithfield",
+          "medicao": 2,
+          "valores_ng_g_literais": [
+            "138,52",
+            "0,00",
+            "6,07",
+            "0,00",
+            "0,00",
+            "0,00",
+            "0,00",
+            "0,00"
+          ],
+          "colunas_ordem": [
+            "Menaquinone-4",
+            "Menaquinone-5",
+            "Phylloquinone",
+            "Menaquinone-6",
+            "Menaquinone-7",
+            "Menaquinone-8",
+            "Menaquinone-9",
+            "Menaquinone-10"
+          ],
+          "unidade": "ng/g",
+          "pagina": 2,
+          "linha_txt": 77,
+          "continua_amostra_da_linha_anterior": true,
+          "anotacao_lote_literal": null
+        },
+        {
+          "amostra_literal": "5. Lard, Pastured",
+          "medicao": 1,
+          "valores_ng_g_literais": [
+            "209,31",
+            "0,00",
+            "11,71",
+            "0,00",
+            "0,00",
+            "0,00",
+            "0,00",
+            "0,00"
+          ],
+          "colunas_ordem": [
+            "Menaquinone-4",
+            "Menaquinone-5",
+            "Phylloquinone",
+            "Menaquinone-6",
+            "Menaquinone-7",
+            "Menaquinone-8",
+            "Menaquinone-9",
+            "Menaquinone-10"
+          ],
+          "unidade": "ng/g",
+          "pagina": 2,
+          "linha_txt": 78,
+          "continua_amostra_da_linha_anterior": false,
+          "anotacao_lote_literal": null
+        },
+        {
+          "amostra_literal": "5. Lard, Pastured",
+          "medicao": 2,
+          "valores_ng_g_literais": [
+            "207,36",
+            "0,00",
+            "10,83",
+            "0,00",
+            "0,00",
+            "0,00",
+            "0,00",
+            "0,00"
+          ],
+          "colunas_ordem": [
+            "Menaquinone-4",
+            "Menaquinone-5",
+            "Phylloquinone",
+            "Menaquinone-6",
+            "Menaquinone-7",
+            "Menaquinone-8",
+            "Menaquinone-9",
+            "Menaquinone-10"
+          ],
+          "unidade": "ng/g",
+          "pagina": 2,
+          "linha_txt": 79,
+          "continua_amostra_da_linha_anterior": true,
+          "anotacao_lote_literal": null
+        },
+        {
+          "amostra_literal": "6. Amish Raw Butter",
+          "medicao": 1,
+          "valores_ng_g_literais": [
+            "90,39",
+            "0,00",
+            "87,30",
+            "0,00",
+            "0,00",
+            "0,00",
+            "0,00",
+            "0,00"
+          ],
+          "colunas_ordem": [
+            "Menaquinone-4",
+            "Menaquinone-5",
+            "Phylloquinone",
+            "Menaquinone-6",
+            "Menaquinone-7",
+            "Menaquinone-8",
+            "Menaquinone-9",
+            "Menaquinone-10"
+          ],
+          "unidade": "ng/g",
+          "pagina": 2,
+          "linha_txt": 80,
+          "continua_amostra_da_linha_anterior": false,
+          "anotacao_lote_literal": null
+        },
+        {
+          "amostra_literal": "6. Amish Raw Butter",
+          "medicao": 2,
+          "valores_ng_g_literais": [
+            "91,00",
+            "0,00",
+            "88,66",
+            "0,00",
+            "0,00",
+            "0,00",
+            "0,00",
+            "0,00"
+          ],
+          "colunas_ordem": [
+            "Menaquinone-4",
+            "Menaquinone-5",
+            "Phylloquinone",
+            "Menaquinone-6",
+            "Menaquinone-7",
+            "Menaquinone-8",
+            "Menaquinone-9",
+            "Menaquinone-10"
+          ],
+          "unidade": "ng/g",
+          "pagina": 2,
+          "linha_txt": 81,
+          "continua_amostra_da_linha_anterior": true,
+          "anotacao_lote_literal": null
+        },
+        {
+          "amostra_literal": "7. Amish Raw Cultured Butter",
+          "medicao": 1,
+          "valores_ng_g_literais": [
+            "145,66",
+            "0,00",
+            "107,41",
+            "0,00",
+            "0,00",
+            "0,00",
+            "0,00",
+            "0,00"
+          ],
+          "colunas_ordem": [
+            "Menaquinone-4",
+            "Menaquinone-5",
+            "Phylloquinone",
+            "Menaquinone-6",
+            "Menaquinone-7",
+            "Menaquinone-8",
+            "Menaquinone-9",
+            "Menaquinone-10"
+          ],
+          "unidade": "ng/g",
+          "pagina": 2,
+          "linha_txt": 82,
+          "continua_amostra_da_linha_anterior": false,
+          "anotacao_lote_literal": null
+        },
+        {
+          "amostra_literal": "7. Amish Raw Cultured Butter",
+          "medicao": 2,
+          "valores_ng_g_literais": [
+            "143,86",
+            "0,00",
+            "106,80",
+            "0,00",
+            "0,00",
+            "0,00",
+            "0,00",
+            "0,00"
+          ],
+          "colunas_ordem": [
+            "Menaquinone-4",
+            "Menaquinone-5",
+            "Phylloquinone",
+            "Menaquinone-6",
+            "Menaquinone-7",
+            "Menaquinone-8",
+            "Menaquinone-9",
+            "Menaquinone-10"
+          ],
+          "unidade": "ng/g",
+          "pagina": 2,
+          "linha_txt": 83,
+          "continua_amostra_da_linha_anterior": true,
+          "anotacao_lote_literal": null
+        },
+        {
+          "amostra_literal": "8. Pure Indian Ghee",
+          "medicao": 1,
+          "valores_ng_g_literais": [
+            "347,90",
+            "0,00",
+            "89,29",
+            "0,00",
+            "0,00",
+            "0,00",
+            "0,00",
+            "0,00"
+          ],
+          "colunas_ordem": [
+            "Menaquinone-4",
+            "Menaquinone-5",
+            "Phylloquinone",
+            "Menaquinone-6",
+            "Menaquinone-7",
+            "Menaquinone-8",
+            "Menaquinone-9",
+            "Menaquinone-10"
+          ],
+          "unidade": "ng/g",
+          "pagina": 2,
+          "linha_txt": 84,
+          "continua_amostra_da_linha_anterior": false,
+          "anotacao_lote_literal": null
+        },
+        {
+          "amostra_literal": "8. Pure Indian Ghee",
+          "medicao": 2,
+          "valores_ng_g_literais": [
+            "367,45",
+            "0,00",
+            "95,36",
+            "0,00",
+            "0,00",
+            "0,00",
+            "0,00",
+            "0,00"
+          ],
+          "colunas_ordem": [
+            "Menaquinone-4",
+            "Menaquinone-5",
+            "Phylloquinone",
+            "Menaquinone-6",
+            "Menaquinone-7",
+            "Menaquinone-8",
+            "Menaquinone-9",
+            "Menaquinone-10"
+          ],
+          "unidade": "ng/g",
+          "pagina": 2,
+          "linha_txt": 85,
+          "continua_amostra_da_linha_anterior": true,
+          "anotacao_lote_literal": null
+        },
+        {
+          "amostra_literal": "9. Purity Farms Ghee",
+          "medicao": 1,
+          "valores_ng_g_literais": [
+            "268,37",
+            "0,00",
+            "102,78",
+            "0,00",
+            "0,00",
+            "0,00",
+            "0,00",
+            "0,00"
+          ],
+          "colunas_ordem": [
+            "Menaquinone-4",
+            "Menaquinone-5",
+            "Phylloquinone",
+            "Menaquinone-6",
+            "Menaquinone-7",
+            "Menaquinone-8",
+            "Menaquinone-9",
+            "Menaquinone-10"
+          ],
+          "unidade": "ng/g",
+          "pagina": 2,
+          "linha_txt": 86,
+          "continua_amostra_da_linha_anterior": false,
+          "anotacao_lote_literal": null
+        },
+        {
+          "amostra_literal": "9. Purity Farms Ghee",
+          "medicao": 2,
+          "valores_ng_g_literais": [
+            "279,08",
+            "0,00",
+            "107,10",
+            "0,00",
+            "0,00",
+            "0,00",
+            "0,00",
+            "0,00"
+          ],
+          "colunas_ordem": [
+            "Menaquinone-4",
+            "Menaquinone-5",
+            "Phylloquinone",
+            "Menaquinone-6",
+            "Menaquinone-7",
+            "Menaquinone-8",
+            "Menaquinone-9",
+            "Menaquinone-10"
+          ],
+          "unidade": "ng/g",
+          "pagina": 3,
+          "linha_txt": 101,
+          "continua_amostra_da_linha_anterior": true,
+          "anotacao_lote_literal": null
+        },
+        {
+          "amostra_literal": "10. Extra Virgin Butter Oil",
+          "medicao": 1,
+          "valores_ng_g_literais": [
+            "263,70",
+            "0,00",
+            "103,19",
+            "0,00",
+            "0,00",
+            "0,00",
+            "0,00",
+            "0,00"
+          ],
+          "colunas_ordem": [
+            "Menaquinone-4",
+            "Menaquinone-5",
+            "Phylloquinone",
+            "Menaquinone-6",
+            "Menaquinone-7",
+            "Menaquinone-8",
+            "Menaquinone-9",
+            "Menaquinone-10"
+          ],
+          "unidade": "ng/g",
+          "pagina": 3,
+          "linha_txt": 102,
+          "continua_amostra_da_linha_anterior": false,
+          "anotacao_lote_literal": null
+        },
+        {
+          "amostra_literal": "10. Extra Virgin Butter Oil",
+          "medicao": 2,
+          "valores_ng_g_literais": [
+            "255,88",
+            "0,00",
+            "101,84",
+            "0,00",
+            "0,00",
+            "0,00",
+            "0,00",
+            "0,00"
+          ],
+          "colunas_ordem": [
+            "Menaquinone-4",
+            "Menaquinone-5",
+            "Phylloquinone",
+            "Menaquinone-6",
+            "Menaquinone-7",
+            "Menaquinone-8",
+            "Menaquinone-9",
+            "Menaquinone-10"
+          ],
+          "unidade": "ng/g",
+          "pagina": 3,
+          "linha_txt": 103,
+          "continua_amostra_da_linha_anterior": true,
+          "anotacao_lote_literal": null
+        },
+        {
+          "amostra_literal": "11. Green Pastures Butter Oil, Semi-solid Fraction",
+          "medicao": 1,
+          "valores_ng_g_literais": [
+            "204,80",
+            "0,00",
+            "85,80",
+            "0,00",
+            "0,00",
+            "0,00",
+            "0,00",
+            "0,00"
+          ],
+          "colunas_ordem": [
+            "Menaquinone-4",
+            "Menaquinone-5",
+            "Phylloquinone",
+            "Menaquinone-6",
+            "Menaquinone-7",
+            "Menaquinone-8",
+            "Menaquinone-9",
+            "Menaquinone-10"
+          ],
+          "unidade": "ng/g",
+          "pagina": 3,
+          "linha_txt": 104,
+          "continua_amostra_da_linha_anterior": false,
+          "anotacao_lote_literal": null
+        },
+        {
+          "amostra_literal": "11. Green Pastures Butter Oil, Semi-solid Fraction",
+          "medicao": 2,
+          "valores_ng_g_literais": [
+            "200,28",
+            "0,00",
+            "85,16",
+            "0,00",
+            "0,00",
+            "0,00",
+            "0,00",
+            "0,00"
+          ],
+          "colunas_ordem": [
+            "Menaquinone-4",
+            "Menaquinone-5",
+            "Phylloquinone",
+            "Menaquinone-6",
+            "Menaquinone-7",
+            "Menaquinone-8",
+            "Menaquinone-9",
+            "Menaquinone-10"
+          ],
+          "unidade": "ng/g",
+          "pagina": 3,
+          "linha_txt": 105,
+          "continua_amostra_da_linha_anterior": true,
+          "anotacao_lote_literal": null
+        },
+        {
+          "amostra_literal": "12. Green Pastures Butter Oil, Liquid Fraction",
+          "medicao": 1,
+          "valores_ng_g_literais": [
+            "203,30",
+            "0,00",
+            "86,16",
+            "0,00",
+            "0,00",
+            "0,00",
+            "0,00",
+            "0,00"
+          ],
+          "colunas_ordem": [
+            "Menaquinone-4",
+            "Menaquinone-5",
+            "Phylloquinone",
+            "Menaquinone-6",
+            "Menaquinone-7",
+            "Menaquinone-8",
+            "Menaquinone-9",
+            "Menaquinone-10"
+          ],
+          "unidade": "ng/g",
+          "pagina": 3,
+          "linha_txt": 106,
+          "continua_amostra_da_linha_anterior": false,
+          "anotacao_lote_literal": null
+        },
+        {
+          "amostra_literal": "12. Green Pastures Butter Oil, Liquid Fraction",
+          "medicao": 2,
+          "valores_ng_g_literais": [
+            "196,37",
+            "0,00",
+            "83,30",
+            "0,00",
+            "0,00",
+            "0,00",
+            "0,00",
+            "0,00"
+          ],
+          "colunas_ordem": [
+            "Menaquinone-4",
+            "Menaquinone-5",
+            "Phylloquinone",
+            "Menaquinone-6",
+            "Menaquinone-7",
+            "Menaquinone-8",
+            "Menaquinone-9",
+            "Menaquinone-10"
+          ],
+          "unidade": "ng/g",
+          "pagina": 3,
+          "linha_txt": 107,
+          "continua_amostra_da_linha_anterior": true,
+          "anotacao_lote_literal": null
+        },
+        {
+          "amostra_literal": "13. Blue Ice, Fermented",
+          "medicao": 1,
+          "valores_ng_g_literais": [
+            "1,83",
+            "0,00",
+            "5,07",
+            "2,46",
+            "0,00",
+            "0,97",
+            "0,00",
+            "0,00"
+          ],
+          "colunas_ordem": [
+            "Menaquinone-4",
+            "Menaquinone-5",
+            "Phylloquinone",
+            "Menaquinone-6",
+            "Menaquinone-7",
+            "Menaquinone-8",
+            "Menaquinone-9",
+            "Menaquinone-10"
+          ],
+          "unidade": "ng/g",
+          "pagina": 3,
+          "linha_txt": 108,
+          "continua_amostra_da_linha_anterior": false,
+          "anotacao_lote_literal": null
+        },
+        {
+          "amostra_literal": "13. Blue Ice, Fermented",
+          "medicao": 2,
+          "valores_ng_g_literais": [
+            "1,68",
+            "0,00",
+            "4,72",
+            "2,27",
+            "0,00",
+            "1,05",
+            "0,00",
+            "0,00"
+          ],
+          "colunas_ordem": [
+            "Menaquinone-4",
+            "Menaquinone-5",
+            "Phylloquinone",
+            "Menaquinone-6",
+            "Menaquinone-7",
+            "Menaquinone-8",
+            "Menaquinone-9",
+            "Menaquinone-10"
+          ],
+          "unidade": "ng/g",
+          "pagina": 3,
+          "linha_txt": 109,
+          "continua_amostra_da_linha_anterior": true,
+          "anotacao_lote_literal": null
+        },
+        {
+          "amostra_literal": "14. Rosita, Extra Virgin",
+          "medicao": 1,
+          "valores_ng_g_literais": [
+            "8,90",
+            "0,00",
+            "6,28",
+            "3,42",
+            "0,89",
+            "1,47",
+            "0,00",
+            "0,00"
+          ],
+          "colunas_ordem": [
+            "Menaquinone-4",
+            "Menaquinone-5",
+            "Phylloquinone",
+            "Menaquinone-6",
+            "Menaquinone-7",
+            "Menaquinone-8",
+            "Menaquinone-9",
+            "Menaquinone-10"
+          ],
+          "unidade": "ng/g",
+          "pagina": 3,
+          "linha_txt": 110,
+          "continua_amostra_da_linha_anterior": false,
+          "anotacao_lote_literal": null
+        },
+        {
+          "amostra_literal": "14. Rosita, Extra Virgin",
+          "medicao": 2,
+          "valores_ng_g_literais": [
+            "9,92",
+            "0,00",
+            "6,89",
+            "3,29",
+            "1,00",
+            "1,64",
+            "0,00",
+            "0,00"
+          ],
+          "colunas_ordem": [
+            "Menaquinone-4",
+            "Menaquinone-5",
+            "Phylloquinone",
+            "Menaquinone-6",
+            "Menaquinone-7",
+            "Menaquinone-8",
+            "Menaquinone-9",
+            "Menaquinone-10"
+          ],
+          "unidade": "ng/g",
+          "pagina": 3,
+          "linha_txt": 111,
+          "continua_amostra_da_linha_anterior": true,
+          "anotacao_lote_literal": null
+        },
+        {
+          "amostra_literal": "15. Nordic Naturals",
+          "medicao": 1,
+          "valores_ng_g_literais": [
+            "181,12",
+            "0,00",
+            "304,84",
+            "0,00",
+            "0,00",
+            "0,00",
+            "0,00",
+            "0,00"
+          ],
+          "colunas_ordem": [
+            "Menaquinone-4",
+            "Menaquinone-5",
+            "Phylloquinone",
+            "Menaquinone-6",
+            "Menaquinone-7",
+            "Menaquinone-8",
+            "Menaquinone-9",
+            "Menaquinone-10"
+          ],
+          "unidade": "ng/g",
+          "pagina": 3,
+          "linha_txt": 112,
+          "continua_amostra_da_linha_anterior": false,
+          "anotacao_lote_literal": null
+        },
+        {
+          "amostra_literal": "15. Nordic Naturals",
+          "medicao": 2,
+          "valores_ng_g_literais": [
+            "200,60",
+            "0,00",
+            "329,09",
+            "0,00",
+            "0,00",
+            "0,00",
+            "0,00",
+            "0,00"
+          ],
+          "colunas_ordem": [
+            "Menaquinone-4",
+            "Menaquinone-5",
+            "Phylloquinone",
+            "Menaquinone-6",
+            "Menaquinone-7",
+            "Menaquinone-8",
+            "Menaquinone-9",
+            "Menaquinone-10"
+          ],
+          "unidade": "ng/g",
+          "pagina": 3,
+          "linha_txt": 113,
+          "continua_amostra_da_linha_anterior": true,
+          "anotacao_lote_literal": null
+        }
+      ],
+      "nao_calculamos": [
+        "Média das duas medições",
+        "Vitamina K total",
+        "Conversão para IU ou dose alimentar",
+        "Equivalência a amostras UBE com nomes parecidos"
+      ],
+      "limites": [
+        "Duas medições analíticas não comprovam duas amostras biológicas independentes",
+        "0,00 mantido literalmente; sem limite de quantificação, não afirmar ausência absoluta",
+        "HPLC é mencionado, mas procedimento de preparo/extrator/calibração/validação não apresentado",
+        "Datas do relatório 2015 e rodapé 2023/2024 preservadas como objetos distintos"
+      ]
+    }
+  ]
+}

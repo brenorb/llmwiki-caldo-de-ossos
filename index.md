@@ -396,3 +396,6 @@
 
 - [Wise Traditions: dez ASRs EN completos, versões 243–230 selecionadas](wiki/fontes/wapf-audio-en10b-leituras.md)
 - [Caldo na slow cooker, gravy/sopas e menções dos dez ASRs](wiki/temas/receitas-wapf-audio-en10b.md)
+
+- [WAPF:44laudos de vitaminas A/D/K, unidades e limites](wiki/fontes/wapf-laudos44-vitaminas.md)
+- [Tabelas completas:239resultadosUBE e80mediçõesVitaK](wiki/temas/resultados-wapf-laudos44.md)

@@ -1,0 +1,3095 @@
+{
+  "tipo": "Dados factuais, não receita ou orientação clínica",
+  "objetos": 41,
+  "novos39_certificados_UBE": 36,
+  "remissoes5": 5,
+  "resultados_total": 239,
+  "regra": "Valores mantidos na unidade de origem, grafia Not-Detected/Not Detected e painel próprio. Sem transferência por lote/ID/nome.",
+  "items": [
+    {
+      "id_arquivo": "1510005-1",
+      "test_id_literal": "1510005-1",
+      "amostra_literal": "Oysters",
+      "report_date_literal": "11/03/15",
+      "report_no_literal": "342738-10005 (1)",
+      "sample_lot_literal": "1",
+      "linhas_tabela": [
+        {
+          "analise_literal": "Vitamin A",
+          "claim_literal": "NA",
+          "metodo_literal": "HPLC",
+          "resultado_literal": "Not-Detected",
+          "valor_numerico": null,
+          "unidade": null,
+          "nao_detectado": true,
+          "linha_txt": 14,
+          "pagina": 1
+        },
+        {
+          "analise_literal": "Vitamin A Acetate",
+          "claim_literal": "NA",
+          "metodo_literal": "HPLC",
+          "resultado_literal": "Not-Detected",
+          "valor_numerico": null,
+          "unidade": null,
+          "nao_detectado": true,
+          "linha_txt": 16,
+          "pagina": 1
+        },
+        {
+          "analise_literal": "Vitamin A Palmitate",
+          "claim_literal": "NA",
+          "metodo_literal": "HPLC",
+          "resultado_literal": "100 IU/100 g",
+          "valor_numerico": 100,
+          "unidade": "IU/100 g",
+          "nao_detectado": false,
+          "linha_txt": 18,
+          "pagina": 1
+        },
+        {
+          "analise_literal": "Total Vitamin A (as Retinol)",
+          "claim_literal": "NA",
+          "metodo_literal": "Calculated",
+          "resultado_literal": "34 IU/100 g",
+          "valor_numerico": 34,
+          "unidade": "IU/100 g",
+          "nao_detectado": false,
+          "linha_txt": 20,
+          "pagina": 1
+        },
+        {
+          "analise_literal": "Vitamin D2",
+          "claim_literal": "NA",
+          "metodo_literal": "HPLC",
+          "resultado_literal": "Not-Detected",
+          "valor_numerico": null,
+          "unidade": null,
+          "nao_detectado": true,
+          "linha_txt": 22,
+          "pagina": 1
+        },
+        {
+          "analise_literal": "Vitamin D3",
+          "claim_literal": "NA",
+          "metodo_literal": "HPLC",
+          "resultado_literal": "400 IU/100 g",
+          "valor_numerico": 400,
+          "unidade": "IU/100 g",
+          "nao_detectado": false,
+          "linha_txt": 24,
+          "pagina": 1
+        }
+      ],
+      "prova_anterior_sha256": "632f8e15bb4ee4095543eb25b841f48e6181b0a1b46be590184a386360891292",
+      "leitura_nova": false
+    },
+    {
+      "id_arquivo": "1510005-10",
+      "test_id_literal": "1510005-10",
+      "amostra_literal": "Purity Farms Ghee",
+      "report_date_literal": "11/03/15",
+      "report_no_literal": "342738-10005 (10)",
+      "sample_lot_literal": "10",
+      "linhas_tabela": [
+        {
+          "analise_literal": "Vitamin A",
+          "claim_literal": "NA",
+          "metodo_literal": "HPLC",
+          "resultado_literal": "200 IU/100 g",
+          "valor_numerico": 200,
+          "unidade": "IU/100 g",
+          "nao_detectado": false,
+          "linha_txt": 14,
+          "pagina": 1
+        },
+        {
+          "analise_literal": "Vitamin A Acetate",
+          "claim_literal": "NA",
+          "metodo_literal": "HPLC",
+          "resultado_literal": "Not-Detected",
+          "valor_numerico": null,
+          "unidade": null,
+          "nao_detectado": true,
+          "linha_txt": 16,
+          "pagina": 1
+        },
+        {
+          "analise_literal": "Vitamin A Palmitate",
+          "claim_literal": "NA",
+          "metodo_literal": "HPLC",
+          "resultado_literal": "18,400 IU/100 g",
+          "valor_numerico": 18400,
+          "unidade": "IU/100 g",
+          "nao_detectado": false,
+          "linha_txt": 18,
+          "pagina": 1
+        },
+        {
+          "analise_literal": "Total Vitamin A (as Retinol)",
+          "claim_literal": "NA",
+          "metodo_literal": "Calculated",
+          "resultado_literal": "10,200 IU/100 g",
+          "valor_numerico": 10200,
+          "unidade": "IU/100 g",
+          "nao_detectado": false,
+          "linha_txt": 20,
+          "pagina": 1
+        },
+        {
+          "analise_literal": "Vitamin D2",
+          "claim_literal": "NA",
+          "metodo_literal": "HPLC",
+          "resultado_literal": "Not-Detected",
+          "valor_numerico": null,
+          "unidade": null,
+          "nao_detectado": true,
+          "linha_txt": 22,
+          "pagina": 1
+        },
+        {
+          "analise_literal": "Vitamin D3",
+          "claim_literal": "NA",
+          "metodo_literal": "HPLC",
+          "resultado_literal": "Not-Detected",
+          "valor_numerico": null,
+          "unidade": null,
+          "nao_detectado": true,
+          "linha_txt": 24,
+          "pagina": 1
+        }
+      ],
+      "prova_anterior_sha256": "632f8e15bb4ee4095543eb25b841f48e6181b0a1b46be590184a386360891292",
+      "leitura_nova": false
+    },
+    {
+      "id_arquivo": "1510005-11",
+      "test_id_literal": "1510005-11",
+      "amostra_literal": "Extra Virgin Butter Oil",
+      "report_date_literal": "11/03/15",
+      "report_no_literal": "342738-10005 (11)",
+      "sample_lot_literal": "11",
+      "linhas_tabela": [
+        {
+          "analise_literal": "Vitamin A",
+          "claim_literal": "NA",
+          "metodo_literal": "HPLC",
+          "resultado_literal": "100 IU/100 g",
+          "valor_numerico": 100,
+          "unidade": "IU/100 g",
+          "nao_detectado": false,
+          "linha_txt": 14,
+          "pagina": 1
+        },
+        {
+          "analise_literal": "Vitamin A Acetate",
+          "claim_literal": "NA",
+          "metodo_literal": "HPLC",
+          "resultado_literal": "Not-Detected",
+          "valor_numerico": null,
+          "unidade": null,
+          "nao_detectado": true,
+          "linha_txt": 16,
+          "pagina": 1
+        },
+        {
+          "analise_literal": "Vitamin A Palmitate",
+          "claim_literal": "NA",
+          "metodo_literal": "HPLC",
+          "resultado_literal": "15,400 IU/100 g",
+          "valor_numerico": 15400,
+          "unidade": "IU/100 g",
+          "nao_detectado": false,
+          "linha_txt": 18,
+          "pagina": 1
+        },
+        {
+          "analise_literal": "Total Vitamin A (as Retinol)",
+          "claim_literal": "NA",
+          "metodo_literal": "Calculated",
+          "resultado_literal": "8,600 IU/100 g",
+          "valor_numerico": 8600,
+          "unidade": "IU/100 g",
+          "nao_detectado": false,
+          "linha_txt": 20,
+          "pagina": 1
+        },
+        {
+          "analise_literal": "Vitamin D2",
+          "claim_literal": "NA",
+          "metodo_literal": "HPLC",
+          "resultado_literal": "Not-Detected",
+          "valor_numerico": null,
+          "unidade": null,
+          "nao_detectado": true,
+          "linha_txt": 22,
+          "pagina": 1
+        },
+        {
+          "analise_literal": "Vitamin D3",
+          "claim_literal": "NA",
+          "metodo_literal": "HPLC",
+          "resultado_literal": "Not-Detected",
+          "valor_numerico": null,
+          "unidade": null,
+          "nao_detectado": true,
+          "linha_txt": 24,
+          "pagina": 1
+        }
+      ],
+      "prova_anterior_sha256": "632f8e15bb4ee4095543eb25b841f48e6181b0a1b46be590184a386360891292",
+      "leitura_nova": false
+    },
+    {
+      "id_arquivo": "1510005-12",
+      "test_id_literal": "1510005-12",
+      "amostra_literal": "Blue Ice Fermented Cod Liver Oil",
+      "report_date_literal": "11/03/15",
+      "report_no_literal": "342738-10005 (12)",
+      "sample_lot_literal": "12",
+      "linhas_tabela": [
+        {
+          "analise_literal": "Vitamin A",
+          "claim_literal": "NA",
+          "metodo_literal": "HPLC",
+          "resultado_literal": "5,600 IU/100 g",
+          "valor_numerico": 5600,
+          "unidade": "IU/100 g",
+          "nao_detectado": false,
+          "linha_txt": 14,
+          "pagina": 1
+        },
+        {
+          "analise_literal": "Vitamin A Acetate",
+          "claim_literal": "NA",
+          "metodo_literal": "HPLC",
+          "resultado_literal": "Not-Detected",
+          "valor_numerico": null,
+          "unidade": null,
+          "nao_detectado": true,
+          "linha_txt": 16,
+          "pagina": 1
+        },
+        {
+          "analise_literal": "Vitamin A Palmitate",
+          "claim_literal": "NA",
+          "metodo_literal": "HPLC",
+          "resultado_literal": "116,000 IU/100 g",
+          "valor_numerico": 116000,
+          "unidade": "IU/100 g",
+          "nao_detectado": false,
+          "linha_txt": 18,
+          "pagina": 1
+        },
+        {
+          "analise_literal": "Total Vitamin A (as Retinol)",
+          "claim_literal": "NA",
+          "metodo_literal": "Calculated",
+          "resultado_literal": "68,900 IU/100 g",
+          "valor_numerico": 68900,
+          "unidade": "IU/100 g",
+          "nao_detectado": false,
+          "linha_txt": 20,
+          "pagina": 1
+        },
+        {
+          "analise_literal": "Vitamin D2",
+          "claim_literal": "NA",
+          "metodo_literal": "HPLC",
+          "resultado_literal": "32,900 IU/100 g",
+          "valor_numerico": 32900,
+          "unidade": "IU/100 g",
+          "nao_detectado": false,
+          "linha_txt": 22,
+          "pagina": 1
+        },
+        {
+          "analise_literal": "Vitamin D3",
+          "claim_literal": "NA",
+          "metodo_literal": "HPLC",
+          "resultado_literal": "Not-Detected",
+          "valor_numerico": null,
+          "unidade": null,
+          "nao_detectado": true,
+          "linha_txt": 24,
+          "pagina": 1
+        }
+      ],
+      "prova_anterior_sha256": "632f8e15bb4ee4095543eb25b841f48e6181b0a1b46be590184a386360891292",
+      "leitura_nova": false
+    },
+    {
+      "id_arquivo": "1510005-13",
+      "test_id_literal": "1510005-13",
+      "amostra_literal": "Rosita Extra Virgin Oil",
+      "report_date_literal": "11/03/15",
+      "report_no_literal": "342738-10005 (13)",
+      "sample_lot_literal": "13",
+      "linhas_tabela": [
+        {
+          "analise_literal": "Vitamin A",
+          "claim_literal": "NA",
+          "metodo_literal": "HPLC",
+          "resultado_literal": "3,000 IU/100 g",
+          "valor_numerico": 3000,
+          "unidade": "IU/100 g",
+          "nao_detectado": false,
+          "linha_txt": 14,
+          "pagina": 1
+        },
+        {
+          "analise_literal": "Vitamin A Acetate",
+          "claim_literal": "NA",
+          "metodo_literal": "HPLC",
+          "resultado_literal": "Not-Detected",
+          "valor_numerico": null,
+          "unidade": null,
+          "nao_detectado": true,
+          "linha_txt": 16,
+          "pagina": 1
+        },
+        {
+          "analise_literal": "Vitamin A Palmitate",
+          "claim_literal": "NA",
+          "metodo_literal": "HPLC",
+          "resultado_literal": "79,600 IU/100 g",
+          "valor_numerico": 79600,
+          "unidade": "IU/100 g",
+          "nao_detectado": false,
+          "linha_txt": 18,
+          "pagina": 1
+        },
+        {
+          "analise_literal": "Total Vitamin A (as Retinol)",
+          "claim_literal": "NA",
+          "metodo_literal": "Calculated",
+          "resultado_literal": "46,400 IU/100 g",
+          "valor_numerico": 46400,
+          "unidade": "IU/100 g",
+          "nao_detectado": false,
+          "linha_txt": 20,
+          "pagina": 1
+        },
+        {
+          "analise_literal": "Vitamin D2",
+          "claim_literal": "NA",
+          "metodo_literal": "HPLC",
+          "resultado_literal": "31,400 IU/100 g",
+          "valor_numerico": 31400,
+          "unidade": "IU/100 g",
+          "nao_detectado": false,
+          "linha_txt": 22,
+          "pagina": 1
+        },
+        {
+          "analise_literal": "Vitamin D3",
+          "claim_literal": "NA",
+          "metodo_literal": "HPLC",
+          "resultado_literal": "Not-Detected",
+          "valor_numerico": null,
+          "unidade": null,
+          "nao_detectado": true,
+          "linha_txt": 24,
+          "pagina": 1
+        }
+      ],
+      "prova_anterior_sha256": "632f8e15bb4ee4095543eb25b841f48e6181b0a1b46be590184a386360891292",
+      "leitura_nova": false
+    },
+    {
+      "id_arquivo": "1510005-14",
+      "test_id_literal": "1510005-14",
+      "amostra_literal": "Nordic Naturals Cod LiveOil",
+      "report_date_literal": "11/03/15",
+      "report_no_literal": "342738-10005 (14)",
+      "sample_lot_literal": "14",
+      "linhas_tabela": [
+        {
+          "analise_literal": "Vitamin A",
+          "claim_literal": "NA",
+          "metodo_literal": "HPLC",
+          "resultado_literal": "5,100 IU/100 g",
+          "valor_numerico": 5100,
+          "unidade": "IU/100 g",
+          "nao_detectado": false,
+          "pagina": 1,
+          "linha_txt": 14
+        },
+        {
+          "analise_literal": "Vitamin A Acetate",
+          "claim_literal": "NA",
+          "metodo_literal": "HPLC",
+          "resultado_literal": "Not-Detected",
+          "valor_numerico": null,
+          "unidade": null,
+          "nao_detectado": true,
+          "pagina": 1,
+          "linha_txt": 16
+        },
+        {
+          "analise_literal": "Vitamin A Palmitate",
+          "claim_literal": "NA",
+          "metodo_literal": "HPLC",
+          "resultado_literal": "23,000 IU/100 g",
+          "valor_numerico": 23000,
+          "unidade": "IU/100 g",
+          "nao_detectado": false,
+          "pagina": 1,
+          "linha_txt": 18
+        },
+        {
+          "analise_literal": "Total Vitamin A (as Retinol)",
+          "claim_literal": "NA",
+          "metodo_literal": "Calculated",
+          "resultado_literal": "17,700 IU/100 g",
+          "valor_numerico": 17700,
+          "unidade": "IU/100 g",
+          "nao_detectado": false,
+          "pagina": 1,
+          "linha_txt": 20
+        },
+        {
+          "analise_literal": "Vitamin D2",
+          "claim_literal": "NA",
+          "metodo_literal": "HPLC",
+          "resultado_literal": "10,800 IU/100 g",
+          "valor_numerico": 10800,
+          "unidade": "IU/100 g",
+          "nao_detectado": false,
+          "pagina": 1,
+          "linha_txt": 22
+        },
+        {
+          "analise_literal": "Vitamin D3",
+          "claim_literal": "NA",
+          "metodo_literal": "HPLC",
+          "resultado_literal": "Not-Detected",
+          "valor_numerico": null,
+          "unidade": null,
+          "nao_detectado": true,
+          "pagina": 1,
+          "linha_txt": 24
+        }
+      ],
+      "limite": "Not-Detected e Not Detected não são zero; ausência de analito no painel não significa não detecção. Sem método completo, LOD/LOQ, réplicas, incerteza ou fórmula do total calculado."
+    },
+    {
+      "id_arquivo": "1510005-15",
+      "test_id_literal": "1510005-15",
+      "amostra_literal": "Kraft Processed Cheese Slices",
+      "report_date_literal": "11/03/15",
+      "report_no_literal": "342738-10005 (15)",
+      "sample_lot_literal": "15",
+      "linhas_tabela": [
+        {
+          "analise_literal": "Vitamin A",
+          "claim_literal": "NA",
+          "metodo_literal": "HPLC",
+          "resultado_literal": "Not-Detected",
+          "valor_numerico": null,
+          "unidade": null,
+          "nao_detectado": true,
+          "pagina": 1,
+          "linha_txt": 14
+        },
+        {
+          "analise_literal": "Vitamin A Acetate",
+          "claim_literal": "NA",
+          "metodo_literal": "HPLC",
+          "resultado_literal": "Not-Detected",
+          "valor_numerico": null,
+          "unidade": null,
+          "nao_detectado": true,
+          "pagina": 1,
+          "linha_txt": 16
+        },
+        {
+          "analise_literal": "Vitamin A Palmitate",
+          "claim_literal": "NA",
+          "metodo_literal": "HPLC",
+          "resultado_literal": "Not-Detected",
+          "valor_numerico": null,
+          "unidade": null,
+          "nao_detectado": true,
+          "pagina": 1,
+          "linha_txt": 18
+        },
+        {
+          "analise_literal": "Total Vitamin A (as Retinol)",
+          "claim_literal": "NA",
+          "metodo_literal": "Calculated",
+          "resultado_literal": "Not Detected",
+          "valor_numerico": null,
+          "unidade": null,
+          "nao_detectado": true,
+          "pagina": 1,
+          "linha_txt": 20
+        },
+        {
+          "analise_literal": "Vitamin D2",
+          "claim_literal": "NA",
+          "metodo_literal": "HPLC",
+          "resultado_literal": "Not-Detected",
+          "valor_numerico": null,
+          "unidade": null,
+          "nao_detectado": true,
+          "pagina": 1,
+          "linha_txt": 22
+        },
+        {
+          "analise_literal": "Vitamin D3",
+          "claim_literal": "NA",
+          "metodo_literal": "HPLC",
+          "resultado_literal": "Not-Detected",
+          "valor_numerico": null,
+          "unidade": null,
+          "nao_detectado": true,
+          "pagina": 1,
+          "linha_txt": 24
+        }
+      ],
+      "limite": "Not-Detected e Not Detected não são zero; ausência de analito no painel não significa não detecção. Sem método completo, LOD/LOQ, réplicas, incerteza ou fórmula do total calculado."
+    },
+    {
+      "id_arquivo": "1510005-16",
+      "test_id_literal": "1510005-16",
+      "amostra_literal": "Cabot Extra Sharp Aged Cheddar",
+      "report_date_literal": "11/03/15",
+      "report_no_literal": "342738-10005 (16)",
+      "sample_lot_literal": "16",
+      "linhas_tabela": [
+        {
+          "analise_literal": "Vitamin A",
+          "claim_literal": "NA",
+          "metodo_literal": "HPLC",
+          "resultado_literal": "Not-Detected",
+          "valor_numerico": null,
+          "unidade": null,
+          "nao_detectado": true,
+          "pagina": 1,
+          "linha_txt": 14
+        },
+        {
+          "analise_literal": "Vitamin A Acetate",
+          "claim_literal": "NA",
+          "metodo_literal": "HPLC",
+          "resultado_literal": "Not-Detected",
+          "valor_numerico": null,
+          "unidade": null,
+          "nao_detectado": true,
+          "pagina": 1,
+          "linha_txt": 16
+        },
+        {
+          "analise_literal": "Vitamin A Palmitate",
+          "claim_literal": "NA",
+          "metodo_literal": "HPLC",
+          "resultado_literal": "Not-Detected",
+          "valor_numerico": null,
+          "unidade": null,
+          "nao_detectado": true,
+          "pagina": 1,
+          "linha_txt": 18
+        },
+        {
+          "analise_literal": "Total Vitamin A (as Retinol)",
+          "claim_literal": "NA",
+          "metodo_literal": "Calculated",
+          "resultado_literal": "Not-Detected",
+          "valor_numerico": null,
+          "unidade": null,
+          "nao_detectado": true,
+          "pagina": 1,
+          "linha_txt": 20
+        },
+        {
+          "analise_literal": "Vitamin D2",
+          "claim_literal": "NA",
+          "metodo_literal": "HPLC",
+          "resultado_literal": "Not-Detected",
+          "valor_numerico": null,
+          "unidade": null,
+          "nao_detectado": true,
+          "pagina": 1,
+          "linha_txt": 22
+        },
+        {
+          "analise_literal": "Vitamin D3",
+          "claim_literal": "NA",
+          "metodo_literal": "HPLC",
+          "resultado_literal": "1,300 IU/100 g",
+          "valor_numerico": 1300,
+          "unidade": "IU/100 g",
+          "nao_detectado": false,
+          "pagina": 1,
+          "linha_txt": 24
+        }
+      ],
+      "limite": "Not-Detected e Not Detected não são zero; ausência de analito no painel não significa não detecção. Sem método completo, LOD/LOQ, réplicas, incerteza ou fórmula do total calculado."
+    },
+    {
+      "id_arquivo": "1510005-17",
+      "test_id_literal": "1510005-17",
+      "amostra_literal": "New Zealand Organic Cheese",
+      "report_date_literal": "11/03/15",
+      "report_no_literal": "342738-10005 (17)",
+      "sample_lot_literal": "17",
+      "linhas_tabela": [
+        {
+          "analise_literal": "Vitamin A",
+          "claim_literal": "NA",
+          "metodo_literal": "HPLC",
+          "resultado_literal": "Not-Detected",
+          "valor_numerico": null,
+          "unidade": null,
+          "nao_detectado": true,
+          "pagina": 1,
+          "linha_txt": 14
+        },
+        {
+          "analise_literal": "Vitamin A Acetate",
+          "claim_literal": "NA",
+          "metodo_literal": "HPLC",
+          "resultado_literal": "100 IU/100 g",
+          "valor_numerico": 100,
+          "unidade": "IU/100 g",
+          "nao_detectado": false,
+          "pagina": 1,
+          "linha_txt": 16
+        },
+        {
+          "analise_literal": "Vitamin A Palmitate",
+          "claim_literal": "NA",
+          "metodo_literal": "HPLC",
+          "resultado_literal": "100 IU/100 g",
+          "valor_numerico": 100,
+          "unidade": "IU/100 g",
+          "nao_detectado": false,
+          "pagina": 1,
+          "linha_txt": 18
+        },
+        {
+          "analise_literal": "Total Vitamin A (as Retinol)",
+          "claim_literal": "NA",
+          "metodo_literal": "Calculated",
+          "resultado_literal": "100 IU/100 g",
+          "valor_numerico": 100,
+          "unidade": "IU/100 g",
+          "nao_detectado": false,
+          "pagina": 1,
+          "linha_txt": 20
+        },
+        {
+          "analise_literal": "Vitamin D2",
+          "claim_literal": "NA",
+          "metodo_literal": "HPLC",
+          "resultado_literal": "Not-Detected",
+          "valor_numerico": null,
+          "unidade": null,
+          "nao_detectado": true,
+          "pagina": 1,
+          "linha_txt": 22
+        },
+        {
+          "analise_literal": "Vitamin D3",
+          "claim_literal": "NA",
+          "metodo_literal": "HPLC",
+          "resultado_literal": "3,100 IU/100 g",
+          "valor_numerico": 3100,
+          "unidade": "IU/100 g",
+          "nao_detectado": false,
+          "pagina": 1,
+          "linha_txt": 24
+        }
+      ],
+      "limite": "Not-Detected e Not Detected não são zero; ausência de analito no painel não significa não detecção. Sem método completo, LOD/LOQ, réplicas, incerteza ou fórmula do total calculado."
+    },
+    {
+      "id_arquivo": "1510005-18",
+      "test_id_literal": "1510005-18",
+      "amostra_literal": "Vermont Grafton Village Raw Cheese",
+      "report_date_literal": "11/03/15",
+      "report_no_literal": "342738-10005 (18)",
+      "sample_lot_literal": "18",
+      "linhas_tabela": [
+        {
+          "analise_literal": "Vitamin A",
+          "claim_literal": "NA",
+          "metodo_literal": "HPLC",
+          "resultado_literal": "Not-Detected",
+          "valor_numerico": null,
+          "unidade": null,
+          "nao_detectado": true,
+          "pagina": 1,
+          "linha_txt": 14
+        },
+        {
+          "analise_literal": "Vitamin A Acetate",
+          "claim_literal": "NA",
+          "metodo_literal": "HPLC",
+          "resultado_literal": "100 IU/100 g",
+          "valor_numerico": 100,
+          "unidade": "IU/100 g",
+          "nao_detectado": false,
+          "pagina": 1,
+          "linha_txt": 16
+        },
+        {
+          "analise_literal": "Vitamin A Palmitate",
+          "claim_literal": "NA",
+          "metodo_literal": "HPLC",
+          "resultado_literal": "1,400 IU/100 g",
+          "valor_numerico": 1400,
+          "unidade": "IU/100 g",
+          "nao_detectado": false,
+          "pagina": 1,
+          "linha_txt": 18
+        },
+        {
+          "analise_literal": "Total Vitamin A (as Retinol)",
+          "claim_literal": "NA",
+          "metodo_literal": "Calculated",
+          "resultado_literal": "800 IU/100 g",
+          "valor_numerico": 800,
+          "unidade": "IU/100 g",
+          "nao_detectado": false,
+          "pagina": 1,
+          "linha_txt": 20
+        },
+        {
+          "analise_literal": "Vitamin D2",
+          "claim_literal": "NA",
+          "metodo_literal": "HPLC",
+          "resultado_literal": "Not-Detected",
+          "valor_numerico": null,
+          "unidade": null,
+          "nao_detectado": true,
+          "pagina": 1,
+          "linha_txt": 22
+        },
+        {
+          "analise_literal": "Vitamin D3",
+          "claim_literal": "NA",
+          "metodo_literal": "HPLC",
+          "resultado_literal": "1,300 IU/100 g",
+          "valor_numerico": 1300,
+          "unidade": "IU/100 g",
+          "nao_detectado": false,
+          "pagina": 1,
+          "linha_txt": 24
+        }
+      ],
+      "limite": "Not-Detected e Not Detected não são zero; ausência de analito no painel não significa não detecção. Sem método completo, LOD/LOQ, réplicas, incerteza ou fórmula do total calculado."
+    },
+    {
+      "id_arquivo": "1510005-19",
+      "test_id_literal": "1510005-19",
+      "amostra_literal": "P A Bowen Raw Blue Cheese",
+      "report_date_literal": "11/02/15",
+      "report_no_literal": "342738-10005 (19)",
+      "sample_lot_literal": "19",
+      "linhas_tabela": [
+        {
+          "analise_literal": "Vitamin A",
+          "claim_literal": "NA",
+          "metodo_literal": "HPLC",
+          "resultado_literal": "Not-Detected",
+          "valor_numerico": null,
+          "unidade": null,
+          "nao_detectado": true,
+          "pagina": 1,
+          "linha_txt": 14
+        },
+        {
+          "analise_literal": "Vitamin A Acetate",
+          "claim_literal": "NA",
+          "metodo_literal": "HPLC",
+          "resultado_literal": "Not-Detected",
+          "valor_numerico": null,
+          "unidade": null,
+          "nao_detectado": true,
+          "pagina": 1,
+          "linha_txt": 16
+        },
+        {
+          "analise_literal": "Vitamin A Palmitate",
+          "claim_literal": "NA",
+          "metodo_literal": "HPLC",
+          "resultado_literal": "1,400 IU/100 g",
+          "valor_numerico": 1400,
+          "unidade": "IU/100 g",
+          "nao_detectado": false,
+          "pagina": 1,
+          "linha_txt": 18
+        },
+        {
+          "analise_literal": "Total Vitamin A (as Retinol)",
+          "claim_literal": "NA",
+          "metodo_literal": "Calculated",
+          "resultado_literal": "800 IU/100 g",
+          "valor_numerico": 800,
+          "unidade": "IU/100 g",
+          "nao_detectado": false,
+          "pagina": 1,
+          "linha_txt": 20
+        },
+        {
+          "analise_literal": "Vitamin D2",
+          "claim_literal": "NA",
+          "metodo_literal": "HPLC",
+          "resultado_literal": "Not-Detected",
+          "valor_numerico": null,
+          "unidade": null,
+          "nao_detectado": true,
+          "pagina": 1,
+          "linha_txt": 22
+        },
+        {
+          "analise_literal": "Vitamin D3",
+          "claim_literal": "NA",
+          "metodo_literal": "HPLC",
+          "resultado_literal": "1,900 IU/100 g",
+          "valor_numerico": 1900,
+          "unidade": "IU/100 g",
+          "nao_detectado": false,
+          "pagina": 1,
+          "linha_txt": 24
+        }
+      ],
+      "limite": "Not-Detected e Not Detected não são zero; ausência de analito no painel não significa não detecção. Sem método completo, LOD/LOQ, réplicas, incerteza ou fórmula do total calculado."
+    },
+    {
+      "id_arquivo": "1510005-2",
+      "test_id_literal": "1510005-2",
+      "amostra_literal": "Salmon Roe",
+      "report_date_literal": "11/03/15",
+      "report_no_literal": "342738-10005 (2)",
+      "sample_lot_literal": "2",
+      "linhas_tabela": [
+        {
+          "analise_literal": "Vitamin A",
+          "claim_literal": "NA",
+          "metodo_literal": "HPLC",
+          "resultado_literal": "800 IU/100 g",
+          "valor_numerico": 800,
+          "unidade": "IU/100 g",
+          "nao_detectado": false,
+          "pagina": 1,
+          "linha_txt": 14
+        },
+        {
+          "analise_literal": "Vitamin A Acetate",
+          "claim_literal": "NA",
+          "metodo_literal": "HPLC",
+          "resultado_literal": "Not-Detected",
+          "valor_numerico": null,
+          "unidade": null,
+          "nao_detectado": true,
+          "pagina": 1,
+          "linha_txt": 16
+        },
+        {
+          "analise_literal": "Vitamin A Palmitate",
+          "claim_literal": "NA",
+          "metodo_literal": "HPLC",
+          "resultado_literal": "9,800 IU/100 g",
+          "valor_numerico": 9800,
+          "unidade": "IU/100 g",
+          "nao_detectado": false,
+          "pagina": 1,
+          "linha_txt": 18
+        },
+        {
+          "analise_literal": "Total Vitamin A (as Retinol)",
+          "claim_literal": "NA",
+          "metodo_literal": "Calculated",
+          "resultado_literal": "6,200 IU/100 g",
+          "valor_numerico": 6200,
+          "unidade": "IU/100 g",
+          "nao_detectado": false,
+          "pagina": 1,
+          "linha_txt": 20
+        },
+        {
+          "analise_literal": "Vitamin D2",
+          "claim_literal": "NA",
+          "metodo_literal": "HPLC",
+          "resultado_literal": "Not-Detected",
+          "valor_numerico": null,
+          "unidade": null,
+          "nao_detectado": true,
+          "pagina": 1,
+          "linha_txt": 22
+        },
+        {
+          "analise_literal": "Vitamin D3",
+          "claim_literal": "NA",
+          "metodo_literal": "HPLC",
+          "resultado_literal": "12,100 IU/100 g",
+          "valor_numerico": 12100,
+          "unidade": "IU/100 g",
+          "nao_detectado": false,
+          "pagina": 1,
+          "linha_txt": 24
+        }
+      ],
+      "limite": "Not-Detected e Not Detected não são zero; ausência de analito no painel não significa não detecção. Sem método completo, LOD/LOQ, réplicas, incerteza ou fórmula do total calculado."
+    },
+    {
+      "id_arquivo": "1510005-20",
+      "test_id_literal": "1510005-20",
+      "amostra_literal": "P A Bowen Raw Cheddar Cheese",
+      "report_date_literal": "11/03/15",
+      "report_no_literal": "342738-10005 (20)",
+      "sample_lot_literal": "20",
+      "linhas_tabela": [
+        {
+          "analise_literal": "Vitamin A",
+          "claim_literal": "NA",
+          "metodo_literal": "HPLC",
+          "resultado_literal": "Not-Detected",
+          "valor_numerico": null,
+          "unidade": null,
+          "nao_detectado": true,
+          "pagina": 1,
+          "linha_txt": 14
+        },
+        {
+          "analise_literal": "Vitamin A Acetate",
+          "claim_literal": "NA",
+          "metodo_literal": "HPLC",
+          "resultado_literal": "Not-Detected",
+          "valor_numerico": null,
+          "unidade": null,
+          "nao_detectado": true,
+          "pagina": 1,
+          "linha_txt": 16
+        },
+        {
+          "analise_literal": "Vitamin A Palmitate",
+          "claim_literal": "NA",
+          "metodo_literal": "HPLC",
+          "resultado_literal": "2,100 IU/100 g",
+          "valor_numerico": 2100,
+          "unidade": "IU/100 g",
+          "nao_detectado": false,
+          "pagina": 1,
+          "linha_txt": 18
+        },
+        {
+          "analise_literal": "Total Vitamin A (as Retinol)",
+          "claim_literal": "NA",
+          "metodo_literal": "Calculated",
+          "resultado_literal": "1,200 IU/100 g",
+          "valor_numerico": 1200,
+          "unidade": "IU/100 g",
+          "nao_detectado": false,
+          "pagina": 1,
+          "linha_txt": 20
+        },
+        {
+          "analise_literal": "Vitamin D2",
+          "claim_literal": "NA",
+          "metodo_literal": "HPLC",
+          "resultado_literal": "Not-Detected",
+          "valor_numerico": null,
+          "unidade": null,
+          "nao_detectado": true,
+          "pagina": 1,
+          "linha_txt": 22
+        },
+        {
+          "analise_literal": "Vitamin D3",
+          "claim_literal": "NA",
+          "metodo_literal": "HPLC",
+          "resultado_literal": "900 IU/100 g",
+          "valor_numerico": 900,
+          "unidade": "IU/100 g",
+          "nao_detectado": false,
+          "pagina": 1,
+          "linha_txt": 24
+        }
+      ],
+      "limite": "Not-Detected e Not Detected não são zero; ausência de analito no painel não significa não detecção. Sem método completo, LOD/LOQ, réplicas, incerteza ou fórmula do total calculado."
+    },
+    {
+      "id_arquivo": "1510005-21",
+      "test_id_literal": "1510005-21",
+      "amostra_literal": "P A Bowen Reserve Cheddar Cheese",
+      "report_date_literal": "11/03/15",
+      "report_no_literal": "342738-10005 (21)",
+      "sample_lot_literal": "21",
+      "linhas_tabela": [
+        {
+          "analise_literal": "Vitamin A",
+          "claim_literal": "NA",
+          "metodo_literal": "HPLC",
+          "resultado_literal": "Not-Detected",
+          "valor_numerico": null,
+          "unidade": null,
+          "nao_detectado": true,
+          "pagina": 1,
+          "linha_txt": 14
+        },
+        {
+          "analise_literal": "Vitamin A Acetate",
+          "claim_literal": "NA",
+          "metodo_literal": "HPLC",
+          "resultado_literal": "Not-Detected",
+          "valor_numerico": null,
+          "unidade": null,
+          "nao_detectado": true,
+          "pagina": 1,
+          "linha_txt": 16
+        },
+        {
+          "analise_literal": "Vitamin A Palmitate",
+          "claim_literal": "NA",
+          "metodo_literal": "HPLC",
+          "resultado_literal": "1,500 IU/100 g",
+          "valor_numerico": 1500,
+          "unidade": "IU/100 g",
+          "nao_detectado": false,
+          "pagina": 1,
+          "linha_txt": 18
+        },
+        {
+          "analise_literal": "Total Vitamin A (as Retinol)",
+          "claim_literal": "NA",
+          "metodo_literal": "Calculated",
+          "resultado_literal": "900 IU/100 g",
+          "valor_numerico": 900,
+          "unidade": "IU/100 g",
+          "nao_detectado": false,
+          "pagina": 1,
+          "linha_txt": 20
+        },
+        {
+          "analise_literal": "Vitamin D2",
+          "claim_literal": "NA",
+          "metodo_literal": "HPLC",
+          "resultado_literal": "Not-Detected",
+          "valor_numerico": null,
+          "unidade": null,
+          "nao_detectado": true,
+          "pagina": 1,
+          "linha_txt": 22
+        },
+        {
+          "analise_literal": "Vitamin D3",
+          "claim_literal": "NA",
+          "metodo_literal": "HPLC",
+          "resultado_literal": "1,900 IU/100 g",
+          "valor_numerico": 1900,
+          "unidade": "IU/100 g",
+          "nao_detectado": false,
+          "pagina": 1,
+          "linha_txt": 24
+        }
+      ],
+      "limite": "Not-Detected e Not Detected não são zero; ausência de analito no painel não significa não detecção. Sem método completo, LOD/LOQ, réplicas, incerteza ou fórmula do total calculado."
+    },
+    {
+      "id_arquivo": "1510005-22",
+      "test_id_literal": "1510005-22",
+      "amostra_literal": "Land O Lakes Butter",
+      "report_date_literal": "11/03/15",
+      "report_no_literal": "342738-10005 (22)",
+      "sample_lot_literal": "22",
+      "linhas_tabela": [
+        {
+          "analise_literal": "Vitamin A",
+          "claim_literal": "NA",
+          "metodo_literal": "HPLC",
+          "resultado_literal": "100 IU/100 g",
+          "valor_numerico": 100,
+          "unidade": "IU/100 g",
+          "nao_detectado": false,
+          "pagina": 1,
+          "linha_txt": 14
+        },
+        {
+          "analise_literal": "Vitamin A Acetate",
+          "claim_literal": "NA",
+          "metodo_literal": "HPLC",
+          "resultado_literal": "200 IU/100 g",
+          "valor_numerico": 200,
+          "unidade": "IU/100 g",
+          "nao_detectado": false,
+          "pagina": 1,
+          "linha_txt": 16
+        },
+        {
+          "analise_literal": "Vitamin A Palmitate",
+          "claim_literal": "NA",
+          "metodo_literal": "HPLC",
+          "resultado_literal": "18,600 IU/100 g",
+          "valor_numerico": 18600,
+          "unidade": "IU/100 g",
+          "nao_detectado": false,
+          "pagina": 1,
+          "linha_txt": 18
+        },
+        {
+          "analise_literal": "Total Vitamin A (as Retinol)",
+          "claim_literal": "NA",
+          "metodo_literal": "Calculated",
+          "resultado_literal": "10,400 IU/100 g",
+          "valor_numerico": 10400,
+          "unidade": "IU/100 g",
+          "nao_detectado": false,
+          "pagina": 1,
+          "linha_txt": 20
+        },
+        {
+          "analise_literal": "Vitamin D2",
+          "claim_literal": "NA",
+          "metodo_literal": "HPLC",
+          "resultado_literal": "Not-Detected",
+          "valor_numerico": null,
+          "unidade": null,
+          "nao_detectado": true,
+          "pagina": 1,
+          "linha_txt": 22
+        },
+        {
+          "analise_literal": "Vitamin D3",
+          "claim_literal": "NA",
+          "metodo_literal": "HPLC",
+          "resultado_literal": "Not-Detected",
+          "valor_numerico": null,
+          "unidade": null,
+          "nao_detectado": true,
+          "pagina": 1,
+          "linha_txt": 24
+        }
+      ],
+      "limite": "Not-Detected e Not Detected não são zero; ausência de analito no painel não significa não detecção. Sem método completo, LOD/LOQ, réplicas, incerteza ou fórmula do total calculado."
+    },
+    {
+      "id_arquivo": "1510005-23",
+      "test_id_literal": "1510005-23",
+      "amostra_literal": "Organic Valley Butter",
+      "report_date_literal": "11/03/15",
+      "report_no_literal": "342738-10005 (23)",
+      "sample_lot_literal": "23",
+      "linhas_tabela": [
+        {
+          "analise_literal": "Vitamin A",
+          "claim_literal": "NA",
+          "metodo_literal": "HPLC",
+          "resultado_literal": "100 IU/100 g",
+          "valor_numerico": 100,
+          "unidade": "IU/100 g",
+          "nao_detectado": false,
+          "pagina": 1,
+          "linha_txt": 14
+        },
+        {
+          "analise_literal": "Vitamin A Acetate",
+          "claim_literal": "NA",
+          "metodo_literal": "HPLC",
+          "resultado_literal": "Not-Detected",
+          "valor_numerico": null,
+          "unidade": null,
+          "nao_detectado": true,
+          "pagina": 1,
+          "linha_txt": 16
+        },
+        {
+          "analise_literal": "Vitamin A Palmitate",
+          "claim_literal": "NA",
+          "metodo_literal": "HPLC",
+          "resultado_literal": "1,600 IU/100 g",
+          "valor_numerico": 1600,
+          "unidade": "IU/100 g",
+          "nao_detectado": false,
+          "pagina": 1,
+          "linha_txt": 18
+        },
+        {
+          "analise_literal": "Total Vitamin A (as Retinol)",
+          "claim_literal": "NA",
+          "metodo_literal": "Calculated",
+          "resultado_literal": "1,000 IU/100 g",
+          "valor_numerico": 1000,
+          "unidade": "IU/100 g",
+          "nao_detectado": false,
+          "pagina": 1,
+          "linha_txt": 20
+        },
+        {
+          "analise_literal": "Vitamin D2",
+          "claim_literal": "NA",
+          "metodo_literal": "HPLC",
+          "resultado_literal": "Not-Detected",
+          "valor_numerico": null,
+          "unidade": null,
+          "nao_detectado": true,
+          "pagina": 1,
+          "linha_txt": 22
+        },
+        {
+          "analise_literal": "Vitamin D3",
+          "claim_literal": "NA",
+          "metodo_literal": "HPLC",
+          "resultado_literal": "Not-Detected",
+          "valor_numerico": null,
+          "unidade": null,
+          "nao_detectado": true,
+          "pagina": 1,
+          "linha_txt": 24
+        }
+      ],
+      "limite": "Not-Detected e Not Detected não são zero; ausência de analito no painel não significa não detecção. Sem método completo, LOD/LOQ, réplicas, incerteza ou fórmula do total calculado."
+    },
+    {
+      "id_arquivo": "1510005-24",
+      "test_id_literal": "1510005-24",
+      "amostra_literal": "Farm Friend Goat Butter",
+      "report_date_literal": "11/03/15",
+      "report_no_literal": "342738-10005 (24)",
+      "sample_lot_literal": "24",
+      "linhas_tabela": [
+        {
+          "analise_literal": "Vitamin A",
+          "claim_literal": "NA",
+          "metodo_literal": "HPLC",
+          "resultado_literal": "100 IU/100 g",
+          "valor_numerico": 100,
+          "unidade": "IU/100 g",
+          "nao_detectado": false,
+          "pagina": 1,
+          "linha_txt": 14
+        },
+        {
+          "analise_literal": "Vitamin A Acetate",
+          "claim_literal": "NA",
+          "metodo_literal": "HPLC",
+          "resultado_literal": "200 IU/100 g",
+          "valor_numerico": 200,
+          "unidade": "IU/100 g",
+          "nao_detectado": false,
+          "pagina": 1,
+          "linha_txt": 16
+        },
+        {
+          "analise_literal": "Vitamin A Palmitate",
+          "claim_literal": "NA",
+          "metodo_literal": "HPLC",
+          "resultado_literal": "12,200 IU/100 g",
+          "valor_numerico": 12200,
+          "unidade": "IU/100 g",
+          "nao_detectado": false,
+          "pagina": 1,
+          "linha_txt": 18
+        },
+        {
+          "analise_literal": "Total Vitamin A (as Retinol)",
+          "claim_literal": "NA",
+          "metodo_literal": "Calculated",
+          "resultado_literal": "6,900 IU/100 g",
+          "valor_numerico": 6900,
+          "unidade": "IU/100 g",
+          "nao_detectado": false,
+          "pagina": 1,
+          "linha_txt": 20
+        },
+        {
+          "analise_literal": "Vitamin D2",
+          "claim_literal": "NA",
+          "metodo_literal": "HPLC",
+          "resultado_literal": "Not-Detected",
+          "valor_numerico": null,
+          "unidade": null,
+          "nao_detectado": true,
+          "pagina": 1,
+          "linha_txt": 22
+        },
+        {
+          "analise_literal": "Vitamin D3",
+          "claim_literal": "NA",
+          "metodo_literal": "HPLC",
+          "resultado_literal": "Not-Detected",
+          "valor_numerico": null,
+          "unidade": null,
+          "nao_detectado": true,
+          "pagina": 1,
+          "linha_txt": 24
+        }
+      ],
+      "limite": "Not-Detected e Not Detected não são zero; ausência de analito no painel não significa não detecção. Sem método completo, LOD/LOQ, réplicas, incerteza ou fórmula do total calculado."
+    },
+    {
+      "id_arquivo": "1510005-25",
+      "test_id_literal": "1510005-25",
+      "amostra_literal": "Kerry Gold Butter",
+      "report_date_literal": "11/03/15",
+      "report_no_literal": "342738-10005 (25)",
+      "sample_lot_literal": "25",
+      "linhas_tabela": [
+        {
+          "analise_literal": "Vitamin A",
+          "claim_literal": "NA",
+          "metodo_literal": "HPLC",
+          "resultado_literal": "100 IU/100 g",
+          "valor_numerico": 100,
+          "unidade": "IU/100 g",
+          "nao_detectado": false,
+          "pagina": 1,
+          "linha_txt": 14
+        },
+        {
+          "analise_literal": "Vitamin A Acetate",
+          "claim_literal": "NA",
+          "metodo_literal": "HPLC",
+          "resultado_literal": "Not-Detected",
+          "valor_numerico": null,
+          "unidade": null,
+          "nao_detectado": true,
+          "pagina": 1,
+          "linha_txt": 16
+        },
+        {
+          "analise_literal": "Vitamin A Palmitate",
+          "claim_literal": "NA",
+          "metodo_literal": "HPLC",
+          "resultado_literal": "2,100 IU/100 g",
+          "valor_numerico": 2100,
+          "unidade": "IU/100 g",
+          "nao_detectado": false,
+          "pagina": 1,
+          "linha_txt": 18
+        },
+        {
+          "analise_literal": "Total Vitamin A (as Retinol)",
+          "claim_literal": "NA",
+          "metodo_literal": "Calculated",
+          "resultado_literal": "1,200 IU/100 g",
+          "valor_numerico": 1200,
+          "unidade": "IU/100 g",
+          "nao_detectado": false,
+          "pagina": 1,
+          "linha_txt": 20
+        },
+        {
+          "analise_literal": "Vitamin D2",
+          "claim_literal": "NA",
+          "metodo_literal": "HPLC",
+          "resultado_literal": "Not-Detected",
+          "valor_numerico": null,
+          "unidade": null,
+          "nao_detectado": true,
+          "pagina": 1,
+          "linha_txt": 22
+        },
+        {
+          "analise_literal": "Vitamin D3",
+          "claim_literal": "NA",
+          "metodo_literal": "HPLC",
+          "resultado_literal": "Not-Detected",
+          "valor_numerico": null,
+          "unidade": null,
+          "nao_detectado": true,
+          "pagina": 1,
+          "linha_txt": 24
+        }
+      ],
+      "limite": "Not-Detected e Not Detected não são zero; ausência de analito no painel não significa não detecção. Sem método completo, LOD/LOQ, réplicas, incerteza ou fórmula do total calculado."
+    },
+    {
+      "id_arquivo": "1510005-26",
+      "test_id_literal": "1510005-26",
+      "amostra_literal": "Trickling Springs Butter",
+      "report_date_literal": "11/03/15",
+      "report_no_literal": "342738-10005 (26)",
+      "sample_lot_literal": "26",
+      "linhas_tabela": [
+        {
+          "analise_literal": "Vitamin A",
+          "claim_literal": "NA",
+          "metodo_literal": "HPLC",
+          "resultado_literal": "100 IU/100 g",
+          "valor_numerico": 100,
+          "unidade": "IU/100 g",
+          "nao_detectado": false,
+          "pagina": 1,
+          "linha_txt": 14
+        },
+        {
+          "analise_literal": "Vitamin A Acetate",
+          "claim_literal": "NA",
+          "metodo_literal": "HPLC",
+          "resultado_literal": "Not-Detected",
+          "valor_numerico": null,
+          "unidade": null,
+          "nao_detectado": true,
+          "pagina": 1,
+          "linha_txt": 16
+        },
+        {
+          "analise_literal": "Vitamin A Palmitate",
+          "claim_literal": "NA",
+          "metodo_literal": "HPLC",
+          "resultado_literal": "1,300 IU/100 g",
+          "valor_numerico": 1300,
+          "unidade": "IU/100 g",
+          "nao_detectado": false,
+          "pagina": 1,
+          "linha_txt": 18
+        },
+        {
+          "analise_literal": "Total Vitamin A (as Retinol)",
+          "claim_literal": "NA",
+          "metodo_literal": "Calculated",
+          "resultado_literal": "800 IU/100 g",
+          "valor_numerico": 800,
+          "unidade": "IU/100 g",
+          "nao_detectado": false,
+          "pagina": 1,
+          "linha_txt": 20
+        },
+        {
+          "analise_literal": "Vitamin D2",
+          "claim_literal": "NA",
+          "metodo_literal": "HPLC",
+          "resultado_literal": "Not-Detected",
+          "valor_numerico": null,
+          "unidade": null,
+          "nao_detectado": true,
+          "pagina": 1,
+          "linha_txt": 22
+        },
+        {
+          "analise_literal": "Vitamin D3",
+          "claim_literal": "NA",
+          "metodo_literal": "HPLC",
+          "resultado_literal": "Not-Detected",
+          "valor_numerico": null,
+          "unidade": null,
+          "nao_detectado": true,
+          "pagina": 1,
+          "linha_txt": 24
+        }
+      ],
+      "limite": "Not-Detected e Not Detected não são zero; ausência de analito no painel não significa não detecção. Sem método completo, LOD/LOQ, réplicas, incerteza ou fórmula do total calculado."
+    },
+    {
+      "id_arquivo": "1510005-27",
+      "test_id_literal": "1510005-27",
+      "amostra_literal": "Amish Raw Butter",
+      "report_date_literal": "11/03/15",
+      "report_no_literal": "342738-10005 (27)",
+      "sample_lot_literal": "27",
+      "linhas_tabela": [
+        {
+          "analise_literal": "Vitamin A",
+          "claim_literal": "NA",
+          "metodo_literal": "HPLC",
+          "resultado_literal": "100 IU/100 g",
+          "valor_numerico": 100,
+          "unidade": "IU/100 g",
+          "nao_detectado": false,
+          "pagina": 1,
+          "linha_txt": 14
+        },
+        {
+          "analise_literal": "Vitamin A Acetate",
+          "claim_literal": "NA",
+          "metodo_literal": "HPLC",
+          "resultado_literal": "Not-Detected",
+          "valor_numerico": null,
+          "unidade": null,
+          "nao_detectado": true,
+          "pagina": 1,
+          "linha_txt": 16
+        },
+        {
+          "analise_literal": "Vitamin A Palmitate",
+          "claim_literal": "NA",
+          "metodo_literal": "HPLC",
+          "resultado_literal": "2,000 IU/100 g",
+          "valor_numerico": 2000,
+          "unidade": "IU/100 g",
+          "nao_detectado": false,
+          "pagina": 1,
+          "linha_txt": 18
+        },
+        {
+          "analise_literal": "Total Vitamin A (as Retinol)",
+          "claim_literal": "NA",
+          "metodo_literal": "Calculated",
+          "resultado_literal": "1,200 IU/100 g",
+          "valor_numerico": 1200,
+          "unidade": "IU/100 g",
+          "nao_detectado": false,
+          "pagina": 1,
+          "linha_txt": 20
+        },
+        {
+          "analise_literal": "Vitamin D2",
+          "claim_literal": "NA",
+          "metodo_literal": "HPLC",
+          "resultado_literal": "Not-Detected",
+          "valor_numerico": null,
+          "unidade": null,
+          "nao_detectado": true,
+          "pagina": 1,
+          "linha_txt": 22
+        },
+        {
+          "analise_literal": "Vitamin D3",
+          "claim_literal": "NA",
+          "metodo_literal": "HPLC",
+          "resultado_literal": "Not-Detected",
+          "valor_numerico": null,
+          "unidade": null,
+          "nao_detectado": true,
+          "pagina": 1,
+          "linha_txt": 24
+        }
+      ],
+      "limite": "Not-Detected e Not Detected não são zero; ausência de analito no painel não significa não detecção. Sem método completo, LOD/LOQ, réplicas, incerteza ou fórmula do total calculado."
+    },
+    {
+      "id_arquivo": "1510005-28",
+      "test_id_literal": "1510005-28",
+      "amostra_literal": "Amish Raw Cultured Butter",
+      "report_date_literal": "11/03/15",
+      "report_no_literal": "342738-10005 (28)",
+      "sample_lot_literal": "28",
+      "linhas_tabela": [
+        {
+          "analise_literal": "Vitamin A",
+          "claim_literal": "NA",
+          "metodo_literal": "HPLC",
+          "resultado_literal": "200 IU/100 g",
+          "valor_numerico": 200,
+          "unidade": "IU/100 g",
+          "nao_detectado": false,
+          "pagina": 1,
+          "linha_txt": 14
+        },
+        {
+          "analise_literal": "Vitamin A Acetate",
+          "claim_literal": "NA",
+          "metodo_literal": "HPLC",
+          "resultado_literal": "200 IU/100 g",
+          "valor_numerico": 200,
+          "unidade": "IU/100 g",
+          "nao_detectado": false,
+          "pagina": 1,
+          "linha_txt": 16
+        },
+        {
+          "analise_literal": "Vitamin A Palmitate",
+          "claim_literal": "NA",
+          "metodo_literal": "HPLC",
+          "resultado_literal": "1,100 IU/100 g",
+          "valor_numerico": 1100,
+          "unidade": "IU/100 g",
+          "nao_detectado": false,
+          "pagina": 1,
+          "linha_txt": 18
+        },
+        {
+          "analise_literal": "Total Vitamin A (as Retinol)",
+          "claim_literal": "NA",
+          "metodo_literal": "Calculated",
+          "resultado_literal": "900 IU/100 g",
+          "valor_numerico": 900,
+          "unidade": "IU/100 g",
+          "nao_detectado": false,
+          "pagina": 1,
+          "linha_txt": 20
+        },
+        {
+          "analise_literal": "Vitamin D2",
+          "claim_literal": "NA",
+          "metodo_literal": "HPLC",
+          "resultado_literal": "Not-Detected",
+          "valor_numerico": null,
+          "unidade": null,
+          "nao_detectado": true,
+          "pagina": 1,
+          "linha_txt": 22
+        },
+        {
+          "analise_literal": "Vitamin D3",
+          "claim_literal": "NA",
+          "metodo_literal": "HPLC",
+          "resultado_literal": "Not-Detected",
+          "valor_numerico": null,
+          "unidade": null,
+          "nao_detectado": true,
+          "pagina": 1,
+          "linha_txt": 24
+        }
+      ],
+      "limite": "Not-Detected e Not Detected não são zero; ausência de analito no painel não significa não detecção. Sem método completo, LOD/LOQ, réplicas, incerteza ou fórmula do total calculado."
+    },
+    {
+      "id_arquivo": "1510005-29",
+      "test_id_literal": "1510005-29",
+      "amostra_literal": "Egg Yolks, Conventional",
+      "report_date_literal": "11/03/15",
+      "report_no_literal": "342738-10005 (29)",
+      "sample_lot_literal": "29",
+      "linhas_tabela": [
+        {
+          "analise_literal": "Vitamin A",
+          "claim_literal": "NA",
+          "metodo_literal": "HPLC",
+          "resultado_literal": "2,400 IU/100 g",
+          "valor_numerico": 2400,
+          "unidade": "IU/100 g",
+          "nao_detectado": false,
+          "pagina": 1,
+          "linha_txt": 14
+        },
+        {
+          "analise_literal": "Vitamin A Acetate",
+          "claim_literal": "NA",
+          "metodo_literal": "HPLC",
+          "resultado_literal": "100 IU/100 g",
+          "valor_numerico": 100,
+          "unidade": "IU/100 g",
+          "nao_detectado": false,
+          "pagina": 1,
+          "linha_txt": 16
+        },
+        {
+          "analise_literal": "Vitamin A Palmitate",
+          "claim_literal": "NA",
+          "metodo_literal": "HPLC",
+          "resultado_literal": "200 IU/100 g",
+          "valor_numerico": 200,
+          "unidade": "IU/100 g",
+          "nao_detectado": false,
+          "pagina": 1,
+          "linha_txt": 18
+        },
+        {
+          "analise_literal": "Total Vitamin A (as Retinol)",
+          "claim_literal": "NA",
+          "metodo_literal": "Calculated",
+          "resultado_literal": "2,500 IU/100 g",
+          "valor_numerico": 2500,
+          "unidade": "IU/100 g",
+          "nao_detectado": false,
+          "pagina": 1,
+          "linha_txt": 20
+        },
+        {
+          "analise_literal": "Vitamin D2",
+          "claim_literal": "NA",
+          "metodo_literal": "HPLC",
+          "resultado_literal": "Not-Detected",
+          "valor_numerico": null,
+          "unidade": null,
+          "nao_detectado": true,
+          "pagina": 1,
+          "linha_txt": 22
+        },
+        {
+          "analise_literal": "Vitamin D3",
+          "claim_literal": "NA",
+          "metodo_literal": "HPLC",
+          "resultado_literal": "1,400 IU/100 g",
+          "valor_numerico": 1400,
+          "unidade": "IU/100 g",
+          "nao_detectado": false,
+          "pagina": 1,
+          "linha_txt": 24
+        }
+      ],
+      "limite": "Not-Detected e Not Detected não são zero; ausência de analito no painel não significa não detecção. Sem método completo, LOD/LOQ, réplicas, incerteza ou fórmula do total calculado."
+    },
+    {
+      "id_arquivo": "1510005-3",
+      "test_id_literal": "1510005-3",
+      "amostra_literal": "Whitefish Roe",
+      "report_date_literal": "11/03/15",
+      "report_no_literal": "342738-10005 (3)",
+      "sample_lot_literal": "3",
+      "linhas_tabela": [
+        {
+          "analise_literal": "Vitamin A",
+          "claim_literal": "NA",
+          "metodo_literal": "HPLC",
+          "resultado_literal": "600 IU/100 g",
+          "valor_numerico": 600,
+          "unidade": "IU/100 g",
+          "nao_detectado": false,
+          "pagina": 1,
+          "linha_txt": 14
+        },
+        {
+          "analise_literal": "Vitamin A Acetate",
+          "claim_literal": "NA",
+          "metodo_literal": "HPLC",
+          "resultado_literal": "1600 IU/100g",
+          "valor_numerico": 1600,
+          "unidade": "IU/100 g",
+          "nao_detectado": false,
+          "pagina": 1,
+          "linha_txt": 16
+        },
+        {
+          "analise_literal": "Vitamin A Palmitate",
+          "claim_literal": "NA",
+          "metodo_literal": "HPLC",
+          "resultado_literal": "300 IU/100 g",
+          "valor_numerico": 300,
+          "unidade": "IU/100 g",
+          "nao_detectado": false,
+          "pagina": 1,
+          "linha_txt": 18
+        },
+        {
+          "analise_literal": "Total Vitamin A (as Retinol)",
+          "claim_literal": "NA",
+          "metodo_literal": "Calculated",
+          "resultado_literal": "2,200 IU/100 g",
+          "valor_numerico": 2200,
+          "unidade": "IU/100 g",
+          "nao_detectado": false,
+          "pagina": 1,
+          "linha_txt": 20
+        },
+        {
+          "analise_literal": "Vitamin D2",
+          "claim_literal": "NA",
+          "metodo_literal": "HPLC",
+          "resultado_literal": "Not-Detected",
+          "valor_numerico": null,
+          "unidade": null,
+          "nao_detectado": true,
+          "pagina": 1,
+          "linha_txt": 22
+        },
+        {
+          "analise_literal": "Vitamin D3",
+          "claim_literal": "NA",
+          "metodo_literal": "HPLC",
+          "resultado_literal": "6,700 IU/100 g",
+          "valor_numerico": 6700,
+          "unidade": "IU/100 g",
+          "nao_detectado": false,
+          "pagina": 1,
+          "linha_txt": 24
+        }
+      ],
+      "limite": "Not-Detected e Not Detected não são zero; ausência de analito no painel não significa não detecção. Sem método completo, LOD/LOQ, réplicas, incerteza ou fórmula do total calculado."
+    },
+    {
+      "id_arquivo": "1510005-30",
+      "test_id_literal": "1510005-30",
+      "amostra_literal": "Egg Yolks, Organic",
+      "report_date_literal": "11/03/15",
+      "report_no_literal": "342738-10005 (30)",
+      "sample_lot_literal": "30",
+      "linhas_tabela": [
+        {
+          "analise_literal": "Vitamin A",
+          "claim_literal": "NA",
+          "metodo_literal": "HPLC",
+          "resultado_literal": "2,200 IU/100 g",
+          "valor_numerico": 2200,
+          "unidade": "IU/100 g",
+          "nao_detectado": false,
+          "pagina": 1,
+          "linha_txt": 14
+        },
+        {
+          "analise_literal": "Vitamin A Acetate",
+          "claim_literal": "NA",
+          "metodo_literal": "HPLC",
+          "resultado_literal": "100 IU/100 g",
+          "valor_numerico": 100,
+          "unidade": "IU/100 g",
+          "nao_detectado": false,
+          "pagina": 1,
+          "linha_txt": 16
+        },
+        {
+          "analise_literal": "Vitamin A Palmitate",
+          "claim_literal": "NA",
+          "metodo_literal": "HPLC",
+          "resultado_literal": "300 IU/100 g",
+          "valor_numerico": 300,
+          "unidade": "IU/100 g",
+          "nao_detectado": false,
+          "pagina": 1,
+          "linha_txt": 18
+        },
+        {
+          "analise_literal": "Total Vitamin A (as Retinol)",
+          "claim_literal": "NA",
+          "metodo_literal": "Calculated",
+          "resultado_literal": "2,500 IU/100 g",
+          "valor_numerico": 2500,
+          "unidade": "IU/100 g",
+          "nao_detectado": false,
+          "pagina": 1,
+          "linha_txt": 20
+        },
+        {
+          "analise_literal": "Vitamin D2",
+          "claim_literal": "NA",
+          "metodo_literal": "HPLC",
+          "resultado_literal": "Not-Detected",
+          "valor_numerico": null,
+          "unidade": null,
+          "nao_detectado": true,
+          "pagina": 1,
+          "linha_txt": 22
+        },
+        {
+          "analise_literal": "Vitamin D3",
+          "claim_literal": "NA",
+          "metodo_literal": "HPLC",
+          "resultado_literal": "2,300 IU/100 g",
+          "valor_numerico": 2300,
+          "unidade": "IU/100 g",
+          "nao_detectado": false,
+          "pagina": 1,
+          "linha_txt": 24
+        }
+      ],
+      "limite": "Not-Detected e Not Detected não são zero; ausência de analito no painel não significa não detecção. Sem método completo, LOD/LOQ, réplicas, incerteza ou fórmula do total calculado."
+    },
+    {
+      "id_arquivo": "1510005-31",
+      "test_id_literal": "1510005-31",
+      "amostra_literal": "Egg Yolks, Pastured",
+      "report_date_literal": "11/03/15",
+      "report_no_literal": "342738-10005 (31)",
+      "sample_lot_literal": "31",
+      "linhas_tabela": [
+        {
+          "analise_literal": "Vitamin A",
+          "claim_literal": "NA",
+          "metodo_literal": "HPLC",
+          "resultado_literal": "3,100 IU/100 g",
+          "valor_numerico": 3100,
+          "unidade": "IU/100 g",
+          "nao_detectado": false,
+          "pagina": 1,
+          "linha_txt": 14
+        },
+        {
+          "analise_literal": "Vitamin A Acetate",
+          "claim_literal": "NA",
+          "metodo_literal": "HPLC",
+          "resultado_literal": "100 IU/100 g",
+          "valor_numerico": 100,
+          "unidade": "IU/100 g",
+          "nao_detectado": false,
+          "pagina": 1,
+          "linha_txt": 16
+        },
+        {
+          "analise_literal": "Vitamin A Palmitate",
+          "claim_literal": "NA",
+          "metodo_literal": "HPLC",
+          "resultado_literal": "200 IU/100 g",
+          "valor_numerico": 200,
+          "unidade": "IU/100 g",
+          "nao_detectado": false,
+          "pagina": 1,
+          "linha_txt": 18
+        },
+        {
+          "analise_literal": "Total Vitamin A (as Retinol)",
+          "claim_literal": "NA",
+          "metodo_literal": "Calculated",
+          "resultado_literal": "3,300 IU/100 g",
+          "valor_numerico": 3300,
+          "unidade": "IU/100 g",
+          "nao_detectado": false,
+          "pagina": 1,
+          "linha_txt": 20
+        },
+        {
+          "analise_literal": "Vitamin D2",
+          "claim_literal": "NA",
+          "metodo_literal": "HPLC",
+          "resultado_literal": "Not-Detected",
+          "valor_numerico": null,
+          "unidade": null,
+          "nao_detectado": true,
+          "pagina": 1,
+          "linha_txt": 22
+        },
+        {
+          "analise_literal": "Vitamin D3",
+          "claim_literal": "NA",
+          "metodo_literal": "HPLC",
+          "resultado_literal": "2,700 IU/100 g",
+          "valor_numerico": 2700,
+          "unidade": "IU/100 g",
+          "nao_detectado": false,
+          "pagina": 1,
+          "linha_txt": 24
+        }
+      ],
+      "limite": "Not-Detected e Not Detected não são zero; ausência de analito no painel não significa não detecção. Sem método completo, LOD/LOQ, réplicas, incerteza ou fórmula do total calculado."
+    },
+    {
+      "id_arquivo": "1510005-32",
+      "test_id_literal": "1510005-32",
+      "amostra_literal": "Tallow, Conventional",
+      "report_date_literal": "11/03/15",
+      "report_no_literal": "342738-10005 (32)",
+      "sample_lot_literal": "32",
+      "linhas_tabela": [
+        {
+          "analise_literal": "Vitamin A",
+          "claim_literal": "NA",
+          "metodo_literal": "HPLC",
+          "resultado_literal": "Not-Detected",
+          "valor_numerico": null,
+          "unidade": null,
+          "nao_detectado": true,
+          "pagina": 1,
+          "linha_txt": 14
+        },
+        {
+          "analise_literal": "Vitamin A Acetate",
+          "claim_literal": "NA",
+          "metodo_literal": "HPLC",
+          "resultado_literal": "Not-Detected",
+          "valor_numerico": null,
+          "unidade": null,
+          "nao_detectado": true,
+          "pagina": 1,
+          "linha_txt": 16
+        },
+        {
+          "analise_literal": "Vitamin A Palmitate",
+          "claim_literal": "NA",
+          "metodo_literal": "HPLC",
+          "resultado_literal": "Not-Detected",
+          "valor_numerico": null,
+          "unidade": null,
+          "nao_detectado": true,
+          "pagina": 1,
+          "linha_txt": 18
+        },
+        {
+          "analise_literal": "Total Vitamin A (as Retinol)",
+          "claim_literal": "NA",
+          "metodo_literal": "Calculated",
+          "resultado_literal": "Not-Detected",
+          "valor_numerico": null,
+          "unidade": null,
+          "nao_detectado": true,
+          "pagina": 1,
+          "linha_txt": 20
+        },
+        {
+          "analise_literal": "Vitamin D2",
+          "claim_literal": "NA",
+          "metodo_literal": "HPLC",
+          "resultado_literal": "Not-Detected",
+          "valor_numerico": null,
+          "unidade": null,
+          "nao_detectado": true,
+          "pagina": 1,
+          "linha_txt": 22
+        },
+        {
+          "analise_literal": "Vitamin D3",
+          "claim_literal": "NA",
+          "metodo_literal": "HPLC",
+          "resultado_literal": "Not-Detected",
+          "valor_numerico": null,
+          "unidade": null,
+          "nao_detectado": true,
+          "pagina": 1,
+          "linha_txt": 24
+        }
+      ],
+      "limite": "Not-Detected e Not Detected não são zero; ausência de analito no painel não significa não detecção. Sem método completo, LOD/LOQ, réplicas, incerteza ou fórmula do total calculado."
+    },
+    {
+      "id_arquivo": "1510005-33",
+      "test_id_literal": "1510005-33",
+      "amostra_literal": "Tallow, Pastured",
+      "report_date_literal": "11/03/15",
+      "report_no_literal": "342738-10005 (33)",
+      "sample_lot_literal": "33",
+      "linhas_tabela": [
+        {
+          "analise_literal": "Vitamin A",
+          "claim_literal": "NA",
+          "metodo_literal": "HPLC",
+          "resultado_literal": "Not-Detected",
+          "valor_numerico": null,
+          "unidade": null,
+          "nao_detectado": true,
+          "pagina": 1,
+          "linha_txt": 14
+        },
+        {
+          "analise_literal": "Vitamin A Acetate",
+          "claim_literal": "NA",
+          "metodo_literal": "HPLC",
+          "resultado_literal": "Not-Detected",
+          "valor_numerico": null,
+          "unidade": null,
+          "nao_detectado": true,
+          "pagina": 1,
+          "linha_txt": 16
+        },
+        {
+          "analise_literal": "Vitamin A Palmitate",
+          "claim_literal": "NA",
+          "metodo_literal": "HPLC",
+          "resultado_literal": "400 IU/100 g",
+          "valor_numerico": 400,
+          "unidade": "IU/100 g",
+          "nao_detectado": false,
+          "pagina": 1,
+          "linha_txt": 18
+        },
+        {
+          "analise_literal": "Total Vitamin A (as Retinol)",
+          "claim_literal": "NA",
+          "metodo_literal": "Calculated",
+          "resultado_literal": "200 IU/100 g",
+          "valor_numerico": 200,
+          "unidade": "IU/100 g",
+          "nao_detectado": false,
+          "pagina": 1,
+          "linha_txt": 20
+        },
+        {
+          "analise_literal": "Vitamin D2",
+          "claim_literal": "NA",
+          "metodo_literal": "HPLC",
+          "resultado_literal": "Not-Detected",
+          "valor_numerico": null,
+          "unidade": null,
+          "nao_detectado": true,
+          "pagina": 1,
+          "linha_txt": 22
+        },
+        {
+          "analise_literal": "Vitamin D3",
+          "claim_literal": "NA",
+          "metodo_literal": "HPLC",
+          "resultado_literal": "Not-Detected",
+          "valor_numerico": null,
+          "unidade": null,
+          "nao_detectado": true,
+          "pagina": 1,
+          "linha_txt": 24
+        }
+      ],
+      "limite": "Not-Detected e Not Detected não são zero; ausência de analito no painel não significa não detecção. Sem método completo, LOD/LOQ, réplicas, incerteza ou fórmula do total calculado."
+    },
+    {
+      "id_arquivo": "1510005-34",
+      "test_id_literal": "1510005-34",
+      "amostra_literal": "Lard, Smithfield",
+      "report_date_literal": "11/03/15",
+      "report_no_literal": "342738-10005 (34)",
+      "sample_lot_literal": "34",
+      "linhas_tabela": [
+        {
+          "analise_literal": "Vitamin A",
+          "claim_literal": "NA",
+          "metodo_literal": "HPLC",
+          "resultado_literal": "Not-Detected",
+          "valor_numerico": null,
+          "unidade": null,
+          "nao_detectado": true,
+          "pagina": 1,
+          "linha_txt": 14
+        },
+        {
+          "analise_literal": "Vitamin A Acetate",
+          "claim_literal": "NA",
+          "metodo_literal": "HPLC",
+          "resultado_literal": "Not-Detected",
+          "valor_numerico": null,
+          "unidade": null,
+          "nao_detectado": true,
+          "pagina": 1,
+          "linha_txt": 16
+        },
+        {
+          "analise_literal": "Vitamin A Palmitate",
+          "claim_literal": "NA",
+          "metodo_literal": "HPLC",
+          "resultado_literal": "4,100 IU/100 g",
+          "valor_numerico": 4100,
+          "unidade": "IU/100 g",
+          "nao_detectado": false,
+          "pagina": 1,
+          "linha_txt": 18
+        },
+        {
+          "analise_literal": "Total Vitamin A (as Retinol)",
+          "claim_literal": "NA",
+          "metodo_literal": "Calculated",
+          "resultado_literal": "2,200 IU/100 g",
+          "valor_numerico": 2200,
+          "unidade": "IU/100 g",
+          "nao_detectado": false,
+          "pagina": 1,
+          "linha_txt": 20
+        },
+        {
+          "analise_literal": "Vitamin D2",
+          "claim_literal": "NA",
+          "metodo_literal": "HPLC",
+          "resultado_literal": "Not-Detected",
+          "valor_numerico": null,
+          "unidade": null,
+          "nao_detectado": true,
+          "pagina": 1,
+          "linha_txt": 22
+        },
+        {
+          "analise_literal": "Vitamin D3",
+          "claim_literal": "NA",
+          "metodo_literal": "HPLC",
+          "resultado_literal": "Not-Detected",
+          "valor_numerico": null,
+          "unidade": null,
+          "nao_detectado": true,
+          "pagina": 1,
+          "linha_txt": 24
+        }
+      ],
+      "limite": "Not-Detected e Not Detected não são zero; ausência de analito no painel não significa não detecção. Sem método completo, LOD/LOQ, réplicas, incerteza ou fórmula do total calculado."
+    },
+    {
+      "id_arquivo": "1510005-35",
+      "test_id_literal": "1510005-35",
+      "amostra_literal": "Lard, Pastured",
+      "report_date_literal": "11/03/15",
+      "report_no_literal": "342738-10005 (35)",
+      "sample_lot_literal": "35",
+      "linhas_tabela": [
+        {
+          "analise_literal": "Vitamin A",
+          "claim_literal": "NA",
+          "metodo_literal": "HPLC",
+          "resultado_literal": "Not-Detected",
+          "valor_numerico": null,
+          "unidade": null,
+          "nao_detectado": true,
+          "pagina": 1,
+          "linha_txt": 14
+        },
+        {
+          "analise_literal": "Vitamin A Acetate",
+          "claim_literal": "NA",
+          "metodo_literal": "HPLC",
+          "resultado_literal": "Not-Detected",
+          "valor_numerico": null,
+          "unidade": null,
+          "nao_detectado": true,
+          "pagina": 1,
+          "linha_txt": 16
+        },
+        {
+          "analise_literal": "Vitamin A Palmitate",
+          "claim_literal": "NA",
+          "metodo_literal": "HPLC",
+          "resultado_literal": "2,700 IU/100 g",
+          "valor_numerico": 2700,
+          "unidade": "IU/100 g",
+          "nao_detectado": false,
+          "pagina": 1,
+          "linha_txt": 18
+        },
+        {
+          "analise_literal": "Total Vitamin A (as Retinol)",
+          "claim_literal": "NA",
+          "metodo_literal": "Calculated",
+          "resultado_literal": "1,500 IU/100 g",
+          "valor_numerico": 1500,
+          "unidade": "IU/100 g",
+          "nao_detectado": false,
+          "pagina": 1,
+          "linha_txt": 20
+        },
+        {
+          "analise_literal": "Vitamin D2",
+          "claim_literal": "NA",
+          "metodo_literal": "HPLC",
+          "resultado_literal": "Not-Detected",
+          "valor_numerico": null,
+          "unidade": null,
+          "nao_detectado": true,
+          "pagina": 1,
+          "linha_txt": 22
+        },
+        {
+          "analise_literal": "Vitamin D3",
+          "claim_literal": "NA",
+          "metodo_literal": "HPLC",
+          "resultado_literal": "Not-Detected",
+          "valor_numerico": null,
+          "unidade": null,
+          "nao_detectado": true,
+          "pagina": 1,
+          "linha_txt": 24
+        }
+      ],
+      "limite": "Not-Detected e Not Detected não são zero; ausência de analito no painel não significa não detecção. Sem método completo, LOD/LOQ, réplicas, incerteza ou fórmula do total calculado."
+    },
+    {
+      "id_arquivo": "1510005-36",
+      "test_id_literal": "1510005-36",
+      "amostra_literal": "Duck Fat, Free Range",
+      "report_date_literal": "11/03/15",
+      "report_no_literal": "342738-10005 (36)",
+      "sample_lot_literal": "36",
+      "linhas_tabela": [
+        {
+          "analise_literal": "Vitamin A",
+          "claim_literal": "NA",
+          "metodo_literal": "HPLC",
+          "resultado_literal": "100 IU/100 g",
+          "valor_numerico": 100,
+          "unidade": "IU/100 g",
+          "nao_detectado": false,
+          "pagina": 1,
+          "linha_txt": 14
+        },
+        {
+          "analise_literal": "Vitamin A Acetate",
+          "claim_literal": "NA",
+          "metodo_literal": "HPLC",
+          "resultado_literal": "Not-Detected",
+          "valor_numerico": null,
+          "unidade": null,
+          "nao_detectado": true,
+          "pagina": 1,
+          "linha_txt": 16
+        },
+        {
+          "analise_literal": "Vitamin A Palmitate",
+          "claim_literal": "NA",
+          "metodo_literal": "HPLC",
+          "resultado_literal": "200 IU/100 g",
+          "valor_numerico": 200,
+          "unidade": "IU/100 g",
+          "nao_detectado": false,
+          "pagina": 1,
+          "linha_txt": 18
+        },
+        {
+          "analise_literal": "Total Vitamin A (as Retinol)",
+          "claim_literal": "NA",
+          "metodo_literal": "Calculated",
+          "resultado_literal": "200 IU/100 g",
+          "valor_numerico": 200,
+          "unidade": "IU/100 g",
+          "nao_detectado": false,
+          "pagina": 1,
+          "linha_txt": 20
+        },
+        {
+          "analise_literal": "Vitamin D2",
+          "claim_literal": "NA",
+          "metodo_literal": "HPLC",
+          "resultado_literal": "Not-Detected",
+          "valor_numerico": null,
+          "unidade": null,
+          "nao_detectado": true,
+          "pagina": 1,
+          "linha_txt": 22
+        },
+        {
+          "analise_literal": "Vitamin D3",
+          "claim_literal": "NA",
+          "metodo_literal": "HPLC",
+          "resultado_literal": "Not-Detected",
+          "valor_numerico": null,
+          "unidade": null,
+          "nao_detectado": true,
+          "pagina": 1,
+          "linha_txt": 24
+        }
+      ],
+      "limite": "Not-Detected e Not Detected não são zero; ausência de analito no painel não significa não detecção. Sem método completo, LOD/LOQ, réplicas, incerteza ou fórmula do total calculado."
+    },
+    {
+      "id_arquivo": "1510005-37",
+      "test_id_literal": "1510005-37",
+      "amostra_literal": "Emu Oil",
+      "report_date_literal": "11/03/15",
+      "report_no_literal": "342738-10005 (37)",
+      "sample_lot_literal": "37",
+      "linhas_tabela": [
+        {
+          "analise_literal": "Vitamin A",
+          "claim_literal": "NA",
+          "metodo_literal": "HPLC",
+          "resultado_literal": "Not-Detected",
+          "valor_numerico": null,
+          "unidade": null,
+          "nao_detectado": true,
+          "pagina": 1,
+          "linha_txt": 14
+        },
+        {
+          "analise_literal": "Vitamin A Acetate",
+          "claim_literal": "NA",
+          "metodo_literal": "HPLC",
+          "resultado_literal": "Not-Detected",
+          "valor_numerico": null,
+          "unidade": null,
+          "nao_detectado": true,
+          "pagina": 1,
+          "linha_txt": 16
+        },
+        {
+          "analise_literal": "Vitamin A Palmitate",
+          "claim_literal": "NA",
+          "metodo_literal": "HPLC",
+          "resultado_literal": "4,300 IU/100 g",
+          "valor_numerico": 4300,
+          "unidade": "IU/100 g",
+          "nao_detectado": false,
+          "pagina": 1,
+          "linha_txt": 18
+        },
+        {
+          "analise_literal": "Total Vitamin A (as Retinol)",
+          "claim_literal": "NA",
+          "metodo_literal": "Calculated",
+          "resultado_literal": "2,300 IU/100 g",
+          "valor_numerico": 2300,
+          "unidade": "IU/100 g",
+          "nao_detectado": false,
+          "pagina": 1,
+          "linha_txt": 20
+        },
+        {
+          "analise_literal": "Vitamin D2",
+          "claim_literal": "NA",
+          "metodo_literal": "HPLC",
+          "resultado_literal": "Not-Detected",
+          "valor_numerico": null,
+          "unidade": null,
+          "nao_detectado": true,
+          "pagina": 1,
+          "linha_txt": 22
+        },
+        {
+          "analise_literal": "Vitamin D3",
+          "claim_literal": "NA",
+          "metodo_literal": "HPLC",
+          "resultado_literal": "Not-Detected",
+          "valor_numerico": null,
+          "unidade": null,
+          "nao_detectado": true,
+          "pagina": 1,
+          "linha_txt": 24
+        }
+      ],
+      "limite": "Not-Detected e Not Detected não são zero; ausência de analito no painel não significa não detecção. Sem método completo, LOD/LOQ, réplicas, incerteza ou fórmula do total calculado."
+    },
+    {
+      "id_arquivo": "1510005-4",
+      "test_id_literal": "1510005-4",
+      "amostra_literal": "Shrimp, wild",
+      "report_date_literal": "11/03/15",
+      "report_no_literal": "342738-10005 (4)",
+      "sample_lot_literal": "4",
+      "linhas_tabela": [
+        {
+          "analise_literal": "Vitamin A",
+          "claim_literal": "NA",
+          "metodo_literal": "HPLC",
+          "resultado_literal": "Not-Detected",
+          "valor_numerico": null,
+          "unidade": null,
+          "nao_detectado": true,
+          "pagina": 1,
+          "linha_txt": 14
+        },
+        {
+          "analise_literal": "Vitamin A Acetate",
+          "claim_literal": "NA",
+          "metodo_literal": "HPLC",
+          "resultado_literal": "Not-Detected",
+          "valor_numerico": null,
+          "unidade": null,
+          "nao_detectado": true,
+          "pagina": 1,
+          "linha_txt": 16
+        },
+        {
+          "analise_literal": "Vitamin A Palmitate",
+          "claim_literal": "NA",
+          "metodo_literal": "HPLC",
+          "resultado_literal": "Not-Detected",
+          "valor_numerico": null,
+          "unidade": null,
+          "nao_detectado": true,
+          "pagina": 1,
+          "linha_txt": 18
+        },
+        {
+          "analise_literal": "Total Vitamin A (as Retinol)",
+          "claim_literal": "NA",
+          "metodo_literal": "Calculated",
+          "resultado_literal": "Not-Detected",
+          "valor_numerico": null,
+          "unidade": null,
+          "nao_detectado": true,
+          "pagina": 1,
+          "linha_txt": 20
+        },
+        {
+          "analise_literal": "Vitamin D2",
+          "claim_literal": "NA",
+          "metodo_literal": "HPLC",
+          "resultado_literal": "Not-Detected",
+          "valor_numerico": null,
+          "unidade": null,
+          "nao_detectado": true,
+          "pagina": 1,
+          "linha_txt": 22
+        },
+        {
+          "analise_literal": "Vitamin D3",
+          "claim_literal": "NA",
+          "metodo_literal": "HPLC",
+          "resultado_literal": "Not-Detected",
+          "valor_numerico": null,
+          "unidade": null,
+          "nao_detectado": true,
+          "pagina": 1,
+          "linha_txt": 24
+        }
+      ],
+      "limite": "Not-Detected e Not Detected não são zero; ausência de analito no painel não significa não detecção. Sem método completo, LOD/LOQ, réplicas, incerteza ou fórmula do total calculado."
+    },
+    {
+      "id_arquivo": "1510005-5",
+      "test_id_literal": "1510005-5",
+      "amostra_literal": "Chicken Liver,conventional",
+      "report_date_literal": "11/03/15",
+      "report_no_literal": "342738-10005 (5)",
+      "sample_lot_literal": "5",
+      "linhas_tabela": [
+        {
+          "analise_literal": "Vitamin A",
+          "claim_literal": "NA",
+          "metodo_literal": "HPLC",
+          "resultado_literal": "64,400 IU/100 g",
+          "valor_numerico": 64400,
+          "unidade": "IU/100 g",
+          "nao_detectado": false,
+          "pagina": 1,
+          "linha_txt": 14
+        },
+        {
+          "analise_literal": "Vitamin A Acetate",
+          "claim_literal": "NA",
+          "metodo_literal": "HPLC",
+          "resultado_literal": "Not-Detected",
+          "valor_numerico": null,
+          "unidade": null,
+          "nao_detectado": true,
+          "pagina": 1,
+          "linha_txt": 16
+        },
+        {
+          "analise_literal": "Vitamin A Palmitate",
+          "claim_literal": "NA",
+          "metodo_literal": "HPLC",
+          "resultado_literal": "101,500 IU/100 g",
+          "valor_numerico": 101500,
+          "unidade": "IU/100 g",
+          "nao_detectado": false,
+          "pagina": 1,
+          "linha_txt": 18
+        },
+        {
+          "analise_literal": "Total Vitamin A (as Retinol)",
+          "claim_literal": "NA",
+          "metodo_literal": "Calculated",
+          "resultado_literal": "119,800 IU/100 g",
+          "valor_numerico": 119800,
+          "unidade": "IU/100 g",
+          "nao_detectado": false,
+          "pagina": 1,
+          "linha_txt": 20
+        },
+        {
+          "analise_literal": "Vitamin D2",
+          "claim_literal": "NA",
+          "metodo_literal": "HPLC",
+          "resultado_literal": "Not-Detected",
+          "valor_numerico": null,
+          "unidade": null,
+          "nao_detectado": true,
+          "pagina": 1,
+          "linha_txt": 22
+        },
+        {
+          "analise_literal": "Vitamin D3",
+          "claim_literal": "NA",
+          "metodo_literal": "HPLC",
+          "resultado_literal": "500 IU/100 g",
+          "valor_numerico": 500,
+          "unidade": "IU/100 g",
+          "nao_detectado": false,
+          "pagina": 1,
+          "linha_txt": 24
+        }
+      ],
+      "limite": "Not-Detected e Not Detected não são zero; ausência de analito no painel não significa não detecção. Sem método completo, LOD/LOQ, réplicas, incerteza ou fórmula do total calculado."
+    },
+    {
+      "id_arquivo": "1510005-6",
+      "test_id_literal": "1510005-6",
+      "amostra_literal": "Chicken Liver, Pastured",
+      "report_date_literal": "11/03/15",
+      "report_no_literal": "342738-10005 (6)",
+      "sample_lot_literal": "6",
+      "linhas_tabela": [
+        {
+          "analise_literal": "Vitamin A",
+          "claim_literal": "NA",
+          "metodo_literal": "HPLC",
+          "resultado_literal": "391,200 IU/100 g",
+          "valor_numerico": 391200,
+          "unidade": "IU/100 g",
+          "nao_detectado": false,
+          "pagina": 1,
+          "linha_txt": 14
+        },
+        {
+          "analise_literal": "Vitamin A Acetate",
+          "claim_literal": "NA",
+          "metodo_literal": "HPLC",
+          "resultado_literal": "Not-Detected",
+          "valor_numerico": null,
+          "unidade": null,
+          "nao_detectado": true,
+          "pagina": 1,
+          "linha_txt": 16
+        },
+        {
+          "analise_literal": "Vitamin A Palmitate",
+          "claim_literal": "NA",
+          "metodo_literal": "HPLC",
+          "resultado_literal": "310,200 IU/100 g",
+          "valor_numerico": 310200,
+          "unidade": "IU/100 g",
+          "nao_detectado": false,
+          "pagina": 1,
+          "linha_txt": 18
+        },
+        {
+          "analise_literal": "Total Vitamin A (as Retinol)",
+          "claim_literal": "NA",
+          "metodo_literal": "Calculated",
+          "resultado_literal": "560,400 IU/100 g",
+          "valor_numerico": 560400,
+          "unidade": "IU/100 g",
+          "nao_detectado": false,
+          "pagina": 1,
+          "linha_txt": 20
+        },
+        {
+          "analise_literal": "Vitamin D2",
+          "claim_literal": "NA",
+          "metodo_literal": "HPLC",
+          "resultado_literal": "Not-Detected",
+          "valor_numerico": null,
+          "unidade": null,
+          "nao_detectado": true,
+          "pagina": 1,
+          "linha_txt": 22
+        },
+        {
+          "analise_literal": "Vitamin D3",
+          "claim_literal": "NA",
+          "metodo_literal": "HPLC",
+          "resultado_literal": "700 IU/100 g",
+          "valor_numerico": 700,
+          "unidade": "IU/100 g",
+          "nao_detectado": false,
+          "pagina": 1,
+          "linha_txt": 24
+        }
+      ],
+      "limite": "Not-Detected e Not Detected não são zero; ausência de analito no painel não significa não detecção. Sem método completo, LOD/LOQ, réplicas, incerteza ou fórmula do total calculado."
+    },
+    {
+      "id_arquivo": "1510005-7",
+      "test_id_literal": "1510005-7",
+      "amostra_literal": "Chicken Blood",
+      "report_date_literal": "11/03/15",
+      "report_no_literal": "342738-10005 (7)",
+      "sample_lot_literal": "7",
+      "linhas_tabela": [
+        {
+          "analise_literal": "Vitamin A",
+          "claim_literal": "NA",
+          "metodo_literal": "HPLC",
+          "resultado_literal": "800 IU/100 g",
+          "valor_numerico": 800,
+          "unidade": "IU/100 g",
+          "nao_detectado": false,
+          "pagina": 1,
+          "linha_txt": 14
+        },
+        {
+          "analise_literal": "Vitamin A Acetate",
+          "claim_literal": "NA",
+          "metodo_literal": "HPLC",
+          "resultado_literal": "Not-Detected",
+          "valor_numerico": null,
+          "unidade": null,
+          "nao_detectado": true,
+          "pagina": 1,
+          "linha_txt": 16
+        },
+        {
+          "analise_literal": "Vitamin A Palmitate",
+          "claim_literal": "NA",
+          "metodo_literal": "HPLC",
+          "resultado_literal": "2,700 IU/100 g",
+          "valor_numerico": 2700,
+          "unidade": "IU/100 g",
+          "nao_detectado": false,
+          "pagina": 1,
+          "linha_txt": 18
+        },
+        {
+          "analise_literal": "Total Vitamin A (as Retinol)",
+          "claim_literal": "NA",
+          "metodo_literal": "Calculated",
+          "resultado_literal": "2,300 IU/100 g",
+          "valor_numerico": 2300,
+          "unidade": "IU/100 g",
+          "nao_detectado": false,
+          "pagina": 1,
+          "linha_txt": 20
+        },
+        {
+          "analise_literal": "Vitamin D2",
+          "claim_literal": "NA",
+          "metodo_literal": "HPLC",
+          "resultado_literal": "Not-Detected",
+          "valor_numerico": null,
+          "unidade": null,
+          "nao_detectado": true,
+          "pagina": 1,
+          "linha_txt": 22
+        },
+        {
+          "analise_literal": "Vitamin D3",
+          "claim_literal": "NA",
+          "metodo_literal": "HPLC",
+          "resultado_literal": "Not-Detected",
+          "valor_numerico": null,
+          "unidade": null,
+          "nao_detectado": true,
+          "pagina": 1,
+          "linha_txt": 24
+        }
+      ],
+      "limite": "Not-Detected e Not Detected não são zero; ausência de analito no painel não significa não detecção. Sem método completo, LOD/LOQ, réplicas, incerteza ou fórmula do total calculado."
+    },
+    {
+      "id_arquivo": "1510005-8",
+      "test_id_literal": "1510005-8",
+      "amostra_literal": "Green Pastures Butter Oil",
+      "report_date_literal": "11/03/15",
+      "report_no_literal": "342738-10005 (8)",
+      "sample_lot_literal": "8",
+      "linhas_tabela": [
+        {
+          "analise_literal": "Vitamin A",
+          "claim_literal": "NA",
+          "metodo_literal": "HPLC",
+          "resultado_literal": "500 IU/100 g",
+          "valor_numerico": 500,
+          "unidade": "IU/100 g",
+          "nao_detectado": false,
+          "pagina": 1,
+          "linha_txt": 14
+        },
+        {
+          "analise_literal": "Vitamin A Acetate",
+          "claim_literal": "NA",
+          "metodo_literal": "HPLC",
+          "resultado_literal": "Not-Detected",
+          "valor_numerico": null,
+          "unidade": null,
+          "nao_detectado": true,
+          "pagina": 1,
+          "linha_txt": 16
+        },
+        {
+          "analise_literal": "Vitamin A Palmitate",
+          "claim_literal": "NA",
+          "metodo_literal": "HPLC",
+          "resultado_literal": "20,500 IU/100 g",
+          "valor_numerico": 20500,
+          "unidade": "IU/100 g",
+          "nao_detectado": false,
+          "pagina": 1,
+          "linha_txt": 18
+        },
+        {
+          "analise_literal": "Total Vitamin A (as Retinol)",
+          "claim_literal": "NA",
+          "metodo_literal": "Calculated",
+          "resultado_literal": "11,600 IU/100 g",
+          "valor_numerico": 11600,
+          "unidade": "IU/100 g",
+          "nao_detectado": false,
+          "pagina": 1,
+          "linha_txt": 20
+        },
+        {
+          "analise_literal": "Vitamin D2",
+          "claim_literal": "NA",
+          "metodo_literal": "HPLC",
+          "resultado_literal": "Not-Detected",
+          "valor_numerico": null,
+          "unidade": null,
+          "nao_detectado": true,
+          "pagina": 1,
+          "linha_txt": 22
+        },
+        {
+          "analise_literal": "Vitamin D3",
+          "claim_literal": "NA",
+          "metodo_literal": "HPLC",
+          "resultado_literal": "Not-Detected",
+          "valor_numerico": null,
+          "unidade": null,
+          "nao_detectado": true,
+          "pagina": 1,
+          "linha_txt": 24
+        }
+      ],
+      "limite": "Not-Detected e Not Detected não são zero; ausência de analito no painel não significa não detecção. Sem método completo, LOD/LOQ, réplicas, incerteza ou fórmula do total calculado."
+    },
+    {
+      "id_arquivo": "1510005-9",
+      "test_id_literal": "1510005-9",
+      "amostra_literal": "Pure Indian Ghee",
+      "report_date_literal": "11/03/15",
+      "report_no_literal": "342738-10005 (9)",
+      "sample_lot_literal": "9",
+      "linhas_tabela": [
+        {
+          "analise_literal": "Vitamin A",
+          "claim_literal": "NA",
+          "metodo_literal": "HPLC",
+          "resultado_literal": "200 IU/100 g",
+          "valor_numerico": 200,
+          "unidade": "IU/100 g",
+          "nao_detectado": false,
+          "pagina": 1,
+          "linha_txt": 14
+        },
+        {
+          "analise_literal": "Vitamin A Acetate",
+          "claim_literal": "NA",
+          "metodo_literal": "HPLC",
+          "resultado_literal": "Not-Detected",
+          "valor_numerico": null,
+          "unidade": null,
+          "nao_detectado": true,
+          "pagina": 1,
+          "linha_txt": 16
+        },
+        {
+          "analise_literal": "Vitamin A Palmitate",
+          "claim_literal": "NA",
+          "metodo_literal": "HPLC",
+          "resultado_literal": "25,300 IU/100 g",
+          "valor_numerico": 25300,
+          "unidade": "IU/100 g",
+          "nao_detectado": false,
+          "pagina": 1,
+          "linha_txt": 18
+        },
+        {
+          "analise_literal": "Total Vitamin A (as Retinol)",
+          "claim_literal": "NA",
+          "metodo_literal": "Calculated",
+          "resultado_literal": "14,000 IU/100 g",
+          "valor_numerico": 14000,
+          "unidade": "IU/100 g",
+          "nao_detectado": false,
+          "pagina": 1,
+          "linha_txt": 20
+        },
+        {
+          "analise_literal": "Vitamin D2",
+          "claim_literal": "NA",
+          "metodo_literal": "HPLC",
+          "resultado_literal": "Not-Detected",
+          "valor_numerico": null,
+          "unidade": null,
+          "nao_detectado": true,
+          "pagina": 1,
+          "linha_txt": 22
+        },
+        {
+          "analise_literal": "Vitamin D3",
+          "claim_literal": "NA",
+          "metodo_literal": "HPLC",
+          "resultado_literal": "Not-Detected",
+          "valor_numerico": null,
+          "unidade": null,
+          "nao_detectado": true,
+          "pagina": 1,
+          "linha_txt": 24
+        }
+      ],
+      "limite": "Not-Detected e Not Detected não são zero; ausência de analito no painel não significa não detecção. Sem método completo, LOD/LOQ, réplicas, incerteza ou fórmula do total calculado."
+    },
+    {
+      "id_arquivo": "1511025-23a",
+      "test_id_literal": "1511025-23",
+      "amostra_literal": "Butter",
+      "report_date_literal": "11/13/15",
+      "report_no_literal": "342781-11025 (23)",
+      "sample_lot_literal": "23",
+      "linhas_tabela": [
+        {
+          "analise_literal": "Vitamin A",
+          "claim_literal": "NA",
+          "metodo_literal": "HPLC",
+          "resultado_literal": "110 IU/100 g",
+          "valor_numerico": 110,
+          "unidade": "IU/100 g",
+          "nao_detectado": false,
+          "pagina": 1,
+          "linha_txt": 14
+        },
+        {
+          "analise_literal": "Vitamin A Acetate",
+          "claim_literal": "NA",
+          "metodo_literal": "HPLC",
+          "resultado_literal": "Not Detected",
+          "valor_numerico": null,
+          "unidade": null,
+          "nao_detectado": true,
+          "pagina": 1,
+          "linha_txt": 16
+        },
+        {
+          "analise_literal": "Vitamin A Palmitate",
+          "claim_literal": "NA",
+          "metodo_literal": "HPLC",
+          "resultado_literal": "1,600 IU/100 g",
+          "valor_numerico": 1600,
+          "unidade": "IU/100 g",
+          "nao_detectado": false,
+          "pagina": 1,
+          "linha_txt": 18
+        },
+        {
+          "analise_literal": "Total Vitamin A (as Retinol)",
+          "claim_literal": "NA",
+          "metodo_literal": "Calculated",
+          "resultado_literal": "1,010 IU/100 g",
+          "valor_numerico": 1010,
+          "unidade": "IU/100 g",
+          "nao_detectado": false,
+          "pagina": 1,
+          "linha_txt": 20
+        },
+        {
+          "analise_literal": "Vitamin D3",
+          "claim_literal": "NA",
+          "metodo_literal": "HPLC",
+          "resultado_literal": "Not-Detected",
+          "valor_numerico": null,
+          "unidade": null,
+          "nao_detectado": true,
+          "pagina": 1,
+          "linha_txt": 22
+        }
+      ],
+      "limite": "Not-Detected e Not Detected não são zero; ausência de analito no painel não significa não detecção. Sem método completo, LOD/LOQ, réplicas, incerteza ou fórmula do total calculado."
+    },
+    {
+      "id_arquivo": "1511025-31a",
+      "test_id_literal": "1511025-31",
+      "amostra_literal": "Egg Yolks",
+      "report_date_literal": "11/13/15",
+      "report_no_literal": "342781-11025 (31)",
+      "sample_lot_literal": "31",
+      "linhas_tabela": [
+        {
+          "analise_literal": "Vitamin A",
+          "claim_literal": "NA",
+          "metodo_literal": "HPLC",
+          "resultado_literal": "2,900 IU/100 g",
+          "valor_numerico": 2900,
+          "unidade": "IU/100 g",
+          "nao_detectado": false,
+          "pagina": 1,
+          "linha_txt": 14
+        },
+        {
+          "analise_literal": "Vitamin A Acetate",
+          "claim_literal": "NA",
+          "metodo_literal": "HPLC",
+          "resultado_literal": "100 IU/100 g",
+          "valor_numerico": 100,
+          "unidade": "IU/100 g",
+          "nao_detectado": false,
+          "pagina": 1,
+          "linha_txt": 16
+        },
+        {
+          "analise_literal": "Vitamin A Palmitate",
+          "claim_literal": "NA",
+          "metodo_literal": "HPLC",
+          "resultado_literal": "200 IU/100 g",
+          "valor_numerico": 200,
+          "unidade": "IU/100 g",
+          "nao_detectado": false,
+          "pagina": 1,
+          "linha_txt": 18
+        },
+        {
+          "analise_literal": "Total Vitamin A (as Retinol)",
+          "claim_literal": "NA",
+          "metodo_literal": "Calculated",
+          "resultado_literal": "3,100 IU/100 g",
+          "valor_numerico": 3100,
+          "unidade": "IU/100 g",
+          "nao_detectado": false,
+          "pagina": 1,
+          "linha_txt": 20
+        },
+        {
+          "analise_literal": "Vitamin D3",
+          "claim_literal": "NA",
+          "metodo_literal": "HPLC",
+          "resultado_literal": "2,860 IU/100 g",
+          "valor_numerico": 2860,
+          "unidade": "IU/100 g",
+          "nao_detectado": false,
+          "pagina": 1,
+          "linha_txt": 22
+        }
+      ],
+      "limite": "Not-Detected e Not Detected não são zero; ausência de analito no painel não significa não detecção. Sem método completo, LOD/LOQ, réplicas, incerteza ou fórmula do total calculado."
+    },
+    {
+      "id_arquivo": "1511025-35a",
+      "test_id_literal": "151105-35",
+      "amostra_literal": "Lard",
+      "report_date_literal": "11/13/15",
+      "report_no_literal": "342781-11025 (35)",
+      "sample_lot_literal": "35",
+      "linhas_tabela": [
+        {
+          "analise_literal": "Vitamin D3",
+          "claim_literal": "NA",
+          "metodo_literal": "HPLC",
+          "resultado_literal": "Not-Detected",
+          "valor_numerico": null,
+          "unidade": null,
+          "nao_detectado": true,
+          "pagina": 1,
+          "linha_txt": 14
+        }
+      ],
+      "limite": "Not-Detected e Not Detected não são zero; ausência de analito no painel não significa não detecção. Sem método completo, LOD/LOQ, réplicas, incerteza ou fórmula do total calculado."
+    },
+    {
+      "id_arquivo": "1511025-3a",
+      "test_id_literal": "1511025-3",
+      "amostra_literal": "Caviar",
+      "report_date_literal": "11/13/15",
+      "report_no_literal": "342781-11025 (3)",
+      "sample_lot_literal": "3",
+      "linhas_tabela": [
+        {
+          "analise_literal": "Vitamin A",
+          "claim_literal": "NA",
+          "metodo_literal": "HPLC",
+          "resultado_literal": "560 IU/100 g",
+          "valor_numerico": 560,
+          "unidade": "IU/100 g",
+          "nao_detectado": false,
+          "pagina": 1,
+          "linha_txt": 14
+        },
+        {
+          "analise_literal": "Vitamin A Acetate",
+          "claim_literal": "NA",
+          "metodo_literal": "HPLC",
+          "resultado_literal": "1600 IU/100 g",
+          "valor_numerico": 1600,
+          "unidade": "IU/100 g",
+          "nao_detectado": false,
+          "pagina": 1,
+          "linha_txt": 16
+        },
+        {
+          "analise_literal": "Vitamin A Palmitate",
+          "claim_literal": "NA",
+          "metodo_literal": "HPLC",
+          "resultado_literal": "300 IU/100 g",
+          "valor_numerico": 300,
+          "unidade": "IU/100 g",
+          "nao_detectado": false,
+          "pagina": 1,
+          "linha_txt": 18
+        },
+        {
+          "analise_literal": "Total Vitamin A (as Retinol)",
+          "claim_literal": "NA",
+          "metodo_literal": "Calculated",
+          "resultado_literal": "2,160 IU/100 g",
+          "valor_numerico": 2160,
+          "unidade": "IU/100 g",
+          "nao_detectado": false,
+          "pagina": 1,
+          "linha_txt": 20
+        },
+        {
+          "analise_literal": "Vitamin D2",
+          "claim_literal": "NA",
+          "metodo_literal": "HPLC",
+          "resultado_literal": "Not-Detected",
+          "valor_numerico": null,
+          "unidade": null,
+          "nao_detectado": true,
+          "pagina": 1,
+          "linha_txt": 22
+        },
+        {
+          "analise_literal": "Vitamin D3",
+          "claim_literal": "NA",
+          "metodo_literal": "HPLC",
+          "resultado_literal": "7,090 IU/100 g",
+          "valor_numerico": 7090,
+          "unidade": "IU/100 g",
+          "nao_detectado": false,
+          "pagina": 1,
+          "linha_txt": 24
+        }
+      ],
+      "limite": "Not-Detected e Not Detected não são zero; ausência de analito no painel não significa não detecção. Sem método completo, LOD/LOQ, réplicas, incerteza ou fórmula do total calculado."
+    }
+  ]
+}

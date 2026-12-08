@@ -65,3 +65,7 @@ Os números da tabela ilustram dois rótulos e refletem as porções e as regras
 Faltam séries comparáveis de caldos domésticos, de restaurantes e embalados com amostragem representativa, receita e rendimento, proteína e qualidade aminoacídica, sódio, gordura, minerais e contaminantes medidos na mesma porção. Seria útil medir histamina no líquido pronto, informando método, limite de detecção e as condições antes, durante e depois do cozimento.
 
 Leia também [Preparo](preparo.md), [Segurança e conservação](seguranca-conservacao.md) e [Alegações de saúde](alegacoes-saude.md).
+
+## Laudos de vitaminas em outros alimentos
+
+Os [44laudos laboratoriais disponibilizados pelaWAPF](../fontes/wapf-laudos44-vitaminas.md) têm resultados deA/D emIU/100g e oito formas deK emng/g, emamostras de2015. **Nenhuma amostra é caldo, ossos, tutano ou gelatina.** As [tabelas completas](resultados-wapf-laudos44.md) preservam as duas medições deK e ND/zero/analitoausente, sem preencher teor deK do caldo com números de queijo, gordura ou fígado. Também não medem B9 ou cobre. Caviar7090IU/100g é resultado de uma amostra, sem equivalência demonstrada aos17000IU porcolher anunciados no slide.

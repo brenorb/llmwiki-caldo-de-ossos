@@ -315,3 +315,7 @@ A [fonte dos seis anexos](fontes/wapf-anexos-a-seis.md) declara475páginas/slide
 ## Dez ASRs EN adicionais
 
 O [lote10B](fontes/wapf-audio-en10b-leituras.md) fixa10GUIDs/versões original_v3,4738linhas/432.333caracteres completos por subagente.40hashes e faixas/identidades conferidos pelo principal, que leu as derivações completas e focaisEN232/236; não segunda leitura integral. Salto de timestamps e erros finais preservados; logsverified não são escuta. [Delta67/70](../raw/wapf-audio-leituras-delta-en10b-2026-12-08.json), sem novaASR/escuta ou rehash das435. Tutano publicitário não é caldo; medidas ausentes da slow cooker não foram importadas de outro episódio.
+
+## 44 laudos A/D/K e unidades
+
+Os [44laudos](fontes/wapf-laudos44-vitaminas.md) têm49páginas textuais/visuais lidas por agente;39novos e5remissões exatas. Principal conferiu44PDF/TXT/49imagens porhash/faixas e239linhasUBE/640célulasVitaK contraTXT, leu derivações/resultados completos e viu3páginas focais, sem segunda íntegra. IU/100g e ng/g, duas medições, ND/zero/analitoausente e datas divergentes preservados. Caviar7090IU/100g não confirma17000IU/colher do slide. Nenhum resultado extrapolado para caldo, manejo, marca atual ou clínica; cópias/contatos privados.

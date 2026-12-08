@@ -1,0 +1,430 @@
+{
+  "data": "2026-12-08",
+  "totais": {
+    "objetos": 4,
+    "JPEG_distintos_SHA256": 4,
+    "bytes": 110706,
+    "leitura_visual_integral": 4,
+    "pendentes": 0
+  },
+  "items": [
+    {
+      "id": "A061-img1",
+      "url": "https://www.westonaprice.org/wp-content/uploads/Fall2015-masterjohn-fig11-1024x376.jpg",
+      "url_final": "https://www.westonaprice.org/wp-content/uploads/Fall2015-masterjohn-fig11-1024x376.jpg",
+      "sha256": "1e9591c732227d992332d817c86260d81cf8e56a4bba9fe0c807819283ee775e",
+      "bytes": 19930,
+      "mime": "image/jpeg",
+      "largura_px": 1024,
+      "altura_px": 376,
+      "original_privado": "originais/Fall2015-masterjohn-fig11-1024x376.jpg",
+      "proveniencia": [
+        {
+          "item_id": "A061",
+          "page_url": "https://www.westonaprice.org/health-topics/cod-liver-oil/vitamin-d-in-cod-liver-oil/",
+          "html_sha256": "79e301615e055c406c614b9ddb687ce0cb253ce76c4a2b094016d95e66c47999",
+          "html_line": 453,
+          "attribute": "data-lazy-src",
+          "selector": ".entry-content img[data-lazy-src=\"https://www.westonaprice.org/wp-content/uploads/Fall2015-masterjohn-fig11-1024x376.jpg\"]"
+        },
+        {
+          "item_id": "A061",
+          "page_url": "https://www.westonaprice.org/health-topics/cod-liver-oil/vitamin-d-in-cod-liver-oil/",
+          "html_sha256": "79e301615e055c406c614b9ddb687ce0cb253ce76c4a2b094016d95e66c47999",
+          "html_line": 453,
+          "attribute": "src",
+          "selector": ".entry-content img[src=\"https://www.westonaprice.org/wp-content/uploads/Fall2015-masterjohn-fig11-1024x376.jpg\"]"
+        }
+      ],
+      "HTML_preservado": "proveniencia/0139-health335.html",
+      "HTML_sha256": "79e301615e055c406c614b9ddb687ce0cb253ce76c4a2b094016d95e66c47999",
+      "leitura_visual": "Integral por agente, toda a tela original sem corte, incluindo margens/painéis/rótulos/eixos; não humana",
+      "area_visual_xyxy": [
+        0,
+        0,
+        1024,
+        376
+      ],
+      "ferramenta": "view_image; dimensões físicas conferidas por sips",
+      "idioma_observado": "inglês nos rótulos; notação química/números",
+      "autoria_data_imagem": "Não declaradas no próprio raster",
+      "pagina": {
+        "catalog_id": 17507,
+        "health_index": 335,
+        "titulo": "Vitamin D in Cod Liver Oil",
+        "autor_visivel_metadados": "Christopher Masterjohn",
+        "data_exibida": "December 4, 2015",
+        "url": "https://www.westonaprice.org/health-topics/cod-liver-oil/vitamin-d-in-cod-liver-oil/"
+      },
+      "observacao_versao": "Somente bytes deste objeto URL; não transfere leitura à imagem original maior ou a fonte bibliográfica"
+    },
+    {
+      "id": "A061-img2",
+      "url": "https://www.westonaprice.org/wp-content/uploads/Fall2015-masterjohn-fig2.jpg",
+      "url_final": "https://www.westonaprice.org/wp-content/uploads/Fall2015-masterjohn-fig2.jpg",
+      "sha256": "328042e463ad3295012b7e052af6cad1c3065ce84bbfb45557250a603ff2cd6e",
+      "bytes": 24124,
+      "mime": "image/jpeg",
+      "largura_px": 922,
+      "altura_px": 708,
+      "original_privado": "originais/Fall2015-masterjohn-fig2.jpg",
+      "proveniencia": [
+        {
+          "item_id": "A061",
+          "page_url": "https://www.westonaprice.org/health-topics/cod-liver-oil/vitamin-d-in-cod-liver-oil/",
+          "html_sha256": "79e301615e055c406c614b9ddb687ce0cb253ce76c4a2b094016d95e66c47999",
+          "html_line": 456,
+          "attribute": "data-lazy-src",
+          "selector": ".entry-content img[data-lazy-src=\"https://www.westonaprice.org/wp-content/uploads/Fall2015-masterjohn-fig2.jpg\"]"
+        },
+        {
+          "item_id": "A061",
+          "page_url": "https://www.westonaprice.org/health-topics/cod-liver-oil/vitamin-d-in-cod-liver-oil/",
+          "html_sha256": "79e301615e055c406c614b9ddb687ce0cb253ce76c4a2b094016d95e66c47999",
+          "html_line": 456,
+          "attribute": "src",
+          "selector": ".entry-content img[src=\"https://www.westonaprice.org/wp-content/uploads/Fall2015-masterjohn-fig2.jpg\"]"
+        }
+      ],
+      "HTML_preservado": "proveniencia/0139-health335.html",
+      "HTML_sha256": "79e301615e055c406c614b9ddb687ce0cb253ce76c4a2b094016d95e66c47999",
+      "leitura_visual": "Integral por agente, toda a tela original sem corte, incluindo margens/painéis/rótulos/eixos; não humana",
+      "area_visual_xyxy": [
+        0,
+        0,
+        922,
+        708
+      ],
+      "ferramenta": "view_image; dimensões físicas conferidas por sips",
+      "idioma_observado": "inglês nos rótulos; notação química/números",
+      "autoria_data_imagem": "Não declaradas no próprio raster",
+      "pagina": {
+        "catalog_id": 17507,
+        "health_index": 335,
+        "titulo": "Vitamin D in Cod Liver Oil",
+        "autor_visivel_metadados": "Christopher Masterjohn",
+        "data_exibida": "December 4, 2015",
+        "url": "https://www.westonaprice.org/health-topics/cod-liver-oil/vitamin-d-in-cod-liver-oil/"
+      },
+      "observacao_versao": "Somente bytes deste objeto URL; não transfere leitura à imagem original maior ou a fonte bibliográfica"
+    },
+    {
+      "id": "A061-img3",
+      "url": "https://www.westonaprice.org/wp-content/uploads/Fall2015-masterjohn-fig3-1024x467.jpg",
+      "url_final": "https://www.westonaprice.org/wp-content/uploads/Fall2015-masterjohn-fig3-1024x467.jpg",
+      "sha256": "0c1b66c32dc37162f6a82c317f0ac3e61cbcfdf74b4c27c18568f500c8112e26",
+      "bytes": 25865,
+      "mime": "image/jpeg",
+      "largura_px": 1024,
+      "altura_px": 467,
+      "original_privado": "originais/Fall2015-masterjohn-fig3-1024x467.jpg",
+      "proveniencia": [
+        {
+          "item_id": "A061",
+          "page_url": "https://www.westonaprice.org/health-topics/cod-liver-oil/vitamin-d-in-cod-liver-oil/",
+          "html_sha256": "79e301615e055c406c614b9ddb687ce0cb253ce76c4a2b094016d95e66c47999",
+          "html_line": 501,
+          "attribute": "data-lazy-src",
+          "selector": ".entry-content img[data-lazy-src=\"https://www.westonaprice.org/wp-content/uploads/Fall2015-masterjohn-fig3-1024x467.jpg\"]"
+        },
+        {
+          "item_id": "A061",
+          "page_url": "https://www.westonaprice.org/health-topics/cod-liver-oil/vitamin-d-in-cod-liver-oil/",
+          "html_sha256": "79e301615e055c406c614b9ddb687ce0cb253ce76c4a2b094016d95e66c47999",
+          "html_line": 501,
+          "attribute": "src",
+          "selector": ".entry-content img[src=\"https://www.westonaprice.org/wp-content/uploads/Fall2015-masterjohn-fig3-1024x467.jpg\"]"
+        }
+      ],
+      "HTML_preservado": "proveniencia/0139-health335.html",
+      "HTML_sha256": "79e301615e055c406c614b9ddb687ce0cb253ce76c4a2b094016d95e66c47999",
+      "leitura_visual": "Integral por agente, toda a tela original sem corte, incluindo margens/painéis/rótulos/eixos; não humana",
+      "area_visual_xyxy": [
+        0,
+        0,
+        1024,
+        467
+      ],
+      "ferramenta": "view_image; dimensões físicas conferidas por sips",
+      "idioma_observado": "inglês nos rótulos; notação química/números",
+      "autoria_data_imagem": "Não declaradas no próprio raster",
+      "pagina": {
+        "catalog_id": 17507,
+        "health_index": 335,
+        "titulo": "Vitamin D in Cod Liver Oil",
+        "autor_visivel_metadados": "Christopher Masterjohn",
+        "data_exibida": "December 4, 2015",
+        "url": "https://www.westonaprice.org/health-topics/cod-liver-oil/vitamin-d-in-cod-liver-oil/"
+      },
+      "observacao_versao": "Somente bytes deste objeto URL; não transfere leitura à imagem original maior ou a fonte bibliográfica"
+    },
+    {
+      "id": "A061-img4",
+      "url": "https://www.westonaprice.org/wp-content/uploads/Fall2015-masterjohn-fig4-1024x975.jpg",
+      "url_final": "https://www.westonaprice.org/wp-content/uploads/Fall2015-masterjohn-fig4-1024x975.jpg",
+      "sha256": "2966b848d8f29f8eb424bfc3b9be8fae1aa1463301caf0863a63c1f6280b66ca",
+      "bytes": 40787,
+      "mime": "image/jpeg",
+      "largura_px": 1024,
+      "altura_px": 975,
+      "original_privado": "originais/Fall2015-masterjohn-fig4-1024x975.jpg",
+      "proveniencia": [
+        {
+          "item_id": "A061",
+          "page_url": "https://www.westonaprice.org/health-topics/cod-liver-oil/vitamin-d-in-cod-liver-oil/",
+          "html_sha256": "79e301615e055c406c614b9ddb687ce0cb253ce76c4a2b094016d95e66c47999",
+          "html_line": 506,
+          "attribute": "data-lazy-src",
+          "selector": ".entry-content img[data-lazy-src=\"https://www.westonaprice.org/wp-content/uploads/Fall2015-masterjohn-fig4-1024x975.jpg\"]"
+        },
+        {
+          "item_id": "A061",
+          "page_url": "https://www.westonaprice.org/health-topics/cod-liver-oil/vitamin-d-in-cod-liver-oil/",
+          "html_sha256": "79e301615e055c406c614b9ddb687ce0cb253ce76c4a2b094016d95e66c47999",
+          "html_line": 506,
+          "attribute": "src",
+          "selector": ".entry-content img[src=\"https://www.westonaprice.org/wp-content/uploads/Fall2015-masterjohn-fig4-1024x975.jpg\"]"
+        }
+      ],
+      "HTML_preservado": "proveniencia/0139-health335.html",
+      "HTML_sha256": "79e301615e055c406c614b9ddb687ce0cb253ce76c4a2b094016d95e66c47999",
+      "leitura_visual": "Integral por agente, toda a tela original sem corte, incluindo margens/painéis/rótulos/eixos; não humana",
+      "area_visual_xyxy": [
+        0,
+        0,
+        1024,
+        975
+      ],
+      "ferramenta": "view_image; dimensões físicas conferidas por sips",
+      "idioma_observado": "inglês nos rótulos; notação química/números",
+      "autoria_data_imagem": "Não declaradas no próprio raster",
+      "pagina": {
+        "catalog_id": 17507,
+        "health_index": 335,
+        "titulo": "Vitamin D in Cod Liver Oil",
+        "autor_visivel_metadados": "Christopher Masterjohn",
+        "data_exibida": "December 4, 2015",
+        "url": "https://www.westonaprice.org/health-topics/cod-liver-oil/vitamin-d-in-cod-liver-oil/"
+      },
+      "observacao_versao": "Somente bytes deste objeto URL; não transfere leitura à imagem original maior ou a fonte bibliográfica"
+    }
+  ],
+  "scope": "Four exact JPEG objects,8panels fully visually read by delegated agent and root. No republication of images; not full article reread.",
+  "originals_private": true,
+  "private_frozen_manifest_sha256": "df795bbd6083ee8fc4ca066b25a42c2e3154025fd3c24d0f2cfbed20250daf0b",
+  "root_revalidation": {
+    "four_original_hashes_and_source_HTML_checked": true,
+    "four_images_fully_viewed": true,
+    "full_agent_source_note_matrix_QA_read": true,
+    "focal_HTML_lines_inclusive": [
+      [
+        449,
+        461
+      ],
+      [
+        496,
+        524
+      ]
+    ],
+    "whole_article_reread": false
+  },
+  "critical_matrix": {
+    "escopo": "Paráfrase própria; leitura dos quatro rasters inteiros e contexto focal do HTML preservado, sem nova declaração de leitura integral da página",
+    "unidade_de_evidencia": "Figura específica e sua legenda, não alimento genérico",
+    "matriz": [
+      {
+        "id": "A061-img1",
+        "figura_editorial": 1,
+        "natureza": "Esquema didático de instrumentação; não laudo",
+        "leitura_raster": {
+          "encadeamento": "Frasco de solvente HPLC → bomba HPLC → injetor, com entrada de amostra → coluna HPLC → detector → recipiente de descarte. Saída de dados do detector → computador com desenho de picos.",
+          "rotulos": [
+            "HPLC solvent",
+            "HPLC pump",
+            "Injector",
+            "sample",
+            "HPLC column",
+            "Detector",
+            "Data acquisition",
+            "waste"
+          ],
+          "eixos_unidades_valores": "Não há eixos, escala, volume, pressão, concentração ou tempos numéricos.",
+          "cabecalho_rodape_notas": "Sem título/crédito/data/notas impressos no raster."
+        },
+        "contexto_HTML": {
+          "linhas": [
+            452,
+            453
+          ],
+          "funcao": "Legenda explica fase móvel, injeção, separação, detecção e produção do cromatograma.",
+          "credito_declarado": "Figura originalmente publicada na referência 9: Czaplicki, 2013, DOI 10.5772/55620. Fonte original não aberta."
+        },
+        "decisao": "Não constitui método operacional completo: condições de coluna, solvente, fluxo, pressão e validação não fornecidas. Nenhuma medida ou preparo culinário."
+      },
+      {
+        "id": "A061-img2",
+        "figura_editorial": 2,
+        "natureza": "Dois cromatogramas didáticos A/B de vitaminas purificadas; não curva quantitativa de alimento",
+        "leitura_raster": {
+          "paineis": [
+            "A: pico 1 inicial; sinais 2 e 3 sobrepostos próximos de 3 minutos; pico 4 próximo de 5 minutos.",
+            "B: quatro picos visivelmente separados, com 1 antes de 1 minuto, 2/3/4 entre cerca de 2 e 3 minutos; traço termina perto de 4 minutos embora eixo prossiga."
+          ],
+          "legenda_numerada": {
+            "1": "Vitamin A",
+            "2": "Vitamin D2",
+            "3": "Vitamin D3",
+            "4": "Vitamin E"
+          },
+          "eixo_x": "min em ambos painéis; marcações numeradas de 1 a 9, com subdivisões; sem tempos exatos impressos nos picos.",
+          "eixo_y": "Marcas −5, 0, 5, 10, 15, 20, 25, 30; unidade e título ausentes no raster. Não converter em concentração.",
+          "cabecalho_rodape_notas": "Sem título, crédito, data ou nota adicional no raster; letras A/B e legenda de identificação presentes."
+        },
+        "contexto_HTML": {
+          "linhas": [
+            456,
+            457
+          ],
+          "eixo_y_separado": "Legenda descreve absorção de luz UV, sem nomear unidade física.",
+          "credito_declarado": "Versão levemente editada de figura da referência 11: Ronjie FU, Agilent Technologies, 15 fevereiro 2010, documento 5990-5342EN. Documento não aberto.",
+          "interpretacao_da_fonte": "A ilustra coeluição de D2/D3; B usa outra coluna para separá-las. Uma forma de pico regular não prova pureza."
+        },
+        "decisao": "Demonstração de separação/coeluição, sem concentração, massa, unidades por alimento, amostra de caldo ou receita. Tempos visuais aproximados não foram digitalizados como dados."
+      },
+      {
+        "id": "A061-img3",
+        "figura_editorial": 3,
+        "natureza": "Painel A: espectro UV ilustrativo; painel B: estrutura química numerada",
+        "leitura_raster": {
+          "A": {
+            "eixo_x": "WAVELENGTH (nm); marcas 200, 225, 250, 275, 300, 325.",
+            "eixo_y": "ABSORBANCE; marcas 0, 0.2, 0.4, 0.6, 0.8, 1.0; sem unidade adicional impressa.",
+            "anotacoes": "λ Max = 265; λ Min = 228. Unidade nm dada no eixo x.",
+            "forma": "Mínimo perto de 228 nm, máximo perto de 265 nm, redução para perto de zero na faixa de 325 nm; sem tabela de coordenadas."
+          },
+          "B": {
+            "conteudo": "Estrutura de vitamina D com HO, CH2 e ligações duplas desenhadas; carbono numerado.",
+            "numeros_carbono_visiveis": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              15,
+              17,
+              18,
+              19,
+              20,
+              21,
+              22,
+              23,
+              24,
+              25,
+              26,
+              27
+            ],
+            "limite": "13, 14 e 16 não aparecem numerados; não completar desenho por inferência."
+          },
+          "cabecalho_rodape_notas": "Letras A/B; sem título, crédito, data ou notas adicionais impressos."
+        },
+        "contexto_HTML": {
+          "linhas": [
+            500,
+            501,
+            502
+          ],
+          "credito_declarado": "Painel A atribuído à referência 15, Hollis e colaboradores, 1981, estudo sobre sulfato de vitamina D no soro do leite humano. Artigo original não aberto.",
+          "explicacao_da_fonte": "A legenda explica que estrutura trieno compartilhada pode produzir espectros UV semelhantes e impedir identificação específica apenas pelo espectro.",
+          "limite_de_fonte": "A remissão a estudo sobre leite não torna esta figura uma medição de concentração em leite nem em caldo."
+        },
+        "decisao": "Não fornece concentração ou dose; nenhum resultado culinário, clínico ou para caldo."
+      },
+      {
+        "id": "A061-img4",
+        "figura_editorial": 4,
+        "natureza": "Três cromatogramas HPLC-UV A/B/C atribuídos editorialmente a UBE; óleo fermentado de fígado de bacalhau e padrões",
+        "leitura_raster": {
+          "A": "Dois picos tardios com rótulos Vit D2 e Vit D3; sinais iniciais sem identificação específica.",
+          "B": "Traço complexo; pico tardio rotulado Vit D2; sem tabela de identidade ou concentração.",
+          "C": "Dois picos tardios rotulados Vit D2, Sample e Vit D2, Ref; sinais iniciais e intermediários sem identificação individual.",
+          "eixo_x": "Minutes em A e B; C tem marcas numéricas, sem repetição legível do título. Todos mostram marcas 0, 5, 10, 15, 20, 25, 30, 35, 40.",
+          "eixo_y": "Marcas 0, 20, 40, sem título/unidade de resposta no raster. Não interpretar como concentração ou IU.",
+          "outros_rotulos": "Name aparece em cada painel, sem nome de pessoa/amostra preenchido ao lado.",
+          "cabecalho_rodape_notas": "Letras A/B/C; sem título, crédito, data, notas ou tempos exatos impressos junto aos picos."
+        },
+        "contexto_HTML": {
+          "linhas": [
+            496,
+            497,
+            498,
+            499,
+            505,
+            506
+          ],
+          "origem_declarada": "Legenda atribui análise de óleo Green Pasture fermentado a UBE Laboratories. Não equivale a laudo bruto/metadados instrumentais completos.",
+          "tempos_da_legenda_apenas_minutos": {
+            "A_padrao_D2": "30.3",
+            "A_padrao_D3": "31.4",
+            "B_pico_putativo": "28.1",
+            "C_pico_amostra": "28.2",
+            "C_referencia_D2_adicionada": "30.2"
+          },
+          "interpretacao_da_fonte": "Adição de D2 conhecido gera pico separado do pico antes atribuído a D2; a fonte questiona sua identidade.",
+          "limites_explicitos_da_fonte": "Artigo relata falta de dado de coeluição de D3 puro com o pico da amostra e admite identidade/composição múltipla não resolvidas. A hipótese de metabólito microbiano não é uma identificação demonstrada."
+        },
+        "decisao": "Evidência ilustrativa sobre identificação analítica, sem quantificação em IU/100g ou ng/g. Não confirmar composição geral do produto, atividade biológica, segurança, dose ou caldo a partir destes traços."
+      }
+    ],
+    "culinaria": {
+      "receitas": 0,
+      "metodos_de_cozinha": 0,
+      "ingredientes_medidas_tempo_rendimento_carboidratos": "Não aplicáveis: nenhum dos quatro objetos fornece preparação culinária.",
+      "adaptacoes_nossas": "Nenhuma",
+      "transferencia_para_caldo": "Não sustentada"
+    }
+  },
+  "limits": {
+    "data": "2026-12-08",
+    "lista_fixa_pre_aquisicao_sha256": "3f3da597718947a011f3e69773ea12ace929c069d276bffface3315f57c7c091",
+    "HTML_original_sha256": "79e301615e055c406c614b9ddb687ce0cb253ce76c4a2b094016d95e66c47999",
+    "HTTP200": 4,
+    "JPEG_ilegivel_ou_cortado": 0,
+    "imagens_lidas_inteiras": 4,
+    "prova_visual_tool": "functions.exec view_image: quatro originais inteiros, na ordem da lista fixa; sem edição, OCR ou recorte",
+    "focal_HTML_lido": [
+      [
+        449,
+        461
+      ],
+      [
+        496,
+        524
+      ]
+    ],
+    "pagina_inteira_relida_nesta_tarefa": false,
+    "tamanhos_px_conferidos_sips": true,
+    "originais_hash_reconferidos": true,
+    "resultado_conciliacao_hash": [],
+    "destinos_externos_lidos": 0,
+    "variantes_maiores_lidas": 0,
+    "boilerplate_privacidade": "Nenhum contato, endereço ou dado pessoal privado extraído para as sínteses; autoria pública e nomes de referências são crédito bibliográfico.",
+    "limites": [
+      "JPEG comprimido, resolução exata preservada; sem aumento de informação por interpolação.",
+      "Eixos de resposta sem unidade não viraram concentrações.",
+      "Tempos exatos do cromatograma 4 são relato da legenda HTML, separados da observação do raster.",
+      "Identidade química do pico da amostra não resolvida pelo conjunto apresentado.",
+      "Ausência de concentração não equivale a valor zero; ausência de caldo na figura não é conclusão universal sobre caldos.",
+      "Fontes bibliográficas e versões maiores continuam não lidas.",
+      "Prova é de leitura de agente, não de leitura humana."
+    ],
+    "nenhum_Git_wiki": true,
+    "pendentes_no_escopo_quatro": 0
+  }
+}

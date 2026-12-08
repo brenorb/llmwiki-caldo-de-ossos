@@ -399,3 +399,5 @@
 
 - [WAPF:44laudos de vitaminas A/D/K, unidades e limites](wiki/fontes/wapf-laudos44-vitaminas.md)
 - [Tabelas completas:239resultadosUBE e80mediçõesVitaK](wiki/temas/resultados-wapf-laudos44.md)
+
+- [WAPF:quatro figuras e a identificação analítica de vitaminaD](wiki/fontes/wapf-imagens-a061-quatro.md)

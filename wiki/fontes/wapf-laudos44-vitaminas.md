@@ -34,3 +34,7 @@ Isso **não confirma “17.000 IU por colher de sopa”** da ParteII/4 nos [seis
 Os laudos não fornecem composição de caldo, carboidratos, teor de gelatina ou percentuais de colágeno por tipo, nem medida de B9/cobre ou repigmentação. Medir vitaminas em gordura, fígado, queijo, gema ou óleo não mede sua transferência ao líquido. Não há desfecho clínico ou benefício de caldo testado aqui. [Composição](../temas/composicao.md) · [Relatos e evidência](../temas/relatos-e-evidencia.md).
 
 Os originais, TXT e imagens permanecem privados. Os certificados incluem aviso de transmissão confidencial e restrição aos itens testados; a wiki publica dados factuais e síntese própria, sem copiar páginas, contatos ou endereços. Domínios e anotações de contato estão catalogados separadamente, sem destinos abertos por associação. Este fechamento vale para os44 documentos exatos, sem concluir o conjunto de PDFs ou o site inteiro.
+
+## Identidade analítica discutida na própria WAPF
+
+A [leitura das quatro figuras e legendas deMasterjohn2015](wapf-imagens-a061-quatro.md) mostra uma discussão sobre a identidade do pico nomeadoD2 no óleo fermentado. A fonte relata separação entre o pico da amostra eD2 adicionado, sem identificar conclusivamente o composto ou sua atividade. Isso mantém os certificados como resultados reportados, sem validação independente da identidade pela wiki. Não se renomeou o analito, recalculou seu teor ou estendeu a crítica a todas as amostras.

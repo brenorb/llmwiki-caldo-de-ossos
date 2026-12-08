@@ -1354,3 +1354,7 @@ Publicado [lote10B](wiki/fontes/wapf-audio-en10b-leituras.md),4738linhas/432.333
 ## [2026-12-08] ingestão | 44laudos de vitaminas e unidade do caviar
 
 Publicados [inventário/síntese44](wiki/fontes/wapf-laudos44-vitaminas.md) e [tabelas completas](wiki/temas/resultados-wapf-laudos44.md):49páginas textuais/visuais por agente,39novos/5remissões. Revisor44PDFs/TXTs/49renders porhash,239linhas/640células contraTXT e3páginas focais. ND/zero/ausente, painéis diferentes, duplicatas e datas mantidos; não se criou média ou vitaminaKtotal. Laudos de caviar emIU/100g não confirmam alegação porcolher da apresentação; nenhuma amostra é caldo. Contatos/cópias protegidas não publicados.
+
+## [2026-12-08] ingestão | Quatro figuras A061 e crítica do picoD2
+
+Publicada [leitura visual4/8painéis](wiki/fontes/wapf-imagens-a061-quatro.md) por dois agentes, com hashes/contextoHTMLfocal conferidos. A interpretação de2015 questiona identificação do pico no óleo fermentado; não é concentração, ensaio clínico ou medição de caldo. Laudos44 mantêm resultados reportados, agora vinculados à crítica; variantes maiores e estudos citados continuam separados. Imagens completas não republicadas.

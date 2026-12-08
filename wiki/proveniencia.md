@@ -319,3 +319,7 @@ O [lote10B](fontes/wapf-audio-en10b-leituras.md) fixa10GUIDs/versões original_v
 ## 44 laudos A/D/K e unidades
 
 Os [44laudos](fontes/wapf-laudos44-vitaminas.md) têm49páginas textuais/visuais lidas por agente;39novos e5remissões exatas. Principal conferiu44PDF/TXT/49imagens porhash/faixas e239linhasUBE/640célulasVitaK contraTXT, leu derivações/resultados completos e viu3páginas focais, sem segunda íntegra. IU/100g e ng/g, duas medições, ND/zero/analitoausente e datas divergentes preservados. Caviar7090IU/100g não confirma17000IU/colher do slide. Nenhum resultado extrapolado para caldo, manejo, marca atual ou clínica; cópias/contatos privados.
+
+## Figuras A061 e identidade analítica
+
+A [nota das quatro imagens](fontes/wapf-imagens-a061-quatro.md) registra4rasters/8painéis inteiros vistos por subagente/principal; hashes e contextoHTMLfocal conferidos. Sem segunda íntegra da página ou fontes externas. Resposta de detector sem unidade não virouIU/ng; tempos exatos da figura4 são da legenda, não digitalização. Crítica à identidade do pico atribuída ao autor, sem renomear analitos ou extrapolar para produtos atuais/caldo.

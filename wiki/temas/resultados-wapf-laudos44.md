@@ -2,6 +2,8 @@
 
 [Fonte, métodos, versões e limites](../fontes/wapf-laudos44-vitaminas.md). Estes são resultados reportados para amostras identificadas em 2015, sem comparação clínica ou validação de produtos atuais. **Nenhuma amostra é caldo.** Nomes comerciais e qualificadores como “pastured” são rótulos das amostras, sem prova de efeito causal do manejo.
 
+Os [gráficos e a crítica de identificação deD2](../fontes/wapf-imagens-a061-quatro.md) são contexto metodológico separado: os números abaixo continuam resultados reportados, sem confirmação independente da identidade ou atividade do pico pela wiki.
+
 ## UBE: 41 certificados e 239 resultados
 
 Valores mantidos como impressos, inclusive IU/100 g, vírgula inglesa de milhares e grafias de não detecção. **Não listado** significa que o analito não aparece no painel; não equivale a zero ou a não detecção. Métodos: HPLC nos analitos individuais; o total de A é **Calculated**, sem fórmula apresentada. Não recalculamos os totais. Campos “Claim” são NA; não são doses recomendadas.

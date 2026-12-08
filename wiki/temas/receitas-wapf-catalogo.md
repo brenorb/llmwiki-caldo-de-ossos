@@ -567,3 +567,7 @@ O [caderno B123](receitas-wapf-corpos-b123.md) acrescenta carne suína gelificad
 ## Bases vegetais e alternativas com adoçantes do loteA124
 
 O [caderno A124](receitas-wapf-a124.md) organiza bases de abobrinha, cubos de ervas e folhas para sopa, molhos/pasta de tomate e preparações de viagem. Bananas, maçãs, frutas secas e mel permanecem identificados no original; versões com menos açúcar são propostas separadas, sem teste. As medidas de alimentação infantil e relatos históricos mantêm seu contexto, sem transferir nutrientes da refeição inteira ao caldo.
+
+## Ensopado de peixe com coco e demais menções C123
+
+O [caderno C123](receitas-wapf-corpos-c123.md) preserva as duas extrações de leite de coco do encocado, com medidas e a sugestão nossa de folhas/couve-flor no lugar do arroz. Não contém caldo-base ou ossos. Masato de banana, arroz e batatas continuam identificados como preparações com amido; fermentação não estabelece ausência de carboidratos. O caldo de ganso permanece na [ficha existente](receita-wapf-goose-stock.md).

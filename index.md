@@ -371,3 +371,7 @@
 
 - [WAPF A124:leitura integral, versões e correções de extração](wiki/fontes/wapf-health-a124.md)
 - [Bases de sopa, ervas, molhos e alternativas com adoçantes: A124](wiki/temas/receitas-wapf-a124.md)
+
+- [WAPF C123:corpos integrais, autoria, datas e12idiomas](wiki/fontes/wapf-health-corpos-c123.md)
+- [Encocado com coco, outras preparações e menções a caldo: C123](wiki/temas/receitas-wapf-corpos-c123.md)
+- [Limites clínicos e sanitários das alegações C123](wiki/fontes/wapf-health-corpos-c123-critico.md)

@@ -1310,3 +1310,7 @@ Publicado [B123](wiki/fontes/wapf-health-corpos-b123.md), com246hashes e faixas 
 ## [2026-12-08] ingestão | A124, bases de sopa e alternativas com adoçantes
 
 Publicado [A124](wiki/fontes/wapf-health-a124.md), com248hashes/faixas conferidos e [caderno conciso](wiki/temas/receitas-wapf-a124.md). Preservados métodos/medidas, três preparos alemães em contexto infantil, divergência44/51g de açúcar e lacunas de escala térmica. Acrescentadas propostas adultas de redução de açúcar separadas dos originais, sem teste. [União381](raw/wapf-health-negativos-provas381-2026-12-08.json) sem sobreposição com257, mantendo pendências.
+
+## [2026-12-08] ingestão | C123, encocado com coco e fechamento dos370corpos sinalizados
+
+Publicado [C123](wiki/fontes/wapf-health-corpos-c123.md):246hashes, faixas integrais e123datas/bylines conferidos;12idiomas observados separados do atributo HTML. Revisados caderno39fichas/remissões e crítico inteiro; não são39receitas independentes. [União503](raw/wapf-health-negativos-provas503-2026-12-08.json) adiciona122URLs, mantendo o ganso uma vez. A124/B123/C123fecham370corpos selecionados. A página central de cobertura agora reflete esse estado e54GUIDs/57versões ASR com prova, mantendo pendências do site/mídias/fila519.

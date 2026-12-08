@@ -392,3 +392,7 @@ A [nota B123](../wiki/fontes/wapf-health-corpos-b123.md) publica prova por objet
 ## 2026-12-08 · Corpos integrais A124 e união381
 
 A [nota A124](../wiki/fontes/wapf-health-a124.md) e o [caderno de preparações](../wiki/temas/receitas-wapf-a124.md) publicam96editoriais/28secundários, com248hashes e faixas reconferidos. Os42comentários têm nota anterior. A [união381](wapf-health-negativos-provas381-2026-12-08.json) adiciona124URLs disjuntas às257;641das1022ficam fora da prova pública neste corte. C123 e fila519 não são incluídos antecipadamente.
+
+## 2026-12-08 · Fechamento C123,370corpos sinalizados e união503
+
+A [nota C123](../wiki/fontes/wapf-health-corpos-c123.md), o [caderno](../wiki/temas/receitas-wapf-corpos-c123.md) e o [registro crítico](../wiki/fontes/wapf-health-corpos-c123-critico.md) documentam95editoriais/28secundários. Inventário individual inclui autoria/data,12idiomas observados, hashes e faixas;246arquivos e123bylines/datas conferidos pelo principal. A uniãoA124+B123+C123fecha370corpos selecionados, separados dos125comentários. Ganso269 não foi duplicado: [503URLs](wapf-health-negativos-provas503-2026-12-08.json) entre1022,519fora da prova pública. A fila519 continua em leitura/consolidação, sem negar achados por ausência de termos.

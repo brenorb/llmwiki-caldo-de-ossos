@@ -279,3 +279,7 @@ O [lote B123](fontes/wapf-health-corpos-b123.md) reconcilia95editoriais/28secund
 ## Fechamento A124 e união381
 
 O [A124](fontes/wapf-health-a124.md) completa96editoriais/28secundários, com inventário individual,248hashes físicos reconferidos e faixas1–fim conciliadas às partições originais. Revisão principal da derivação completa e adendos focais não são nova leitura dos124corpos. As omissões culinárias corrigidas eram de extração; unidades desconhecidas/divergentes permanecem explícitas. União381/1022após124URLs novas disjuntas de257; comentários42 já publicados não são novos.
+
+## Fechamento C123 e união503
+
+O [C123](fontes/wapf-health-corpos-c123.md) acrescenta95editoriais/28secundários com provas integrais individuais,246hashes reconferidos e datas/bylines dos123HTMLs verificadas. O idioma observado na leitura textual fica separado do atributo HTML; autores históricos/tradutores e datas não se confundem com byline editorial. Revisão principal completa de nota/caderno/crítico e focal C215 não é releitura principal de todos123corpos. C269 é o ganso já publicado:122URLs novas somadas a381resultam503/1022;519fora da prova pública. As três partições completam370corpos, enquanto125comentários e demais mídias continuam objetos separados.

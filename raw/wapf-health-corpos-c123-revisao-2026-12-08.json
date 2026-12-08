@@ -1,0 +1,38 @@
+{
+  "date": "2026-12-08",
+  "bodies": 123,
+  "editorial": 95,
+  "secondary": 28,
+  "comments_newly_published": 0,
+  "reading_by": "agent, not human reading/listening",
+  "root_checks": {
+    "all_original_TXT_HTML_files_rehashed": 246,
+    "all_available_body_lines_covered": true,
+    "exact_two_fixed_partitions_url_union": true,
+    "full_source_note_culinary39_entries_and_critical_note_read": true,
+    "visible_author_date_metadata_checked_against123_HTML_files": true,
+    "observed_body_language": "12 languages reported by reading agent, not HTML attribute",
+    "root_original_C215_focal_lines_inclusive": [
+      [
+        24,
+        52
+      ]
+    ],
+    "root_original_C215_txt_sha256": "f833e48477103f26f749a6bae15cac50f637944d2a94061cb12b48266f17c118",
+    "all123_bodies_reread_by_root": false
+  },
+  "private_frozen_C164_manifest_sha256": "141c43f1ed0466d6339d4079d1f3da6f60bc07c0838c9613326b9e1ae6fa1b55",
+  "private_frozen_C164_ledger_sha256": "4f051f8decf603de3b6eae994ccb36471769b51b599454fc0b3f53e7cc978337",
+  "private_public_derivative_manifest_sha256": "8334943b0962f4dfadd872fd02cca731322d3056d86f28aaf1bcb8e1c565c6c4",
+  "private_metadata_addendum_sha256": "3a980fc997f148056c62b57abf15611f9ce1b86ac6fd31ae4c9a73d8b6be697f",
+  "public_inventory": "raw/wapf-health-corpos-c123-2026-12-08.json",
+  "public_inventory_sha256": "851bf0bfde1a0bdb03f1914e63b23e78c178109f50a36a64f128856346121ac3",
+  "goose_269_duplicate_url": "https://www.westonaprice.org/health-topics/uncooking-that-goose-kosher-salami-and-ham-from-italy/",
+  "new_urls_in_union": 122,
+  "limits": [
+    "39 culinary entries/remissions are not39 complete independent recipes.",
+    "Metadata check and hash reconciliation do not count as additional full semantic reading.",
+    "Linked studies/books/images/PDFs/media remain distinct and unclaimed.",
+    "Private case names, contacts, raw originals and operational clinical protocols excluded."
+  ]
+}

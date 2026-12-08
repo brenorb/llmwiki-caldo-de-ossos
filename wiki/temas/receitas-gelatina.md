@@ -1,5 +1,7 @@
 # Gelatinas, mousses, balas e bebidas com caldo
 
+No [lote PDF10b](receitas-wapf-pdf10b.md), “caldos ricos em gelatina” aparece em princípios editoriais e anúncios, sem dose, concentração medida ou fórmula de sobremesa. Não se importou para Spring 2010 a alegação comercial de 2 oz/cup da edição Winter 2016.
+
 Para usos salgados e outros preparos, o [caderno complementar WAPF](receitas-wapf-other-lote1.md) inclui molho reduzido com gelatina opcional, natilla de tutano sem açúcar listado e empanadas doces cuja massa/açúcar precisam de reformulação para menos carboidratos. As medidas originais e limites estão separados das propostas da wiki.
 
 A [versão de cheesecake/coulis de2010](receitas-wapf-other-lote2.md) conserva todo o conjunto e a alternativa de macaroons. Tâmaras, mel, maple e araruta pertencem ao original; não é uma sobremesa keto. Reduzir esses ingredientes ou escolher adoçante exige reformulação, sem equivalência de textura ou proporção testada nesta ficha.

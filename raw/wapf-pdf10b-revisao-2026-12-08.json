@@ -1,0 +1,3468 @@
+{
+  "date": "2026-12-08",
+  "reader": "Agents; not human reading",
+  "scope": "Publication projection of PDF10b, including eight culinary corrections and added C043; not proof of full-site completion.",
+  "frozen_manifests": {
+    "C_source": "17c5b3d9964ab0d1e6e4bc65287172edd4644a38a884d313b10cf6a32cc40a1e",
+    "C_derivative": "7f3f2d9e2afbaf98102f20fa0379d07fdb585a1215b97e50b28b438c5be46ba6",
+    "B_initial_QA": "f742116fda3121361d82a090799e47692877349f08923547df260f8f9a323e6b",
+    "B_corrected42_QA": "94a691086c19842e03cd7babb31b01b9d87dae693435c4dd9a97728b72f74adf",
+    "B_C043_primary_focal": "d970d371fced37349adbe436b05fdf05322586ecedfa44afe583a0513a94bb2a",
+    "B_C043_derivative_QA": "5d35b6838f2d1c30c6f09ba0a0f1a7ac9565a21bcc0e327d635c621f5929765c"
+  },
+  "versions": [
+    {
+      "scope": "C original",
+      "records": 42,
+      "core_fields": 294,
+      "numeric_occurrences": 221
+    },
+    {
+      "scope": "B corrections applied",
+      "records": 42,
+      "core_fields": 294,
+      "numeric_occurrences": 225
+    },
+    {
+      "scope": "C043 added",
+      "records": 43,
+      "core_fields": 301,
+      "numeric_occurrences": 225
+    }
+  ],
+  "corrections": {
+    "status": "Draft adendum, not yet public; further root focal recipe/visual review pending",
+    "source_manifest_sha256": "7f3f2d9e2afbaf98102f20fa0379d07fdb585a1215b97e50b28b438c5be46ba6",
+    "B_proposal_sha256": "71bd3f54a4d8415ba568ac653e071c8a62b57c526282233eb0c9660f357e5da3",
+    "core_B_proposals_applied_exactly": 8,
+    "auxiliary_numeric_lists_aligned": 3,
+    "ND_wording_changes": 2,
+    "records": 42,
+    "JSON_MD_fields": 294,
+    "numeric_occurrences_same_rule_before": 221,
+    "numeric_occurrences_same_rule_after": 225,
+    "same_corrected_cookbook_embedded_in_raw": true,
+    "field_checks": [
+      {
+        "record": "C001",
+        "field": "ingredientes_medidas",
+        "value_sha256": "a6109f07b7211658cab980a34f3bb981d17fd13caab221f9c79553f2dd9d3edf"
+      },
+      {
+        "record": "C001",
+        "field": "metodo",
+        "value_sha256": "f641bffe44a87ec06d9c1150fb5cc179d75dee56fd52c684c22b7140f4a1c041"
+      },
+      {
+        "record": "C001",
+        "field": "tempos_temperaturas",
+        "value_sha256": "912972d086455206fde86f862948074be6651b893e1a180d7c8ac776ca4ae0eb"
+      },
+      {
+        "record": "C001",
+        "field": "variantes",
+        "value_sha256": "b69cb52f80474ecf05b722cd98b16d979fdaef41bb7ecee46a2cfb584eef490e"
+      },
+      {
+        "record": "C001",
+        "field": "rendimento",
+        "value_sha256": "1fb15fcb7b86a551ea605c11cdd4c532c4f92fd87bc279b3818d77b82d989506"
+      },
+      {
+        "record": "C001",
+        "field": "carboidratos",
+        "value_sha256": "7182abb592d2ea68039d25fc750c87635749b74857459c70e7a8744ebe6433ae"
+      },
+      {
+        "record": "C001",
+        "field": "limites",
+        "value_sha256": "262125ff16916aa27998bf5a2cabb5dd4e4d21fe1e8e5dc66e71fa0d1d8e7f60"
+      },
+      {
+        "record": "C002",
+        "field": "ingredientes_medidas",
+        "value_sha256": "2b436d8070a1f27ff7da9e732ee40c912c2579aaf24beba3b8442ec164a42b36"
+      },
+      {
+        "record": "C002",
+        "field": "metodo",
+        "value_sha256": "f0488a84bfdc1c148a7f8ed9c70bf4742cd51ced0e2df262ba3ba015286660d8"
+      },
+      {
+        "record": "C002",
+        "field": "tempos_temperaturas",
+        "value_sha256": "912972d086455206fde86f862948074be6651b893e1a180d7c8ac776ca4ae0eb"
+      },
+      {
+        "record": "C002",
+        "field": "variantes",
+        "value_sha256": "2139a755001215cb64031f7b4c255e8b309b3e9f78b38885f629778e514b1e67"
+      },
+      {
+        "record": "C002",
+        "field": "rendimento",
+        "value_sha256": "1fb15fcb7b86a551ea605c11cdd4c532c4f92fd87bc279b3818d77b82d989506"
+      },
+      {
+        "record": "C002",
+        "field": "carboidratos",
+        "value_sha256": "7182abb592d2ea68039d25fc750c87635749b74857459c70e7a8744ebe6433ae"
+      },
+      {
+        "record": "C002",
+        "field": "limites",
+        "value_sha256": "4904c69102286f4dcab2376563e580c4df39b5fff398693dcd25d12dac349844"
+      },
+      {
+        "record": "C003",
+        "field": "ingredientes_medidas",
+        "value_sha256": "7318a50f63041eecbf758624b563560734bd3d1c70b64ff062a4b43ec5da0343"
+      },
+      {
+        "record": "C003",
+        "field": "metodo",
+        "value_sha256": "c6dae595125aa4b93b71aa56b32f332ddf41395a576e00f53a41e96abba281bb"
+      },
+      {
+        "record": "C003",
+        "field": "tempos_temperaturas",
+        "value_sha256": "c00d1844b4f8e898a3fd1cd621be8100b0815399ca81134c2bbf477c65195151"
+      },
+      {
+        "record": "C003",
+        "field": "variantes",
+        "value_sha256": "b69cb52f80474ecf05b722cd98b16d979fdaef41bb7ecee46a2cfb584eef490e"
+      },
+      {
+        "record": "C003",
+        "field": "rendimento",
+        "value_sha256": "1fb15fcb7b86a551ea605c11cdd4c532c4f92fd87bc279b3818d77b82d989506"
+      },
+      {
+        "record": "C003",
+        "field": "carboidratos",
+        "value_sha256": "7182abb592d2ea68039d25fc750c87635749b74857459c70e7a8744ebe6433ae"
+      },
+      {
+        "record": "C003",
+        "field": "limites",
+        "value_sha256": "d371078b6f78e149ba3eead7a8fdf429d737ccf9f9dd97fcad9c6722b0587646"
+      },
+      {
+        "record": "C004",
+        "field": "ingredientes_medidas",
+        "value_sha256": "4ab1fcea569bfd69a69eabdd2bcbaef2742fe3781292a6a3876d8aef48bbfefd"
+      },
+      {
+        "record": "C004",
+        "field": "metodo",
+        "value_sha256": "2cbebd41126a9196e25cc2437f32ce5c642752b47960f2554bae5fe71cbdfd2b"
+      },
+      {
+        "record": "C004",
+        "field": "tempos_temperaturas",
+        "value_sha256": "f93f85cb0a5457654d5c7cccb72de24f51787c3d0179c0ebecc01fa5c78fc312"
+      },
+      {
+        "record": "C004",
+        "field": "variantes",
+        "value_sha256": "b69cb52f80474ecf05b722cd98b16d979fdaef41bb7ecee46a2cfb584eef490e"
+      },
+      {
+        "record": "C004",
+        "field": "rendimento",
+        "value_sha256": "1fb15fcb7b86a551ea605c11cdd4c532c4f92fd87bc279b3818d77b82d989506"
+      },
+      {
+        "record": "C004",
+        "field": "carboidratos",
+        "value_sha256": "7182abb592d2ea68039d25fc750c87635749b74857459c70e7a8744ebe6433ae"
+      },
+      {
+        "record": "C004",
+        "field": "limites",
+        "value_sha256": "42afb601885f0cbc443dec436b4f42de7688891b0e69e645a02a232cb98bc6ac"
+      },
+      {
+        "record": "C005",
+        "field": "ingredientes_medidas",
+        "value_sha256": "7318a50f63041eecbf758624b563560734bd3d1c70b64ff062a4b43ec5da0343"
+      },
+      {
+        "record": "C005",
+        "field": "metodo",
+        "value_sha256": "c6dae595125aa4b93b71aa56b32f332ddf41395a576e00f53a41e96abba281bb"
+      },
+      {
+        "record": "C005",
+        "field": "tempos_temperaturas",
+        "value_sha256": "c00d1844b4f8e898a3fd1cd621be8100b0815399ca81134c2bbf477c65195151"
+      },
+      {
+        "record": "C005",
+        "field": "variantes",
+        "value_sha256": "b69cb52f80474ecf05b722cd98b16d979fdaef41bb7ecee46a2cfb584eef490e"
+      },
+      {
+        "record": "C005",
+        "field": "rendimento",
+        "value_sha256": "1fb15fcb7b86a551ea605c11cdd4c532c4f92fd87bc279b3818d77b82d989506"
+      },
+      {
+        "record": "C005",
+        "field": "carboidratos",
+        "value_sha256": "7182abb592d2ea68039d25fc750c87635749b74857459c70e7a8744ebe6433ae"
+      },
+      {
+        "record": "C005",
+        "field": "limites",
+        "value_sha256": "d371078b6f78e149ba3eead7a8fdf429d737ccf9f9dd97fcad9c6722b0587646"
+      },
+      {
+        "record": "C006",
+        "field": "ingredientes_medidas",
+        "value_sha256": "4ab1fcea569bfd69a69eabdd2bcbaef2742fe3781292a6a3876d8aef48bbfefd"
+      },
+      {
+        "record": "C006",
+        "field": "metodo",
+        "value_sha256": "2cbebd41126a9196e25cc2437f32ce5c642752b47960f2554bae5fe71cbdfd2b"
+      },
+      {
+        "record": "C006",
+        "field": "tempos_temperaturas",
+        "value_sha256": "f93f85cb0a5457654d5c7cccb72de24f51787c3d0179c0ebecc01fa5c78fc312"
+      },
+      {
+        "record": "C006",
+        "field": "variantes",
+        "value_sha256": "b69cb52f80474ecf05b722cd98b16d979fdaef41bb7ecee46a2cfb584eef490e"
+      },
+      {
+        "record": "C006",
+        "field": "rendimento",
+        "value_sha256": "1fb15fcb7b86a551ea605c11cdd4c532c4f92fd87bc279b3818d77b82d989506"
+      },
+      {
+        "record": "C006",
+        "field": "carboidratos",
+        "value_sha256": "7182abb592d2ea68039d25fc750c87635749b74857459c70e7a8744ebe6433ae"
+      },
+      {
+        "record": "C006",
+        "field": "limites",
+        "value_sha256": "42afb601885f0cbc443dec436b4f42de7688891b0e69e645a02a232cb98bc6ac"
+      },
+      {
+        "record": "C007",
+        "field": "ingredientes_medidas",
+        "value_sha256": "6ad2c7053a12297df01854bfcf9b4234d66de589298987b798bd729c678062da"
+      },
+      {
+        "record": "C007",
+        "field": "metodo",
+        "value_sha256": "89f0da66a645c5f8254d2d07b912b4cf2751180050deff1f58f458cf875eeb50"
+      },
+      {
+        "record": "C007",
+        "field": "tempos_temperaturas",
+        "value_sha256": "912972d086455206fde86f862948074be6651b893e1a180d7c8ac776ca4ae0eb"
+      },
+      {
+        "record": "C007",
+        "field": "variantes",
+        "value_sha256": "b69cb52f80474ecf05b722cd98b16d979fdaef41bb7ecee46a2cfb584eef490e"
+      },
+      {
+        "record": "C007",
+        "field": "rendimento",
+        "value_sha256": "1fb15fcb7b86a551ea605c11cdd4c532c4f92fd87bc279b3818d77b82d989506"
+      },
+      {
+        "record": "C007",
+        "field": "carboidratos",
+        "value_sha256": "7182abb592d2ea68039d25fc750c87635749b74857459c70e7a8744ebe6433ae"
+      },
+      {
+        "record": "C007",
+        "field": "limites",
+        "value_sha256": "93b3cda398dd8c7070681cad2f42647765f5655dad77f9a4d8f847cf3a6d33f2"
+      },
+      {
+        "record": "C008",
+        "field": "ingredientes_medidas",
+        "value_sha256": "dd9303728cf6636734a3cb1a29b6b348bbd78af37064cda3a8777fdf498c80eb"
+      },
+      {
+        "record": "C008",
+        "field": "metodo",
+        "value_sha256": "e3fd54d385c0046c68b4ab5c536df4c92d6a58d49b2a71c5d364e5fdd11257d3"
+      },
+      {
+        "record": "C008",
+        "field": "tempos_temperaturas",
+        "value_sha256": "9f1b39aec416dc314df5b27e1f5b6bdd928885c2db6fa2528aadc0d3a1efa5b7"
+      },
+      {
+        "record": "C008",
+        "field": "variantes",
+        "value_sha256": "b69cb52f80474ecf05b722cd98b16d979fdaef41bb7ecee46a2cfb584eef490e"
+      },
+      {
+        "record": "C008",
+        "field": "rendimento",
+        "value_sha256": "1fb15fcb7b86a551ea605c11cdd4c532c4f92fd87bc279b3818d77b82d989506"
+      },
+      {
+        "record": "C008",
+        "field": "carboidratos",
+        "value_sha256": "7182abb592d2ea68039d25fc750c87635749b74857459c70e7a8744ebe6433ae"
+      },
+      {
+        "record": "C008",
+        "field": "limites",
+        "value_sha256": "b8cc13d12ce27871d9e4d8e33196ea9a0bfac703cf15652ac64702e0d5de5a78"
+      },
+      {
+        "record": "C009",
+        "field": "ingredientes_medidas",
+        "value_sha256": "d00ece8a8273fe8c64cce872164b9d8611545c341e5c9c478f01b3e519e2fae3"
+      },
+      {
+        "record": "C009",
+        "field": "metodo",
+        "value_sha256": "b9bb138f198fe0296830954561aad7edc4013c4e3fa360f52d61bbb9fdb83c70"
+      },
+      {
+        "record": "C009",
+        "field": "tempos_temperaturas",
+        "value_sha256": "912972d086455206fde86f862948074be6651b893e1a180d7c8ac776ca4ae0eb"
+      },
+      {
+        "record": "C009",
+        "field": "variantes",
+        "value_sha256": "b69cb52f80474ecf05b722cd98b16d979fdaef41bb7ecee46a2cfb584eef490e"
+      },
+      {
+        "record": "C009",
+        "field": "rendimento",
+        "value_sha256": "1fb15fcb7b86a551ea605c11cdd4c532c4f92fd87bc279b3818d77b82d989506"
+      },
+      {
+        "record": "C009",
+        "field": "carboidratos",
+        "value_sha256": "7182abb592d2ea68039d25fc750c87635749b74857459c70e7a8744ebe6433ae"
+      },
+      {
+        "record": "C009",
+        "field": "limites",
+        "value_sha256": "a26d6a0218e656cda6e13f9b8bf372061a5349d2b805b36824b1aa75122b67be"
+      },
+      {
+        "record": "C010",
+        "field": "ingredientes_medidas",
+        "value_sha256": "fbda1b9501178398428a149d4290741f3ef8bc6b3c9164952afa869a4f020423"
+      },
+      {
+        "record": "C010",
+        "field": "metodo",
+        "value_sha256": "3ba4d408e7f0a33fc82a0218d5fd838886aa31c8537790cb83fd6d83efc2b2bc"
+      },
+      {
+        "record": "C010",
+        "field": "tempos_temperaturas",
+        "value_sha256": "ab842a6f7fa10681f01b7dfb33dbf3ec0c1eff4166f0bbba1dc9f562cfaf30b1"
+      },
+      {
+        "record": "C010",
+        "field": "variantes",
+        "value_sha256": "b69cb52f80474ecf05b722cd98b16d979fdaef41bb7ecee46a2cfb584eef490e"
+      },
+      {
+        "record": "C010",
+        "field": "rendimento",
+        "value_sha256": "1fb15fcb7b86a551ea605c11cdd4c532c4f92fd87bc279b3818d77b82d989506"
+      },
+      {
+        "record": "C010",
+        "field": "carboidratos",
+        "value_sha256": "7182abb592d2ea68039d25fc750c87635749b74857459c70e7a8744ebe6433ae"
+      },
+      {
+        "record": "C010",
+        "field": "limites",
+        "value_sha256": "6f2c28595916da1bae5f42252dac32e6e3f27f985d40ad97ce93f66b963d95ee"
+      },
+      {
+        "record": "C011",
+        "field": "ingredientes_medidas",
+        "value_sha256": "a1e442bf7c89ec033d06228f051b0608eda911cbc0cf2e67cc04184c997d8cae"
+      },
+      {
+        "record": "C011",
+        "field": "metodo",
+        "value_sha256": "d8302160c93e42fe6c7d8f13c0b8d27ba56af0600eaffad68bfb0cff410d358d"
+      },
+      {
+        "record": "C011",
+        "field": "tempos_temperaturas",
+        "value_sha256": "2f005edc73b4b3a3d5efe03937731d1b1d40ea498ac7f9180d8dfc5301b1411e"
+      },
+      {
+        "record": "C011",
+        "field": "variantes",
+        "value_sha256": "b69cb52f80474ecf05b722cd98b16d979fdaef41bb7ecee46a2cfb584eef490e"
+      },
+      {
+        "record": "C011",
+        "field": "rendimento",
+        "value_sha256": "1fb15fcb7b86a551ea605c11cdd4c532c4f92fd87bc279b3818d77b82d989506"
+      },
+      {
+        "record": "C011",
+        "field": "carboidratos",
+        "value_sha256": "7182abb592d2ea68039d25fc750c87635749b74857459c70e7a8744ebe6433ae"
+      },
+      {
+        "record": "C011",
+        "field": "limites",
+        "value_sha256": "87236e7c9404bde28182ba12de23f5d467e65909cf9b5f91033ce8162755900f"
+      },
+      {
+        "record": "C012",
+        "field": "ingredientes_medidas",
+        "value_sha256": "fbf3b89ece64f430bc048f6f88eec8ff128e378a5a2f48efdf0be8c4af06bc8c"
+      },
+      {
+        "record": "C012",
+        "field": "metodo",
+        "value_sha256": "d1f833b78cdfa2e61ba6c2d20ba4dd69adf77fb29563287e9ad47073f6b615ae"
+      },
+      {
+        "record": "C012",
+        "field": "tempos_temperaturas",
+        "value_sha256": "df1b91efe43ea37cadfd2fdf52d2151fc1b01e03fc3e250420c23646a30adf92"
+      },
+      {
+        "record": "C012",
+        "field": "variantes",
+        "value_sha256": "b69cb52f80474ecf05b722cd98b16d979fdaef41bb7ecee46a2cfb584eef490e"
+      },
+      {
+        "record": "C012",
+        "field": "rendimento",
+        "value_sha256": "1fb15fcb7b86a551ea605c11cdd4c532c4f92fd87bc279b3818d77b82d989506"
+      },
+      {
+        "record": "C012",
+        "field": "carboidratos",
+        "value_sha256": "7182abb592d2ea68039d25fc750c87635749b74857459c70e7a8744ebe6433ae"
+      },
+      {
+        "record": "C012",
+        "field": "limites",
+        "value_sha256": "2758afed97e4c7ae58d2dd64fed218743be77c802be6e5e21f100bcb43f5768f"
+      },
+      {
+        "record": "C013",
+        "field": "ingredientes_medidas",
+        "value_sha256": "dbc0291128feed3086d9b4003849cef0768ff9b12a66a9361dc7fd9ba065da77"
+      },
+      {
+        "record": "C013",
+        "field": "metodo",
+        "value_sha256": "6d586ec3724064b3cf6a5c136dc168ebbf549c298ed9209c5b411d8142b51896"
+      },
+      {
+        "record": "C013",
+        "field": "tempos_temperaturas",
+        "value_sha256": "0a503749fe7202851021211b86c3ba4730a874fb65c20f8036e2dad81b354397"
+      },
+      {
+        "record": "C013",
+        "field": "variantes",
+        "value_sha256": "b69cb52f80474ecf05b722cd98b16d979fdaef41bb7ecee46a2cfb584eef490e"
+      },
+      {
+        "record": "C013",
+        "field": "rendimento",
+        "value_sha256": "1fb15fcb7b86a551ea605c11cdd4c532c4f92fd87bc279b3818d77b82d989506"
+      },
+      {
+        "record": "C013",
+        "field": "carboidratos",
+        "value_sha256": "7182abb592d2ea68039d25fc750c87635749b74857459c70e7a8744ebe6433ae"
+      },
+      {
+        "record": "C013",
+        "field": "limites",
+        "value_sha256": "be1391cb371c0533f13c2fb6121443b3f34584887f8b80a890571ce22ec2b852"
+      },
+      {
+        "record": "C014",
+        "field": "ingredientes_medidas",
+        "value_sha256": "4c700c34e406ae12c5e714aebe2f6683f17fb805b47bdc92dc05c7a9a6f38810"
+      },
+      {
+        "record": "C014",
+        "field": "metodo",
+        "value_sha256": "84f4f7329cacda7a145d1fc121bc5fa9371d61c2c447cfaac777139ffd532217"
+      },
+      {
+        "record": "C014",
+        "field": "tempos_temperaturas",
+        "value_sha256": "912972d086455206fde86f862948074be6651b893e1a180d7c8ac776ca4ae0eb"
+      },
+      {
+        "record": "C014",
+        "field": "variantes",
+        "value_sha256": "b69cb52f80474ecf05b722cd98b16d979fdaef41bb7ecee46a2cfb584eef490e"
+      },
+      {
+        "record": "C014",
+        "field": "rendimento",
+        "value_sha256": "1fb15fcb7b86a551ea605c11cdd4c532c4f92fd87bc279b3818d77b82d989506"
+      },
+      {
+        "record": "C014",
+        "field": "carboidratos",
+        "value_sha256": "7182abb592d2ea68039d25fc750c87635749b74857459c70e7a8744ebe6433ae"
+      },
+      {
+        "record": "C014",
+        "field": "limites",
+        "value_sha256": "3452f812600494429fb6a473aaa386b1d40cd672959d53bf833a4e42812165e1"
+      },
+      {
+        "record": "C015",
+        "field": "ingredientes_medidas",
+        "value_sha256": "ff1a906798702b0f3e17b81b7b23b87f8fac0df3e2d22c2aa19e8c7dcf2c4bed"
+      },
+      {
+        "record": "C015",
+        "field": "metodo",
+        "value_sha256": "10b5901a61a1d084522a657191de5a4af93c8497f7564b9563b9ab742cbd4015"
+      },
+      {
+        "record": "C015",
+        "field": "tempos_temperaturas",
+        "value_sha256": "912972d086455206fde86f862948074be6651b893e1a180d7c8ac776ca4ae0eb"
+      },
+      {
+        "record": "C015",
+        "field": "variantes",
+        "value_sha256": "b69cb52f80474ecf05b722cd98b16d979fdaef41bb7ecee46a2cfb584eef490e"
+      },
+      {
+        "record": "C015",
+        "field": "rendimento",
+        "value_sha256": "1fb15fcb7b86a551ea605c11cdd4c532c4f92fd87bc279b3818d77b82d989506"
+      },
+      {
+        "record": "C015",
+        "field": "carboidratos",
+        "value_sha256": "7182abb592d2ea68039d25fc750c87635749b74857459c70e7a8744ebe6433ae"
+      },
+      {
+        "record": "C015",
+        "field": "limites",
+        "value_sha256": "3cf10e8b20b1a8a51dc6c21a59b972e495dd012f9f6dd3ac052c6db111fe640f"
+      },
+      {
+        "record": "C016",
+        "field": "ingredientes_medidas",
+        "value_sha256": "2be38d55c00389f29d09379ed61bc1397e8ff74306d665c2515482b6fd92619d"
+      },
+      {
+        "record": "C016",
+        "field": "metodo",
+        "value_sha256": "0912c03d30d9de05dab553b5fefa93511bff5f832dfead423b8ee3629cb9c585"
+      },
+      {
+        "record": "C016",
+        "field": "tempos_temperaturas",
+        "value_sha256": "912972d086455206fde86f862948074be6651b893e1a180d7c8ac776ca4ae0eb"
+      },
+      {
+        "record": "C016",
+        "field": "variantes",
+        "value_sha256": "b69cb52f80474ecf05b722cd98b16d979fdaef41bb7ecee46a2cfb584eef490e"
+      },
+      {
+        "record": "C016",
+        "field": "rendimento",
+        "value_sha256": "1fb15fcb7b86a551ea605c11cdd4c532c4f92fd87bc279b3818d77b82d989506"
+      },
+      {
+        "record": "C016",
+        "field": "carboidratos",
+        "value_sha256": "7182abb592d2ea68039d25fc750c87635749b74857459c70e7a8744ebe6433ae"
+      },
+      {
+        "record": "C016",
+        "field": "limites",
+        "value_sha256": "7fc3a46a7e99d2d3d3ee48b58dda5d0a82b1dd672bbdbacb5a40a86fe8280ce4"
+      },
+      {
+        "record": "C017",
+        "field": "ingredientes_medidas",
+        "value_sha256": "12ddc1f3c9bd520ea7f8b6ef3cc5fa628b985e115e684844745103c8ce3830e0"
+      },
+      {
+        "record": "C017",
+        "field": "metodo",
+        "value_sha256": "adc37a280e7bc928b69d002346c799bf7be51121aa93b34210cd0740957ae937"
+      },
+      {
+        "record": "C017",
+        "field": "tempos_temperaturas",
+        "value_sha256": "71639c29daa4b979b6466a4727d969c8d1ccfb73bdfdf345f91fadcd9d8ac948"
+      },
+      {
+        "record": "C017",
+        "field": "variantes",
+        "value_sha256": "b69cb52f80474ecf05b722cd98b16d979fdaef41bb7ecee46a2cfb584eef490e"
+      },
+      {
+        "record": "C017",
+        "field": "rendimento",
+        "value_sha256": "1fb15fcb7b86a551ea605c11cdd4c532c4f92fd87bc279b3818d77b82d989506"
+      },
+      {
+        "record": "C017",
+        "field": "carboidratos",
+        "value_sha256": "7182abb592d2ea68039d25fc750c87635749b74857459c70e7a8744ebe6433ae"
+      },
+      {
+        "record": "C017",
+        "field": "limites",
+        "value_sha256": "2872b624605bc735cfe4a9c3d78a6717b46c3757fb2380f72591940c32da8fb6"
+      },
+      {
+        "record": "C018",
+        "field": "ingredientes_medidas",
+        "value_sha256": "258786812d180b959a226ea9cc1619dd620c18b1bfdd84b81caeecaa6f79d1f8"
+      },
+      {
+        "record": "C018",
+        "field": "metodo",
+        "value_sha256": "51a69a938d0ae4c967d91561fbf7e2161c07be2863183ac020dfd2a39b78776d"
+      },
+      {
+        "record": "C018",
+        "field": "tempos_temperaturas",
+        "value_sha256": "5b179698b25149052ac9ed8b1ed3f53a4d54af82983e8cce6ad0a6fe06932638"
+      },
+      {
+        "record": "C018",
+        "field": "variantes",
+        "value_sha256": "b69cb52f80474ecf05b722cd98b16d979fdaef41bb7ecee46a2cfb584eef490e"
+      },
+      {
+        "record": "C018",
+        "field": "rendimento",
+        "value_sha256": "1fb15fcb7b86a551ea605c11cdd4c532c4f92fd87bc279b3818d77b82d989506"
+      },
+      {
+        "record": "C018",
+        "field": "carboidratos",
+        "value_sha256": "7182abb592d2ea68039d25fc750c87635749b74857459c70e7a8744ebe6433ae"
+      },
+      {
+        "record": "C018",
+        "field": "limites",
+        "value_sha256": "0392c55778b91b1638662ebd8c5a1bad1a8414ee7a62828ff326819cd617152f"
+      },
+      {
+        "record": "C019",
+        "field": "ingredientes_medidas",
+        "value_sha256": "28647813945040031de09910910e498f2b429e0a17f156084ec34cf417bbf60d"
+      },
+      {
+        "record": "C019",
+        "field": "metodo",
+        "value_sha256": "ea64760a1136195c091c82169f1d7b5431f9d569ac7f4faa12188f327bbd8723"
+      },
+      {
+        "record": "C019",
+        "field": "tempos_temperaturas",
+        "value_sha256": "636c0927d8cb6c072353516eadd40c9d161d19a2a7c28aeab90f214f44201509"
+      },
+      {
+        "record": "C019",
+        "field": "variantes",
+        "value_sha256": "b69cb52f80474ecf05b722cd98b16d979fdaef41bb7ecee46a2cfb584eef490e"
+      },
+      {
+        "record": "C019",
+        "field": "rendimento",
+        "value_sha256": "1fb15fcb7b86a551ea605c11cdd4c532c4f92fd87bc279b3818d77b82d989506"
+      },
+      {
+        "record": "C019",
+        "field": "carboidratos",
+        "value_sha256": "7182abb592d2ea68039d25fc750c87635749b74857459c70e7a8744ebe6433ae"
+      },
+      {
+        "record": "C019",
+        "field": "limites",
+        "value_sha256": "233320b9a8ad1ca6a4c842b26262b80895d95ef9650d687ba51079a55b1f881a"
+      },
+      {
+        "record": "C020",
+        "field": "ingredientes_medidas",
+        "value_sha256": "421c6c7fa5a43e78d20da06fc96f3320270e70f660b38f7ac24590819e83b9b9"
+      },
+      {
+        "record": "C020",
+        "field": "metodo",
+        "value_sha256": "2a0904f647f4d4b9e2bbaa959f14323ca111827e89f427a3d07517e510f46c4c"
+      },
+      {
+        "record": "C020",
+        "field": "tempos_temperaturas",
+        "value_sha256": "1d49af27acd49850917b437b2afa0286ecaf9044d575b9d0f73e730f5f8fee83"
+      },
+      {
+        "record": "C020",
+        "field": "variantes",
+        "value_sha256": "b69cb52f80474ecf05b722cd98b16d979fdaef41bb7ecee46a2cfb584eef490e"
+      },
+      {
+        "record": "C020",
+        "field": "rendimento",
+        "value_sha256": "1fb15fcb7b86a551ea605c11cdd4c532c4f92fd87bc279b3818d77b82d989506"
+      },
+      {
+        "record": "C020",
+        "field": "carboidratos",
+        "value_sha256": "7182abb592d2ea68039d25fc750c87635749b74857459c70e7a8744ebe6433ae"
+      },
+      {
+        "record": "C020",
+        "field": "limites",
+        "value_sha256": "6d61a628a05e8fa4793ccc0cc9fbab12a47a2c93499d39c17c8ab8f57b7a5084"
+      },
+      {
+        "record": "C021",
+        "field": "ingredientes_medidas",
+        "value_sha256": "8329fc13e495fa2b6bd390484545ad91a3681c2e64ae4980d04ac15ee90a3c62"
+      },
+      {
+        "record": "C021",
+        "field": "metodo",
+        "value_sha256": "7dc9d8e211af44b83330b5c82f7da2f436a8533b53492b2affaa2819d0be35d0"
+      },
+      {
+        "record": "C021",
+        "field": "tempos_temperaturas",
+        "value_sha256": "d429011b6b58bbb7b9571be3cfeb6aa4f8bc2b945c3acfb4b6e3f8ede335c50d"
+      },
+      {
+        "record": "C021",
+        "field": "variantes",
+        "value_sha256": "b69cb52f80474ecf05b722cd98b16d979fdaef41bb7ecee46a2cfb584eef490e"
+      },
+      {
+        "record": "C021",
+        "field": "rendimento",
+        "value_sha256": "1fb15fcb7b86a551ea605c11cdd4c532c4f92fd87bc279b3818d77b82d989506"
+      },
+      {
+        "record": "C021",
+        "field": "carboidratos",
+        "value_sha256": "7182abb592d2ea68039d25fc750c87635749b74857459c70e7a8744ebe6433ae"
+      },
+      {
+        "record": "C021",
+        "field": "limites",
+        "value_sha256": "8bb13e87aff56d0f6f217776f78c9914629af281b915afd430df960c18d58897"
+      },
+      {
+        "record": "C022",
+        "field": "ingredientes_medidas",
+        "value_sha256": "8bd18597de1216948d51067423c3cf991550c21f24e700f3894d2bf3ac443455"
+      },
+      {
+        "record": "C022",
+        "field": "metodo",
+        "value_sha256": "38e2f3553bec9bce13aea0ba7c0e481f7378dc025cee269abf490f0adbe1c5e9"
+      },
+      {
+        "record": "C022",
+        "field": "tempos_temperaturas",
+        "value_sha256": "779e2011709945dbc914fc419e001792543696091713399cadca25550674f646"
+      },
+      {
+        "record": "C022",
+        "field": "variantes",
+        "value_sha256": "9d42ac834f41c60fd5ffe4defa843aff3b0e2ab8a390a0ed0ac73de9facfef46"
+      },
+      {
+        "record": "C022",
+        "field": "rendimento",
+        "value_sha256": "1fb15fcb7b86a551ea605c11cdd4c532c4f92fd87bc279b3818d77b82d989506"
+      },
+      {
+        "record": "C022",
+        "field": "carboidratos",
+        "value_sha256": "7182abb592d2ea68039d25fc750c87635749b74857459c70e7a8744ebe6433ae"
+      },
+      {
+        "record": "C022",
+        "field": "limites",
+        "value_sha256": "702ca487458709263ec67f35e01fa3b6e9cf928fa4a582a612334e872c60ab7e"
+      },
+      {
+        "record": "C023",
+        "field": "ingredientes_medidas",
+        "value_sha256": "219e7ede2e87c56ba2c2824500e3d01a85140b97f9888f87921ffba1bc7cf723"
+      },
+      {
+        "record": "C023",
+        "field": "metodo",
+        "value_sha256": "da19d16276ab7e352a4c2c7c574610d7a50754985464be76d04fddb66be177a9"
+      },
+      {
+        "record": "C023",
+        "field": "tempos_temperaturas",
+        "value_sha256": "c9694ba90da3a7df805c07f78dfb6bf2d5ba332431bc6903af11325a631d3417"
+      },
+      {
+        "record": "C023",
+        "field": "variantes",
+        "value_sha256": "b69cb52f80474ecf05b722cd98b16d979fdaef41bb7ecee46a2cfb584eef490e"
+      },
+      {
+        "record": "C023",
+        "field": "rendimento",
+        "value_sha256": "1fb15fcb7b86a551ea605c11cdd4c532c4f92fd87bc279b3818d77b82d989506"
+      },
+      {
+        "record": "C023",
+        "field": "carboidratos",
+        "value_sha256": "7182abb592d2ea68039d25fc750c87635749b74857459c70e7a8744ebe6433ae"
+      },
+      {
+        "record": "C023",
+        "field": "limites",
+        "value_sha256": "28cef56a1b70ea39b4947ea73859c2a804917c22ab8803232281621bcea90316"
+      },
+      {
+        "record": "C024",
+        "field": "ingredientes_medidas",
+        "value_sha256": "eef39751b6e7b7e985bb34aa5ee2aa2e79f3d9dfc6215fdc59e717d031978ad7"
+      },
+      {
+        "record": "C024",
+        "field": "metodo",
+        "value_sha256": "dd2f5cc728576699b7b5e958da7fdc1a254e7071a30166d1d617083c86403edb"
+      },
+      {
+        "record": "C024",
+        "field": "tempos_temperaturas",
+        "value_sha256": "6f4796b0f1ab9e81135b4a75119968343657c3f835465fceccd33a913c7d6119"
+      },
+      {
+        "record": "C024",
+        "field": "variantes",
+        "value_sha256": "b69cb52f80474ecf05b722cd98b16d979fdaef41bb7ecee46a2cfb584eef490e"
+      },
+      {
+        "record": "C024",
+        "field": "rendimento",
+        "value_sha256": "1fb15fcb7b86a551ea605c11cdd4c532c4f92fd87bc279b3818d77b82d989506"
+      },
+      {
+        "record": "C024",
+        "field": "carboidratos",
+        "value_sha256": "7182abb592d2ea68039d25fc750c87635749b74857459c70e7a8744ebe6433ae"
+      },
+      {
+        "record": "C024",
+        "field": "limites",
+        "value_sha256": "7248f6bf5f4ea214367f9a4d756c1deb3a34e08b37bc7e20a4b51af5062ea2b6"
+      },
+      {
+        "record": "C025",
+        "field": "ingredientes_medidas",
+        "value_sha256": "6b3479338dcb724bd2bad8143f994587dbb4aa59ff460297856baa5f98873e88"
+      },
+      {
+        "record": "C025",
+        "field": "metodo",
+        "value_sha256": "575d885389e44fc09ad79681a10880de1c754cdc4ab56fd6d98c9a438a4d560d"
+      },
+      {
+        "record": "C025",
+        "field": "tempos_temperaturas",
+        "value_sha256": "755c93b96259bfa0c19c680cfec4e123ad0e195091344915cae00985b158d3b3"
+      },
+      {
+        "record": "C025",
+        "field": "variantes",
+        "value_sha256": "b69cb52f80474ecf05b722cd98b16d979fdaef41bb7ecee46a2cfb584eef490e"
+      },
+      {
+        "record": "C025",
+        "field": "rendimento",
+        "value_sha256": "1fb15fcb7b86a551ea605c11cdd4c532c4f92fd87bc279b3818d77b82d989506"
+      },
+      {
+        "record": "C025",
+        "field": "carboidratos",
+        "value_sha256": "7182abb592d2ea68039d25fc750c87635749b74857459c70e7a8744ebe6433ae"
+      },
+      {
+        "record": "C025",
+        "field": "limites",
+        "value_sha256": "c656cf3ed00b694fed7f14211f481813883da00120d560ac976744c74dcaff69"
+      },
+      {
+        "record": "C026",
+        "field": "ingredientes_medidas",
+        "value_sha256": "ced2147b0ba10a49f07a8cc4b1db66d6b301c5d6b4bbb79ed4424503ff78afea"
+      },
+      {
+        "record": "C026",
+        "field": "metodo",
+        "value_sha256": "e528c4d3531b96e497ae1002b20cff4868bf5a1c233d58a756c66e984dd55509"
+      },
+      {
+        "record": "C026",
+        "field": "tempos_temperaturas",
+        "value_sha256": "5a6659dc3b1d3c598836b1f23445135940d7a8710670e8c9d575a7a3a505abe7"
+      },
+      {
+        "record": "C026",
+        "field": "variantes",
+        "value_sha256": "b69cb52f80474ecf05b722cd98b16d979fdaef41bb7ecee46a2cfb584eef490e"
+      },
+      {
+        "record": "C026",
+        "field": "rendimento",
+        "value_sha256": "1fb15fcb7b86a551ea605c11cdd4c532c4f92fd87bc279b3818d77b82d989506"
+      },
+      {
+        "record": "C026",
+        "field": "carboidratos",
+        "value_sha256": "7182abb592d2ea68039d25fc750c87635749b74857459c70e7a8744ebe6433ae"
+      },
+      {
+        "record": "C026",
+        "field": "limites",
+        "value_sha256": "62e95e3913e1a25ea23d2b7b46700e88399182475ccc6694a2aefec16ead3bca"
+      },
+      {
+        "record": "C027",
+        "field": "ingredientes_medidas",
+        "value_sha256": "b56d07dae61ee692abf253137016e465b09312758c28006271a7b44b46865504"
+      },
+      {
+        "record": "C027",
+        "field": "metodo",
+        "value_sha256": "ab38405485c042751520a90cde19e4d6ed6a19db15f2d04d4a9b266b219d1363"
+      },
+      {
+        "record": "C027",
+        "field": "tempos_temperaturas",
+        "value_sha256": "cc553bfce8a29808824fe270b06c558e931be36f8f4617ef900597885ec2ed9e"
+      },
+      {
+        "record": "C027",
+        "field": "variantes",
+        "value_sha256": "b69cb52f80474ecf05b722cd98b16d979fdaef41bb7ecee46a2cfb584eef490e"
+      },
+      {
+        "record": "C027",
+        "field": "rendimento",
+        "value_sha256": "1fb15fcb7b86a551ea605c11cdd4c532c4f92fd87bc279b3818d77b82d989506"
+      },
+      {
+        "record": "C027",
+        "field": "carboidratos",
+        "value_sha256": "7182abb592d2ea68039d25fc750c87635749b74857459c70e7a8744ebe6433ae"
+      },
+      {
+        "record": "C027",
+        "field": "limites",
+        "value_sha256": "7315a1408938d1b9c8fdc92c1caac1c34477a519e79ca1c53e1090dae1817e99"
+      },
+      {
+        "record": "C028",
+        "field": "ingredientes_medidas",
+        "value_sha256": "0275b93bdb9b9517ef47e60d307ccf95138534a809c6ac9ca8f16498ae2d6714"
+      },
+      {
+        "record": "C028",
+        "field": "metodo",
+        "value_sha256": "83f7a083e471b2cccffb646c0f66cf0a1a2d387aea01f2de0e83b5a60f266222"
+      },
+      {
+        "record": "C028",
+        "field": "tempos_temperaturas",
+        "value_sha256": "78dcf557e05f1c1801ae04c12a90886c56b5dd85105872eeb1e7fa227bd7c856"
+      },
+      {
+        "record": "C028",
+        "field": "variantes",
+        "value_sha256": "b69cb52f80474ecf05b722cd98b16d979fdaef41bb7ecee46a2cfb584eef490e"
+      },
+      {
+        "record": "C028",
+        "field": "rendimento",
+        "value_sha256": "1fb15fcb7b86a551ea605c11cdd4c532c4f92fd87bc279b3818d77b82d989506"
+      },
+      {
+        "record": "C028",
+        "field": "carboidratos",
+        "value_sha256": "7182abb592d2ea68039d25fc750c87635749b74857459c70e7a8744ebe6433ae"
+      },
+      {
+        "record": "C028",
+        "field": "limites",
+        "value_sha256": "f081415579b040aaa7ec02b4ae29bd0672c8512dc7d6be6a2ca1ba0000e08dd6"
+      },
+      {
+        "record": "C029",
+        "field": "ingredientes_medidas",
+        "value_sha256": "1a1fed0c43c7da1427a3066cdfb890af4338a694e5cbc17b476cb5509949c4a9"
+      },
+      {
+        "record": "C029",
+        "field": "metodo",
+        "value_sha256": "bb2d0728fc87bd8c09da3067f349219816737fcea09bc07d0fd47476097b47df"
+      },
+      {
+        "record": "C029",
+        "field": "tempos_temperaturas",
+        "value_sha256": "a66ab6ebf2f6ffb4b8b996b180f9eeb36c9fa7a7b4bedd90a097cfb55611b41f"
+      },
+      {
+        "record": "C029",
+        "field": "variantes",
+        "value_sha256": "31b525b2ff9e67d63fb7531708ed129efd56c59964a229334a80da1c31484b8c"
+      },
+      {
+        "record": "C029",
+        "field": "rendimento",
+        "value_sha256": "1fb15fcb7b86a551ea605c11cdd4c532c4f92fd87bc279b3818d77b82d989506"
+      },
+      {
+        "record": "C029",
+        "field": "carboidratos",
+        "value_sha256": "7182abb592d2ea68039d25fc750c87635749b74857459c70e7a8744ebe6433ae"
+      },
+      {
+        "record": "C029",
+        "field": "limites",
+        "value_sha256": "33da3b840e7c85faf1e06324544784a4e4cd68aea2f7302231392fd290c48b6d"
+      },
+      {
+        "record": "C030",
+        "field": "ingredientes_medidas",
+        "value_sha256": "ee9b1cf5f2a44d5bc59b6b57d82e5cef6ffa53791785b327cc076d9280453e93"
+      },
+      {
+        "record": "C030",
+        "field": "metodo",
+        "value_sha256": "349da355f31b1322e91663fffe62c49883e2b95f94f32144eb95e5bdcf00b20f"
+      },
+      {
+        "record": "C030",
+        "field": "tempos_temperaturas",
+        "value_sha256": "c4addd5bb897791c498d6bfe1bf09a8fc3a7e05f7be78a184da4cb9e430e9d70"
+      },
+      {
+        "record": "C030",
+        "field": "variantes",
+        "value_sha256": "4b78b4b0d2701f44a18b6debccf519cab9f31a5abfa0abd9282c7f06a3f3387c"
+      },
+      {
+        "record": "C030",
+        "field": "rendimento",
+        "value_sha256": "1fb15fcb7b86a551ea605c11cdd4c532c4f92fd87bc279b3818d77b82d989506"
+      },
+      {
+        "record": "C030",
+        "field": "carboidratos",
+        "value_sha256": "7182abb592d2ea68039d25fc750c87635749b74857459c70e7a8744ebe6433ae"
+      },
+      {
+        "record": "C030",
+        "field": "limites",
+        "value_sha256": "fe0d6a9f1bee2e7630e7a6505d7658465bd9c19b0f6a355372662b9f08eda0d2"
+      },
+      {
+        "record": "C031",
+        "field": "ingredientes_medidas",
+        "value_sha256": "cb2825117a97ed013cd8dbd9158d98263a32aacf33730a3d28236da6e77ae0e6"
+      },
+      {
+        "record": "C031",
+        "field": "metodo",
+        "value_sha256": "cdccb54a4b6c99f8e4c6a61c3d829587094a0034baadfe8602abe87ebdb8e021"
+      },
+      {
+        "record": "C031",
+        "field": "tempos_temperaturas",
+        "value_sha256": "912972d086455206fde86f862948074be6651b893e1a180d7c8ac776ca4ae0eb"
+      },
+      {
+        "record": "C031",
+        "field": "variantes",
+        "value_sha256": "b69cb52f80474ecf05b722cd98b16d979fdaef41bb7ecee46a2cfb584eef490e"
+      },
+      {
+        "record": "C031",
+        "field": "rendimento",
+        "value_sha256": "1fb15fcb7b86a551ea605c11cdd4c532c4f92fd87bc279b3818d77b82d989506"
+      },
+      {
+        "record": "C031",
+        "field": "carboidratos",
+        "value_sha256": "7182abb592d2ea68039d25fc750c87635749b74857459c70e7a8744ebe6433ae"
+      },
+      {
+        "record": "C031",
+        "field": "limites",
+        "value_sha256": "fa617a5252e8a011d1d98998c2218ddf4d1dadbcef2ce74e857c2f6fc6f90aeb"
+      },
+      {
+        "record": "C032",
+        "field": "ingredientes_medidas",
+        "value_sha256": "d23a67c69345016e75d675d7f470301a76e4c2bb2227cfa8b91e81a789a74e7a"
+      },
+      {
+        "record": "C032",
+        "field": "metodo",
+        "value_sha256": "c49747082e50dfca5617d9aaef796370d30b56f96e09e37f12142f7ca2c9b5e3"
+      },
+      {
+        "record": "C032",
+        "field": "tempos_temperaturas",
+        "value_sha256": "c6269027e9c58c7da06a195ef135468cc90b777f172de303959fa4f6bb35daaf"
+      },
+      {
+        "record": "C032",
+        "field": "variantes",
+        "value_sha256": "b69cb52f80474ecf05b722cd98b16d979fdaef41bb7ecee46a2cfb584eef490e"
+      },
+      {
+        "record": "C032",
+        "field": "rendimento",
+        "value_sha256": "1fb15fcb7b86a551ea605c11cdd4c532c4f92fd87bc279b3818d77b82d989506"
+      },
+      {
+        "record": "C032",
+        "field": "carboidratos",
+        "value_sha256": "7182abb592d2ea68039d25fc750c87635749b74857459c70e7a8744ebe6433ae"
+      },
+      {
+        "record": "C032",
+        "field": "limites",
+        "value_sha256": "7c8ddfbd5c3a13b7d18b8cb64efc4f2d664465f5cd25d084fa5378ea1ebdd197"
+      },
+      {
+        "record": "C033",
+        "field": "ingredientes_medidas",
+        "value_sha256": "a00a0d424ce2d88d4004c5dfd98f9d8049b1b49d5d5ec1eb1faf84d31c72e9fe"
+      },
+      {
+        "record": "C033",
+        "field": "metodo",
+        "value_sha256": "8adfbcbd04b7dd1a0745ed2e21cd2920985e9da5a72c2da530b9851a6a09aa57"
+      },
+      {
+        "record": "C033",
+        "field": "tempos_temperaturas",
+        "value_sha256": "912972d086455206fde86f862948074be6651b893e1a180d7c8ac776ca4ae0eb"
+      },
+      {
+        "record": "C033",
+        "field": "variantes",
+        "value_sha256": "b69cb52f80474ecf05b722cd98b16d979fdaef41bb7ecee46a2cfb584eef490e"
+      },
+      {
+        "record": "C033",
+        "field": "rendimento",
+        "value_sha256": "1fb15fcb7b86a551ea605c11cdd4c532c4f92fd87bc279b3818d77b82d989506"
+      },
+      {
+        "record": "C033",
+        "field": "carboidratos",
+        "value_sha256": "7182abb592d2ea68039d25fc750c87635749b74857459c70e7a8744ebe6433ae"
+      },
+      {
+        "record": "C033",
+        "field": "limites",
+        "value_sha256": "8d1d36a3c3b19a0566d33578952eeefdca02296f997c702fc190d10b853ad387"
+      },
+      {
+        "record": "C034",
+        "field": "ingredientes_medidas",
+        "value_sha256": "41aa5db744b6deedc647c350c28e59e9461eeee5dfff54099fb3d158d561a9b3"
+      },
+      {
+        "record": "C034",
+        "field": "metodo",
+        "value_sha256": "a00be26f7cf407a14b46e76e129c2602829470f62e63c86bcfc8befa44a71562"
+      },
+      {
+        "record": "C034",
+        "field": "tempos_temperaturas",
+        "value_sha256": "34680189351f8459a1692937d3814a12be7a9400963a496fc46e7c88fd6856cf"
+      },
+      {
+        "record": "C034",
+        "field": "variantes",
+        "value_sha256": "b69cb52f80474ecf05b722cd98b16d979fdaef41bb7ecee46a2cfb584eef490e"
+      },
+      {
+        "record": "C034",
+        "field": "rendimento",
+        "value_sha256": "1fb15fcb7b86a551ea605c11cdd4c532c4f92fd87bc279b3818d77b82d989506"
+      },
+      {
+        "record": "C034",
+        "field": "carboidratos",
+        "value_sha256": "7182abb592d2ea68039d25fc750c87635749b74857459c70e7a8744ebe6433ae"
+      },
+      {
+        "record": "C034",
+        "field": "limites",
+        "value_sha256": "c39d924901e8b6369f70055b0411464de0c2118a0b1d6536078fb463a189aa33"
+      },
+      {
+        "record": "C035",
+        "field": "ingredientes_medidas",
+        "value_sha256": "6ef1249bc117ab118499ea5f1da3fb724f637fd2bb98f77a7fffe364f8e03555"
+      },
+      {
+        "record": "C035",
+        "field": "metodo",
+        "value_sha256": "889e689e6b2fc0489ba852a0814bfe7d07e909370a9965cc36660144d3253bfc"
+      },
+      {
+        "record": "C035",
+        "field": "tempos_temperaturas",
+        "value_sha256": "4d978982beb628edd8f18873a3b909d62d7510572388176d31edf55bde0ac99f"
+      },
+      {
+        "record": "C035",
+        "field": "variantes",
+        "value_sha256": "f75467b4c53a6dcaca74718b5f0ce37599be269db2a391776e600ad5b63ae08e"
+      },
+      {
+        "record": "C035",
+        "field": "rendimento",
+        "value_sha256": "1fb15fcb7b86a551ea605c11cdd4c532c4f92fd87bc279b3818d77b82d989506"
+      },
+      {
+        "record": "C035",
+        "field": "carboidratos",
+        "value_sha256": "7182abb592d2ea68039d25fc750c87635749b74857459c70e7a8744ebe6433ae"
+      },
+      {
+        "record": "C035",
+        "field": "limites",
+        "value_sha256": "89ad1316ca09cf9981d96c0b2a02dde855cc2baa487bdd1c5a54731962be2943"
+      },
+      {
+        "record": "C036",
+        "field": "ingredientes_medidas",
+        "value_sha256": "52ad117b220ee2e8ddafb8ee3edf2cda59a24522069fa10323f6a3df57a89298"
+      },
+      {
+        "record": "C036",
+        "field": "metodo",
+        "value_sha256": "cd8b024597c7ee18f0821adbebea8c210200ce7e6b18a42cd206bbdf41fb5665"
+      },
+      {
+        "record": "C036",
+        "field": "tempos_temperaturas",
+        "value_sha256": "fa567251bc2b571c81f6ebb3a1a94da867a5d107c49be5b998724a8bad2f8ac6"
+      },
+      {
+        "record": "C036",
+        "field": "variantes",
+        "value_sha256": "bdb7f0e18aece2a29a47fcbd6368f0ca87b82e9b8085403d9f95175f41039bae"
+      },
+      {
+        "record": "C036",
+        "field": "rendimento",
+        "value_sha256": "1fb15fcb7b86a551ea605c11cdd4c532c4f92fd87bc279b3818d77b82d989506"
+      },
+      {
+        "record": "C036",
+        "field": "carboidratos",
+        "value_sha256": "7182abb592d2ea68039d25fc750c87635749b74857459c70e7a8744ebe6433ae"
+      },
+      {
+        "record": "C036",
+        "field": "limites",
+        "value_sha256": "340e0eea751458ca34c79b882ee7753c533b3a76770d8eb418a02d597bb70e48"
+      },
+      {
+        "record": "C037",
+        "field": "ingredientes_medidas",
+        "value_sha256": "1cd826a076e4d7c9e6350362f5e71c53b0b29bec15e7db3f8eb131f94f45bef2"
+      },
+      {
+        "record": "C037",
+        "field": "metodo",
+        "value_sha256": "d536cb350c067bb418b741120193e8e7c436fcd6a5a5217f8fa642af2478e768"
+      },
+      {
+        "record": "C037",
+        "field": "tempos_temperaturas",
+        "value_sha256": "912972d086455206fde86f862948074be6651b893e1a180d7c8ac776ca4ae0eb"
+      },
+      {
+        "record": "C037",
+        "field": "variantes",
+        "value_sha256": "b69cb52f80474ecf05b722cd98b16d979fdaef41bb7ecee46a2cfb584eef490e"
+      },
+      {
+        "record": "C037",
+        "field": "rendimento",
+        "value_sha256": "1fb15fcb7b86a551ea605c11cdd4c532c4f92fd87bc279b3818d77b82d989506"
+      },
+      {
+        "record": "C037",
+        "field": "carboidratos",
+        "value_sha256": "7182abb592d2ea68039d25fc750c87635749b74857459c70e7a8744ebe6433ae"
+      },
+      {
+        "record": "C037",
+        "field": "limites",
+        "value_sha256": "820635ffcef43994931e3a8fb65e2cad95682fce3af69d69b47ac3cc58fb543b"
+      },
+      {
+        "record": "C038",
+        "field": "ingredientes_medidas",
+        "value_sha256": "51c62aef417bf5340ee51e0063ee01b083d9814b73b72066cdefd39f3ed4d657"
+      },
+      {
+        "record": "C038",
+        "field": "metodo",
+        "value_sha256": "3886e6c1019c08d37ff92e08fa264777f7c0beeec433310235e06bbadd6b6248"
+      },
+      {
+        "record": "C038",
+        "field": "tempos_temperaturas",
+        "value_sha256": "912972d086455206fde86f862948074be6651b893e1a180d7c8ac776ca4ae0eb"
+      },
+      {
+        "record": "C038",
+        "field": "variantes",
+        "value_sha256": "b69cb52f80474ecf05b722cd98b16d979fdaef41bb7ecee46a2cfb584eef490e"
+      },
+      {
+        "record": "C038",
+        "field": "rendimento",
+        "value_sha256": "1fb15fcb7b86a551ea605c11cdd4c532c4f92fd87bc279b3818d77b82d989506"
+      },
+      {
+        "record": "C038",
+        "field": "carboidratos",
+        "value_sha256": "7182abb592d2ea68039d25fc750c87635749b74857459c70e7a8744ebe6433ae"
+      },
+      {
+        "record": "C038",
+        "field": "limites",
+        "value_sha256": "ff2e98ec485d271dddf79981e76f262ca1f87e46d843d6e32dcee1e4be277c01"
+      },
+      {
+        "record": "C039",
+        "field": "ingredientes_medidas",
+        "value_sha256": "cb142db8be3c12fa85a52643791068a0bafd7acd4c4e58dc1d0210da05474227"
+      },
+      {
+        "record": "C039",
+        "field": "metodo",
+        "value_sha256": "bc108fd286f5aa8cdfd0479140b3694e707ca76895f371435c534110815e7110"
+      },
+      {
+        "record": "C039",
+        "field": "tempos_temperaturas",
+        "value_sha256": "912972d086455206fde86f862948074be6651b893e1a180d7c8ac776ca4ae0eb"
+      },
+      {
+        "record": "C039",
+        "field": "variantes",
+        "value_sha256": "b69cb52f80474ecf05b722cd98b16d979fdaef41bb7ecee46a2cfb584eef490e"
+      },
+      {
+        "record": "C039",
+        "field": "rendimento",
+        "value_sha256": "1fb15fcb7b86a551ea605c11cdd4c532c4f92fd87bc279b3818d77b82d989506"
+      },
+      {
+        "record": "C039",
+        "field": "carboidratos",
+        "value_sha256": "7182abb592d2ea68039d25fc750c87635749b74857459c70e7a8744ebe6433ae"
+      },
+      {
+        "record": "C039",
+        "field": "limites",
+        "value_sha256": "13f8a787bc4e755b5833f2637564715a03c3b7d8507557cfdad579f8766d6aa9"
+      },
+      {
+        "record": "C040",
+        "field": "ingredientes_medidas",
+        "value_sha256": "ad89d00284179ff6a972c8ac7fdd365c98e84590528d9644676ef8f4acd1ee5a"
+      },
+      {
+        "record": "C040",
+        "field": "metodo",
+        "value_sha256": "eca7d3b67cda265e2825fa6ad6782077c5be208077b2078d5d5a23fbb83678a0"
+      },
+      {
+        "record": "C040",
+        "field": "tempos_temperaturas",
+        "value_sha256": "79e9d566f1af68f232ad0f2b6358572d85285703947414f7901bda63fbec72f5"
+      },
+      {
+        "record": "C040",
+        "field": "variantes",
+        "value_sha256": "b69cb52f80474ecf05b722cd98b16d979fdaef41bb7ecee46a2cfb584eef490e"
+      },
+      {
+        "record": "C040",
+        "field": "rendimento",
+        "value_sha256": "1fb15fcb7b86a551ea605c11cdd4c532c4f92fd87bc279b3818d77b82d989506"
+      },
+      {
+        "record": "C040",
+        "field": "carboidratos",
+        "value_sha256": "7182abb592d2ea68039d25fc750c87635749b74857459c70e7a8744ebe6433ae"
+      },
+      {
+        "record": "C040",
+        "field": "limites",
+        "value_sha256": "b2be07122b6d223af71619adfbe0dbe0211f42de082d3a269532da0da90c1ae0"
+      },
+      {
+        "record": "C041",
+        "field": "ingredientes_medidas",
+        "value_sha256": "d4d911210cf4c14e5ac27f7069cb41ed2fac90a32692ffb3756dab6feb0aaf3e"
+      },
+      {
+        "record": "C041",
+        "field": "metodo",
+        "value_sha256": "22026d7c7c93245a89bf25523e1f97aa3369d18b49a6b5e2616d633602693b6b"
+      },
+      {
+        "record": "C041",
+        "field": "tempos_temperaturas",
+        "value_sha256": "79e9d566f1af68f232ad0f2b6358572d85285703947414f7901bda63fbec72f5"
+      },
+      {
+        "record": "C041",
+        "field": "variantes",
+        "value_sha256": "b69cb52f80474ecf05b722cd98b16d979fdaef41bb7ecee46a2cfb584eef490e"
+      },
+      {
+        "record": "C041",
+        "field": "rendimento",
+        "value_sha256": "1fb15fcb7b86a551ea605c11cdd4c532c4f92fd87bc279b3818d77b82d989506"
+      },
+      {
+        "record": "C041",
+        "field": "carboidratos",
+        "value_sha256": "7182abb592d2ea68039d25fc750c87635749b74857459c70e7a8744ebe6433ae"
+      },
+      {
+        "record": "C041",
+        "field": "limites",
+        "value_sha256": "5ad6a967cf9b8465e4c7bf289946d7a1a25af64e28a9452f652b98a32d42eafa"
+      },
+      {
+        "record": "C042",
+        "field": "ingredientes_medidas",
+        "value_sha256": "e96c0adbe9f4339add86649118422f26734c4e3468a711836bcfc2ff30ff4000"
+      },
+      {
+        "record": "C042",
+        "field": "metodo",
+        "value_sha256": "19a6af36887a319e33c255383e1ce8d447ccb63f43a9a74681c39a165b9edc15"
+      },
+      {
+        "record": "C042",
+        "field": "tempos_temperaturas",
+        "value_sha256": "190065c0071347f3dc21ff008a675c7fd763424734192e93c4c17f7356360fd1"
+      },
+      {
+        "record": "C042",
+        "field": "variantes",
+        "value_sha256": "bf6f4322f981cc7cba43a5b31e1ba1f28e64138ae22e5c4adaf16c2b7d594f7b"
+      },
+      {
+        "record": "C042",
+        "field": "rendimento",
+        "value_sha256": "1fb15fcb7b86a551ea605c11cdd4c532c4f92fd87bc279b3818d77b82d989506"
+      },
+      {
+        "record": "C042",
+        "field": "carboidratos",
+        "value_sha256": "7182abb592d2ea68039d25fc750c87635749b74857459c70e7a8744ebe6433ae"
+      },
+      {
+        "record": "C042",
+        "field": "limites",
+        "value_sha256": "bef87a78526bc32cfa9ab6ed09caa1e59fec9bb7304ac7816289353516c18759"
+      }
+    ],
+    "changes": [
+      {
+        "record": "C018",
+        "field": "tempos_temperaturas",
+        "before": "Milheto: 72 h → 23.9%, 96 h → 45.3% redução. Grão-de-bico 5 dias retém 60%; lentilha 5 dias retém 50%. Amendoim redução 25% sem tempo. Guandu/bambara germinados e fervidos redução 56% sem tempo. Caupi 5 dias redução 75%. Milheto-pérola ≥48 h a 92 °F → 92% redução, OU 60 h a 82 °F → 50%. Grãos/leguminosas 24 h a 92 °F → 4–51%, a ambiente → 16–21%; milho triturado 1 h ambiente → 51%.",
+        "after": "Maltagem/germinação de trigo, cevada OU green gram (mungo): redução 57%, sem tempo/temperatura fornecidos. Milheto: 72 h → 23.9%, 96 h → 45.3% redução. Grão-de-bico 5 dias retém 60%; lentilha 5 dias retém 50%. Amendoim redução 25% sem tempo. Guandu/bambara germinados e fervidos redução 56% sem tempo. Caupi 5 dias redução 75%. Milheto-pérola ≥48 h a 92 °F → 92% redução, OU 60 h a 82 °F → 50%. Milheto, soja, milho, sorgo e mungo: molho 24 h a 92 °F → 4–51%, a ambiente → 16–21%; milho triturado 1 h ambiente → 51%.",
+        "kind": "B_proposed_core_field_exact_replacement"
+      },
+      {
+        "record": "C018",
+        "field": "ingredientes_medidas",
+        "before": "Milheto; grão-de-bico; lentilha; amendoim; feijão-guandu; bambara; feijão-caupi; milheto-pérola; milho triturado.",
+        "after": "Trigo; cevada; green gram (mungo); soja; sorgo; Milheto; grão-de-bico; lentilha; amendoim; feijão-guandu; bambara; feijão-caupi; milheto-pérola; milho triturado.",
+        "kind": "B_proposed_core_field_exact_replacement"
+      },
+      {
+        "record": "C019",
+        "field": "tempos_temperaturas",
+        "before": "Massa madre 4 h a 92 °F → redução 60%; farelo 8 h a 92 °F → 44.9% REMANESCENTE; malte+levedura → redução92–98% sem tempo especificado. Outro estudo 8 h de fermentação quase elimina.",
+        "after": "Massa madre 4 h a 92 °F → redução 60%; farelo 8 h a 92 °F → 44.9% REMANESCENTE; malte+levedura → redução92–98% sem tempo especificado. Outro estudo 8 h de fermentação quase elimina. Pães integrais com levedura comercial: redução 22–58% do início do preparo ao pão pronto; sem tempo/temperatura fornecidos nesse exemplo.",
+        "kind": "B_proposed_core_field_exact_replacement"
+      },
+      {
+        "record": "C023",
+        "field": "metodo",
+        "before": "Chugo: mingau azedo fermentado por dias, sem fórmula. Germinar e cozinhar. Separar métodos de estudo de recomendação genérica: molho, escorrer e enxaguar várias vezes antes de cozinhar; adicionar ervas ao cozimento.",
+        "after": "A fonte sugere geralmente retirar casca e farelo dos feijões. Chugo: mingau azedo fermentado por dias, sem fórmula. Germinar e cozinhar. Separar métodos de estudo de recomendação genérica: molho, escorrer e enxaguar várias vezes antes de cozinhar; adicionar ervas ao cozimento.",
+        "kind": "B_proposed_core_field_exact_replacement"
+      },
+      {
+        "record": "C025",
+        "field": "tempos_temperaturas",
+        "before": "77 °F/16 h OU germinação 3 dias: sem redução no estudo citado. Maltear5dias52 °F, DEPOIS molho17 h120 °F: redução 98%. Aveia irlandesa/escocesa ≤24 h ~100 °F; flocos durante a noite. Quadro: aveia comercial EUA ~200 °F/4–5 h; McCann’s113–118 °F; Hamlyns212 °F; Alford forno 4 h sem temperatura.",
+        "after": "Molho a 77 °F por 16 h OU germinação por até 3 dias à mesma temperatura (77 °F): sem redução no estudo citado. Maltear5dias52 °F, DEPOIS molho17 h120 °F: redução 98%. Aveia irlandesa/escocesa ≤24 h ~100 °F; flocos durante a noite. Quadro: aveia comercial EUA ~200 °F/4–5 h; McCann’s113–118 °F; Hamlyns212 °F; Alford forno 4 h sem temperatura.",
+        "kind": "B_proposed_core_field_exact_replacement"
+      },
+      {
+        "record": "C029",
+        "field": "variantes",
+        "before": "não informadas",
+        "after": "Doméstica e comercial descritas separadamente no método; sem outras variantes informadas.",
+        "kind": "B_proposed_core_field_exact_replacement"
+      },
+      {
+        "record": "C030",
+        "field": "variantes",
+        "before": "não informadas",
+        "after": "Fina com absit; espessa avermelhada/doce com fermentação mínima de 12–24 h; komtata sobrefermentada, sem duração informada.",
+        "kind": "B_proposed_core_field_exact_replacement"
+      },
+      {
+        "record": "C030",
+        "field": "tempos_temperaturas",
+        "before": "Fermentação mínima12–24 h; versão sobrefermentada sem tempo, assar/grelhar sem temperatura ou duração.",
+        "after": "A variante espessa avermelhada/doce é descrita com fermentação mínima de 12–24 h; fina/absit e komtata não têm duração de fermentação especificada. Assar/grelhar sem temperatura ou duração.",
+        "kind": "B_proposed_core_field_exact_replacement"
+      },
+      {
+        "record": "C018",
+        "field": "medidas_literais_para_QA",
+        "before": [
+          "72 h",
+          "23.9%",
+          "96 h",
+          "45.3%",
+          "5 dias",
+          "60%",
+          "50%",
+          "25%",
+          "56%",
+          "75%",
+          "48 h",
+          "92 °F",
+          "92%",
+          "60 h",
+          "82 °F",
+          "24 h",
+          "4–51%",
+          "16–21%",
+          "1 h",
+          "51%",
+          "86 °F",
+          "40%"
+        ],
+        "after": [
+          "57%",
+          "72 h",
+          "23.9%",
+          "96 h",
+          "45.3%",
+          "5 dias",
+          "60%",
+          "50%",
+          "25%",
+          "56%",
+          "75%",
+          "48 h",
+          "92 °F",
+          "92%",
+          "60 h",
+          "82 °F",
+          "24 h",
+          "4–51%",
+          "16–21%",
+          "1 h",
+          "51%",
+          "86 °F",
+          "40%"
+        ],
+        "kind": "auxiliary_numeric_list_alignment"
+      },
+      {
+        "record": "C019",
+        "field": "medidas_literais_para_QA",
+        "before": [
+          "4 h",
+          "92 °F",
+          "60%",
+          "8 h",
+          "44.9%",
+          "92–98%",
+          "1–8"
+        ],
+        "after": [
+          "4 h",
+          "92 °F",
+          "60%",
+          "8 h",
+          "44.9%",
+          "92–98%",
+          "1–8",
+          "22–58%"
+        ],
+        "kind": "auxiliary_numeric_list_alignment"
+      },
+      {
+        "record": "C025",
+        "field": "medidas_literais_para_QA",
+        "before": [
+          "5 dias",
+          "77 °F",
+          "16 h",
+          "3 dias",
+          "52 °F",
+          "17 h",
+          "120 °F",
+          "98%",
+          "24 h",
+          "100 °F",
+          "200 °F",
+          "4–5 h",
+          "113–118 °F",
+          "212 °F",
+          "4 h"
+        ],
+        "after": [
+          "5 dias",
+          "77 °F",
+          "16 h",
+          "até 3 dias",
+          "52 °F",
+          "17 h",
+          "120 °F",
+          "98%",
+          "24 h",
+          "100 °F",
+          "200 °F",
+          "4–5 h",
+          "113–118 °F",
+          "212 °F",
+          "4 h"
+        ],
+        "kind": "auxiliary_numeric_list_alignment"
+      },
+      {
+        "file": "nota-fonte10b.md",
+        "before": "a própria petição soja/coração cita ausência de detecção abaixo de 35 ng/g em estudo contrário à hipótese discutida;",
+        "after": "a própria petição soja/coração cita método capaz de detectar menos de 35 ng/g, sem composto detectado nas amostras descritas, em estudo contrário à hipótese discutida;",
+        "kind": "ND_detection_method_precision_not_zero"
+      },
+      {
+        "file": "matriz-critica10b.json",
+        "field": "PDF10B-09.limite",
+        "before": "p21–22 propõe mecanismo carcinogênico, mas estudo Duane citado p26–27 relata nenhuma detecção sob35ng/g e conclusão contrária: resultado negativo preservado.",
+        "after": "p21–22 propõe mecanismo carcinogênico, mas o estudo Duane citado p26–27 descreve método capaz de detectar menos de35ng/g e nenhum composto detectado nas amostras relatadas, com conclusão contrária à hipótese. Resultado negativo preservado, sem converter não detecção em concentração zero.",
+        "kind": "ND_detection_method_precision_not_zero"
+      }
+    ],
+    "original_frozen_files_modified": false,
+    "root_primary_text_pages_for_changes": {
+      "PDF10B-10": [
+        33,
+        34,
+        36,
+        37,
+        38
+      ],
+      "PDF10B-09": [
+        26,
+        27
+      ]
+    },
+    "root_visual_review_for_changes": "pending; B previously examined selected source renders",
+    "limits": "Correspondence is not an independent validation of cited studies, microbiology or clinical benefit.",
+    "new_file_hashes": {
+      "nota-fonte10b.md": "e15f9ba39fa37dfebba1eccb0bc75bac3ae4c886ea85ea81550215cb09b81c0c",
+      "matriz-critica10b.json": "f99bb744fc34b309b916e9c154d35cf600c42d5083a01fbb10271cf624d112c8",
+      "caderno-culinario10b.json": "9f661400c940d40580a6e94e883a9824c3fc2ef92780f17d1c7ca469131cb2c5",
+      "raw10b.json": "cfbd456cfec53c3cae382c009b5e23cb28fa349a84c193ef249dceeb48f188b2",
+      "caderno-culinario10b.md": "e16b94193d1f3b973f4c3ef53a0a55dce094176d232ed90c223032d5efd19bb9"
+    }
+  },
+  "C043": {
+    "escopo": "Adendo editorial por agente principal; não substitui leitura integral de C ou QA focal de B.",
+    "historicos": [
+      {
+        "registros": 42,
+        "campos": 294,
+        "numeros": 221,
+        "versao": "C original"
+      },
+      {
+        "registros": 42,
+        "campos": 294,
+        "numeros": 225,
+        "versao": "adendo corrigido com QA B"
+      }
+    ],
+    "atual": {
+      "registros": 43,
+      "campos": 301,
+      "numeros": 225
+    },
+    "delta": {
+      "chave": "C043",
+      "ID": "PDF10B-10",
+      "paginas": [
+        68,
+        70
+      ],
+      "titulo": "Caldo e tutano nos princípios alimentares",
+      "classe": "recomendação editorial e lista cultural; menções-alvo sem fórmula",
+      "alvo_caldo_gelatina_tutano": true,
+      "autoria_credito": "Jen Allbritton, CN",
+      "ingredientes_medidas": "O quadro de regras alimentares menciona ossos animais, usualmente em caldos ricos em gelatina. Outro trecho inclui tutano junto de vísceras e ovas entre alimentos de culturas tradicionais. Sem quantidades ou proporções.",
+      "metodo": "Consumo descrito como prática cultural e recomendação alimentar. Não informa como produzir o caldo nem retirar ou preparar o tutano.",
+      "tempos_temperaturas": "não informados",
+      "variantes": "Caldo rico em gelatina e tutano são menções distintas no mesmo artigo; não são uma receita combinada.",
+      "rendimento": "não informado",
+      "carboidratos": "não informados; ausência de informação não significa zero",
+      "limites": "A caracterização nutricional elogiosa pertence à autora. Não há dosagem de gelatina, nutrientes ou carboidratos, comparação clínica, benefício medido nem demonstração de segurança do preparo. O quadro próximo sobre óleo de fígado de bacalhau é outro assunto e não fornece composição ou dose de caldo.",
+      "medidas_literais_para_QA": []
+    },
+    "raw_caderno_igual": true,
+    "correspondencia_campos_JSON_MD": true,
+    "hashes": {
+      "caderno-culinario10b.json": "d8d7ac96479d7cd9e1db9d2e0df6b61403940f8b2431b0924dd088a629a9a131",
+      "caderno-culinario10b.md": "e8dde029c5aa95543ad28b3b5863fd947f249017951d00c64dc45cbf80f62510",
+      "matriz-critica10b.json": "f99bb744fc34b309b916e9c154d35cf600c42d5083a01fbb10271cf624d112c8",
+      "nota-fonte10b.md": "621c1e47d549bfed69dcdd36a03e3f3055a0c634c5dce04bf1efebada586b6d5",
+      "raw10b.json": "c03ee41f5b9cc7cf18e60351d3e2a6efd205b591e62b7b0474bb954ed9c60471"
+    },
+    "prova_primaria": "Spring 2010 páginas físicas 68 e 70; texto e visual completos pelo principal; B reviu texto integral de 68–77 e visuais de 68 e 70 em prova própria."
+  },
+  "principal_review": {
+    "whole_derivatives_read": true,
+    "complete_primary_text_pages": 12,
+    "complete_visual_pages": 20,
+    "whole421_reread": false,
+    "visual_proofs": [
+      {
+        "ID": "PDF10B-10",
+        "page": 1,
+        "source_render_SHA256": "0b3a402697e099b3a0ef5562df4ce2c2f1b65b87c71bcd965ae6c15ae9efcbfa",
+        "whole_visual_examined": true
+      },
+      {
+        "ID": "PDF10B-10",
+        "page": 33,
+        "source_render_SHA256": "0968260b2174cb91b1bd162647c4aa3355b4e3005ecaec8d28551ae420c9ebb7",
+        "whole_visual_examined": true
+      },
+      {
+        "ID": "PDF10B-10",
+        "page": 34,
+        "source_render_SHA256": "d138aea31bcbf2c1bfa040add1dff9e59ae88582379025d44c3e94bab945a291",
+        "whole_visual_examined": true
+      },
+      {
+        "ID": "PDF10B-10",
+        "page": 35,
+        "source_render_SHA256": "50dba8e59e3d0f74020158156e3fff4e98483e3d5c616aeff0db971393f38959",
+        "whole_visual_examined": true
+      },
+      {
+        "ID": "PDF10B-10",
+        "page": 36,
+        "source_render_SHA256": "cc73ed283cabf4f8b4533748928c5c983e936e351c751bc29d5119af36272cdd",
+        "whole_visual_examined": true
+      },
+      {
+        "ID": "PDF10B-10",
+        "page": 37,
+        "source_render_SHA256": "7557bf06defb4c4a8b5d001f7689508d389c2e25b3b1838558a87f91651996e0",
+        "whole_visual_examined": true
+      },
+      {
+        "ID": "PDF10B-10",
+        "page": 38,
+        "source_render_SHA256": "b05fe1eae17f765a4cc0d5c0ffd9dd26df8f5cca10eb493594c7e7a60e771a68",
+        "whole_visual_examined": true
+      },
+      {
+        "ID": "PDF10B-10",
+        "page": 68,
+        "source_render_SHA256": "7fc036ee4f344a17b907d3014c8216adcd739968cfd8edf445de1e424389c17c",
+        "whole_visual_examined": true
+      },
+      {
+        "ID": "PDF10B-10",
+        "page": 69,
+        "source_render_SHA256": "bf42cbd757e7b838ac2c88cf747ed16ec8af973c6d1dce1fad2e88465bba497c",
+        "whole_visual_examined": true
+      },
+      {
+        "ID": "PDF10B-10",
+        "page": 72,
+        "source_render_SHA256": "e8b52eabaea70400ad3d6a664cbf512e7d5a5f1579804235a11562a0bd4c819c",
+        "whole_visual_examined": true
+      },
+      {
+        "ID": "PDF10B-10",
+        "page": 75,
+        "source_render_SHA256": "3ef508a67f84afff40d663fefdc0664dbe5e0bf8e502483b24be744f878fc40c",
+        "whole_visual_examined": true
+      },
+      {
+        "ID": "PDF10B-10",
+        "page": 128,
+        "source_render_SHA256": "063fc3003e5dda1c0b9019dad98a12ab202a66f66cd05d49475cfad1544d72da",
+        "whole_visual_examined": true
+      },
+      {
+        "ID": "PDF10B-09",
+        "page": 26,
+        "source_render_SHA256": "223a43596f960ffe1778c6dabbc37a7359f939eb670998b6fb9f0ce622885c80",
+        "whole_visual_examined": true
+      },
+      {
+        "ID": "PDF10B-09",
+        "page": 27,
+        "source_render_SHA256": "d8342e9089751888bae703db893c96c38ba6f702086921215ea2846ba46a042a",
+        "whole_visual_examined": true
+      },
+      {
+        "ID": "PDF10B-10",
+        "page": 50,
+        "source_render_SHA256": "6f6a88445016b64b4c9bc57ffff77a37b189d6c6bfe01ff3be7677857742ae4b",
+        "whole_visual_examined": true
+      },
+      {
+        "ID": "PDF10B-10",
+        "page": 107,
+        "source_render_SHA256": "8b6736574fa8668d1c0893d69d72d20c408af6c5e888629d196200f73fb7e32a",
+        "whole_visual_examined": true
+      },
+      {
+        "ID": "PDF10B-10",
+        "page": 108,
+        "source_render_SHA256": "b81e32ce84e03d919f5c41adf7516d5c9f78220d32f8b75c06c22565ee46acb0",
+        "whole_visual_examined": true
+      },
+      {
+        "ID": "PDF10B-10",
+        "page": 111,
+        "source_render_SHA256": "a2850de7cf17bde0fde3f0049a60d5e0bd1b79af9beb0111cb70d504ce989eea",
+        "whole_visual_examined": true,
+        "viewed_copy_SHA256": "69b418b76e13b830f12f0a917dcd55ceedeb156a95381f27fd07fff3cd608829",
+        "transformation": "sips -Z 1750; full page; no crop",
+        "prior_discarded_output_not_counted": true
+      },
+      {
+        "ID": "PDF10B-10",
+        "page": 112,
+        "source_render_SHA256": "16728a722d697ebdfa5c511ced8eeac9741f0139f88d48dccfcf2d9a28742d0b",
+        "whole_visual_examined": true,
+        "viewed_copy_SHA256": "26fff321d011ec68bb31ad8af680385fc21609dfe0b438759f1b41bb8ef65b1a",
+        "transformation": "sips -Z 1750; full page; no crop",
+        "prior_discarded_output_not_counted": true
+      },
+      {
+        "ID": "PDF10B-10",
+        "page": 70,
+        "source_render_SHA256": "1e554e68d956c5574f3ae4451013a78e17b8d49c230a682b5cd8b98cff9c965e",
+        "viewed_copy_SHA256": "315d4099702c086bf16d2a56fcc0663bfbbd59310b61be9d4aa919df631e2849",
+        "transformation": "sips -Z 1750; full page; no crop",
+        "whole_visual_examined": true
+      }
+    ],
+    "integrity": {
+      "output": "019b0c",
+      "original_files": 1083,
+      "derivative_files": 7,
+      "B_QA_files": 13,
+      "objects": 10,
+      "physical_pages": 421,
+      "lines": 20304,
+      "chars": 1425652,
+      "page_TXT_render_pairs": 421,
+      "Cairo_files": 23,
+      "file": "verificacao-integridade.json"
+    }
+  },
+  "limits": "JSON/Markdown correspondence and hashes do not establish completeness, ASR fidelity, clinical efficacy, food safety or whole-site reading.",
+  "public_files_SHA256": {
+    "wiki/fontes/wapf-pdf10b-leitura.md": "28871443a6afdd9b969ed1b68e3641e95b8323547bcca577b3cf2e79fbb7f04f",
+    "wiki/temas/receitas-wapf-pdf10b.md": "3326b04d63e1c0635f8d51e2d06fe8af48c9007d8d581c920196dd5c475a3d5f",
+    "raw/wapf-pdf10b-leitura-2026-12-08.json": "c03ee41f5b9cc7cf18e60351d3e2a6efd205b591e62b7b0474bb954ed9c60471",
+    "raw/wapf-pdf10b-caderno-2026-12-08.json": "d8d7ac96479d7cd9e1db9d2e0df6b61403940f8b2431b0924dd088a629a9a131",
+    "raw/wapf-pdf10b-matriz-2026-12-08.json": "f99bb744fc34b309b916e9c154d35cf600c42d5083a01fbb10271cf624d112c8",
+    "raw/wapf-pdf10b-destinos-2026-12-08.json": "e6b84cc7830141f8de66e64fee8a2d7fc1d83c9ad5c5f0e51b20b1533d795bf4"
+  },
+  "status": "Reviewed; independent QA and final projection/privacy/link checks passed.",
+  "historical_snapshot_rule": "corrections is an unchanged pre-publication historical42-record snapshot; its pending visual labels were superseded by principal_review and the final C043 QA below. The frozen original is preserved.",
+  "C043_independent_QA": {
+    "result": "No material finding",
+    "delta": "Exactly one added record; previous42 unchanged;301fields/225numbers; raw equals cookbook; matrix unchanged",
+    "scope": "Derivative delta plus prior B10complete text pages and2whole visual pages; not421pages reread"
+  },
+  "final_projection_check": {
+    "records": 43,
+    "fields": 301,
+    "numeric_occurrences": 225,
+    "raw_cookbook_equal": true,
+    "previous42_unchanged": true,
+    "field_checks": [
+      {
+        "record": "C001",
+        "field": "ingredientes_medidas",
+        "SHA256": "a6109f07b7211658cab980a34f3bb981d17fd13caab221f9c79553f2dd9d3edf"
+      },
+      {
+        "record": "C001",
+        "field": "metodo",
+        "SHA256": "f641bffe44a87ec06d9c1150fb5cc179d75dee56fd52c684c22b7140f4a1c041"
+      },
+      {
+        "record": "C001",
+        "field": "tempos_temperaturas",
+        "SHA256": "912972d086455206fde86f862948074be6651b893e1a180d7c8ac776ca4ae0eb"
+      },
+      {
+        "record": "C001",
+        "field": "variantes",
+        "SHA256": "b69cb52f80474ecf05b722cd98b16d979fdaef41bb7ecee46a2cfb584eef490e"
+      },
+      {
+        "record": "C001",
+        "field": "rendimento",
+        "SHA256": "1fb15fcb7b86a551ea605c11cdd4c532c4f92fd87bc279b3818d77b82d989506"
+      },
+      {
+        "record": "C001",
+        "field": "carboidratos",
+        "SHA256": "7182abb592d2ea68039d25fc750c87635749b74857459c70e7a8744ebe6433ae"
+      },
+      {
+        "record": "C001",
+        "field": "limites",
+        "SHA256": "262125ff16916aa27998bf5a2cabb5dd4e4d21fe1e8e5dc66e71fa0d1d8e7f60"
+      },
+      {
+        "record": "C002",
+        "field": "ingredientes_medidas",
+        "SHA256": "2b436d8070a1f27ff7da9e732ee40c912c2579aaf24beba3b8442ec164a42b36"
+      },
+      {
+        "record": "C002",
+        "field": "metodo",
+        "SHA256": "f0488a84bfdc1c148a7f8ed9c70bf4742cd51ced0e2df262ba3ba015286660d8"
+      },
+      {
+        "record": "C002",
+        "field": "tempos_temperaturas",
+        "SHA256": "912972d086455206fde86f862948074be6651b893e1a180d7c8ac776ca4ae0eb"
+      },
+      {
+        "record": "C002",
+        "field": "variantes",
+        "SHA256": "2139a755001215cb64031f7b4c255e8b309b3e9f78b38885f629778e514b1e67"
+      },
+      {
+        "record": "C002",
+        "field": "rendimento",
+        "SHA256": "1fb15fcb7b86a551ea605c11cdd4c532c4f92fd87bc279b3818d77b82d989506"
+      },
+      {
+        "record": "C002",
+        "field": "carboidratos",
+        "SHA256": "7182abb592d2ea68039d25fc750c87635749b74857459c70e7a8744ebe6433ae"
+      },
+      {
+        "record": "C002",
+        "field": "limites",
+        "SHA256": "4904c69102286f4dcab2376563e580c4df39b5fff398693dcd25d12dac349844"
+      },
+      {
+        "record": "C003",
+        "field": "ingredientes_medidas",
+        "SHA256": "7318a50f63041eecbf758624b563560734bd3d1c70b64ff062a4b43ec5da0343"
+      },
+      {
+        "record": "C003",
+        "field": "metodo",
+        "SHA256": "c6dae595125aa4b93b71aa56b32f332ddf41395a576e00f53a41e96abba281bb"
+      },
+      {
+        "record": "C003",
+        "field": "tempos_temperaturas",
+        "SHA256": "c00d1844b4f8e898a3fd1cd621be8100b0815399ca81134c2bbf477c65195151"
+      },
+      {
+        "record": "C003",
+        "field": "variantes",
+        "SHA256": "b69cb52f80474ecf05b722cd98b16d979fdaef41bb7ecee46a2cfb584eef490e"
+      },
+      {
+        "record": "C003",
+        "field": "rendimento",
+        "SHA256": "1fb15fcb7b86a551ea605c11cdd4c532c4f92fd87bc279b3818d77b82d989506"
+      },
+      {
+        "record": "C003",
+        "field": "carboidratos",
+        "SHA256": "7182abb592d2ea68039d25fc750c87635749b74857459c70e7a8744ebe6433ae"
+      },
+      {
+        "record": "C003",
+        "field": "limites",
+        "SHA256": "d371078b6f78e149ba3eead7a8fdf429d737ccf9f9dd97fcad9c6722b0587646"
+      },
+      {
+        "record": "C004",
+        "field": "ingredientes_medidas",
+        "SHA256": "4ab1fcea569bfd69a69eabdd2bcbaef2742fe3781292a6a3876d8aef48bbfefd"
+      },
+      {
+        "record": "C004",
+        "field": "metodo",
+        "SHA256": "2cbebd41126a9196e25cc2437f32ce5c642752b47960f2554bae5fe71cbdfd2b"
+      },
+      {
+        "record": "C004",
+        "field": "tempos_temperaturas",
+        "SHA256": "f93f85cb0a5457654d5c7cccb72de24f51787c3d0179c0ebecc01fa5c78fc312"
+      },
+      {
+        "record": "C004",
+        "field": "variantes",
+        "SHA256": "b69cb52f80474ecf05b722cd98b16d979fdaef41bb7ecee46a2cfb584eef490e"
+      },
+      {
+        "record": "C004",
+        "field": "rendimento",
+        "SHA256": "1fb15fcb7b86a551ea605c11cdd4c532c4f92fd87bc279b3818d77b82d989506"
+      },
+      {
+        "record": "C004",
+        "field": "carboidratos",
+        "SHA256": "7182abb592d2ea68039d25fc750c87635749b74857459c70e7a8744ebe6433ae"
+      },
+      {
+        "record": "C004",
+        "field": "limites",
+        "SHA256": "42afb601885f0cbc443dec436b4f42de7688891b0e69e645a02a232cb98bc6ac"
+      },
+      {
+        "record": "C005",
+        "field": "ingredientes_medidas",
+        "SHA256": "7318a50f63041eecbf758624b563560734bd3d1c70b64ff062a4b43ec5da0343"
+      },
+      {
+        "record": "C005",
+        "field": "metodo",
+        "SHA256": "c6dae595125aa4b93b71aa56b32f332ddf41395a576e00f53a41e96abba281bb"
+      },
+      {
+        "record": "C005",
+        "field": "tempos_temperaturas",
+        "SHA256": "c00d1844b4f8e898a3fd1cd621be8100b0815399ca81134c2bbf477c65195151"
+      },
+      {
+        "record": "C005",
+        "field": "variantes",
+        "SHA256": "b69cb52f80474ecf05b722cd98b16d979fdaef41bb7ecee46a2cfb584eef490e"
+      },
+      {
+        "record": "C005",
+        "field": "rendimento",
+        "SHA256": "1fb15fcb7b86a551ea605c11cdd4c532c4f92fd87bc279b3818d77b82d989506"
+      },
+      {
+        "record": "C005",
+        "field": "carboidratos",
+        "SHA256": "7182abb592d2ea68039d25fc750c87635749b74857459c70e7a8744ebe6433ae"
+      },
+      {
+        "record": "C005",
+        "field": "limites",
+        "SHA256": "d371078b6f78e149ba3eead7a8fdf429d737ccf9f9dd97fcad9c6722b0587646"
+      },
+      {
+        "record": "C006",
+        "field": "ingredientes_medidas",
+        "SHA256": "4ab1fcea569bfd69a69eabdd2bcbaef2742fe3781292a6a3876d8aef48bbfefd"
+      },
+      {
+        "record": "C006",
+        "field": "metodo",
+        "SHA256": "2cbebd41126a9196e25cc2437f32ce5c642752b47960f2554bae5fe71cbdfd2b"
+      },
+      {
+        "record": "C006",
+        "field": "tempos_temperaturas",
+        "SHA256": "f93f85cb0a5457654d5c7cccb72de24f51787c3d0179c0ebecc01fa5c78fc312"
+      },
+      {
+        "record": "C006",
+        "field": "variantes",
+        "SHA256": "b69cb52f80474ecf05b722cd98b16d979fdaef41bb7ecee46a2cfb584eef490e"
+      },
+      {
+        "record": "C006",
+        "field": "rendimento",
+        "SHA256": "1fb15fcb7b86a551ea605c11cdd4c532c4f92fd87bc279b3818d77b82d989506"
+      },
+      {
+        "record": "C006",
+        "field": "carboidratos",
+        "SHA256": "7182abb592d2ea68039d25fc750c87635749b74857459c70e7a8744ebe6433ae"
+      },
+      {
+        "record": "C006",
+        "field": "limites",
+        "SHA256": "42afb601885f0cbc443dec436b4f42de7688891b0e69e645a02a232cb98bc6ac"
+      },
+      {
+        "record": "C007",
+        "field": "ingredientes_medidas",
+        "SHA256": "6ad2c7053a12297df01854bfcf9b4234d66de589298987b798bd729c678062da"
+      },
+      {
+        "record": "C007",
+        "field": "metodo",
+        "SHA256": "89f0da66a645c5f8254d2d07b912b4cf2751180050deff1f58f458cf875eeb50"
+      },
+      {
+        "record": "C007",
+        "field": "tempos_temperaturas",
+        "SHA256": "912972d086455206fde86f862948074be6651b893e1a180d7c8ac776ca4ae0eb"
+      },
+      {
+        "record": "C007",
+        "field": "variantes",
+        "SHA256": "b69cb52f80474ecf05b722cd98b16d979fdaef41bb7ecee46a2cfb584eef490e"
+      },
+      {
+        "record": "C007",
+        "field": "rendimento",
+        "SHA256": "1fb15fcb7b86a551ea605c11cdd4c532c4f92fd87bc279b3818d77b82d989506"
+      },
+      {
+        "record": "C007",
+        "field": "carboidratos",
+        "SHA256": "7182abb592d2ea68039d25fc750c87635749b74857459c70e7a8744ebe6433ae"
+      },
+      {
+        "record": "C007",
+        "field": "limites",
+        "SHA256": "93b3cda398dd8c7070681cad2f42647765f5655dad77f9a4d8f847cf3a6d33f2"
+      },
+      {
+        "record": "C008",
+        "field": "ingredientes_medidas",
+        "SHA256": "dd9303728cf6636734a3cb1a29b6b348bbd78af37064cda3a8777fdf498c80eb"
+      },
+      {
+        "record": "C008",
+        "field": "metodo",
+        "SHA256": "e3fd54d385c0046c68b4ab5c536df4c92d6a58d49b2a71c5d364e5fdd11257d3"
+      },
+      {
+        "record": "C008",
+        "field": "tempos_temperaturas",
+        "SHA256": "9f1b39aec416dc314df5b27e1f5b6bdd928885c2db6fa2528aadc0d3a1efa5b7"
+      },
+      {
+        "record": "C008",
+        "field": "variantes",
+        "SHA256": "b69cb52f80474ecf05b722cd98b16d979fdaef41bb7ecee46a2cfb584eef490e"
+      },
+      {
+        "record": "C008",
+        "field": "rendimento",
+        "SHA256": "1fb15fcb7b86a551ea605c11cdd4c532c4f92fd87bc279b3818d77b82d989506"
+      },
+      {
+        "record": "C008",
+        "field": "carboidratos",
+        "SHA256": "7182abb592d2ea68039d25fc750c87635749b74857459c70e7a8744ebe6433ae"
+      },
+      {
+        "record": "C008",
+        "field": "limites",
+        "SHA256": "b8cc13d12ce27871d9e4d8e33196ea9a0bfac703cf15652ac64702e0d5de5a78"
+      },
+      {
+        "record": "C009",
+        "field": "ingredientes_medidas",
+        "SHA256": "d00ece8a8273fe8c64cce872164b9d8611545c341e5c9c478f01b3e519e2fae3"
+      },
+      {
+        "record": "C009",
+        "field": "metodo",
+        "SHA256": "b9bb138f198fe0296830954561aad7edc4013c4e3fa360f52d61bbb9fdb83c70"
+      },
+      {
+        "record": "C009",
+        "field": "tempos_temperaturas",
+        "SHA256": "912972d086455206fde86f862948074be6651b893e1a180d7c8ac776ca4ae0eb"
+      },
+      {
+        "record": "C009",
+        "field": "variantes",
+        "SHA256": "b69cb52f80474ecf05b722cd98b16d979fdaef41bb7ecee46a2cfb584eef490e"
+      },
+      {
+        "record": "C009",
+        "field": "rendimento",
+        "SHA256": "1fb15fcb7b86a551ea605c11cdd4c532c4f92fd87bc279b3818d77b82d989506"
+      },
+      {
+        "record": "C009",
+        "field": "carboidratos",
+        "SHA256": "7182abb592d2ea68039d25fc750c87635749b74857459c70e7a8744ebe6433ae"
+      },
+      {
+        "record": "C009",
+        "field": "limites",
+        "SHA256": "a26d6a0218e656cda6e13f9b8bf372061a5349d2b805b36824b1aa75122b67be"
+      },
+      {
+        "record": "C010",
+        "field": "ingredientes_medidas",
+        "SHA256": "fbda1b9501178398428a149d4290741f3ef8bc6b3c9164952afa869a4f020423"
+      },
+      {
+        "record": "C010",
+        "field": "metodo",
+        "SHA256": "3ba4d408e7f0a33fc82a0218d5fd838886aa31c8537790cb83fd6d83efc2b2bc"
+      },
+      {
+        "record": "C010",
+        "field": "tempos_temperaturas",
+        "SHA256": "ab842a6f7fa10681f01b7dfb33dbf3ec0c1eff4166f0bbba1dc9f562cfaf30b1"
+      },
+      {
+        "record": "C010",
+        "field": "variantes",
+        "SHA256": "b69cb52f80474ecf05b722cd98b16d979fdaef41bb7ecee46a2cfb584eef490e"
+      },
+      {
+        "record": "C010",
+        "field": "rendimento",
+        "SHA256": "1fb15fcb7b86a551ea605c11cdd4c532c4f92fd87bc279b3818d77b82d989506"
+      },
+      {
+        "record": "C010",
+        "field": "carboidratos",
+        "SHA256": "7182abb592d2ea68039d25fc750c87635749b74857459c70e7a8744ebe6433ae"
+      },
+      {
+        "record": "C010",
+        "field": "limites",
+        "SHA256": "6f2c28595916da1bae5f42252dac32e6e3f27f985d40ad97ce93f66b963d95ee"
+      },
+      {
+        "record": "C011",
+        "field": "ingredientes_medidas",
+        "SHA256": "a1e442bf7c89ec033d06228f051b0608eda911cbc0cf2e67cc04184c997d8cae"
+      },
+      {
+        "record": "C011",
+        "field": "metodo",
+        "SHA256": "d8302160c93e42fe6c7d8f13c0b8d27ba56af0600eaffad68bfb0cff410d358d"
+      },
+      {
+        "record": "C011",
+        "field": "tempos_temperaturas",
+        "SHA256": "2f005edc73b4b3a3d5efe03937731d1b1d40ea498ac7f9180d8dfc5301b1411e"
+      },
+      {
+        "record": "C011",
+        "field": "variantes",
+        "SHA256": "b69cb52f80474ecf05b722cd98b16d979fdaef41bb7ecee46a2cfb584eef490e"
+      },
+      {
+        "record": "C011",
+        "field": "rendimento",
+        "SHA256": "1fb15fcb7b86a551ea605c11cdd4c532c4f92fd87bc279b3818d77b82d989506"
+      },
+      {
+        "record": "C011",
+        "field": "carboidratos",
+        "SHA256": "7182abb592d2ea68039d25fc750c87635749b74857459c70e7a8744ebe6433ae"
+      },
+      {
+        "record": "C011",
+        "field": "limites",
+        "SHA256": "87236e7c9404bde28182ba12de23f5d467e65909cf9b5f91033ce8162755900f"
+      },
+      {
+        "record": "C012",
+        "field": "ingredientes_medidas",
+        "SHA256": "fbf3b89ece64f430bc048f6f88eec8ff128e378a5a2f48efdf0be8c4af06bc8c"
+      },
+      {
+        "record": "C012",
+        "field": "metodo",
+        "SHA256": "d1f833b78cdfa2e61ba6c2d20ba4dd69adf77fb29563287e9ad47073f6b615ae"
+      },
+      {
+        "record": "C012",
+        "field": "tempos_temperaturas",
+        "SHA256": "df1b91efe43ea37cadfd2fdf52d2151fc1b01e03fc3e250420c23646a30adf92"
+      },
+      {
+        "record": "C012",
+        "field": "variantes",
+        "SHA256": "b69cb52f80474ecf05b722cd98b16d979fdaef41bb7ecee46a2cfb584eef490e"
+      },
+      {
+        "record": "C012",
+        "field": "rendimento",
+        "SHA256": "1fb15fcb7b86a551ea605c11cdd4c532c4f92fd87bc279b3818d77b82d989506"
+      },
+      {
+        "record": "C012",
+        "field": "carboidratos",
+        "SHA256": "7182abb592d2ea68039d25fc750c87635749b74857459c70e7a8744ebe6433ae"
+      },
+      {
+        "record": "C012",
+        "field": "limites",
+        "SHA256": "2758afed97e4c7ae58d2dd64fed218743be77c802be6e5e21f100bcb43f5768f"
+      },
+      {
+        "record": "C013",
+        "field": "ingredientes_medidas",
+        "SHA256": "dbc0291128feed3086d9b4003849cef0768ff9b12a66a9361dc7fd9ba065da77"
+      },
+      {
+        "record": "C013",
+        "field": "metodo",
+        "SHA256": "6d586ec3724064b3cf6a5c136dc168ebbf549c298ed9209c5b411d8142b51896"
+      },
+      {
+        "record": "C013",
+        "field": "tempos_temperaturas",
+        "SHA256": "0a503749fe7202851021211b86c3ba4730a874fb65c20f8036e2dad81b354397"
+      },
+      {
+        "record": "C013",
+        "field": "variantes",
+        "SHA256": "b69cb52f80474ecf05b722cd98b16d979fdaef41bb7ecee46a2cfb584eef490e"
+      },
+      {
+        "record": "C013",
+        "field": "rendimento",
+        "SHA256": "1fb15fcb7b86a551ea605c11cdd4c532c4f92fd87bc279b3818d77b82d989506"
+      },
+      {
+        "record": "C013",
+        "field": "carboidratos",
+        "SHA256": "7182abb592d2ea68039d25fc750c87635749b74857459c70e7a8744ebe6433ae"
+      },
+      {
+        "record": "C013",
+        "field": "limites",
+        "SHA256": "be1391cb371c0533f13c2fb6121443b3f34584887f8b80a890571ce22ec2b852"
+      },
+      {
+        "record": "C014",
+        "field": "ingredientes_medidas",
+        "SHA256": "4c700c34e406ae12c5e714aebe2f6683f17fb805b47bdc92dc05c7a9a6f38810"
+      },
+      {
+        "record": "C014",
+        "field": "metodo",
+        "SHA256": "84f4f7329cacda7a145d1fc121bc5fa9371d61c2c447cfaac777139ffd532217"
+      },
+      {
+        "record": "C014",
+        "field": "tempos_temperaturas",
+        "SHA256": "912972d086455206fde86f862948074be6651b893e1a180d7c8ac776ca4ae0eb"
+      },
+      {
+        "record": "C014",
+        "field": "variantes",
+        "SHA256": "b69cb52f80474ecf05b722cd98b16d979fdaef41bb7ecee46a2cfb584eef490e"
+      },
+      {
+        "record": "C014",
+        "field": "rendimento",
+        "SHA256": "1fb15fcb7b86a551ea605c11cdd4c532c4f92fd87bc279b3818d77b82d989506"
+      },
+      {
+        "record": "C014",
+        "field": "carboidratos",
+        "SHA256": "7182abb592d2ea68039d25fc750c87635749b74857459c70e7a8744ebe6433ae"
+      },
+      {
+        "record": "C014",
+        "field": "limites",
+        "SHA256": "3452f812600494429fb6a473aaa386b1d40cd672959d53bf833a4e42812165e1"
+      },
+      {
+        "record": "C015",
+        "field": "ingredientes_medidas",
+        "SHA256": "ff1a906798702b0f3e17b81b7b23b87f8fac0df3e2d22c2aa19e8c7dcf2c4bed"
+      },
+      {
+        "record": "C015",
+        "field": "metodo",
+        "SHA256": "10b5901a61a1d084522a657191de5a4af93c8497f7564b9563b9ab742cbd4015"
+      },
+      {
+        "record": "C015",
+        "field": "tempos_temperaturas",
+        "SHA256": "912972d086455206fde86f862948074be6651b893e1a180d7c8ac776ca4ae0eb"
+      },
+      {
+        "record": "C015",
+        "field": "variantes",
+        "SHA256": "b69cb52f80474ecf05b722cd98b16d979fdaef41bb7ecee46a2cfb584eef490e"
+      },
+      {
+        "record": "C015",
+        "field": "rendimento",
+        "SHA256": "1fb15fcb7b86a551ea605c11cdd4c532c4f92fd87bc279b3818d77b82d989506"
+      },
+      {
+        "record": "C015",
+        "field": "carboidratos",
+        "SHA256": "7182abb592d2ea68039d25fc750c87635749b74857459c70e7a8744ebe6433ae"
+      },
+      {
+        "record": "C015",
+        "field": "limites",
+        "SHA256": "3cf10e8b20b1a8a51dc6c21a59b972e495dd012f9f6dd3ac052c6db111fe640f"
+      },
+      {
+        "record": "C016",
+        "field": "ingredientes_medidas",
+        "SHA256": "2be38d55c00389f29d09379ed61bc1397e8ff74306d665c2515482b6fd92619d"
+      },
+      {
+        "record": "C016",
+        "field": "metodo",
+        "SHA256": "0912c03d30d9de05dab553b5fefa93511bff5f832dfead423b8ee3629cb9c585"
+      },
+      {
+        "record": "C016",
+        "field": "tempos_temperaturas",
+        "SHA256": "912972d086455206fde86f862948074be6651b893e1a180d7c8ac776ca4ae0eb"
+      },
+      {
+        "record": "C016",
+        "field": "variantes",
+        "SHA256": "b69cb52f80474ecf05b722cd98b16d979fdaef41bb7ecee46a2cfb584eef490e"
+      },
+      {
+        "record": "C016",
+        "field": "rendimento",
+        "SHA256": "1fb15fcb7b86a551ea605c11cdd4c532c4f92fd87bc279b3818d77b82d989506"
+      },
+      {
+        "record": "C016",
+        "field": "carboidratos",
+        "SHA256": "7182abb592d2ea68039d25fc750c87635749b74857459c70e7a8744ebe6433ae"
+      },
+      {
+        "record": "C016",
+        "field": "limites",
+        "SHA256": "7fc3a46a7e99d2d3d3ee48b58dda5d0a82b1dd672bbdbacb5a40a86fe8280ce4"
+      },
+      {
+        "record": "C017",
+        "field": "ingredientes_medidas",
+        "SHA256": "12ddc1f3c9bd520ea7f8b6ef3cc5fa628b985e115e684844745103c8ce3830e0"
+      },
+      {
+        "record": "C017",
+        "field": "metodo",
+        "SHA256": "adc37a280e7bc928b69d002346c799bf7be51121aa93b34210cd0740957ae937"
+      },
+      {
+        "record": "C017",
+        "field": "tempos_temperaturas",
+        "SHA256": "71639c29daa4b979b6466a4727d969c8d1ccfb73bdfdf345f91fadcd9d8ac948"
+      },
+      {
+        "record": "C017",
+        "field": "variantes",
+        "SHA256": "b69cb52f80474ecf05b722cd98b16d979fdaef41bb7ecee46a2cfb584eef490e"
+      },
+      {
+        "record": "C017",
+        "field": "rendimento",
+        "SHA256": "1fb15fcb7b86a551ea605c11cdd4c532c4f92fd87bc279b3818d77b82d989506"
+      },
+      {
+        "record": "C017",
+        "field": "carboidratos",
+        "SHA256": "7182abb592d2ea68039d25fc750c87635749b74857459c70e7a8744ebe6433ae"
+      },
+      {
+        "record": "C017",
+        "field": "limites",
+        "SHA256": "2872b624605bc735cfe4a9c3d78a6717b46c3757fb2380f72591940c32da8fb6"
+      },
+      {
+        "record": "C018",
+        "field": "ingredientes_medidas",
+        "SHA256": "258786812d180b959a226ea9cc1619dd620c18b1bfdd84b81caeecaa6f79d1f8"
+      },
+      {
+        "record": "C018",
+        "field": "metodo",
+        "SHA256": "51a69a938d0ae4c967d91561fbf7e2161c07be2863183ac020dfd2a39b78776d"
+      },
+      {
+        "record": "C018",
+        "field": "tempos_temperaturas",
+        "SHA256": "5b179698b25149052ac9ed8b1ed3f53a4d54af82983e8cce6ad0a6fe06932638"
+      },
+      {
+        "record": "C018",
+        "field": "variantes",
+        "SHA256": "b69cb52f80474ecf05b722cd98b16d979fdaef41bb7ecee46a2cfb584eef490e"
+      },
+      {
+        "record": "C018",
+        "field": "rendimento",
+        "SHA256": "1fb15fcb7b86a551ea605c11cdd4c532c4f92fd87bc279b3818d77b82d989506"
+      },
+      {
+        "record": "C018",
+        "field": "carboidratos",
+        "SHA256": "7182abb592d2ea68039d25fc750c87635749b74857459c70e7a8744ebe6433ae"
+      },
+      {
+        "record": "C018",
+        "field": "limites",
+        "SHA256": "0392c55778b91b1638662ebd8c5a1bad1a8414ee7a62828ff326819cd617152f"
+      },
+      {
+        "record": "C019",
+        "field": "ingredientes_medidas",
+        "SHA256": "28647813945040031de09910910e498f2b429e0a17f156084ec34cf417bbf60d"
+      },
+      {
+        "record": "C019",
+        "field": "metodo",
+        "SHA256": "ea64760a1136195c091c82169f1d7b5431f9d569ac7f4faa12188f327bbd8723"
+      },
+      {
+        "record": "C019",
+        "field": "tempos_temperaturas",
+        "SHA256": "636c0927d8cb6c072353516eadd40c9d161d19a2a7c28aeab90f214f44201509"
+      },
+      {
+        "record": "C019",
+        "field": "variantes",
+        "SHA256": "b69cb52f80474ecf05b722cd98b16d979fdaef41bb7ecee46a2cfb584eef490e"
+      },
+      {
+        "record": "C019",
+        "field": "rendimento",
+        "SHA256": "1fb15fcb7b86a551ea605c11cdd4c532c4f92fd87bc279b3818d77b82d989506"
+      },
+      {
+        "record": "C019",
+        "field": "carboidratos",
+        "SHA256": "7182abb592d2ea68039d25fc750c87635749b74857459c70e7a8744ebe6433ae"
+      },
+      {
+        "record": "C019",
+        "field": "limites",
+        "SHA256": "233320b9a8ad1ca6a4c842b26262b80895d95ef9650d687ba51079a55b1f881a"
+      },
+      {
+        "record": "C020",
+        "field": "ingredientes_medidas",
+        "SHA256": "421c6c7fa5a43e78d20da06fc96f3320270e70f660b38f7ac24590819e83b9b9"
+      },
+      {
+        "record": "C020",
+        "field": "metodo",
+        "SHA256": "2a0904f647f4d4b9e2bbaa959f14323ca111827e89f427a3d07517e510f46c4c"
+      },
+      {
+        "record": "C020",
+        "field": "tempos_temperaturas",
+        "SHA256": "1d49af27acd49850917b437b2afa0286ecaf9044d575b9d0f73e730f5f8fee83"
+      },
+      {
+        "record": "C020",
+        "field": "variantes",
+        "SHA256": "b69cb52f80474ecf05b722cd98b16d979fdaef41bb7ecee46a2cfb584eef490e"
+      },
+      {
+        "record": "C020",
+        "field": "rendimento",
+        "SHA256": "1fb15fcb7b86a551ea605c11cdd4c532c4f92fd87bc279b3818d77b82d989506"
+      },
+      {
+        "record": "C020",
+        "field": "carboidratos",
+        "SHA256": "7182abb592d2ea68039d25fc750c87635749b74857459c70e7a8744ebe6433ae"
+      },
+      {
+        "record": "C020",
+        "field": "limites",
+        "SHA256": "6d61a628a05e8fa4793ccc0cc9fbab12a47a2c93499d39c17c8ab8f57b7a5084"
+      },
+      {
+        "record": "C021",
+        "field": "ingredientes_medidas",
+        "SHA256": "8329fc13e495fa2b6bd390484545ad91a3681c2e64ae4980d04ac15ee90a3c62"
+      },
+      {
+        "record": "C021",
+        "field": "metodo",
+        "SHA256": "7dc9d8e211af44b83330b5c82f7da2f436a8533b53492b2affaa2819d0be35d0"
+      },
+      {
+        "record": "C021",
+        "field": "tempos_temperaturas",
+        "SHA256": "d429011b6b58bbb7b9571be3cfeb6aa4f8bc2b945c3acfb4b6e3f8ede335c50d"
+      },
+      {
+        "record": "C021",
+        "field": "variantes",
+        "SHA256": "b69cb52f80474ecf05b722cd98b16d979fdaef41bb7ecee46a2cfb584eef490e"
+      },
+      {
+        "record": "C021",
+        "field": "rendimento",
+        "SHA256": "1fb15fcb7b86a551ea605c11cdd4c532c4f92fd87bc279b3818d77b82d989506"
+      },
+      {
+        "record": "C021",
+        "field": "carboidratos",
+        "SHA256": "7182abb592d2ea68039d25fc750c87635749b74857459c70e7a8744ebe6433ae"
+      },
+      {
+        "record": "C021",
+        "field": "limites",
+        "SHA256": "8bb13e87aff56d0f6f217776f78c9914629af281b915afd430df960c18d58897"
+      },
+      {
+        "record": "C022",
+        "field": "ingredientes_medidas",
+        "SHA256": "8bd18597de1216948d51067423c3cf991550c21f24e700f3894d2bf3ac443455"
+      },
+      {
+        "record": "C022",
+        "field": "metodo",
+        "SHA256": "38e2f3553bec9bce13aea0ba7c0e481f7378dc025cee269abf490f0adbe1c5e9"
+      },
+      {
+        "record": "C022",
+        "field": "tempos_temperaturas",
+        "SHA256": "779e2011709945dbc914fc419e001792543696091713399cadca25550674f646"
+      },
+      {
+        "record": "C022",
+        "field": "variantes",
+        "SHA256": "9d42ac834f41c60fd5ffe4defa843aff3b0e2ab8a390a0ed0ac73de9facfef46"
+      },
+      {
+        "record": "C022",
+        "field": "rendimento",
+        "SHA256": "1fb15fcb7b86a551ea605c11cdd4c532c4f92fd87bc279b3818d77b82d989506"
+      },
+      {
+        "record": "C022",
+        "field": "carboidratos",
+        "SHA256": "7182abb592d2ea68039d25fc750c87635749b74857459c70e7a8744ebe6433ae"
+      },
+      {
+        "record": "C022",
+        "field": "limites",
+        "SHA256": "702ca487458709263ec67f35e01fa3b6e9cf928fa4a582a612334e872c60ab7e"
+      },
+      {
+        "record": "C023",
+        "field": "ingredientes_medidas",
+        "SHA256": "219e7ede2e87c56ba2c2824500e3d01a85140b97f9888f87921ffba1bc7cf723"
+      },
+      {
+        "record": "C023",
+        "field": "metodo",
+        "SHA256": "da19d16276ab7e352a4c2c7c574610d7a50754985464be76d04fddb66be177a9"
+      },
+      {
+        "record": "C023",
+        "field": "tempos_temperaturas",
+        "SHA256": "c9694ba90da3a7df805c07f78dfb6bf2d5ba332431bc6903af11325a631d3417"
+      },
+      {
+        "record": "C023",
+        "field": "variantes",
+        "SHA256": "b69cb52f80474ecf05b722cd98b16d979fdaef41bb7ecee46a2cfb584eef490e"
+      },
+      {
+        "record": "C023",
+        "field": "rendimento",
+        "SHA256": "1fb15fcb7b86a551ea605c11cdd4c532c4f92fd87bc279b3818d77b82d989506"
+      },
+      {
+        "record": "C023",
+        "field": "carboidratos",
+        "SHA256": "7182abb592d2ea68039d25fc750c87635749b74857459c70e7a8744ebe6433ae"
+      },
+      {
+        "record": "C023",
+        "field": "limites",
+        "SHA256": "28cef56a1b70ea39b4947ea73859c2a804917c22ab8803232281621bcea90316"
+      },
+      {
+        "record": "C024",
+        "field": "ingredientes_medidas",
+        "SHA256": "eef39751b6e7b7e985bb34aa5ee2aa2e79f3d9dfc6215fdc59e717d031978ad7"
+      },
+      {
+        "record": "C024",
+        "field": "metodo",
+        "SHA256": "dd2f5cc728576699b7b5e958da7fdc1a254e7071a30166d1d617083c86403edb"
+      },
+      {
+        "record": "C024",
+        "field": "tempos_temperaturas",
+        "SHA256": "6f4796b0f1ab9e81135b4a75119968343657c3f835465fceccd33a913c7d6119"
+      },
+      {
+        "record": "C024",
+        "field": "variantes",
+        "SHA256": "b69cb52f80474ecf05b722cd98b16d979fdaef41bb7ecee46a2cfb584eef490e"
+      },
+      {
+        "record": "C024",
+        "field": "rendimento",
+        "SHA256": "1fb15fcb7b86a551ea605c11cdd4c532c4f92fd87bc279b3818d77b82d989506"
+      },
+      {
+        "record": "C024",
+        "field": "carboidratos",
+        "SHA256": "7182abb592d2ea68039d25fc750c87635749b74857459c70e7a8744ebe6433ae"
+      },
+      {
+        "record": "C024",
+        "field": "limites",
+        "SHA256": "7248f6bf5f4ea214367f9a4d756c1deb3a34e08b37bc7e20a4b51af5062ea2b6"
+      },
+      {
+        "record": "C025",
+        "field": "ingredientes_medidas",
+        "SHA256": "6b3479338dcb724bd2bad8143f994587dbb4aa59ff460297856baa5f98873e88"
+      },
+      {
+        "record": "C025",
+        "field": "metodo",
+        "SHA256": "575d885389e44fc09ad79681a10880de1c754cdc4ab56fd6d98c9a438a4d560d"
+      },
+      {
+        "record": "C025",
+        "field": "tempos_temperaturas",
+        "SHA256": "755c93b96259bfa0c19c680cfec4e123ad0e195091344915cae00985b158d3b3"
+      },
+      {
+        "record": "C025",
+        "field": "variantes",
+        "SHA256": "b69cb52f80474ecf05b722cd98b16d979fdaef41bb7ecee46a2cfb584eef490e"
+      },
+      {
+        "record": "C025",
+        "field": "rendimento",
+        "SHA256": "1fb15fcb7b86a551ea605c11cdd4c532c4f92fd87bc279b3818d77b82d989506"
+      },
+      {
+        "record": "C025",
+        "field": "carboidratos",
+        "SHA256": "7182abb592d2ea68039d25fc750c87635749b74857459c70e7a8744ebe6433ae"
+      },
+      {
+        "record": "C025",
+        "field": "limites",
+        "SHA256": "c656cf3ed00b694fed7f14211f481813883da00120d560ac976744c74dcaff69"
+      },
+      {
+        "record": "C026",
+        "field": "ingredientes_medidas",
+        "SHA256": "ced2147b0ba10a49f07a8cc4b1db66d6b301c5d6b4bbb79ed4424503ff78afea"
+      },
+      {
+        "record": "C026",
+        "field": "metodo",
+        "SHA256": "e528c4d3531b96e497ae1002b20cff4868bf5a1c233d58a756c66e984dd55509"
+      },
+      {
+        "record": "C026",
+        "field": "tempos_temperaturas",
+        "SHA256": "5a6659dc3b1d3c598836b1f23445135940d7a8710670e8c9d575a7a3a505abe7"
+      },
+      {
+        "record": "C026",
+        "field": "variantes",
+        "SHA256": "b69cb52f80474ecf05b722cd98b16d979fdaef41bb7ecee46a2cfb584eef490e"
+      },
+      {
+        "record": "C026",
+        "field": "rendimento",
+        "SHA256": "1fb15fcb7b86a551ea605c11cdd4c532c4f92fd87bc279b3818d77b82d989506"
+      },
+      {
+        "record": "C026",
+        "field": "carboidratos",
+        "SHA256": "7182abb592d2ea68039d25fc750c87635749b74857459c70e7a8744ebe6433ae"
+      },
+      {
+        "record": "C026",
+        "field": "limites",
+        "SHA256": "62e95e3913e1a25ea23d2b7b46700e88399182475ccc6694a2aefec16ead3bca"
+      },
+      {
+        "record": "C027",
+        "field": "ingredientes_medidas",
+        "SHA256": "b56d07dae61ee692abf253137016e465b09312758c28006271a7b44b46865504"
+      },
+      {
+        "record": "C027",
+        "field": "metodo",
+        "SHA256": "ab38405485c042751520a90cde19e4d6ed6a19db15f2d04d4a9b266b219d1363"
+      },
+      {
+        "record": "C027",
+        "field": "tempos_temperaturas",
+        "SHA256": "cc553bfce8a29808824fe270b06c558e931be36f8f4617ef900597885ec2ed9e"
+      },
+      {
+        "record": "C027",
+        "field": "variantes",
+        "SHA256": "b69cb52f80474ecf05b722cd98b16d979fdaef41bb7ecee46a2cfb584eef490e"
+      },
+      {
+        "record": "C027",
+        "field": "rendimento",
+        "SHA256": "1fb15fcb7b86a551ea605c11cdd4c532c4f92fd87bc279b3818d77b82d989506"
+      },
+      {
+        "record": "C027",
+        "field": "carboidratos",
+        "SHA256": "7182abb592d2ea68039d25fc750c87635749b74857459c70e7a8744ebe6433ae"
+      },
+      {
+        "record": "C027",
+        "field": "limites",
+        "SHA256": "7315a1408938d1b9c8fdc92c1caac1c34477a519e79ca1c53e1090dae1817e99"
+      },
+      {
+        "record": "C028",
+        "field": "ingredientes_medidas",
+        "SHA256": "0275b93bdb9b9517ef47e60d307ccf95138534a809c6ac9ca8f16498ae2d6714"
+      },
+      {
+        "record": "C028",
+        "field": "metodo",
+        "SHA256": "83f7a083e471b2cccffb646c0f66cf0a1a2d387aea01f2de0e83b5a60f266222"
+      },
+      {
+        "record": "C028",
+        "field": "tempos_temperaturas",
+        "SHA256": "78dcf557e05f1c1801ae04c12a90886c56b5dd85105872eeb1e7fa227bd7c856"
+      },
+      {
+        "record": "C028",
+        "field": "variantes",
+        "SHA256": "b69cb52f80474ecf05b722cd98b16d979fdaef41bb7ecee46a2cfb584eef490e"
+      },
+      {
+        "record": "C028",
+        "field": "rendimento",
+        "SHA256": "1fb15fcb7b86a551ea605c11cdd4c532c4f92fd87bc279b3818d77b82d989506"
+      },
+      {
+        "record": "C028",
+        "field": "carboidratos",
+        "SHA256": "7182abb592d2ea68039d25fc750c87635749b74857459c70e7a8744ebe6433ae"
+      },
+      {
+        "record": "C028",
+        "field": "limites",
+        "SHA256": "f081415579b040aaa7ec02b4ae29bd0672c8512dc7d6be6a2ca1ba0000e08dd6"
+      },
+      {
+        "record": "C029",
+        "field": "ingredientes_medidas",
+        "SHA256": "1a1fed0c43c7da1427a3066cdfb890af4338a694e5cbc17b476cb5509949c4a9"
+      },
+      {
+        "record": "C029",
+        "field": "metodo",
+        "SHA256": "bb2d0728fc87bd8c09da3067f349219816737fcea09bc07d0fd47476097b47df"
+      },
+      {
+        "record": "C029",
+        "field": "tempos_temperaturas",
+        "SHA256": "a66ab6ebf2f6ffb4b8b996b180f9eeb36c9fa7a7b4bedd90a097cfb55611b41f"
+      },
+      {
+        "record": "C029",
+        "field": "variantes",
+        "SHA256": "31b525b2ff9e67d63fb7531708ed129efd56c59964a229334a80da1c31484b8c"
+      },
+      {
+        "record": "C029",
+        "field": "rendimento",
+        "SHA256": "1fb15fcb7b86a551ea605c11cdd4c532c4f92fd87bc279b3818d77b82d989506"
+      },
+      {
+        "record": "C029",
+        "field": "carboidratos",
+        "SHA256": "7182abb592d2ea68039d25fc750c87635749b74857459c70e7a8744ebe6433ae"
+      },
+      {
+        "record": "C029",
+        "field": "limites",
+        "SHA256": "33da3b840e7c85faf1e06324544784a4e4cd68aea2f7302231392fd290c48b6d"
+      },
+      {
+        "record": "C030",
+        "field": "ingredientes_medidas",
+        "SHA256": "ee9b1cf5f2a44d5bc59b6b57d82e5cef6ffa53791785b327cc076d9280453e93"
+      },
+      {
+        "record": "C030",
+        "field": "metodo",
+        "SHA256": "349da355f31b1322e91663fffe62c49883e2b95f94f32144eb95e5bdcf00b20f"
+      },
+      {
+        "record": "C030",
+        "field": "tempos_temperaturas",
+        "SHA256": "c4addd5bb897791c498d6bfe1bf09a8fc3a7e05f7be78a184da4cb9e430e9d70"
+      },
+      {
+        "record": "C030",
+        "field": "variantes",
+        "SHA256": "4b78b4b0d2701f44a18b6debccf519cab9f31a5abfa0abd9282c7f06a3f3387c"
+      },
+      {
+        "record": "C030",
+        "field": "rendimento",
+        "SHA256": "1fb15fcb7b86a551ea605c11cdd4c532c4f92fd87bc279b3818d77b82d989506"
+      },
+      {
+        "record": "C030",
+        "field": "carboidratos",
+        "SHA256": "7182abb592d2ea68039d25fc750c87635749b74857459c70e7a8744ebe6433ae"
+      },
+      {
+        "record": "C030",
+        "field": "limites",
+        "SHA256": "fe0d6a9f1bee2e7630e7a6505d7658465bd9c19b0f6a355372662b9f08eda0d2"
+      },
+      {
+        "record": "C031",
+        "field": "ingredientes_medidas",
+        "SHA256": "cb2825117a97ed013cd8dbd9158d98263a32aacf33730a3d28236da6e77ae0e6"
+      },
+      {
+        "record": "C031",
+        "field": "metodo",
+        "SHA256": "cdccb54a4b6c99f8e4c6a61c3d829587094a0034baadfe8602abe87ebdb8e021"
+      },
+      {
+        "record": "C031",
+        "field": "tempos_temperaturas",
+        "SHA256": "912972d086455206fde86f862948074be6651b893e1a180d7c8ac776ca4ae0eb"
+      },
+      {
+        "record": "C031",
+        "field": "variantes",
+        "SHA256": "b69cb52f80474ecf05b722cd98b16d979fdaef41bb7ecee46a2cfb584eef490e"
+      },
+      {
+        "record": "C031",
+        "field": "rendimento",
+        "SHA256": "1fb15fcb7b86a551ea605c11cdd4c532c4f92fd87bc279b3818d77b82d989506"
+      },
+      {
+        "record": "C031",
+        "field": "carboidratos",
+        "SHA256": "7182abb592d2ea68039d25fc750c87635749b74857459c70e7a8744ebe6433ae"
+      },
+      {
+        "record": "C031",
+        "field": "limites",
+        "SHA256": "fa617a5252e8a011d1d98998c2218ddf4d1dadbcef2ce74e857c2f6fc6f90aeb"
+      },
+      {
+        "record": "C032",
+        "field": "ingredientes_medidas",
+        "SHA256": "d23a67c69345016e75d675d7f470301a76e4c2bb2227cfa8b91e81a789a74e7a"
+      },
+      {
+        "record": "C032",
+        "field": "metodo",
+        "SHA256": "c49747082e50dfca5617d9aaef796370d30b56f96e09e37f12142f7ca2c9b5e3"
+      },
+      {
+        "record": "C032",
+        "field": "tempos_temperaturas",
+        "SHA256": "c6269027e9c58c7da06a195ef135468cc90b777f172de303959fa4f6bb35daaf"
+      },
+      {
+        "record": "C032",
+        "field": "variantes",
+        "SHA256": "b69cb52f80474ecf05b722cd98b16d979fdaef41bb7ecee46a2cfb584eef490e"
+      },
+      {
+        "record": "C032",
+        "field": "rendimento",
+        "SHA256": "1fb15fcb7b86a551ea605c11cdd4c532c4f92fd87bc279b3818d77b82d989506"
+      },
+      {
+        "record": "C032",
+        "field": "carboidratos",
+        "SHA256": "7182abb592d2ea68039d25fc750c87635749b74857459c70e7a8744ebe6433ae"
+      },
+      {
+        "record": "C032",
+        "field": "limites",
+        "SHA256": "7c8ddfbd5c3a13b7d18b8cb64efc4f2d664465f5cd25d084fa5378ea1ebdd197"
+      },
+      {
+        "record": "C033",
+        "field": "ingredientes_medidas",
+        "SHA256": "a00a0d424ce2d88d4004c5dfd98f9d8049b1b49d5d5ec1eb1faf84d31c72e9fe"
+      },
+      {
+        "record": "C033",
+        "field": "metodo",
+        "SHA256": "8adfbcbd04b7dd1a0745ed2e21cd2920985e9da5a72c2da530b9851a6a09aa57"
+      },
+      {
+        "record": "C033",
+        "field": "tempos_temperaturas",
+        "SHA256": "912972d086455206fde86f862948074be6651b893e1a180d7c8ac776ca4ae0eb"
+      },
+      {
+        "record": "C033",
+        "field": "variantes",
+        "SHA256": "b69cb52f80474ecf05b722cd98b16d979fdaef41bb7ecee46a2cfb584eef490e"
+      },
+      {
+        "record": "C033",
+        "field": "rendimento",
+        "SHA256": "1fb15fcb7b86a551ea605c11cdd4c532c4f92fd87bc279b3818d77b82d989506"
+      },
+      {
+        "record": "C033",
+        "field": "carboidratos",
+        "SHA256": "7182abb592d2ea68039d25fc750c87635749b74857459c70e7a8744ebe6433ae"
+      },
+      {
+        "record": "C033",
+        "field": "limites",
+        "SHA256": "8d1d36a3c3b19a0566d33578952eeefdca02296f997c702fc190d10b853ad387"
+      },
+      {
+        "record": "C034",
+        "field": "ingredientes_medidas",
+        "SHA256": "41aa5db744b6deedc647c350c28e59e9461eeee5dfff54099fb3d158d561a9b3"
+      },
+      {
+        "record": "C034",
+        "field": "metodo",
+        "SHA256": "a00be26f7cf407a14b46e76e129c2602829470f62e63c86bcfc8befa44a71562"
+      },
+      {
+        "record": "C034",
+        "field": "tempos_temperaturas",
+        "SHA256": "34680189351f8459a1692937d3814a12be7a9400963a496fc46e7c88fd6856cf"
+      },
+      {
+        "record": "C034",
+        "field": "variantes",
+        "SHA256": "b69cb52f80474ecf05b722cd98b16d979fdaef41bb7ecee46a2cfb584eef490e"
+      },
+      {
+        "record": "C034",
+        "field": "rendimento",
+        "SHA256": "1fb15fcb7b86a551ea605c11cdd4c532c4f92fd87bc279b3818d77b82d989506"
+      },
+      {
+        "record": "C034",
+        "field": "carboidratos",
+        "SHA256": "7182abb592d2ea68039d25fc750c87635749b74857459c70e7a8744ebe6433ae"
+      },
+      {
+        "record": "C034",
+        "field": "limites",
+        "SHA256": "c39d924901e8b6369f70055b0411464de0c2118a0b1d6536078fb463a189aa33"
+      },
+      {
+        "record": "C035",
+        "field": "ingredientes_medidas",
+        "SHA256": "6ef1249bc117ab118499ea5f1da3fb724f637fd2bb98f77a7fffe364f8e03555"
+      },
+      {
+        "record": "C035",
+        "field": "metodo",
+        "SHA256": "889e689e6b2fc0489ba852a0814bfe7d07e909370a9965cc36660144d3253bfc"
+      },
+      {
+        "record": "C035",
+        "field": "tempos_temperaturas",
+        "SHA256": "4d978982beb628edd8f18873a3b909d62d7510572388176d31edf55bde0ac99f"
+      },
+      {
+        "record": "C035",
+        "field": "variantes",
+        "SHA256": "f75467b4c53a6dcaca74718b5f0ce37599be269db2a391776e600ad5b63ae08e"
+      },
+      {
+        "record": "C035",
+        "field": "rendimento",
+        "SHA256": "1fb15fcb7b86a551ea605c11cdd4c532c4f92fd87bc279b3818d77b82d989506"
+      },
+      {
+        "record": "C035",
+        "field": "carboidratos",
+        "SHA256": "7182abb592d2ea68039d25fc750c87635749b74857459c70e7a8744ebe6433ae"
+      },
+      {
+        "record": "C035",
+        "field": "limites",
+        "SHA256": "89ad1316ca09cf9981d96c0b2a02dde855cc2baa487bdd1c5a54731962be2943"
+      },
+      {
+        "record": "C036",
+        "field": "ingredientes_medidas",
+        "SHA256": "52ad117b220ee2e8ddafb8ee3edf2cda59a24522069fa10323f6a3df57a89298"
+      },
+      {
+        "record": "C036",
+        "field": "metodo",
+        "SHA256": "cd8b024597c7ee18f0821adbebea8c210200ce7e6b18a42cd206bbdf41fb5665"
+      },
+      {
+        "record": "C036",
+        "field": "tempos_temperaturas",
+        "SHA256": "fa567251bc2b571c81f6ebb3a1a94da867a5d107c49be5b998724a8bad2f8ac6"
+      },
+      {
+        "record": "C036",
+        "field": "variantes",
+        "SHA256": "bdb7f0e18aece2a29a47fcbd6368f0ca87b82e9b8085403d9f95175f41039bae"
+      },
+      {
+        "record": "C036",
+        "field": "rendimento",
+        "SHA256": "1fb15fcb7b86a551ea605c11cdd4c532c4f92fd87bc279b3818d77b82d989506"
+      },
+      {
+        "record": "C036",
+        "field": "carboidratos",
+        "SHA256": "7182abb592d2ea68039d25fc750c87635749b74857459c70e7a8744ebe6433ae"
+      },
+      {
+        "record": "C036",
+        "field": "limites",
+        "SHA256": "340e0eea751458ca34c79b882ee7753c533b3a76770d8eb418a02d597bb70e48"
+      },
+      {
+        "record": "C037",
+        "field": "ingredientes_medidas",
+        "SHA256": "1cd826a076e4d7c9e6350362f5e71c53b0b29bec15e7db3f8eb131f94f45bef2"
+      },
+      {
+        "record": "C037",
+        "field": "metodo",
+        "SHA256": "d536cb350c067bb418b741120193e8e7c436fcd6a5a5217f8fa642af2478e768"
+      },
+      {
+        "record": "C037",
+        "field": "tempos_temperaturas",
+        "SHA256": "912972d086455206fde86f862948074be6651b893e1a180d7c8ac776ca4ae0eb"
+      },
+      {
+        "record": "C037",
+        "field": "variantes",
+        "SHA256": "b69cb52f80474ecf05b722cd98b16d979fdaef41bb7ecee46a2cfb584eef490e"
+      },
+      {
+        "record": "C037",
+        "field": "rendimento",
+        "SHA256": "1fb15fcb7b86a551ea605c11cdd4c532c4f92fd87bc279b3818d77b82d989506"
+      },
+      {
+        "record": "C037",
+        "field": "carboidratos",
+        "SHA256": "7182abb592d2ea68039d25fc750c87635749b74857459c70e7a8744ebe6433ae"
+      },
+      {
+        "record": "C037",
+        "field": "limites",
+        "SHA256": "820635ffcef43994931e3a8fb65e2cad95682fce3af69d69b47ac3cc58fb543b"
+      },
+      {
+        "record": "C038",
+        "field": "ingredientes_medidas",
+        "SHA256": "51c62aef417bf5340ee51e0063ee01b083d9814b73b72066cdefd39f3ed4d657"
+      },
+      {
+        "record": "C038",
+        "field": "metodo",
+        "SHA256": "3886e6c1019c08d37ff92e08fa264777f7c0beeec433310235e06bbadd6b6248"
+      },
+      {
+        "record": "C038",
+        "field": "tempos_temperaturas",
+        "SHA256": "912972d086455206fde86f862948074be6651b893e1a180d7c8ac776ca4ae0eb"
+      },
+      {
+        "record": "C038",
+        "field": "variantes",
+        "SHA256": "b69cb52f80474ecf05b722cd98b16d979fdaef41bb7ecee46a2cfb584eef490e"
+      },
+      {
+        "record": "C038",
+        "field": "rendimento",
+        "SHA256": "1fb15fcb7b86a551ea605c11cdd4c532c4f92fd87bc279b3818d77b82d989506"
+      },
+      {
+        "record": "C038",
+        "field": "carboidratos",
+        "SHA256": "7182abb592d2ea68039d25fc750c87635749b74857459c70e7a8744ebe6433ae"
+      },
+      {
+        "record": "C038",
+        "field": "limites",
+        "SHA256": "ff2e98ec485d271dddf79981e76f262ca1f87e46d843d6e32dcee1e4be277c01"
+      },
+      {
+        "record": "C039",
+        "field": "ingredientes_medidas",
+        "SHA256": "cb142db8be3c12fa85a52643791068a0bafd7acd4c4e58dc1d0210da05474227"
+      },
+      {
+        "record": "C039",
+        "field": "metodo",
+        "SHA256": "bc108fd286f5aa8cdfd0479140b3694e707ca76895f371435c534110815e7110"
+      },
+      {
+        "record": "C039",
+        "field": "tempos_temperaturas",
+        "SHA256": "912972d086455206fde86f862948074be6651b893e1a180d7c8ac776ca4ae0eb"
+      },
+      {
+        "record": "C039",
+        "field": "variantes",
+        "SHA256": "b69cb52f80474ecf05b722cd98b16d979fdaef41bb7ecee46a2cfb584eef490e"
+      },
+      {
+        "record": "C039",
+        "field": "rendimento",
+        "SHA256": "1fb15fcb7b86a551ea605c11cdd4c532c4f92fd87bc279b3818d77b82d989506"
+      },
+      {
+        "record": "C039",
+        "field": "carboidratos",
+        "SHA256": "7182abb592d2ea68039d25fc750c87635749b74857459c70e7a8744ebe6433ae"
+      },
+      {
+        "record": "C039",
+        "field": "limites",
+        "SHA256": "13f8a787bc4e755b5833f2637564715a03c3b7d8507557cfdad579f8766d6aa9"
+      },
+      {
+        "record": "C040",
+        "field": "ingredientes_medidas",
+        "SHA256": "ad89d00284179ff6a972c8ac7fdd365c98e84590528d9644676ef8f4acd1ee5a"
+      },
+      {
+        "record": "C040",
+        "field": "metodo",
+        "SHA256": "eca7d3b67cda265e2825fa6ad6782077c5be208077b2078d5d5a23fbb83678a0"
+      },
+      {
+        "record": "C040",
+        "field": "tempos_temperaturas",
+        "SHA256": "79e9d566f1af68f232ad0f2b6358572d85285703947414f7901bda63fbec72f5"
+      },
+      {
+        "record": "C040",
+        "field": "variantes",
+        "SHA256": "b69cb52f80474ecf05b722cd98b16d979fdaef41bb7ecee46a2cfb584eef490e"
+      },
+      {
+        "record": "C040",
+        "field": "rendimento",
+        "SHA256": "1fb15fcb7b86a551ea605c11cdd4c532c4f92fd87bc279b3818d77b82d989506"
+      },
+      {
+        "record": "C040",
+        "field": "carboidratos",
+        "SHA256": "7182abb592d2ea68039d25fc750c87635749b74857459c70e7a8744ebe6433ae"
+      },
+      {
+        "record": "C040",
+        "field": "limites",
+        "SHA256": "b2be07122b6d223af71619adfbe0dbe0211f42de082d3a269532da0da90c1ae0"
+      },
+      {
+        "record": "C041",
+        "field": "ingredientes_medidas",
+        "SHA256": "d4d911210cf4c14e5ac27f7069cb41ed2fac90a32692ffb3756dab6feb0aaf3e"
+      },
+      {
+        "record": "C041",
+        "field": "metodo",
+        "SHA256": "22026d7c7c93245a89bf25523e1f97aa3369d18b49a6b5e2616d633602693b6b"
+      },
+      {
+        "record": "C041",
+        "field": "tempos_temperaturas",
+        "SHA256": "79e9d566f1af68f232ad0f2b6358572d85285703947414f7901bda63fbec72f5"
+      },
+      {
+        "record": "C041",
+        "field": "variantes",
+        "SHA256": "b69cb52f80474ecf05b722cd98b16d979fdaef41bb7ecee46a2cfb584eef490e"
+      },
+      {
+        "record": "C041",
+        "field": "rendimento",
+        "SHA256": "1fb15fcb7b86a551ea605c11cdd4c532c4f92fd87bc279b3818d77b82d989506"
+      },
+      {
+        "record": "C041",
+        "field": "carboidratos",
+        "SHA256": "7182abb592d2ea68039d25fc750c87635749b74857459c70e7a8744ebe6433ae"
+      },
+      {
+        "record": "C041",
+        "field": "limites",
+        "SHA256": "5ad6a967cf9b8465e4c7bf289946d7a1a25af64e28a9452f652b98a32d42eafa"
+      },
+      {
+        "record": "C042",
+        "field": "ingredientes_medidas",
+        "SHA256": "e96c0adbe9f4339add86649118422f26734c4e3468a711836bcfc2ff30ff4000"
+      },
+      {
+        "record": "C042",
+        "field": "metodo",
+        "SHA256": "19a6af36887a319e33c255383e1ce8d447ccb63f43a9a74681c39a165b9edc15"
+      },
+      {
+        "record": "C042",
+        "field": "tempos_temperaturas",
+        "SHA256": "190065c0071347f3dc21ff008a675c7fd763424734192e93c4c17f7356360fd1"
+      },
+      {
+        "record": "C042",
+        "field": "variantes",
+        "SHA256": "bf6f4322f981cc7cba43a5b31e1ba1f28e64138ae22e5c4adaf16c2b7d594f7b"
+      },
+      {
+        "record": "C042",
+        "field": "rendimento",
+        "SHA256": "1fb15fcb7b86a551ea605c11cdd4c532c4f92fd87bc279b3818d77b82d989506"
+      },
+      {
+        "record": "C042",
+        "field": "carboidratos",
+        "SHA256": "7182abb592d2ea68039d25fc750c87635749b74857459c70e7a8744ebe6433ae"
+      },
+      {
+        "record": "C042",
+        "field": "limites",
+        "SHA256": "bef87a78526bc32cfa9ab6ed09caa1e59fec9bb7304ac7816289353516c18759"
+      },
+      {
+        "record": "C043",
+        "field": "ingredientes_medidas",
+        "SHA256": "9b5f432b1bb82aab32ab45d48f726be57bd1ba21a2b2ff2f7514e8088ff49001"
+      },
+      {
+        "record": "C043",
+        "field": "metodo",
+        "SHA256": "9825c6aed469befc3841b2cdcb4d6749485392553691d313246520bbade5a1e3"
+      },
+      {
+        "record": "C043",
+        "field": "tempos_temperaturas",
+        "SHA256": "912972d086455206fde86f862948074be6651b893e1a180d7c8ac776ca4ae0eb"
+      },
+      {
+        "record": "C043",
+        "field": "variantes",
+        "SHA256": "269252c097ebcd93019b7cd9b1281424f5abf49f93cab11fb48fad96cf9c6f27"
+      },
+      {
+        "record": "C043",
+        "field": "rendimento",
+        "SHA256": "1fb15fcb7b86a551ea605c11cdd4c532c4f92fd87bc279b3818d77b82d989506"
+      },
+      {
+        "record": "C043",
+        "field": "carboidratos",
+        "SHA256": "7182abb592d2ea68039d25fc750c87635749b74857459c70e7a8744ebe6433ae"
+      },
+      {
+        "record": "C043",
+        "field": "limites",
+        "SHA256": "4e55354aa313df1d3d722889e43d56bfd1e4f49582e610f0e178de4654701377"
+      }
+    ]
+  },
+  "publication_checks": {
+    "Markdown_files": 312,
+    "local_links": 3597,
+    "broken_local_links": 0,
+    "privacy_patterns_found": 0,
+    "changed_and_new_files_reviewed": 15,
+    "scope": "Source, recipe, raw derivatives and navigation; originals/transcripts/images remain private"
+  }
+}

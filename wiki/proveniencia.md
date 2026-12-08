@@ -1,5 +1,7 @@
 # Proveniência e critérios de evidência
 
+A [integração PDF10b](fontes/wapf-pdf10b-leitura.md) preserva dez identidades por SHA, 421 provas de página e 43 fichas culinárias/editoriais. O [QA versionado](../raw/wapf-pdf10b-revisao-2026-12-08.json) distingue o original 42/294/221, a correção 42/294/225 e o adendo 43/301/225. Correspondência e integridade não comprovam completude semântica; a menção adicional de caldo/tutano foi registrada após revisão focal.
+
 Para rastrear uma afirmação, siga da página temática para a nota de fonte e então para o trecho localizado do original. A [camada bruta](../raw/README.md) guarda cópias ou registros de acesso. O [índice](../index.md) lista as notas.
 
 ## Como interpretar o corpus

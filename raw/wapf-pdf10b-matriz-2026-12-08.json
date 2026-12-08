@@ -1,0 +1,169 @@
+[
+  {
+    "ID": "PDF10B-01",
+    "paginas": [
+      1
+    ],
+    "tipo": "infográfico de advocacy",
+    "achado": "NVIC compara calendários1983/2023: alega22doses/7vacinas até6 anos e24/7 até18 em1983, contra52/15 e72/17 em2023.",
+    "limite": "Não é documento autoral do CDC nem avaliação independente de contagem/segurança; nenhuma preparação-alvo."
+  },
+  {
+    "ID": "PDF10B-02",
+    "paginas": [
+      1,
+      13
+    ],
+    "tipo": "parecer de política alimentar, com75referências",
+    "achado": "Proposta1 pound manteiga/mês e restrições a fórmula de soja, baseada em argumentação nutricional/citações.",
+    "limite": "Sem ensaio próprio de caldo; doses de fórmula infantil ou argumentos de saúde não viram receitas."
+  },
+  {
+    "ID": "PDF10B-03",
+    "paginas": [
+      1,
+      4
+    ],
+    "tipo": "depoimento oral de advocacy",
+    "achado": "Sugestão spoonful gordura em sopa/ensopado e metas dietéticas35–40%gordura/≤10%açúcar adicionado.",
+    "limite": "Colher sem tamanho; metas dietéticas não dose culinária nem ensaio; três referências citadas não abertas."
+  },
+  {
+    "ID": "PDF10B-04",
+    "paginas": [
+      1,
+      71
+    ],
+    "tipo": "parecer com dois quadros, sete apêndices e206referências",
+    "achado": "Colágeno endógeno, estudos animais, listas de gorduras e listas editoriais de ingredientes/MSG.",
+    "limite": "Sem teste de ingestão de caldo ou análise de gelatina; lista categórica não prova MSG adicionado universal. Comparação de gorduras diverge entre tabela/apêndice, não normalizada."
+  },
+  {
+    "ID": "PDF10B-05",
+    "paginas": [
+      1,
+      57
+    ],
+    "tipo": "parecer distinto com dois quadros, seis apêndices e143referências",
+    "achado": "Temas parcialmente sobrepostos ao parecer agosto, mas SHA/estrutura/referências diferentes.",
+    "limite": "Leitura exata própria; não importar apêndice VII/MSG do objeto04. Colágeno/animais não ensaio humano de caldo."
+  },
+  {
+    "ID": "PDF10B-06",
+    "paginas": [
+      1,
+      50
+    ],
+    "tipo": "comentário regulatório, revisão argumentativa",
+    "achado": "Contesta seleção Solae de estudos soja/câncer; inclui células, animais, biomarcadores e observacionais humanos. Sopas são categorias de exposição.",
+    "limite": "Não foram lidos os originais externos; categorias sem base específica/controle de sal/temperatura não permitem atribuir efeitos a caldo. Resultados nulos também preservados."
+  },
+  {
+    "ID": "PDF10B-07",
+    "paginas": [
+      1,
+      2
+    ],
+    "tipo": "depoimento oral de advocacy",
+    "achado": "Defende gorduras tradicionais e livros da própria autora.",
+    "limite": "Possível interesse editorial/comercial declarado no texto; não é ensaio ou fórmula de caldo."
+  },
+  {
+    "ID": "PDF10B-08",
+    "paginas": [
+      1,
+      31
+    ],
+    "tipo": "réplica regulatória com referências e blocos de estudos citados",
+    "achado": "Estudos de soja/isoflavonas com desfechos diferentes; efeitos de animais/células e biomarcadores não iguais a incidência de câncer.",
+    "limite": "NDMA1.5/1.4ppb diverge internamente; unidades23/10mg/g de isoflavonas preservadas sem corrigir. Dieta/exposição não receita nem limite nosso."
+  },
+  {
+    "ID": "PDF10B-09",
+    "paginas": [
+      1,
+      64
+    ],
+    "tipo": "petição/revisão argumentativa com bibliografia e resumos citados",
+    "achado": "AHA/AHRQ heterogeneidade, efeitos lipídicos modestos, resultados favoráveis/desfavoráveis e hipóteses mecanísticas.",
+    "limite": "p21–22 propõe mecanismo carcinogênico, mas o estudo Duane citado p26–27 descreve método capaz de detectar menos de35ng/g e nenhum composto detectado nas amostras relatadas, com conclusão contrária à hipótese. Resultado negativo preservado, sem converter não detecção em concentração zero. Ratos/células/infantes não prova de caldo em adultos. Erratum Persky AJCN2002;76:695 listado, não consultado externamente."
+  },
+  {
+    "ID": "PDF10B-10",
+    "paginas": [
+      1,
+      128
+    ],
+    "tipo": "revista multi-autoral: editorial, cartas, resenhas, ciência secundária, publicidade",
+    "achado": "Caldos no arroz/fitato/GAPS e em publicidade; gelatina no diagrama de oxalatos; tutano em relato etnográfico.",
+    "limite": "Nenhum ensaio humano original de caldo ou teor laboratorial do alimento-alvo apresentado. Relatos familiares, diagramas e anúncios não validam causalidade. Autores de seções também anunciam serviços; não inferir financiamento oculto de estudos."
+  },
+  {
+    "ID": "PDF10B-10",
+    "paginas": [
+      15
+    ],
+    "tipo": "correção/retração mencionada no próprio periódico",
+    "achado": "Comentário registra retração do artigo Wakefield/Lancet1998 e retirada de artigo NeuroToxicology.",
+    "limite": "Registrar status mencionado, sem promover material retraído como prova; alegação editorial de pressão industrial não verificada aqui."
+  },
+  {
+    "ID": "PDF10B-10",
+    "paginas": [
+      28,
+      39
+    ],
+    "tipo": "revisão editorial Ramiel Nagel,67referências",
+    "achado": "Métodos de fitato com percentuais reduzidos/remanescentes, tempos/temperaturas e quadros.",
+    "limite": "Não recalcular nutrientes de caldo a partir de grãos; arroz1250 com sobrescrito9 não12509. Figura6 eixo tempo sem unidade. Figura7 título mg/100g não torna coluna Calories em mg."
+  },
+  {
+    "ID": "PDF10B-10",
+    "paginas": [
+      40,
+      47
+    ],
+    "tipo": "hipóteses bioquímicas, relatos clínicos secundários e interesse comercial",
+    "achado": "William Shaw apresenta diagrama Protein/Gelatin e vias de oxalato; serviços Great Plains Laboratory promovidos.",
+    "limite": "Sem dose ou ensaio humano de ingestão de caldo/gelatina, sem prova de toxicidade geral do alimento. Potliquor vegetal difere de caldo de ossos."
+  },
+  {
+    "ID": "PDF10B-10",
+    "paginas": [
+      48,
+      53,
+      55,
+      56,
+      57,
+      58,
+      63,
+      67,
+      70,
+      91,
+      92
+    ],
+    "tipo": "relato pessoal / homeopatia / resenhas / galeria infantil",
+    "achado": "Histórias de melhora, cura ou desenvolvimento em dietas multicomponentes.",
+    "limite": "Sem grupo comparador ou atribuição causal; excluir identificadores, fotos e protocolos clínicos/infantis operacionais dos derivados."
+  },
+  {
+    "ID": "PDF10B-10",
+    "paginas": [
+      78,
+      79
+    ],
+    "tipo": "ensaio humano de isoflavonas resumido secundariamente e comentário",
+    "achado": "34homens,12semanas cruzadas,116mg/dia por6semanas por intervenção; melhora memória espacial, sem efeitos em outros domínios relatados.",
+    "limite": "Feminização é interpretação retórica, não desfecho observado. Isoflavonas não caldo/gelatina; artigo original não lido."
+  },
+  {
+    "ID": "PDF10B-10",
+    "paginas": [
+      104,
+      128
+    ],
+    "tipo": "publicidade e financiamento institucional",
+    "achado": "Caldos/produtos/serviços/equipamentos e associações pagos; alguns nutrientes/lotes mencionados em anúncios.",
+    "limite": "Sem novos laudos lidos; não igualar anúncios de2010 aos44PDFs analíticos por marca/título. Preços/embalagens/capacidades não doses, rendimentos ou segurança."
+  }
+]

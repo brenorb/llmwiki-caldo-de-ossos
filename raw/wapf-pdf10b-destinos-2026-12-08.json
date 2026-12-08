@@ -1,0 +1,37 @@
+{
+  "regra": "Destinos citados, ainda não examinados neste lote. Não transferir leitura por título, autor ou alias.",
+  "selecionados": [
+    {
+      "ID": "PDF10B-10",
+      "pagina": 120,
+      "URL": "http://alaska.fws.gov/asm/fisreportdetail.cfm?fisrep=21",
+      "titulo": "Fish That We Eat / Iqaluich Niginaqtuat",
+      "autor": "Anore Paniyauraq Jones",
+      "alcance_anunciado": "341 páginas e mais de100imagens; não verificado no destino",
+      "estado": "Somente anúncio lido; livro não adquirido/lido neste lote."
+    },
+    {
+      "ID": "PDF10B-10",
+      "pagina": 123,
+      "titulo": "Traditional Food Preparation Techniques II",
+      "autor": "Maureen Diaz",
+      "alcance_anunciado": "4discos; parteI também anunciada",
+      "estado": "Anúncio visual inteiro lido; DVDs não vistos/transcritos."
+    },
+    {
+      "ID": "PDF10B-10",
+      "pagina": 112,
+      "URL": "www.ChesapeakeGardens.com/buy",
+      "titulo": "caldos/sopas anunciados",
+      "estado": "Anúncio visual inteiro lido; página de compra não aberta."
+    },
+    {
+      "ID": "PDF10B-10",
+      "pagina": 111,
+      "URL": "www.uswellnessmeats.com",
+      "titulo": "marrow bone stock e outros produtos anunciados",
+      "estado": "Anúncio visual inteiro lido; site não aberto."
+    }
+  ],
+  "obras_e_bibliografias": "Listas bibliográficas internas foram lidas. Nenhum artigo, livro, DVD, página comercial ou recurso de conferência se torna lido por estar citado."
+}

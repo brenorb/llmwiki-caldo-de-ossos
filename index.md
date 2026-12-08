@@ -8,6 +8,8 @@
 
 ### Cozinha
 
+- [Molho, mingau, smoothie e menções de caldo nos dez PDFs PDF10b](wiki/temas/receitas-wapf-pdf10b.md)
+
 - [Galinha velha para caldo, ovos e fermentados nos quinze textos ES15c](wiki/temas/receitas-wapf-audio-es15c.md)
 - [Reparos155/136: usos incompletos e separação de compostagem/combustível](wiki/temas/receitas-wapf-reparo-es155136.md)
 
@@ -446,3 +448,5 @@
 
 - [WAPF A173:corpos completos e fechamento exato da seleção negativa1022](wiki/fontes/wapf-health-sem-hits-a173.md)
 - [Caldo, fermentados e receitas adjacentes, originais e carboidratos: cadernoA173](wiki/temas/receitas-wapf-sem-hits-a173.md)
+
+- [Dez PDFs WAPF: Spring 2010, pareceres e limites do lote10b](wiki/fontes/wapf-pdf10b-leitura.md)

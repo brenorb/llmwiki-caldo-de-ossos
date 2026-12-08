@@ -377,3 +377,6 @@
 - [Limites clínicos e sanitários das alegações C123](wiki/fontes/wapf-health-corpos-c123-critico.md)
 
 - [Wise Traditions249:osso suíno, paleo/keto e relatos familiares sem efeito isolado de caldo](wiki/fontes/wapf-audio-en249-leitura.md)
+
+- [Mark Sisson na Instant Pot:catálogo fixo de oito páginas, versões e revisão](wiki/fontes/mark-instantpot-receitas8.md)
+- [Oito fichas Instant Pot:caldos, cogumelos, mexilhões, frango e outras opções keto](wiki/temas/receitas-mark-instantpot8.md)

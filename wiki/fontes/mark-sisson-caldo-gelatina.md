@@ -231,3 +231,7 @@ Elle Russ entrevista os dois convidados; nenhuma fala temática foi estabelecida
 A [conciliação das mídias em26/11](mda-midias-reconciliacao196.md) mantém144 leituras incrementais e mostra que as flags antigas de pendência não indicam novosTXT disponíveis. Inventaria196IDsMDA,15falhas de acesso e vazios com revisão visual amostrada, sem declarar todo o canal visto. A união de seteXML conserva1.140GUIDs, inclusive dois omitidos noTSV histórico; são metadados, não novas entrevistas lidas. PrimalKitchen, atribuição deSisson e equivalência de edições ficam separados. Nenhuma receita ou conclusão clínica nova foi inferida dessa conciliação.
 
 A [revalidação atual dos34 paresRSS](mark-rss-acesso34.md) conferiu todas as páginas/enclosures originais em26/11:102 testesGET/HEAD/Range, todos404HTML, sem áudio ou novaASR. Participação deSisson descrita em33metadados arquivados não é confirmação por áudio atual. As leituras de edições relacionadas permanecem separadas; ausência nessesURLs não foi ampliada à internet inteira.
+
+## Catálogo atual da Instant Pot
+
+Foram lidos integralmente os oito corpos editoriais enumerados na etiqueta oficial de Sisson, com revisão independente. [Nota, inventário e limites](mark-instantpot-receitas8.md). As versões de cogumelos/pho já conhecidas permanecem distintas; a atribuição original de Brad Kearns foi preservada. Essa etapa não amplia por associação a leitura do livro inteiro ou do histórico MDA.

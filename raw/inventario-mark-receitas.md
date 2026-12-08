@@ -1006,3 +1006,7 @@ A [nota de reconciliação](../wiki/fontes/mda-midias-reconciliacao196.md) prese
 Os seteXML locais reparseados produzem **1.140GUIDs**; o arquivo histórico tem1.000 e oTSV parseia998, omitindo43aeade958bace33bb793648764dbfc2 e a6ac81d06fdcc79ff8febbc6ba5045b6. O [inventário completo](mark-rss-uniao1140-2026-11-26.json) conserva todos, sem contar catálogo como leitura. As34candidaturas históricas, remissõesPK e lacunas de equivalência ficam enumeradas na nota/JSON, sem substituir entrevistas distintas ou atribuir o canal inteiro aSisson. Os errosHTTP são históricos e não foram retestados nesta auditoria.
 
 Os [34 pares históricosRSS](../wiki/fontes/mark-rss-acesso34.md) tiveram depois revalidação pública atual em26/11, separada da conciliação:102 testes lógicosGET/HEAD/Range resultaram404, sem áudio obtido. Isso preserva as lacunas porURL/edição, sem inferir falta de fala, silêncio ou ausência em toda a internet.
+
+## 2026-12-08 · Catálogo oficial Mark Sisson/Instant Pot
+
+Nova busca localizou oito URLs no grid da etiqueta oficial do autor, com noveHTMLs arquivados e os oito corpos completos lidos por principal/revisor independente. [Inventário8 com hashes/faixas](mark-instantpot-leitura8-2026-12-08.json) · [Fichas e diferenças](../wiki/temas/receitas-mark-instantpot8.md). Cogumelos/pho já tinham fórmulas na wiki; não se somam como receitas independentes. A leitura cobre341linhas/24.302caracteres, sem imagens, manual ou livro inteiro.

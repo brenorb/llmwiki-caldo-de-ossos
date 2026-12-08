@@ -1322,3 +1322,7 @@ As [instruções de ingestão](AGENTS.md) agora nomeiamfscript em modo textual b
 ## [2026-12-08] ingestão | EN249, osso suíno e relatos paleo/keto
 
 Lida a íntegra textual do [EN249](wiki/fontes/wapf-audio-en249-leitura.md):551linhas/47.988caracteres,20blocos já processados, quatro hashes reconferidos. O método parcial de osso suíno preserva lacunas; relatos familiares e publicidade ficam separados de eficácia clínica. Nenhum nome de criança foi reproduzido. Cobertura55GUIDs/58versões, sem retranscrição ou escuta integral.
+
+## [2026-12-08] ingestão | Oito versões Mark Sisson na Instant Pot
+
+Lidos oito corpos completos do [catálogo oficial](wiki/fontes/mark-instantpot-receitas8.md),341linhas/24.302caracteres, com revisão independente. As [fichas](wiki/temas/receitas-mark-instantpot8.md) incorporam qualificadores, alternativas e medidas faltantes no rascunho, preservam o crédito Brad Kearns e as inconsistências de porco/óleo/tempos. Cogumelos/pho não são receitas novas por endereço; não houve importação de macros de outras versões.17hashes principais e16independentes conferidos; sem leitura de imagens/livros/manuais.

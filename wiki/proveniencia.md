@@ -287,3 +287,7 @@ O [C123](fontes/wapf-health-corpos-c123.md) acrescenta95editoriais/28secundário
 ## Leitura integral EN249
 
 A [nota EN249](fontes/wapf-audio-en249-leitura.md) cobre551linhas/47.988caracteres, quatro hashes reconferidos e corpo inteiro com anúncios/final. O osso suíno reaproveitado é método parcial; “vários dias” não vira conservação validada. Relatos familiares e publicidade não foram promovidos a efeitos do caldo. Nomes das crianças omitidos. Delta55GUIDs/58versões na base426/435, sem novaASR/escuta ou releitura das435.
+
+## Mark/Instant Pot: oito versões atuais
+
+A [nota do catálogo8](fontes/mark-instantpot-receitas8.md) registra aquisição dos noveHTMLs,341linhas/24.302caracteres em oito corpos completos e duas leituras por agentes.17hashes HTML/TXT conferidos pelo principal;16pelo revisor, sem catálogo relido pelo segundo. A revisão recuperou qualificadores e variantes omitidos do primeiro rascunho. Metadados de autoria/data, crédito original, macros de outra versão e unidades ausentes são objetos separados.

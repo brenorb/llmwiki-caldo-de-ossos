@@ -1,0 +1,283 @@
+{
+  "date": "2026-12-08",
+  "catalog": {
+    "key": "catalog",
+    "requested_url": "https://instantpot.com/blogs/recipes/tagged/mark-sisson",
+    "final_url": "https://instantpot.com/blogs/recipes/tagged/mark-sisson",
+    "status": 200,
+    "bytes": 612789,
+    "html_sha256": "2486ee49497797d20e17a9746a83a60b4ecdf9e87d206be41091f933504d32fb",
+    "listed_recipe_urls": [
+      "https://instantpot.com/blogs/recipes/artichokes-with-roasted-garlic-butter",
+      "https://instantpot.com/blogs/recipes/beef-pho",
+      "https://instantpot.com/blogs/recipes/buttery-herbed-mushrooms",
+      "https://instantpot.com/blogs/recipes/garlicky-mussels",
+      "https://instantpot.com/blogs/recipes/lemon-garlic-tomato-walnut-chicken",
+      "https://instantpot.com/blogs/recipes/pulled-pork-burrito-bowls",
+      "https://instantpot.com/blogs/recipes/sausage-and-kale-egg-muffins",
+      "https://instantpot.com/blogs/recipes/strawberry-cupcakes"
+    ],
+    "catalog_scope": "ExactMarkSissongrid;featured unrelated sorbet excluded."
+  },
+  "exact_catalog_recipe_urls": [
+    "https://instantpot.com/blogs/recipes/artichokes-with-roasted-garlic-butter",
+    "https://instantpot.com/blogs/recipes/beef-pho",
+    "https://instantpot.com/blogs/recipes/buttery-herbed-mushrooms",
+    "https://instantpot.com/blogs/recipes/garlicky-mussels",
+    "https://instantpot.com/blogs/recipes/lemon-garlic-tomato-walnut-chicken",
+    "https://instantpot.com/blogs/recipes/pulled-pork-burrito-bowls",
+    "https://instantpot.com/blogs/recipes/sausage-and-kale-egg-muffins",
+    "https://instantpot.com/blogs/recipes/strawberry-cupcakes"
+  ],
+  "saved_editorial_bodies_read": 8,
+  "editorial_body_lines": 341,
+  "editorial_body_characters": 24302,
+  "html_and_body_files_rehashed": 17,
+  "reading_by": "root agent, not human listening or visual inspection",
+  "universe_fixed_before_saved_body_readings": true,
+  "prior_extraction_manifest_sha256": "c26f21ebc7ee8eafd165e3b4dbe49d3eb4729ab605cdb2b29240156219272292",
+  "items": [
+    {
+      "key": "strawberry-cupcakes",
+      "requested_url": "https://instantpot.com/blogs/recipes/strawberry-cupcakes",
+      "final_url": "https://instantpot.com/blogs/recipes/strawberry-cupcakes",
+      "status": 200,
+      "bytes": 451689,
+      "html_sha256": "739e23d87010acb44be829937ce0edf77ddf932cfe392c8ce41c65c5755a16e6",
+      "body_txt_sha256": "4cd000865acf509f81bec55ebcee932837f8880bda03c331cb3f21cb1dc4146f",
+      "body_lines": 48,
+      "body_chars": 2907,
+      "read_status": "whole_saved_editorial_body_read",
+      "canonical": [
+        "https://instantpot.com/blogs/recipes/strawberry-cupcakes"
+      ],
+      "title": "Strawberry Cupcakes",
+      "author_in_structured_metadata": "Mark Sisson",
+      "datePublished_structured": "2024-02-14T14:01:47-05:00",
+      "dateModified_structured": "2025-05-29T17:34:02-04:00",
+      "editorial_credit_original_author": null,
+      "semantic_reading_ranges_inclusive": [
+        [
+          1,
+          48
+        ]
+      ],
+      "proof_kind": "root_agent_semantic_reading",
+      "visible_publication_date": "not displayed in the extracted editorial body; structured date is not original recipe creation date"
+    },
+    {
+      "key": "sausage-and-kale-egg-muffins",
+      "requested_url": "https://instantpot.com/blogs/recipes/sausage-and-kale-egg-muffins",
+      "final_url": "https://instantpot.com/blogs/recipes/sausage-and-kale-egg-muffins",
+      "status": 200,
+      "bytes": 449205,
+      "html_sha256": "3fed03d1923c477e7b4d05b0ca9703d8690c9afc530409bc7cf838da9f047253",
+      "body_txt_sha256": "6db8af3a455e822d25e9f81718f932be2a77375e5775bbca2b6c92580e120898",
+      "body_lines": 40,
+      "body_chars": 2294,
+      "read_status": "whole_saved_editorial_body_read",
+      "canonical": [
+        "https://instantpot.com/blogs/recipes/sausage-and-kale-egg-muffins"
+      ],
+      "title": "Sausage and Kale Egg Muffins",
+      "author_in_structured_metadata": "Mark Sisson",
+      "datePublished_structured": "2024-02-14T14:01:43-05:00",
+      "dateModified_structured": "2025-05-29T17:36:26-04:00",
+      "editorial_credit_original_author": null,
+      "semantic_reading_ranges_inclusive": [
+        [
+          1,
+          40
+        ]
+      ],
+      "proof_kind": "root_agent_semantic_reading",
+      "visible_publication_date": "not displayed in the extracted editorial body; structured date is not original recipe creation date"
+    },
+    {
+      "key": "artichokes-with-roasted-garlic-butter",
+      "requested_url": "https://instantpot.com/blogs/recipes/artichokes-with-roasted-garlic-butter",
+      "final_url": "https://instantpot.com/blogs/recipes/artichokes-with-roasted-garlic-butter",
+      "status": 200,
+      "bytes": 449194,
+      "html_sha256": "d21970d7c8174205ea99158f9d5ba5cfaf4718d22f9a0541871c99acc3f1848a",
+      "body_txt_sha256": "da18d17e2616255966c8b0494f7f03168c3ee14ce2dbb6d9e2aa7e77c4407d0b",
+      "body_lines": 32,
+      "body_chars": 2279,
+      "read_status": "whole_saved_editorial_body_read",
+      "canonical": [
+        "https://instantpot.com/blogs/recipes/artichokes-with-roasted-garlic-butter"
+      ],
+      "title": "Artichokes With Roasted Garlic Butter",
+      "author_in_structured_metadata": "Mark Sisson",
+      "datePublished_structured": "2024-02-14T14:01:32-05:00",
+      "dateModified_structured": "2025-05-29T17:34:35-04:00",
+      "editorial_credit_original_author": null,
+      "semantic_reading_ranges_inclusive": [
+        [
+          1,
+          32
+        ]
+      ],
+      "proof_kind": "root_agent_semantic_reading",
+      "visible_publication_date": "not displayed in the extracted editorial body; structured date is not original recipe creation date"
+    },
+    {
+      "key": "beef-pho",
+      "requested_url": "https://instantpot.com/blogs/recipes/beef-pho",
+      "final_url": "https://instantpot.com/blogs/recipes/beef-pho",
+      "status": 200,
+      "bytes": 454222,
+      "html_sha256": "3c292c392123482cd64d73b4ca1d58e922d414c0bbf2d52cc547453c8486aacd",
+      "body_txt_sha256": "cc14e1d9cac646c38ff0852c579b7bae62d60345489901e618f63d3f76b87717",
+      "body_lines": 49,
+      "body_chars": 3759,
+      "read_status": "whole_saved_editorial_body_read",
+      "canonical": [
+        "https://instantpot.com/blogs/recipes/beef-pho"
+      ],
+      "title": "Beef Pho",
+      "author_in_structured_metadata": "Mark Sisson",
+      "datePublished_structured": "2024-02-14T14:01:28-05:00",
+      "dateModified_structured": "2025-05-29T17:34:03-04:00",
+      "editorial_credit_original_author": null,
+      "semantic_reading_ranges_inclusive": [
+        [
+          1,
+          49
+        ]
+      ],
+      "proof_kind": "root_agent_semantic_reading",
+      "visible_publication_date": "not displayed in the extracted editorial body; structured date is not original recipe creation date"
+    },
+    {
+      "key": "garlicky-mussels",
+      "requested_url": "https://instantpot.com/blogs/recipes/garlicky-mussels",
+      "final_url": "https://instantpot.com/blogs/recipes/garlicky-mussels",
+      "status": 200,
+      "bytes": 448386,
+      "html_sha256": "07490248bec4bd613aa25686f98bb12e4085e8297600d0397086f5ead705b057",
+      "body_txt_sha256": "224267b80cb9c8fb4e52cd9650db2ba69fc84d9b0728e7b91f58cc18251b35d5",
+      "body_lines": 34,
+      "body_chars": 2235,
+      "read_status": "whole_saved_editorial_body_read",
+      "canonical": [
+        "https://instantpot.com/blogs/recipes/garlicky-mussels"
+      ],
+      "title": "Garlicky Mussels",
+      "author_in_structured_metadata": "Mark Sisson",
+      "datePublished_structured": "2024-02-14T14:01:14-05:00",
+      "dateModified_structured": "2025-05-29T17:35:01-04:00",
+      "editorial_credit_original_author": null,
+      "semantic_reading_ranges_inclusive": [
+        [
+          1,
+          34
+        ]
+      ],
+      "proof_kind": "root_agent_semantic_reading",
+      "visible_publication_date": "not displayed in the extracted editorial body; structured date is not original recipe creation date"
+    },
+    {
+      "key": "lemon-garlic-tomato-walnut-chicken",
+      "requested_url": "https://instantpot.com/blogs/recipes/lemon-garlic-tomato-walnut-chicken",
+      "final_url": "https://instantpot.com/blogs/recipes/lemon-garlic-tomato-walnut-chicken",
+      "status": 200,
+      "bytes": 451854,
+      "html_sha256": "a2225c73dff78506a3bde190e9e76d368c97298dad050ddf5d69240e3efa47c6",
+      "body_txt_sha256": "0bfe63427b93f66e0fe6d4238001f58ff3039861052b3154e0f55e93d32e2673",
+      "body_lines": 38,
+      "body_chars": 2789,
+      "read_status": "whole_saved_editorial_body_read",
+      "canonical": [
+        "https://instantpot.com/blogs/recipes/lemon-garlic-tomato-walnut-chicken"
+      ],
+      "title": "Lemon Garlic Tomato Walnut Chicken",
+      "author_in_structured_metadata": "Mark Sisson",
+      "datePublished_structured": "2024-02-14T14:01:10-05:00",
+      "dateModified_structured": "2025-05-29T17:34:32-04:00",
+      "editorial_credit_original_author": "Brad Kearns",
+      "semantic_reading_ranges_inclusive": [
+        [
+          1,
+          38
+        ]
+      ],
+      "proof_kind": "root_agent_semantic_reading",
+      "visible_publication_date": "not displayed in the extracted editorial body; structured date is not original recipe creation date"
+    },
+    {
+      "key": "buttery-herbed-mushrooms",
+      "requested_url": "https://instantpot.com/blogs/recipes/buttery-herbed-mushrooms",
+      "final_url": "https://instantpot.com/blogs/recipes/buttery-herbed-mushrooms",
+      "status": 200,
+      "bytes": 449578,
+      "html_sha256": "a31d5d137f64601234fdf239fb02ffadc7204501dc8ed2b565a4319f28b92fe0",
+      "body_txt_sha256": "eb714685f53eeba16be67627ca525106095748856e78f9b2870aa533d6b80be2",
+      "body_lines": 38,
+      "body_chars": 2351,
+      "read_status": "whole_saved_editorial_body_read",
+      "canonical": [
+        "https://instantpot.com/blogs/recipes/buttery-herbed-mushrooms"
+      ],
+      "title": "Buttery Herbed Mushrooms",
+      "author_in_structured_metadata": "Mark Sisson",
+      "datePublished_structured": "2024-02-14T14:01:02-05:00",
+      "dateModified_structured": "2025-04-25T12:44:42-04:00",
+      "editorial_credit_original_author": null,
+      "semantic_reading_ranges_inclusive": [
+        [
+          1,
+          38
+        ]
+      ],
+      "proof_kind": "root_agent_semantic_reading",
+      "visible_publication_date": "not displayed in the extracted editorial body; structured date is not original recipe creation date"
+    },
+    {
+      "key": "pulled-pork-burrito-bowls",
+      "requested_url": "https://instantpot.com/blogs/recipes/pulled-pork-burrito-bowls",
+      "final_url": "https://instantpot.com/blogs/recipes/pulled-pork-burrito-bowls",
+      "status": 200,
+      "bytes": 462187,
+      "html_sha256": "3549af150097b34e50471b14e07bd057f38072e1edb6e7e162aa677afbbf332f",
+      "body_txt_sha256": "0eee147ff43e199cdaae1a0cbb0e17a95f07198f00e4f5642f0cc01480a03e38",
+      "body_lines": 62,
+      "body_chars": 5688,
+      "read_status": "whole_saved_editorial_body_read",
+      "canonical": [
+        "https://instantpot.com/blogs/recipes/pulled-pork-burrito-bowls"
+      ],
+      "title": "Pulled Pork Burrito Bowls",
+      "author_in_structured_metadata": "Mark Sisson",
+      "datePublished_structured": "2024-02-14T14:00:57-05:00",
+      "dateModified_structured": "2025-05-29T17:34:01-04:00",
+      "editorial_credit_original_author": null,
+      "semantic_reading_ranges_inclusive": [
+        [
+          1,
+          62
+        ]
+      ],
+      "proof_kind": "root_agent_semantic_reading",
+      "visible_publication_date": "not displayed in the extracted editorial body; structured date is not original recipe creation date"
+    }
+  ],
+  "limits": [
+    "Exact eight recipe URLs listed in current officialMarkSissongrid; not allMarkhistory or wholeInstantPotsite.",
+    "Main editorial bodies fromRecipeDetails through notes/share read; menus/footer excluded. About-chef credit separately checked via page/JSON-LD metadata.",
+    "Two formulas already represented from MDA/book excerpts; source versions do not establish eight new independent recipes.",
+    "No recipe images, external linked books, wholecookbook or device manual newly read.",
+    "No measured clinical effects or broth composition assay.",
+    "Pork page concatenates bowls/reheat alternatives and a separate rawpork preparation with inconsistent oil/timing fields."
+  ],
+  "independent_review": {
+    "all8_saved_bodies_read": true,
+    "HTML_TXT_hashes_revalidated": 16,
+    "proof_manifest_sha256": "0c1bc62f18808939b040118f492e101a7c6c07a4a42401012941bb4fff54ab53",
+    "review_sha256": "1b241e72c1c909014d01717f010272867bc409bcb9a30d6d5fc21244d4dcb2d5",
+    "eight_record_review_sha256": "f5852c17833e403d51c3867830e82cd68558f6c93b2100239070a99f8f39deaa",
+    "corrected_draft_sha256": "428ecbc47eb654c84c06edf9eeb5c94cfc29eeffa4b973b22375e6a833bdea7e",
+    "limits": "Main body text only; no images/books/manual read. Root reviewed complete corrected draft and review; final editorial compression preserves quantified facts."
+  },
+  "public_recipe_notebook_sha256": "e1e37092fa7e2c3405d2af665ab620e41601966116121a47db3057887d143dc5"
+}

@@ -400,3 +400,7 @@ A [nota C123](../wiki/fontes/wapf-health-corpos-c123.md), o [caderno](../wiki/te
 ## 2026-12-08 · Leitura integral EN249
 
 A [íntegra EN249](../wiki/fontes/wapf-audio-en249-leitura.md) acrescenta umGUID/uma versão lida:55GUIDs/58versões com prova localizada, restando371GUIDs/377versões na base426/435.551linhas/47.988caracteres e quatro hashes reconferidos, sem novaASR. Osso de corte suíno após ensopado é método parcial; relatos familiares são multicomponentes. [Delta](wapf-audio-leituras-delta-en249-2026-12-08.json).
+
+## 2026-12-08 · Busca complementar e oito fichas Mark/Instant Pot
+
+Consultas porgelatin/bonebroth/recipes em MDA, Mark Sisson e WAPF voltaram a localizar fontes WAPF já representadas e balas de kombucha já catalogadas. O resultado oficial Instant Pot permitiu fixar um grid de oito URLs de Sisson, todas adquiridas e lidas no corpo editorial, com revisão independente. [Nota e prova](../wiki/fontes/mark-instantpot-receitas8.md). O resultado de busca e a leitura desse grid não significam que toda a web ou obra foi coberta.

@@ -1294,3 +1294,7 @@ A [conciliação125](raw/wapf-health-comentarios125-conciliacao-2026-12-08.json)
 ## [2026-12-08] ingestão |Caldo de ganso:ficha e rendimentos distintos
 
 Lidas [22linhas do artigo](wiki/fontes/wapf-goose-stock.md),5.871caracteres, dois hashes e identidade6307conferidos. [Ficha](wiki/temas/receita-wapf-goose-stock.md) mantém½cupvinagre, vegetais/aromáticos e4–24h, água/rendimento não padronizados. Gordura/pele têm rendimentos próprios; salame estragado e vocabulário goose/duck foram mantidos. URL adicional disjunta das133negativas publicadas:134emescopos declarados; integrante daC123, sem dupla contagem futura.
+
+## [2026-12-08] ingestão | Medidas de castanhas e chá com stevia
+
+Acrescentadas [duas fichas culinárias](wiki/temas/receitas-wapf-stevia.md), corrigindo uma omissão de extração: as medidas estavam no artigo. Conferidos o trecho97–111 e a página59 do PDF oficial; a escala de “300 graus” continua ausente. Mantidos stevia verde, variantes e rendimentos desconhecidos. O registro não declara leitura integral da revista nem incrementa a cobertura de artigos. A instrução de ingestão agora exige distinguir medidas não extraídas de medidas ausentes.

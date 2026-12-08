@@ -555,3 +555,7 @@ O mesmo [caderno complementar](receitas-wapf-medidas-health4.md) agora documenta
 | [Marrow Pasties / Sluberkens](https://www.westonaprice.org/health-topics/food-features/bone-marrow/) | Seis pastéis doces com3oz de tutano, açúcar, passas, canela/gemas e massa de iogurte remetida ao livro. | **Não é low carb estabelecida.** Adoçante pode mudar volume/textura; retirar açúcar não define carboidratos da massa desconhecida ou das passas. [Fórmula/lacunas](receitas-wapf-medidas-health4.md) |
 
 O [caderno textual de50 páginas de podcasts](receitas-wapf-podcast-lote1.md) acrescenta métodos efetivamente narrados e menções incompletas, sem duplicar as receitas dos destinos só anunciados. Inclui quadro de originais, alternativas da fonte e propostas adultas com menos carboidratos.
+
+## Alternativas adjacentes com stevia
+
+As [castanhas com canela e o chá de hibisco](receitas-wapf-stevia.md) têm medidas completas de ingredientes e usam stevia verde em pó. Não levam caldo/gelatina; a temperatura das castanhas permanece sem escala no HTML e no PDF conferido. Sem macros ou classificação keto estabelecida.

@@ -263,3 +263,7 @@ Os [41 comentários C](fontes/wapf-health-comentarios-c41.md) têm íntegra pora
 A [união125](../raw/wapf-health-comentarios125-conciliacao-2026-12-08.json) parte dafilaoriginal125, não apenas dasprovas disponíveis:42A+42B+41C correspondem porURL/ID/SHA, semfaltas/extras/faixas incompletas. Todos125TXT foram re-hasheados; conciliação não cria nova leitura semântica ou125pessoas independentes. Os4flags com prova anterior e demaiscomentários doinventário6.933 permanecem fora dessaunião.
 
 O [caldo de ganso](fontes/wapf-goose-stock.md) teve22linhas inteiras lidas pelo revisor e dois hashes/ID6307/canonical/shortlink conferidos. Ficha mantém todas asmedidas e4–24h, sem volume de água/rendimento ou concentração de vinagre inferidos. Quart de gordura/18polegadas de salame não viraram medidas do caldo. Resultado de salame estragado, divergência goose/duck e crédito final truncado foram preservados; livro/1comentário não lidos. URL é uma daC123, sem nova soma quando ela fechar.
+
+## Conferência focal de receitas com stevia
+
+A [nota de Allbritton](fontes/wapf-zapping-sugar-receitas.md) corrige a extração de duas receitas adjacentes e separa releitura focal do HTML, exame visual da página59 e extração mecânica das116 páginas do PDF. “300 graus” permanece sem escala. Esta conferência não aumenta a contagem de corpos integralmente lidos.

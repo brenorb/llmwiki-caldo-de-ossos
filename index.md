@@ -8,6 +8,8 @@
 
 ### Cozinha
 
+- [Castanhas com canela e chá de hibisco: stevia e medidas originais](wiki/temas/receitas-wapf-stevia.md)
+
 - [Caldo na medicina chinesa, evidência e receita de costela com daikon](wiki/temas/medicina-chinesa.md)
 - [Receitas de caldo e gelatina de Mark’s Daily Apple](wiki/temas/receitas-mark-sisson.md)
 - [Receitas da Weston A. Price Foundation, com caldo, gelatina e adaptações](wiki/temas/receitas-wapf-catalogo.md)
@@ -56,6 +58,8 @@
 - [Seis novas leituras de textos ASR da WAPF](raw/wapf-leitura-integral-6-2026-11-25.json), com [revisão integral ES144](raw/wapf-revisao-es144-2026-11-25.json) e [conferência localizada EN165](raw/wapf-revisao-en165-2026-11-25.json)
 
 ## Notas de fonte
+
+- [Allbritton · Receitas com stevia e conferência da página59](wiki/fontes/wapf-zapping-sugar-receitas.md)
 
 - [Condroitina, melanina e referências de Seneff: resumos e limites](wiki/fontes/seneff-2011-cadeia-melanina.md)
 

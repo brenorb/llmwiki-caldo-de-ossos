@@ -1,0 +1,48 @@
+{
+  "date": "2026-12-08",
+  "article_url": "https://www.westonaprice.org/health-topics/childrens-health/zapping-sugar-cravings/",
+  "title": "Zapping Sugar Cravings",
+  "author": "Jen Allbritton",
+  "web_displayed_date": "2011-01-20",
+  "journal_issue": "Winter 2010",
+  "article_text_sha256": "a5bb14a125af77edea2ab3915e649fbfaf35335cae47f2c7b30081d296c6fc82",
+  "root_focal_reading_lines_inclusive": [
+    [
+      97,
+      111
+    ]
+  ],
+  "whole_article_reread_by_root": false,
+  "whole_article_reading": "Separate A124 agent packet; this focal check adds zero article bodies to coverage.",
+  "pdf": {
+    "url": "https://www.westonaprice.org/wp-content/uploads/Winter2010small.pdf",
+    "sha256": "99e02e04212f37a3aa841595e9485da2816556efdb6790c6bb1cf5c3069c7bbb",
+    "bytes": 17958129,
+    "http_status": 200,
+    "total_physical_pages": 116,
+    "visually_read_physical_pages": [
+      59
+    ],
+    "printed_page": 59,
+    "render_sha256": "128108703dc2b5d60b9b29b1f1425e4ab4516b135f1d7a8ef7c7bff0140fb40f",
+    "mechanical_layout_text_sha256": "7568ea534076b4449ea0ce70134aa2e5681a495fc722a0ab59684eed71a5d84f",
+    "all_pages_semantically_read": false
+  },
+  "unit_check": {
+    "source_literal": "300 degrees",
+    "scale": "not specified in either inspected HTML passage or printed recipe on page 59",
+    "fahrenheit_or_celsius_inferred": false
+  },
+  "culinary_scope": [
+    "Cinnamo-Nuts",
+    "Pucker-up Red Tea"
+  ],
+  "limits": [
+    "Adjacent sweetener recipes, without broth or gelatin.",
+    "Crispy-nut preprocessing and referenced fermented-drink recipes in Nourishing Traditions were not read here.",
+    "Four cups is initial water, not final diluted tea yield.",
+    "Sugar table uses 4.5 teaspoons per one-third cup of Jell-O; this is neither 4.5 grams nor a protein assay.",
+    "No macros, serving counts or clinical efficacy inferred.",
+    "Public record contains metadata and original synthesis, not the journal PDF, page image or full article."
+  ]
+}

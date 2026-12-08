@@ -581,3 +581,7 @@ O [caderno B173](receitas-wapf-sem-hits-b173.md) diferencia caldo de ossos nas t
 Os [seis anexos e notas](receitas-wapf-anexos-a.md) acrescentam caldo de frango com vinagre/2–24h, patê que continua entrePartesI/II e custard de tutano para4porções, com escala de300graus ausente. Menções históricas e ingredientes de suplementos permanecem separados das receitas e da composição de caldo.
 
 O [cadernoA173](receitas-wapf-sem-hits-a173.md) preserva menções dinamarquesas de caldo/fundo e receitas adjacentes de biltong, mandioca, sangue/colostro, fermentados e maple. Açúcar/amido e unidades incertas continuam nos originais; propostas de menos carboidratos estão identificadas como não testadas. Estévia não é substituto demonstrado do açúcar-substrato da fermentação.
+
+## Vinagres, chucrute e outras possibilidades nos ASRs espanhóis
+
+Os cadernos de [caldos, vinagres e aproveitamentos](receitas-wapf-audio-es15.md) e [chucrute, pão, stevia, sorvete e molho](receitas-wapf-audio-es18.md) preservam medidas e lacunas por versão. Há vinagreta de partes iguais, chucrute com 20 g de sal por 1 kg de repolho e um dip com cream cheese ou iogurte grego. Pão com caldo é sugestão sem proporção; não recebeu as medidas do pão de outro episódio. Mel, maple, fruta, farinha e acompanhamentos de batata/arroz permanecem identificados; propostas para reduzir açúcar/amido são nossas e não foram testadas. Os processos de conserva citados não foram adotados como protocolos sanitários.

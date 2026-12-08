@@ -67,3 +67,13 @@ O [EN249](../fontes/wapf-audio-en249-leitura.md) inclui relatos familiares de be
 Na [tradução checa C369](../fontes/wapf-health-sem-hits-c173.md), o relato combina caldo/sopa, gorduras, fermentados e outros alimentos. Não há dose definida de caldo ou comparador que isole seu efeito. O texto traduzido não se torna estudo independente por outro idioma; a semana citada é duração de um programa, sem definir tempo de cocção.
 
 No [lote10B](../fontes/wapf-audio-en10b-leituras.md), EN232 atribui ao caldo proteção respiratória, “detox” e redução de rugas, sem teste clínico ou análise do alimento apresentados. EN236 propõe equilíbrio de proteínas ao combinar carne/caldo, sem medição do prato. EN243 descreve almoço histórico com várias intervenções; cartasEN241/240 têm o mesmo limite de atribuição. São alegações/relatos secundários, sem ensaios novos de caldo incorporados por esta leitura; anúncios de órgãos/tutano em cápsulas continuam publicidade.
+
+## Recomendações e relatos nos ASRs espanhóis
+
+| Fonte e contexto | Classe e limite |
+|---|---|
+| [EP183, caldo comprado no lugar de suplemento](../fontes/wapf-audio-es15-leituras.md#culinária-relatos-e-alegações), em contexto digestivo; [EP178, caldo com limão](receitas-wapf-audio-es15.md#ep178--caldo-com-limão), com alegação de melhor absorção proteica. | Recomendação/explicação dos entrevistados, sem ensaio de caldo apresentado, dose ou teor de colágeno medido. Não demonstra superioridade do caldo ao suplemento. |
+| [EP157, caldinho de galo e reintegração de alimentos animais](../fontes/wapf-audio-es18-leituras.md#culinária-relatos-e-alegações). | Relato pessoal com várias mudanças de alimentação; não isola o caldo nem comprova causalidade. Detalhes privados e doses de suplementos foram omitidos. |
+| [EP168, caldo/colágeno em intervenção infantil](receitas-wapf-audio-es18.md#contextos-de-saúde-infância-e-cosmética). | Opinião/alegação em contexto clínico, sem estudo controlado de caldo apresentado. Não originou receita infantil ou recomendação terapêutica da wiki. |
+
+Essas leituras acrescentam registro das alegações e seus contextos; **não acrescentam ensaios clínicos diretos de caldo ou laudos de composição**. Leitura integral do ASR pelo agente não é conferência por escuta.

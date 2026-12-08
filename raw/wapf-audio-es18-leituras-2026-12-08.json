@@ -1,0 +1,1663 @@
+{
+  "data": "2026-12-08",
+  "scope": "quinze textos ES171–157 e três anúncios sem número; whole available saved original_v3 texts, not whole-audio fidelity",
+  "items": [
+    {
+      "item_id": "ES15B00",
+      "guid": "3c250c39-80d2-4d45-be2c-9216ef9874a3",
+      "episode": 171,
+      "version": "original_v3",
+      "title": "171: Producción de alimentos y rescate de saberes milenarios en las chinampas de Xochimilco, con Lucio Usobiaga de Arca Tierra",
+      "author_rss": "Fundación Weston A. Price con Alberto Medina y Anette Ruiz",
+      "publication_date_rss": "Wed, 22 Jul 2026 09:00:00 +0000",
+      "language_catalog": "es",
+      "language_observed_in_saved_text": "Spanish/English mixed",
+      "page_url": "https://sabiastradiciones.libsyn.com/171-chinampas-maestras-un-sistema-milenario-para-producir-alimentos-preservando-ecosistemas-y-biodiversidad-con-lucio-usobiaga-de-arca-tierra",
+      "media_url": "https://traffic.libsyn.com/secure/sabiastradiciones/Ep._171-Entrevista_Lucio_CHINAMPAS2.mp3?dest-id=863873",
+      "page_url_sha256_utf8_exact": "95658bcf3360f177d016ea2c1a7155999cc3e9f494a58f801e3dd08cb5a32e72",
+      "media_url_sha256_utf8_exact": "6caabf12a01c3fc0f89d52d0815a25e3b6768d68bce7182646ed64fa5a666f43",
+      "original4": {
+        "txt": {
+          "sha256": "c5799ca06be33cb82fb1aeaeac7327608528c62494918ef407aa5578d71cffcc",
+          "bytes": 33619
+        },
+        "mp3": {
+          "sha256": "aad042a42ab8144b7e695c02fa449a38529357dbbc0e207b812b5525dd64e036",
+          "bytes": 35673850
+        },
+        "log": {
+          "sha256": "52b220f9e3a236d84f6edefda64aaab65445e8e3ab40e963fc2d5f11521ab0e6",
+          "bytes": 743
+        },
+        "verified": {
+          "sha256": "68a64f883154bc6030581435c7d4e4950222968e566b641988ebaa543a715135",
+          "bytes": 566
+        }
+      },
+      "txt_lines": 240,
+      "txt_chars": 33099,
+      "whole_available_original_v3_txt_read_by_delegated_agent": true,
+      "read_ranges_inclusive": [
+        [
+          1,
+          240
+        ]
+      ],
+      "display_units": [
+        {
+          "local_label": "ES15B00-U1",
+          "range_inclusive": [
+            1,
+            100
+          ],
+          "first_timestamp_text": "00:00:00",
+          "last_timestamp_text": "00:17:06",
+          "numbered_payload_sha256_utf8": "1f4b0708f37a2120b99bb1bda1700454dd9faacff12428f96d7bae9f1e7cb4e0",
+          "actually_displayed_untruncated_and_read": true,
+          "provider_chunk_id": "5387ac"
+        },
+        {
+          "local_label": "ES15B00-U2",
+          "range_inclusive": [
+            101,
+            210
+          ],
+          "first_timestamp_text": "00:17:16",
+          "last_timestamp_text": "00:35:27",
+          "numbered_payload_sha256_utf8": "8c70e73798b13bcad67b2571ef1c0a28907cb72e346e17fb02f631b359e4dd52",
+          "actually_displayed_untruncated_and_read": true,
+          "provider_chunk_id": "c6d674"
+        },
+        {
+          "local_label": "ES15B00-U3",
+          "range_inclusive": [
+            211,
+            240
+          ],
+          "first_timestamp_text": "00:35:29",
+          "last_timestamp_text": "00:38:01",
+          "numbered_payload_sha256_utf8": "bffde7d38ded409b3128bc018df7e89f78615245229deebfd8b37b613d2d4fdb",
+          "actually_displayed_untruncated_and_read": true,
+          "provider_chunk_id": "ad6778"
+        }
+      ],
+      "private_reading_record_sha256": "af236fbcc1ce559d8fda9bc50418c0813481af2995bdeafe81f95aa7fdddffd8",
+      "selection_catalog_sha256": "d16de80bc4063d0ae5f81eccd62d22568faaa96340e278cc6e3fb53f9104a3e6",
+      "selection_table_sha256": "a826d7dfe551b74d5b9663d60c7af6498d2f8ab882d5946ed40b99522d8f5ac6",
+      "prior_exact_proof_in_selection_snapshot": "False",
+      "rss_duration": "38:11",
+      "verified_duration_seconds": 2290.167458,
+      "verified_first_timestamp": "00:00:00",
+      "verified_last_timestamp": "00:38:01",
+      "verified_status_historical": "verified",
+      "whole_audio_listened": false,
+      "new_ASR_in_this_reading_batch": false,
+      "historical_literal_ASR_argv": "Not preserved; not reconstructed as fact."
+    },
+    {
+      "item_id": "ES15B01",
+      "guid": "2111801d-a513-4a86-846d-0c70662066c9",
+      "episode": 170,
+      "version": "original_v3",
+      "title": "170: Los múltiples beneficios de elaborar y consumir pan de masa madre, con Flor Juárez de Somosalvajes",
+      "author_rss": "Fundación Weston A. Price con Alberto Medina y Anette Ruiz",
+      "publication_date_rss": "Wed, 15 Jul 2026 09:00:00 +0000",
+      "language_catalog": "es",
+      "language_observed_in_saved_text": "Spanish/English mixed",
+      "page_url": "https://sabiastradiciones.libsyn.com/170-los-mltiples-beneficios-de-elaborar-y-consumir-pan-de-masa-madre-con-flor-jurez-de-somosalvajes",
+      "media_url": "https://traffic.libsyn.com/secure/sabiastradiciones/Ep._170_-_Flor_Masa_Madre.mp3?dest-id=863873",
+      "page_url_sha256_utf8_exact": "1e8560f239484545c69de77fc333b13fcfcbae0d2bc0a878d416fa4e5d7b6f71",
+      "media_url_sha256_utf8_exact": "23c3ca1e2b3af08b888ad59f0e770f14a9a97a79196d290cf96160b33900475a",
+      "original4": {
+        "txt": {
+          "sha256": "9c45246d206933cad5808f6cfe19f782906c178203ee6e7d6444b0027c2495d1",
+          "bytes": 43185
+        },
+        "mp3": {
+          "sha256": "2442dacffb0f68a6afb37a90aef91bf8c886ce25a3b3cca75d7ac6572f3301ac",
+          "bytes": 38116426
+        },
+        "log": {
+          "sha256": "b13d894962a278115c359c68843c3d084efae6292dd1142716ee6faa6bdeda30",
+          "bytes": 842
+        },
+        "verified": {
+          "sha256": "e5d9c17d474ca0370940c25183d08738af89a821b236ecb18bd63928dea5361b",
+          "bytes": 502
+        }
+      },
+      "txt_lines": 286,
+      "txt_chars": 42599,
+      "whole_available_original_v3_txt_read_by_delegated_agent": true,
+      "read_ranges_inclusive": [
+        [
+          1,
+          286
+        ]
+      ],
+      "display_units": [
+        {
+          "local_label": "ES15B01-U1",
+          "range_inclusive": [
+            1,
+            98
+          ],
+          "first_timestamp_text": "00:00:01",
+          "last_timestamp_text": "00:16:21",
+          "numbered_payload_sha256_utf8": "ee3ad0ea03f98b3b4b19e1f3ea186894053344d25dd904db0c06368693013e66",
+          "actually_displayed_untruncated_and_read": true,
+          "provider_chunk_id": "2d6393"
+        },
+        {
+          "local_label": "ES15B01-U2",
+          "range_inclusive": [
+            99,
+            199
+          ],
+          "first_timestamp_text": "00:16:26",
+          "last_timestamp_text": "00:31:45",
+          "numbered_payload_sha256_utf8": "bbcf582751cdfd226605dfa945f07dd5e834ab185acd324b0a212bb692c28ec3",
+          "actually_displayed_untruncated_and_read": true,
+          "provider_chunk_id": "bc8447"
+        },
+        {
+          "local_label": "ES15B01-U3",
+          "range_inclusive": [
+            200,
+            286
+          ],
+          "first_timestamp_text": "00:32:14",
+          "last_timestamp_text": "00:44:57",
+          "numbered_payload_sha256_utf8": "1d469e670ca0bfa8e6886e770c13defb508b07622b3c2ba76c232a7d02780a6d",
+          "actually_displayed_untruncated_and_read": true,
+          "provider_chunk_id": "d4d340"
+        }
+      ],
+      "private_reading_record_sha256": "fcefc620419498dde71b7c5c0ae4e075a87dced69807aa28b30f6141a188f8ce",
+      "selection_catalog_sha256": "d16de80bc4063d0ae5f81eccd62d22568faaa96340e278cc6e3fb53f9104a3e6",
+      "selection_table_sha256": "a826d7dfe551b74d5b9663d60c7af6498d2f8ab882d5946ed40b99522d8f5ac6",
+      "prior_exact_proof_in_selection_snapshot": "False",
+      "rss_duration": "45:47",
+      "verified_duration_seconds": 2746.387583,
+      "verified_first_timestamp": "00:00:01",
+      "verified_last_timestamp": "00:44:57",
+      "verified_status_historical": "verified",
+      "whole_audio_listened": false,
+      "new_ASR_in_this_reading_batch": false,
+      "historical_literal_ASR_argv": "Not preserved; not reconstructed as fact."
+    },
+    {
+      "item_id": "ES15B02",
+      "guid": "7c64b87d-7eea-4f02-80a6-8d2c0f104b4c",
+      "episode": 169,
+      "version": "original_v3",
+      "title": "169: No todos los panes son iguales, con Flor Juárez de Somosalvajes",
+      "author_rss": "Fundación Weston A. Price con Alberto Medina y Anette Ruiz",
+      "publication_date_rss": "Wed, 08 Jul 2026 09:00:00 +0000",
+      "language_catalog": "es",
+      "language_observed_in_saved_text": "Spanish/English mixed",
+      "page_url": "https://sabiastradiciones.libsyn.com/169-introduccin-a-la-produccin-de-pan-con-flor-jurez-de-somosalvajes",
+      "media_url": "https://traffic.libsyn.com/secure/sabiastradiciones/EP._169_-_Flor_Pan.mp3?dest-id=863873",
+      "page_url_sha256_utf8_exact": "ab2f85e5a25f47882588219fdfdddab87faef8ca4fd19754d194a0081d159bd2",
+      "media_url_sha256_utf8_exact": "537d6146970f7a4ce3d4aa536ea1c8242705ec23e86a6a7c9b605f73a75b2050",
+      "original4": {
+        "txt": {
+          "sha256": "2e94f1e80bf41ce321e1326f4f4ca5a96838f2dda072def8233661be8f44a5f5",
+          "bytes": 42971
+        },
+        "mp3": {
+          "sha256": "a9eb446deeca1445383d8cc80b22586fc87274a4921ecce113bf3f3b22c468db",
+          "bytes": 40044874
+        },
+        "log": {
+          "sha256": "63b534ff7a097b4b13202c924ec8356a3039fbb38331c829ed20aa3fd91550da",
+          "bytes": 843
+        },
+        "verified": {
+          "sha256": "d20c1e7d8f963dca79452c0ccaec3349b617ab4d1f3953a7f7f80a789809de75",
+          "bytes": 435
+        }
+      },
+      "txt_lines": 262,
+      "txt_chars": 42331,
+      "whole_available_original_v3_txt_read_by_delegated_agent": true,
+      "read_ranges_inclusive": [
+        [
+          1,
+          262
+        ]
+      ],
+      "display_units": [
+        {
+          "local_label": "ES15B02-U1",
+          "range_inclusive": [
+            1,
+            83
+          ],
+          "first_timestamp_text": "00:00:01",
+          "last_timestamp_text": "00:16:51",
+          "numbered_payload_sha256_utf8": "61a503f5ff3292bf9693e1ed0802688620a99763d9ab2948d03257e0e65bc4ab",
+          "actually_displayed_untruncated_and_read": true,
+          "provider_chunk_id": "561834"
+        },
+        {
+          "local_label": "ES15B02-U2",
+          "range_inclusive": [
+            84,
+            185
+          ],
+          "first_timestamp_text": "00:17:16",
+          "last_timestamp_text": "00:34:06",
+          "numbered_payload_sha256_utf8": "f062f2baf2bbbb4cdeb87efba151b728678976181645ab81ba32ec1796945d6d",
+          "actually_displayed_untruncated_and_read": true,
+          "provider_chunk_id": "165314"
+        },
+        {
+          "local_label": "ES15B02-U3",
+          "range_inclusive": [
+            186,
+            262
+          ],
+          "first_timestamp_text": "00:34:12",
+          "last_timestamp_text": "00:45:53",
+          "numbered_payload_sha256_utf8": "349e771b8ada6272a96aa976c86d8a6cfad865cd959b9bc5b6f362ef8cd05fde",
+          "actually_displayed_untruncated_and_read": true,
+          "provider_chunk_id": "bafad0"
+        }
+      ],
+      "private_reading_record_sha256": "3e729b0be6115f56c6a41d872cdf7e4a7f11b5f4227880916264edbb0091da2d",
+      "selection_catalog_sha256": "d16de80bc4063d0ae5f81eccd62d22568faaa96340e278cc6e3fb53f9104a3e6",
+      "selection_table_sha256": "a826d7dfe551b74d5b9663d60c7af6498d2f8ab882d5946ed40b99522d8f5ac6",
+      "prior_exact_proof_in_selection_snapshot": "False",
+      "rss_duration": "46:18",
+      "verified_duration_seconds": 2777.417208,
+      "verified_first_timestamp": "00:00:01",
+      "verified_last_timestamp": "00:45:53",
+      "verified_status_historical": "verified",
+      "whole_audio_listened": false,
+      "new_ASR_in_this_reading_batch": false,
+      "historical_literal_ASR_argv": "Not preserved; not reconstructed as fact."
+    },
+    {
+      "item_id": "ES15B03",
+      "guid": "6d1de4f7-da00-4d87-8367-15209e60fc35",
+      "episode": 168,
+      "version": "original_v3",
+      "title": "168: Un acercamiento holístico y esperanzador para entender y manejar el Trastorno del Espectro Autista, con la Dra. Nayra Txasko",
+      "author_rss": "Fundación Weston A. Price con Alberto Medina y Anette Ruiz",
+      "publication_date_rss": "Wed, 24 Jun 2026 09:00:00 +0000",
+      "language_catalog": "es",
+      "language_observed_in_saved_text": "Spanish",
+      "page_url": "https://sabiastradiciones.libsyn.com/ep-168-otro-acercamiento-ms-esperanzador-para-el-trastorno-del-espectro-autista-con-la-dra-nayra-txasko",
+      "media_url": "https://traffic.libsyn.com/secure/sabiastradiciones/Ep._168_-_Nayra_TEA._Part2mp3.mp3?dest-id=863873",
+      "page_url_sha256_utf8_exact": "fd9cdcbd90fdc93da4c8a370113b48b7e9061a23a6c92873e7ab588a1eb53c6c",
+      "media_url_sha256_utf8_exact": "54471efa168da214121bd1a8acc35b48512ff6a8144962f6c9df51b6d753619a",
+      "original4": {
+        "txt": {
+          "sha256": "fb9ce4105bcebd9f8a89f2e6f5a4a1a8ab20131a3891dc33e7d465d3a74e9ca3",
+          "bytes": 64462
+        },
+        "mp3": {
+          "sha256": "a389bf0bb3923093e9d14dd7d138bd4a995b9eaa043eba84f749f9e4962c4a1c",
+          "bytes": 52693138
+        },
+        "log": {
+          "sha256": "82c9ad213a6e3b8364e1e79703aef7750353d539aaf0f862dbb4c96368fcf34e",
+          "bytes": 1068
+        },
+        "verified": {
+          "sha256": "48d479d19128cebc1dba38cc7bbe9c6a227662bafc7fa82407d33a1a6e6095a0",
+          "bytes": 531
+        }
+      },
+      "txt_lines": 465,
+      "txt_chars": 63274,
+      "whole_available_original_v3_txt_read_by_delegated_agent": true,
+      "read_ranges_inclusive": [
+        [
+          1,
+          465
+        ]
+      ],
+      "display_units": [
+        {
+          "local_label": "ES15B03-U1",
+          "range_inclusive": [
+            1,
+            116
+          ],
+          "first_timestamp_text": "00:00:01",
+          "last_timestamp_text": "00:15:41",
+          "numbered_payload_sha256_utf8": "7187e47acf3b7517d871835af04f32bce434081a816dfd6a22a2d190e7d91477",
+          "actually_displayed_untruncated_and_read": true,
+          "provider_chunk_id": "2534ba"
+        },
+        {
+          "local_label": "ES15B03-U2",
+          "range_inclusive": [
+            117,
+            217
+          ],
+          "first_timestamp_text": "00:15:44",
+          "last_timestamp_text": "00:30:35",
+          "numbered_payload_sha256_utf8": "ee001e2fe05dbf445fd740dd282b71acac9b3eaf6932db6c0215168f26598890",
+          "actually_displayed_untruncated_and_read": true,
+          "provider_chunk_id": "d6e12a"
+        },
+        {
+          "local_label": "ES15B03-U3",
+          "range_inclusive": [
+            218,
+            330
+          ],
+          "first_timestamp_text": "00:30:42",
+          "last_timestamp_text": "00:45:03",
+          "numbered_payload_sha256_utf8": "58165b91f0da6d90b8c6ec56eb2c9a68a69cf6e9d8774d292c868acf7a0e315b",
+          "actually_displayed_untruncated_and_read": true,
+          "provider_chunk_id": "e67e02"
+        },
+        {
+          "local_label": "ES15B03-U4",
+          "range_inclusive": [
+            331,
+            444
+          ],
+          "first_timestamp_text": "00:45:08",
+          "last_timestamp_text": "00:58:48",
+          "numbered_payload_sha256_utf8": "24a2a7383888d8e4b32f8780cb886535dd9abb3b6956e42209dd7de7f4181c8e",
+          "actually_displayed_untruncated_and_read": true,
+          "provider_chunk_id": "8b5788"
+        },
+        {
+          "local_label": "ES15B03-U5",
+          "range_inclusive": [
+            445,
+            465
+          ],
+          "first_timestamp_text": "00:58:54",
+          "last_timestamp_text": "01:02:36",
+          "numbered_payload_sha256_utf8": "e384f98d9a6be50a1169aec5f26f56dddfe190914aa011ef0f18cf8db4059060",
+          "actually_displayed_untruncated_and_read": true,
+          "provider_chunk_id": "f8d2e0"
+        }
+      ],
+      "private_reading_record_sha256": "f8209aadcb52faf9823037572a04e82717d26d301d3a7a9b474b59add1ed86f6",
+      "selection_catalog_sha256": "d16de80bc4063d0ae5f81eccd62d22568faaa96340e278cc6e3fb53f9104a3e6",
+      "selection_table_sha256": "a826d7dfe551b74d5b9663d60c7af6498d2f8ab882d5946ed40b99522d8f5ac6",
+      "prior_exact_proof_in_selection_snapshot": "False",
+      "rss_duration": "01:03:21",
+      "verified_duration_seconds": 3800.606146,
+      "verified_first_timestamp": "00:00:01",
+      "verified_last_timestamp": "01:02:36",
+      "verified_status_historical": "verified",
+      "whole_audio_listened": false,
+      "new_ASR_in_this_reading_batch": false,
+      "historical_literal_ASR_argv": "Not preserved; not reconstructed as fact."
+    },
+    {
+      "item_id": "ES15B04",
+      "guid": "79a67def-73b0-413d-b217-5e8ab6fac7ce",
+      "episode": 167,
+      "version": "original_v3",
+      "title": "167: Comprendiendo el Trastorno del Espectro Autista y el acercamiento de la medicina convencional, con la Dra. Nayra Txasko",
+      "author_rss": "Fundación Weston A. Price con Alberto Medina y Anette Ruiz",
+      "publication_date_rss": "Wed, 17 Jun 2026 09:00:00 +0000",
+      "language_catalog": "es",
+      "language_observed_in_saved_text": "Spanish/English mixed",
+      "page_url": "https://sabiastradiciones.libsyn.com/167-el-trastorno-del-espectro-autista-segn-la-medicina-convencional-con-la-dra-nara-txasko",
+      "media_url": "https://traffic.libsyn.com/secure/sabiastradiciones/Ep._167_Nayra_TEA_Part1.mp3?dest-id=863873",
+      "page_url_sha256_utf8_exact": "2b6a1da17bec59e28c450a51a17f2ee996e233a81f0fafb7de1759beaaf93c5b",
+      "media_url_sha256_utf8_exact": "5503c99f6326487ded89921f5be6f2fe5b0bc955b4577d1ce2112100374043ee",
+      "original4": {
+        "txt": {
+          "sha256": "66b86d272122ca62fb19e18e0d573212efbf04e9edf76489579de1dd85d80720",
+          "bytes": 48419
+        },
+        "mp3": {
+          "sha256": "f78771d916be66034f315facf0ef73da201245a2e32d398c295e173930280e8b",
+          "bytes": 42353794
+        },
+        "log": {
+          "sha256": "1e9c07ccb39f0860cf8207edce7e85806cbb5d36b0b51680d1f966c4e6f8dfcc",
+          "bytes": 893
+        },
+        "verified": {
+          "sha256": "1789cc41de6a31a0aaa4a2f1b3420db92272a8706f9168eeae3cfcc1aff35b5d",
+          "bytes": 512
+        }
+      },
+      "txt_lines": 301,
+      "txt_chars": 47561,
+      "whole_available_original_v3_txt_read_by_delegated_agent": true,
+      "read_ranges_inclusive": [
+        [
+          1,
+          301
+        ]
+      ],
+      "display_units": [
+        {
+          "local_label": "ES15B04-U1",
+          "range_inclusive": [
+            1,
+            99
+          ],
+          "first_timestamp_text": "00:00:00",
+          "last_timestamp_text": "00:16:34",
+          "numbered_payload_sha256_utf8": "9d3279b0da8e3a53402c821dd1d4902ba4f141079cf4ced306dfe039fc735500",
+          "actually_displayed_untruncated_and_read": true,
+          "provider_chunk_id": "40904c"
+        },
+        {
+          "local_label": "ES15B04-U2",
+          "range_inclusive": [
+            100,
+            192
+          ],
+          "first_timestamp_text": "00:16:51",
+          "last_timestamp_text": "00:31:57",
+          "numbered_payload_sha256_utf8": "11f0d40f8ecec3b8f608285c33cb0e58fe0960da1cd1641120143230c6e0d3de",
+          "actually_displayed_untruncated_and_read": true,
+          "provider_chunk_id": "e00a98"
+        },
+        {
+          "local_label": "ES15B04-U3",
+          "range_inclusive": [
+            193,
+            282
+          ],
+          "first_timestamp_text": "00:33:02",
+          "last_timestamp_text": "00:48:20",
+          "numbered_payload_sha256_utf8": "26c766d5ede4deec367cdcfab43d0feaf54022815fba31cad831f210e8157b26",
+          "actually_displayed_untruncated_and_read": true,
+          "provider_chunk_id": "8cbec0"
+        },
+        {
+          "local_label": "ES15B04-U4",
+          "range_inclusive": [
+            283,
+            301
+          ],
+          "first_timestamp_text": "00:48:30",
+          "last_timestamp_text": "00:50:08",
+          "numbered_payload_sha256_utf8": "f2a7b84675fbde493bce223cc92ff0a607e904ce45723096a5410ad9ea2a0c02",
+          "actually_displayed_untruncated_and_read": true,
+          "provider_chunk_id": "9eb072"
+        }
+      ],
+      "private_reading_record_sha256": "9a27c5b191508bd5c7367d41e864693eb11522bccce7cf3de1c9dc7179529d7d",
+      "selection_catalog_sha256": "d16de80bc4063d0ae5f81eccd62d22568faaa96340e278cc6e3fb53f9104a3e6",
+      "selection_table_sha256": "a826d7dfe551b74d5b9663d60c7af6498d2f8ab882d5946ed40b99522d8f5ac6",
+      "prior_exact_proof_in_selection_snapshot": "False",
+      "rss_duration": "50:37",
+      "verified_duration_seconds": 3036.487458,
+      "verified_first_timestamp": "00:00:00",
+      "verified_last_timestamp": "00:50:08",
+      "verified_status_historical": "verified",
+      "whole_audio_listened": false,
+      "new_ASR_in_this_reading_batch": false,
+      "historical_literal_ASR_argv": "Not preserved; not reconstructed as fact."
+    },
+    {
+      "item_id": "ES15B05",
+      "guid": "1a5cb37e-fc67-4779-8c1a-eaf2777e411d",
+      "episode": 166,
+      "version": "original_v3",
+      "title": "166: Introducción a las técnicas bromatológicas para conservar alimentos, con Flor Juárez de Somosalvajes",
+      "author_rss": "Fundación Weston A. Price con Alberto Medina y Anette Ruiz",
+      "publication_date_rss": "Wed, 10 Jun 2026 09:00:00 +0000",
+      "language_catalog": "es",
+      "language_observed_in_saved_text": "Spanish/English mixed",
+      "page_url": "https://sabiastradiciones.libsyn.com/166-introduccin-a-las-tcnicas-bromatolgicas-para-conservar-alimentos-con-flor-jurez-de-somosalvajes",
+      "media_url": "https://traffic.libsyn.com/secure/sabiastradiciones/Ep._166_-_Conservas_Flor.mp3?dest-id=863873",
+      "page_url_sha256_utf8_exact": "43e8109d365837eae3dcc99ba3c8ad911da3b10847d6d1f430fe5ffb2013c36e",
+      "media_url_sha256_utf8_exact": "8e8beb7e2f7a0ac9a87f126a56c428d17b1341964ab5f74eeb36ea0b64a33b5d",
+      "original4": {
+        "txt": {
+          "sha256": "1182afea1d910bc9ede67bca25c122066ba512f7afeacf8c4dec5b3d0107a3b6",
+          "bytes": 40774
+        },
+        "mp3": {
+          "sha256": "d6f4fd5bc888c33066d67bad12a94a8b5135d055a0d39faac5ae32154106d0a1",
+          "bytes": 38201170
+        },
+        "log": {
+          "sha256": "f80120f2eabc3a4366b305c59ffb209c4bc6f88552c858e88651fa7160a062c9",
+          "bytes": 818
+        },
+        "verified": {
+          "sha256": "28e4d5fa994f015179ffc8f349c7e832fdd38e7c441977c7a3ae04fca7565cff",
+          "bytes": 506
+        }
+      },
+      "txt_lines": 274,
+      "txt_chars": 40173,
+      "whole_available_original_v3_txt_read_by_delegated_agent": true,
+      "read_ranges_inclusive": [
+        [
+          1,
+          274
+        ]
+      ],
+      "display_units": [
+        {
+          "local_label": "ES15B05-U1",
+          "range_inclusive": [
+            1,
+            99
+          ],
+          "first_timestamp_text": "00:00:01",
+          "last_timestamp_text": "00:17:12",
+          "numbered_payload_sha256_utf8": "b5f6121cd976539b103430d81f09cd78ee6cc5fad0efe6f57032254790736222",
+          "actually_displayed_untruncated_and_read": true,
+          "provider_chunk_id": "5256f9"
+        },
+        {
+          "local_label": "ES15B05-U2",
+          "range_inclusive": [
+            100,
+            199
+          ],
+          "first_timestamp_text": "00:17:23",
+          "last_timestamp_text": "00:33:08",
+          "numbered_payload_sha256_utf8": "15c72bfd6e4a335132d0d52f82a8e2e31c92c3bc903f63bca28896409b9565d0",
+          "actually_displayed_untruncated_and_read": true,
+          "provider_chunk_id": "5bc034"
+        },
+        {
+          "local_label": "ES15B05-U3",
+          "range_inclusive": [
+            200,
+            274
+          ],
+          "first_timestamp_text": "00:33:14",
+          "last_timestamp_text": "00:44:08",
+          "numbered_payload_sha256_utf8": "5cf734a67782d5a3a3f01f8045ec1cc9171010eeb278de7b004788c5b85f265f",
+          "actually_displayed_untruncated_and_read": true,
+          "provider_chunk_id": "b2909e"
+        }
+      ],
+      "private_reading_record_sha256": "c2cb397bc2bea88ffaf9224f2d4c1ef63b0d66d34a209458825f0d0014c9f290",
+      "selection_catalog_sha256": "d16de80bc4063d0ae5f81eccd62d22568faaa96340e278cc6e3fb53f9104a3e6",
+      "selection_table_sha256": "a826d7dfe551b74d5b9663d60c7af6498d2f8ab882d5946ed40b99522d8f5ac6",
+      "prior_exact_proof_in_selection_snapshot": "False",
+      "rss_duration": "44:17",
+      "verified_duration_seconds": 2656.479729,
+      "verified_first_timestamp": "00:00:01",
+      "verified_last_timestamp": "00:44:08",
+      "verified_status_historical": "verified",
+      "whole_audio_listened": false,
+      "new_ASR_in_this_reading_batch": false,
+      "historical_literal_ASR_argv": "Not preserved; not reconstructed as fact."
+    },
+    {
+      "item_id": "ES15B06",
+      "guid": "49948224-a9b6-4aee-8ba6-88af00c84934",
+      "episode": 165,
+      "version": "original_v3",
+      "title": "165: El desierto de México ya comienza a recuperarse tras la reintroducción del bisonte americano, con Gerardo Ruiz Smith de Fundación Pro Cuatro Ciénegas",
+      "author_rss": "Fundación Weston A. Price con Alberto Medina y Anette Ruiz",
+      "publication_date_rss": "Wed, 03 Jun 2026 09:00:00 +0000",
+      "language_catalog": "es",
+      "language_observed_in_saved_text": "Spanish",
+      "page_url": "https://sabiastradiciones.libsyn.com/165-bisontes-parte-2-con-gerardo-ruiz-smith",
+      "media_url": "https://traffic.libsyn.com/secure/sabiastradiciones/Ep._165_-_Gerartdo_Bisontes_PARTE_2.mp3?dest-id=863873",
+      "page_url_sha256_utf8_exact": "bf593618ef4a453bd126f82d1908a865333dc8f51ad2de4420b6bda900735cba",
+      "media_url_sha256_utf8_exact": "8c7e9db4a6e800292827811ddf09103fdbc2c5399a43f968fe63c51e5e67c86a",
+      "original4": {
+        "txt": {
+          "sha256": "63a9dbe05095de54303f098d48274ad60ace6a3e90d078cd164b426df9cb5e63",
+          "bytes": 33287
+        },
+        "mp3": {
+          "sha256": "f036c12a578d63053a5c7715e34b6bb4fe6827aa24ee995bb0994c6af0e77ae3",
+          "bytes": 39724402
+        },
+        "log": {
+          "sha256": "f8ac21df4fd524438d41fd3d56d18c979ef4fd9e8fc84ff19cf95324a7ecd8ed",
+          "bytes": 743
+        },
+        "verified": {
+          "sha256": "ca254e058092d8ac606f91f8a37c3f2e5b46dee913bc1b830134fe2f2aad955b",
+          "bytes": 499
+        }
+      },
+      "txt_lines": 189,
+      "txt_chars": 32717,
+      "whole_available_original_v3_txt_read_by_delegated_agent": true,
+      "read_ranges_inclusive": [
+        [
+          1,
+          189
+        ]
+      ],
+      "display_units": [
+        {
+          "local_label": "ES15B06-U1",
+          "range_inclusive": [
+            1,
+            90
+          ],
+          "first_timestamp_text": "00:00:01",
+          "last_timestamp_text": "00:17:14",
+          "numbered_payload_sha256_utf8": "b531bc0dd1ec6b56ed36f9f07ac9d1e4a62e3225d519c15687d993954be49ae5",
+          "actually_displayed_untruncated_and_read": true,
+          "provider_chunk_id": "a6a1b1"
+        },
+        {
+          "local_label": "ES15B06-U2",
+          "range_inclusive": [
+            91,
+            169
+          ],
+          "first_timestamp_text": "00:17:21",
+          "last_timestamp_text": "00:36:10",
+          "numbered_payload_sha256_utf8": "23b0f7379e2130ddca3427efdbb4a88a5759a0653ebbd69cab97e401489f874a",
+          "actually_displayed_untruncated_and_read": true,
+          "provider_chunk_id": "824c7b"
+        },
+        {
+          "local_label": "ES15B06-U3",
+          "range_inclusive": [
+            170,
+            189
+          ],
+          "first_timestamp_text": "00:36:12",
+          "last_timestamp_text": "00:38:19",
+          "numbered_payload_sha256_utf8": "b736385322bc2dcaf2ae6bf436d134c15c20adb2be174a2c8c6b06d756a213d7",
+          "actually_displayed_untruncated_and_read": true,
+          "provider_chunk_id": "3682f0"
+        }
+      ],
+      "private_reading_record_sha256": "313d71853edcfb59ec942b7c12ff3482a776a83e658494d5b82459b01d9e6b2d",
+      "selection_catalog_sha256": "d16de80bc4063d0ae5f81eccd62d22568faaa96340e278cc6e3fb53f9104a3e6",
+      "selection_table_sha256": "a826d7dfe551b74d5b9663d60c7af6498d2f8ab882d5946ed40b99522d8f5ac6",
+      "prior_exact_proof_in_selection_snapshot": "False",
+      "rss_duration": "38:28",
+      "verified_duration_seconds": 2307.586104,
+      "verified_first_timestamp": "00:00:01",
+      "verified_last_timestamp": "00:38:19",
+      "verified_status_historical": "verified",
+      "whole_audio_listened": false,
+      "new_ASR_in_this_reading_batch": false,
+      "historical_literal_ASR_argv": "Not preserved; not reconstructed as fact."
+    },
+    {
+      "item_id": "ES15B07",
+      "guid": "1fd0f5e9-2e15-412e-a02d-aad47cf0c2bd",
+      "episode": 164,
+      "version": "original_v3",
+      "title": "164: Consecuencias ecológicas y bioculturales de la desaparición del bisonte americano, con Gerardo Ruiz Smith de Fundación Pro Cuatro Ciénegas",
+      "author_rss": "Fundación Weston A. Price con Alberto Medina y Anette Ruiz",
+      "publication_date_rss": "Wed, 27 May 2026 09:00:00 +0000",
+      "language_catalog": "es",
+      "language_observed_in_saved_text": "Spanish/English mixed",
+      "page_url": "https://sabiastradiciones.libsyn.com/164-con-gerardo-ruiz-smith",
+      "media_url": "https://traffic.libsyn.com/secure/sabiastradiciones/Ep._164_-_Gerartdo_Bisontes4Cienegas.mp3?dest-id=863873",
+      "page_url_sha256_utf8_exact": "17eb7774f2786e829e85f2fa117c15f84f9ff39a8d6985e6f29e0a79c649b889",
+      "media_url_sha256_utf8_exact": "a408cc85b47ae49d5ec9d4aa6001fa3a69a5fa21e03d9cfe210dce102895bdd2",
+      "original4": {
+        "txt": {
+          "sha256": "3b50e83185dea872c744921f58ebad67df4a3ac3dd802c0e220c053aea6810f2",
+          "bytes": 39939
+        },
+        "mp3": {
+          "sha256": "35c469e0efabfd48c41e665088316484cb1fb50ef73cf3c3123cb265f7eb41f5",
+          "bytes": 56472034
+        },
+        "log": {
+          "sha256": "b9be0e9d82c69cb1c9b378f17c472094d490a024458d9c07d8612a3fc10d0eac",
+          "bytes": 968
+        },
+        "verified": {
+          "sha256": "829b3c13b175b5d06388eb1e36f325242ce5a70c381dfafa2499d3086dc3147d",
+          "bytes": 471
+        }
+      },
+      "txt_lines": 226,
+      "txt_chars": 39299,
+      "whole_available_original_v3_txt_read_by_delegated_agent": true,
+      "read_ranges_inclusive": [
+        [
+          1,
+          226
+        ]
+      ],
+      "display_units": [
+        {
+          "local_label": "ES15B07-U1",
+          "range_inclusive": [
+            1,
+            77
+          ],
+          "first_timestamp_text": "00:00:00",
+          "last_timestamp_text": "00:22:16",
+          "numbered_payload_sha256_utf8": "91eafba873c8d8373e66c25e44f0261e9a87e9a052f1db7f8258713a18eb79d2",
+          "actually_displayed_untruncated_and_read": true,
+          "provider_chunk_id": "e260e8"
+        },
+        {
+          "local_label": "ES15B07-U2",
+          "range_inclusive": [
+            78,
+            168
+          ],
+          "first_timestamp_text": "00:22:27",
+          "last_timestamp_text": "00:40:44",
+          "numbered_payload_sha256_utf8": "6897518cae9de5485e072f91f278eed276e1fe7fd68de8dfc7c8a593679918fa",
+          "actually_displayed_untruncated_and_read": true,
+          "provider_chunk_id": "3d8efe"
+        },
+        {
+          "local_label": "ES15B07-U3",
+          "range_inclusive": [
+            169,
+            226
+          ],
+          "first_timestamp_text": "00:40:56",
+          "last_timestamp_text": "00:55:22",
+          "numbered_payload_sha256_utf8": "b3534f3e0686eb6b25f7afbe2c5076ea4fbfce7469e5f913da74cbe7890d17d4",
+          "actually_displayed_untruncated_and_read": true,
+          "provider_chunk_id": "2bd321"
+        }
+      ],
+      "private_reading_record_sha256": "ec64dad0df52b8422f5f27c478686757fe9b5c9dcfe78b5911eafe48e4a77e05",
+      "selection_catalog_sha256": "d16de80bc4063d0ae5f81eccd62d22568faaa96340e278cc6e3fb53f9104a3e6",
+      "selection_table_sha256": "a826d7dfe551b74d5b9663d60c7af6498d2f8ab882d5946ed40b99522d8f5ac6",
+      "prior_exact_proof_in_selection_snapshot": "False",
+      "rss_duration": "55:49",
+      "verified_duration_seconds": 3348.331896,
+      "verified_first_timestamp": "00:00:00",
+      "verified_last_timestamp": "00:55:22",
+      "verified_status_historical": "verified",
+      "whole_audio_listened": false,
+      "new_ASR_in_this_reading_batch": false,
+      "historical_literal_ASR_argv": "Not preserved; not reconstructed as fact."
+    },
+    {
+      "item_id": "ES15B08",
+      "guid": "cf2a798a-7ed3-4e72-a527-e7a461faba38",
+      "episode": 163,
+      "version": "original_v3",
+      "title": "163: Introducción al mundo de los fermentos a través del chucrut o sauerkraut, con Flor Juárez de Somosalvajes",
+      "author_rss": "Fundación Weston A. Price con Alberto Medina y Anette Ruiz",
+      "publication_date_rss": "Wed, 20 May 2026 09:00:00 +0000",
+      "language_catalog": "es",
+      "language_observed_in_saved_text": "Spanish/English mixed",
+      "page_url": "https://sabiastradiciones.libsyn.com/ep-163-chucrut-la-puerta-de-entrada-a-los-fermentos-con-flor",
+      "media_url": "https://traffic.libsyn.com/secure/sabiastradiciones/Ep._163_-_Flor_Chucrut.mp3?dest-id=863873",
+      "page_url_sha256_utf8_exact": "e37241aee4c00a21027806d24c4c0a1f4cfedb6f6a3f0219a8702e52c6598316",
+      "media_url_sha256_utf8_exact": "6663365ddca2f20df86b51853cbd3936b9f9f0311e33d6c15ac9f6321302eeab",
+      "original4": {
+        "txt": {
+          "sha256": "21fdf4ed50583c8a2c210d4c7998cdbd967779dd92b37f2fbc0479efeaf9e3ab",
+          "bytes": 45885
+        },
+        "mp3": {
+          "sha256": "586e38021ed82e2e8ade1c866c57e247f7239f6360a8734fc9d7206451220da6",
+          "bytes": 41508178
+        },
+        "log": {
+          "sha256": "fde97ebb85c6f4e6c16050530449cf5f64f4d703818af34eeeb44422837d7b87",
+          "bytes": 868
+        },
+        "verified": {
+          "sha256": "a22735e98188ddc089b723702f3f1157f17987a062093711f3afc3423f19f4b1",
+          "bytes": 471
+        }
+      },
+      "txt_lines": 326,
+      "txt_chars": 45222,
+      "whole_available_original_v3_txt_read_by_delegated_agent": true,
+      "read_ranges_inclusive": [
+        [
+          1,
+          326
+        ]
+      ],
+      "display_units": [
+        {
+          "local_label": "ES15B08-U1",
+          "range_inclusive": [
+            1,
+            97
+          ],
+          "first_timestamp_text": "00:00:01",
+          "last_timestamp_text": "00:17:54",
+          "numbered_payload_sha256_utf8": "6101195f82cea2846d40a03b9fc66a922e5a469f26ad9fc883090164f56f4f5f",
+          "actually_displayed_untruncated_and_read": true,
+          "provider_chunk_id": "fa2a94"
+        },
+        {
+          "local_label": "ES15B08-U2",
+          "range_inclusive": [
+            98,
+            205
+          ],
+          "first_timestamp_text": "00:18:01",
+          "last_timestamp_text": "00:32:44",
+          "numbered_payload_sha256_utf8": "dd6fd93d8b3bdb770ba537866d3fe8126f76fd64d2a746d517fe525e6e884c6c",
+          "actually_displayed_untruncated_and_read": true,
+          "provider_chunk_id": "8fb61c"
+        },
+        {
+          "local_label": "ES15B08-U3",
+          "range_inclusive": [
+            206,
+            326
+          ],
+          "first_timestamp_text": "00:32:52",
+          "last_timestamp_text": "00:48:36",
+          "numbered_payload_sha256_utf8": "db89b06496c9a367689716e6cb3e7b14e65a7ef0ce153e22694e8319bef96ffc",
+          "actually_displayed_untruncated_and_read": true,
+          "provider_chunk_id": "8fb69a"
+        }
+      ],
+      "private_reading_record_sha256": "cfc6cb034e2a540dfc9c926d040ba8bd3cdd70121df2fb3508e40b8ef86cb557",
+      "selection_catalog_sha256": "d16de80bc4063d0ae5f81eccd62d22568faaa96340e278cc6e3fb53f9104a3e6",
+      "selection_table_sha256": "a826d7dfe551b74d5b9663d60c7af6498d2f8ab882d5946ed40b99522d8f5ac6",
+      "prior_exact_proof_in_selection_snapshot": "False",
+      "rss_duration": "48:46",
+      "verified_duration_seconds": 2925.314979,
+      "verified_first_timestamp": "00:00:01",
+      "verified_last_timestamp": "00:48:36",
+      "verified_status_historical": "verified",
+      "whole_audio_listened": false,
+      "new_ASR_in_this_reading_batch": false,
+      "historical_literal_ASR_argv": "Not preserved; not reconstructed as fact."
+    },
+    {
+      "item_id": "ES15B09",
+      "guid": "e335f53b-a872-4210-93ef-a175e016b856",
+      "episode": 162,
+      "version": "original_v3",
+      "title": "162: El impacto de las emociones en nuestra salud, con Juan Ignacio Zagari",
+      "author_rss": "Fundación Weston A. Price con Alberto Medina y Anette Ruiz",
+      "publication_date_rss": "Wed, 13 May 2026 09:00:00 +0000",
+      "language_catalog": "es",
+      "language_observed_in_saved_text": "Spanish",
+      "page_url": "https://sabiastradiciones.libsyn.com/162-el-impacto-de-las-emociones-en-nuestra-salud-con-el-juan-ignacio-zagari",
+      "media_url": "https://traffic.libsyn.com/secure/sabiastradiciones/Ep._162_-_Juan_Ignacio_Emociones.mp3?dest-id=863873",
+      "page_url_sha256_utf8_exact": "f9323140dadcf23d794ab78fce25a0e1f1d9f1eb2ba67390d07fc5f49bd97216",
+      "media_url_sha256_utf8_exact": "c66b1097a247150568333d9a793857b2c3ee6a7b68ef55ad195e297b35c8cc4d",
+      "original4": {
+        "txt": {
+          "sha256": "871a37d1e8f4224c802394a3d971a02e2a3f2c2c3c4f3dac406731485dee9bd2",
+          "bytes": 41121
+        },
+        "mp3": {
+          "sha256": "19a6fb5e42d467c18b6c454d8036da79e8526a6f8842c71bf7b69c8736b8c9e4",
+          "bytes": 40879522
+        },
+        "log": {
+          "sha256": "0982b8d655c64a37ea7a900b691e717389acfcafe309dccbba31fead92b12abd",
+          "bytes": 842
+        },
+        "verified": {
+          "sha256": "8848a3547a79dbb1888664a274f726cc45f5812a466fd445efb0bb2a16e5c2e0",
+          "bytes": 447
+        }
+      },
+      "txt_lines": 290,
+      "txt_chars": 40418,
+      "whole_available_original_v3_txt_read_by_delegated_agent": true,
+      "read_ranges_inclusive": [
+        [
+          1,
+          290
+        ]
+      ],
+      "display_units": [
+        {
+          "local_label": "ES15B09-U1",
+          "range_inclusive": [
+            1,
+            98
+          ],
+          "first_timestamp_text": "00:00:00",
+          "last_timestamp_text": "00:17:42",
+          "numbered_payload_sha256_utf8": "cd9306628acee9a61f501d63532c855b5875e04a0b22107db8c066fd512a63ac",
+          "actually_displayed_untruncated_and_read": true,
+          "provider_chunk_id": "2f5126"
+        },
+        {
+          "local_label": "ES15B09-U2",
+          "range_inclusive": [
+            99,
+            214
+          ],
+          "first_timestamp_text": "00:17:45",
+          "last_timestamp_text": "00:35:04",
+          "numbered_payload_sha256_utf8": "63278d6bf32d45511645fe8f3bd449983b594573f111a4109c77dee08b800e71",
+          "actually_displayed_untruncated_and_read": true,
+          "provider_chunk_id": "e659d4"
+        },
+        {
+          "local_label": "ES15B09-U3",
+          "range_inclusive": [
+            215,
+            290
+          ],
+          "first_timestamp_text": "00:35:07",
+          "last_timestamp_text": "00:46:09",
+          "numbered_payload_sha256_utf8": "f4179524a298c9f9b90d60ee55180bf8429fd189a7ac3a65cbc20ae10f1b46ca",
+          "actually_displayed_untruncated_and_read": true,
+          "provider_chunk_id": "0377be"
+        }
+      ],
+      "private_reading_record_sha256": "bcc222b05aa7f93a60c568e73f445bc1fee9f87af89128ad3dfa16a3777df364",
+      "selection_catalog_sha256": "d16de80bc4063d0ae5f81eccd62d22568faaa96340e278cc6e3fb53f9104a3e6",
+      "selection_table_sha256": "a826d7dfe551b74d5b9663d60c7af6498d2f8ab882d5946ed40b99522d8f5ac6",
+      "prior_exact_proof_in_selection_snapshot": "False",
+      "rss_duration": "46:31",
+      "verified_duration_seconds": 2790.627229,
+      "verified_first_timestamp": "00:00:00",
+      "verified_last_timestamp": "00:46:09",
+      "verified_status_historical": "verified",
+      "whole_audio_listened": false,
+      "new_ASR_in_this_reading_batch": false,
+      "historical_literal_ASR_argv": "Not preserved; not reconstructed as fact."
+    },
+    {
+      "item_id": "ES15B10",
+      "guid": "c37b609a-0290-4c18-b192-f4790bcb038f",
+      "episode": 161,
+      "version": "original_v3",
+      "title": "161: Cuidados y mantenimiento de nuestro huerto, con Tatiana Cavaçana y João Rockett de Escuela Rama e Instituto de Permacultura de La Pampa",
+      "author_rss": "Fundación Weston A. Price con Alberto Medina y Anette Ruiz",
+      "publication_date_rss": "Wed, 06 May 2026 09:00:00 +0000",
+      "language_catalog": "es",
+      "language_observed_in_saved_text": "English/Spanish mixed (English predominant)",
+      "page_url": "https://sabiastradiciones.libsyn.com/160-cuidados-y-mantenimiento-de-nuestro-huerto-con-tatiana",
+      "media_url": "https://traffic.libsyn.com/secure/sabiastradiciones/Ep._160_-_TatiJoao_Huerto_Parte_2.mp3?dest-id=863873",
+      "page_url_sha256_utf8_exact": "84cd425af5571a1f6610915762100fc6d51a80555bcfc1c5f235c025d4fd47fe",
+      "media_url_sha256_utf8_exact": "dea0a828e5b807855ba7e50fbee262496f5c561bca3e7233c84c26ac77df5140",
+      "original4": {
+        "txt": {
+          "sha256": "59c7e8a936820e12f9b020a04a3ee07aa03a85d984cceac25447f20953df634b",
+          "bytes": 15684
+        },
+        "mp3": {
+          "sha256": "a2688b6528bf1bb8718586b2ffcfd8c181f768b86383b2326c95a9a33df65dae",
+          "bytes": 45491074
+        },
+        "log": {
+          "sha256": "a9f0998c0066c465b7a0b631bee87d35c2894737ef25fb40577266d763e0d0a1",
+          "bytes": 917
+        },
+        "verified": {
+          "sha256": "683825d6c01925a92a6e622c82cc255cd552f6e80d229b901ec6227647e357d4",
+          "bytes": 498
+        }
+      },
+      "txt_lines": 153,
+      "txt_chars": 15620,
+      "whole_available_original_v3_txt_read_by_delegated_agent": true,
+      "read_ranges_inclusive": [
+        [
+          1,
+          153
+        ]
+      ],
+      "display_units": [
+        {
+          "local_label": "ES15B10-U1",
+          "range_inclusive": [
+            1,
+            148
+          ],
+          "first_timestamp_text": "00:00:04",
+          "last_timestamp_text": "00:51:49",
+          "numbered_payload_sha256_utf8": "375332a9a9f817bf2da35fe889ae6c0892a9c0d7de2cab730892e361d0c158a1",
+          "actually_displayed_untruncated_and_read": true,
+          "provider_chunk_id": "1ef495"
+        },
+        {
+          "local_label": "ES15B10-U2",
+          "range_inclusive": [
+            149,
+            153
+          ],
+          "first_timestamp_text": "00:51:53",
+          "last_timestamp_text": "00:52:14",
+          "numbered_payload_sha256_utf8": "d58d30c7299eb2a6bed3532cc4d6ef841f81a7b8b1655369709f3d01df426c70",
+          "actually_displayed_untruncated_and_read": true,
+          "provider_chunk_id": "b5c794"
+        }
+      ],
+      "private_reading_record_sha256": "02ae8329e47f941d44e4d2733533f48a8e802368471025fd02084b62452d1aff",
+      "selection_catalog_sha256": "d16de80bc4063d0ae5f81eccd62d22568faaa96340e278cc6e3fb53f9104a3e6",
+      "selection_table_sha256": "a826d7dfe551b74d5b9663d60c7af6498d2f8ab882d5946ed40b99522d8f5ac6",
+      "prior_exact_proof_in_selection_snapshot": "False",
+      "rss_duration": "52:24",
+      "verified_duration_seconds": 3143.126313,
+      "verified_first_timestamp": "00:00:04",
+      "verified_last_timestamp": "00:52:14",
+      "verified_status_historical": "verified",
+      "whole_audio_listened": false,
+      "new_ASR_in_this_reading_batch": false,
+      "historical_literal_ASR_argv": "Not preserved; not reconstructed as fact."
+    },
+    {
+      "item_id": "ES15B11",
+      "guid": "69522950-0ddb-4b84-85ff-0171e3a5d57d",
+      "episode": 160,
+      "version": "original_v3",
+      "title": "160: Diseño y construcción de tu huerto en casa, con Tatiana Cavaçana y João Rockett de Escuela Rama e Instituto de Permacultura de La Pampa",
+      "author_rss": "Fundación Weston A. Price con Alberto Medina y Anette Ruiz",
+      "publication_date_rss": "Wed, 29 Apr 2026 09:00:00 +0000",
+      "language_catalog": "es",
+      "language_observed_in_saved_text": "English/Spanish mixed (English predominant)",
+      "page_url": "https://sabiastradiciones.libsyn.com/160-qu-considerar-al-iniciar-un-huerto-con-tatiana-cavaana-y-joo-rockett-de-escuela-rama-e-instituto-de-permacultura-de-la-pampa",
+      "media_url": "https://traffic.libsyn.com/secure/sabiastradiciones/Ep._160-__TatiJoao_Huerto_Parte1.mp3?dest-id=863873",
+      "page_url_sha256_utf8_exact": "f2d5978b3c6d2dd81871bfc837f9abe1d77db981c01c85bec82293717c1914ae",
+      "media_url_sha256_utf8_exact": "6cde0518aa6a57536013b99464ef90ddd223abb4590b92e4579d77c832041096",
+      "original4": {
+        "txt": {
+          "sha256": "1c76df2372d7b89ad87be154f8e2613183bc7fafec6900609d7630fcfaf3b7e4",
+          "bytes": 16953
+        },
+        "mp3": {
+          "sha256": "83d0b78f6f4b99278033b4bfcc65b6e27c384833ffbc093d687846891ca0c25c",
+          "bytes": 44999770
+        },
+        "log": {
+          "sha256": "383d3d509b783fb7f9c2281132fd3d037444162271203cd147ae4335f8d9a6af",
+          "bytes": 918
+        },
+        "verified": {
+          "sha256": "d0126f1d0accadd11df9605a2a706e792a2fadf68a6c04c7517a9c3bf71ee622",
+          "bytes": 570
+        }
+      },
+      "txt_lines": 149,
+      "txt_chars": 16875,
+      "whole_available_original_v3_txt_read_by_delegated_agent": true,
+      "read_ranges_inclusive": [
+        [
+          1,
+          149
+        ]
+      ],
+      "display_units": [
+        {
+          "local_label": "ES15B11-U1",
+          "range_inclusive": [
+            1,
+            129
+          ],
+          "first_timestamp_text": "00:00:01",
+          "last_timestamp_text": "00:49:50",
+          "numbered_payload_sha256_utf8": "8e27e3d8c283f60710f03b754aaefa30a476901117cd1bac8e0de5fd7b72ed0b",
+          "actually_displayed_untruncated_and_read": true,
+          "provider_chunk_id": "5bac93"
+        },
+        {
+          "local_label": "ES15B11-U2",
+          "range_inclusive": [
+            130,
+            149
+          ],
+          "first_timestamp_text": "00:49:59",
+          "last_timestamp_text": "00:51:37",
+          "numbered_payload_sha256_utf8": "710ca2a93a7087f21351acc01a6e945ad4e7088d0e892efd6ab1678121a97437",
+          "actually_displayed_untruncated_and_read": true,
+          "provider_chunk_id": "9b840c"
+        }
+      ],
+      "private_reading_record_sha256": "fd0c37fad900c6526b734cf6776e4c64e39b6764eee76b68a372604f652b7c7a",
+      "selection_catalog_sha256": "d16de80bc4063d0ae5f81eccd62d22568faaa96340e278cc6e3fb53f9104a3e6",
+      "selection_table_sha256": "a826d7dfe551b74d5b9663d60c7af6498d2f8ab882d5946ed40b99522d8f5ac6",
+      "prior_exact_proof_in_selection_snapshot": "False",
+      "rss_duration": "51:47",
+      "verified_duration_seconds": 3106.084167,
+      "verified_first_timestamp": "00:00:01",
+      "verified_last_timestamp": "00:51:37",
+      "verified_status_historical": "verified",
+      "whole_audio_listened": false,
+      "new_ASR_in_this_reading_batch": false,
+      "historical_literal_ASR_argv": "Not preserved; not reconstructed as fact."
+    },
+    {
+      "item_id": "ES15B12",
+      "guid": "50c3fa88-c500-4a53-aadf-54cf2ce20bc1",
+      "episode": 159,
+      "version": "original_v3",
+      "title": "159: El alto costo social y ecológico de consumir ultraprocesados, con Galia Kleiman",
+      "author_rss": "Fundación Weston A. Price con Alberto Medina y Anette Ruiz",
+      "publication_date_rss": "Wed, 22 Apr 2026 09:00:00 +0000",
+      "language_catalog": "es",
+      "language_observed_in_saved_text": "Spanish/English mixed",
+      "page_url": "https://sabiastradiciones.libsyn.com/159-ultraprocesados-2-con-galia-kleiman",
+      "media_url": "https://traffic.libsyn.com/secure/sabiastradiciones/Ep._159_-_Galia_Ultraprocesados_Parte2.mp3?dest-id=863873",
+      "page_url_sha256_utf8_exact": "67c2598f25ebb7d76c62960b1a0d0142f5200926f5b86766d2738e4a195b3bca",
+      "media_url_sha256_utf8_exact": "17ea53108ab0f256935307811e493d6a2bc653b29f9fa87f6f3775200d8d259c",
+      "original4": {
+        "txt": {
+          "sha256": "e9cf51533ceff437a663c7cb219cc7c35088a15e629088da7b78f6790a8ef25a",
+          "bytes": 35163
+        },
+        "mp3": {
+          "sha256": "75dfab06cbc53f01c4a7684f9a915f3ec3cc0d4a0e163813a525b0a0c5adb6e5",
+          "bytes": 41666938
+        },
+        "log": {
+          "sha256": "496b259ef578f5b5f035a8661b7f69c86ae29facd6581af18ed418c355732e6c",
+          "bytes": 1197
+        },
+        "verified": {
+          "sha256": "89649fe2b1b5e2d82d90a9d1ad51f1bf4dba1bd78e4ab375faaf5a4c5b95efc0",
+          "bytes": 422
+        }
+      },
+      "txt_lines": 256,
+      "txt_chars": 34719,
+      "whole_available_original_v3_txt_read_by_delegated_agent": true,
+      "read_ranges_inclusive": [
+        [
+          1,
+          256
+        ]
+      ],
+      "display_units": [
+        {
+          "local_label": "ES15B12-U1",
+          "range_inclusive": [
+            1,
+            106
+          ],
+          "first_timestamp_text": "00:00:01",
+          "last_timestamp_text": "00:19:59",
+          "numbered_payload_sha256_utf8": "b355050f1d1d70e180ece60ede62154a0ea6e4c3ab0cd0f943e42eb17877a06f",
+          "actually_displayed_untruncated_and_read": true,
+          "provider_chunk_id": "dd5ff6"
+        },
+        {
+          "local_label": "ES15B12-U2",
+          "range_inclusive": [
+            107,
+            215
+          ],
+          "first_timestamp_text": "00:20:00",
+          "last_timestamp_text": "00:41:57",
+          "numbered_payload_sha256_utf8": "14d03c983bdd6968fdb43cec7c7742eb1fc06806c7131a87a18f59e90d636c4c",
+          "actually_displayed_untruncated_and_read": true,
+          "provider_chunk_id": "679ba3"
+        },
+        {
+          "local_label": "ES15B12-U3",
+          "range_inclusive": [
+            216,
+            256
+          ],
+          "first_timestamp_text": "00:42:02",
+          "last_timestamp_text": "00:48:18",
+          "numbered_payload_sha256_utf8": "0dc87cbeb97b3116f58a50617ce56e3d9bf53e0bb61c54fe801aece3391ef3c8",
+          "actually_displayed_untruncated_and_read": true,
+          "provider_chunk_id": "ee2b5e"
+        }
+      ],
+      "private_reading_record_sha256": "fa9e3af6aef292390aedbfab32346cd383d44c9e89e619b6c05e83ede8c1671d",
+      "selection_catalog_sha256": "d16de80bc4063d0ae5f81eccd62d22568faaa96340e278cc6e3fb53f9104a3e6",
+      "selection_table_sha256": "a826d7dfe551b74d5b9663d60c7af6498d2f8ab882d5946ed40b99522d8f5ac6",
+      "prior_exact_proof_in_selection_snapshot": "False",
+      "rss_duration": "48:38",
+      "verified_duration_seconds": 2917.113583,
+      "verified_first_timestamp": "00:00:01",
+      "verified_last_timestamp": "00:48:18",
+      "verified_status_historical": "verified",
+      "whole_audio_listened": false,
+      "new_ASR_in_this_reading_batch": false,
+      "historical_literal_ASR_argv": "Not preserved; not reconstructed as fact."
+    },
+    {
+      "item_id": "ES15B13",
+      "guid": "3e4ad4f6-28ae-4af8-84d4-b54dd5f640d8",
+      "episode": 158,
+      "version": "original_v3",
+      "title": "158: Qué son los productos ultraprocesados y por qué no debemos llamarlos alimentos, con Galia Kleiman",
+      "author_rss": "Fundación Weston A. Price con Alberto Medina y Anette Ruiz",
+      "publication_date_rss": "Wed, 15 Apr 2026 09:00:00 +0000",
+      "language_catalog": "es",
+      "language_observed_in_saved_text": "Spanish/English mixed",
+      "page_url": "https://sabiastradiciones.libsyn.com/158-son-los-ultraprocesados-alimentos-o-productos-comestibles-con-galia-kleiman",
+      "media_url": "https://traffic.libsyn.com/secure/sabiastradiciones/Ep._158_-_Galia_Ultraprocesados_Parte_1.mp3?dest-id=863873",
+      "page_url_sha256_utf8_exact": "6af6f069d97944d5aeed8c67ee3a81563bfaa38eceefcc63b4be993397353461",
+      "media_url_sha256_utf8_exact": "4bc401e766c091646ab275c98631cde7faa3c9a03f803086dcdff54fcccd3024",
+      "original4": {
+        "txt": {
+          "sha256": "93b2a8263038070a9953fa533ca34385a68da123bf4b6093006ef265698beaf7",
+          "bytes": 29157
+        },
+        "mp3": {
+          "sha256": "927b1edec27baed35878515899dd503f7b9d4c21020cc862618b9b287a478d47",
+          "bytes": 33010162
+        },
+        "log": {
+          "sha256": "1e215394b5764bb20ddd537e72c2bf6d108a47cc36abc2c230658c26efd94d60",
+          "bytes": 718
+        },
+        "verified": {
+          "sha256": "c17af4ac08da366502932fa3a152e220b2d689b4e482990ed3dd116dcfe69f79",
+          "bytes": 481
+        }
+      },
+      "txt_lines": 202,
+      "txt_chars": 28740,
+      "whole_available_original_v3_txt_read_by_delegated_agent": true,
+      "read_ranges_inclusive": [
+        [
+          1,
+          202
+        ]
+      ],
+      "display_units": [
+        {
+          "local_label": "ES15B13-U1",
+          "range_inclusive": [
+            1,
+            118
+          ],
+          "first_timestamp_text": "00:00:00",
+          "last_timestamp_text": "00:19:18",
+          "numbered_payload_sha256_utf8": "c59584ca08e7c46f28c8c7e5619b810fe970fa09366abae51db353ae324a6f73",
+          "actually_displayed_untruncated_and_read": true,
+          "provider_chunk_id": "0c2f93"
+        },
+        {
+          "local_label": "ES15B13-U2",
+          "range_inclusive": [
+            119,
+            202
+          ],
+          "first_timestamp_text": "00:19:25",
+          "last_timestamp_text": "00:36:44",
+          "numbered_payload_sha256_utf8": "d08c15af3f6d2d86cb03300bff7b127e96bf183d257d16736083accacecfa648",
+          "actually_displayed_untruncated_and_read": true,
+          "provider_chunk_id": "8242a4"
+        }
+      ],
+      "private_reading_record_sha256": "2abe9f787039e51007b201a8b30bf2dcd7a875c99dc1a8e03a8174751be8ebc4",
+      "selection_catalog_sha256": "d16de80bc4063d0ae5f81eccd62d22568faaa96340e278cc6e3fb53f9104a3e6",
+      "selection_table_sha256": "a826d7dfe551b74d5b9663d60c7af6498d2f8ab882d5946ed40b99522d8f5ac6",
+      "prior_exact_proof_in_selection_snapshot": "False",
+      "rss_duration": "37:07",
+      "verified_duration_seconds": 2226.547896,
+      "verified_first_timestamp": "00:00:00",
+      "verified_last_timestamp": "00:36:44",
+      "verified_status_historical": "verified",
+      "whole_audio_listened": false,
+      "new_ASR_in_this_reading_batch": false,
+      "historical_literal_ASR_argv": "Not preserved; not reconstructed as fact."
+    },
+    {
+      "item_id": "ES15B14",
+      "guid": "e67f1bad-92c9-4f5d-9d3e-9658ebb6a42c",
+      "episode": 157,
+      "version": "original_v3",
+      "title": "157: Reintegrar carnes y otros alimentos de origen animal luego de 12 años de vegetarianismo y deficiencias nutricionales - Parte 2, con Flavia López",
+      "author_rss": "Fundación Weston A. Price con Alberto Medina y Anette Ruiz",
+      "publication_date_rss": "Wed, 08 Apr 2026 09:00:00 +0000",
+      "language_catalog": "es",
+      "language_observed_in_saved_text": "Spanish/English mixed",
+      "page_url": "https://sabiastradiciones.libsyn.com/156-reintegrar-carnes-y-otros-alimentos-de-origen-animal-luego-de-12-aos-de-vegetarianismo-y-deficiencias-nutricionales-parte-2-con-flavia-lpez",
+      "media_url": "https://traffic.libsyn.com/secure/sabiastradiciones/Ep._157_-_Flavia_Lopez_Testimonio_Vegetariano_Parte2.mp3?dest-id=863873",
+      "page_url_sha256_utf8_exact": "ddab59e80489eb22f7e0f1d70ffd251bfeb144c9f7563f57f52d7eeee410d025",
+      "media_url_sha256_utf8_exact": "9b3cbffb43c4b5318250780d538b11b6d10b741e1b3df93925011a2e0149f9db",
+      "original4": {
+        "txt": {
+          "sha256": "4b6c43af556bb24c29c97368ca67ca035405d698141062b90e6c8acfb6b291a7",
+          "bytes": 28483
+        },
+        "mp3": {
+          "sha256": "66ba49008684353befbf7a00a96dcad2de4b596c77cc74f014bff75bbbf325e8",
+          "bytes": 30312898
+        },
+        "log": {
+          "sha256": "84f9038cbc2a541090318997926927b7fc938a9d86ece6ab58247532eb57fa41",
+          "bytes": 693
+        },
+        "verified": {
+          "sha256": "fbb7d8e0b438d1ee12f34460ee55a2d7be22945a1b2a0f1d076733016632d85f",
+          "bytes": 592
+        }
+      },
+      "txt_lines": 206,
+      "txt_chars": 28042,
+      "whole_available_original_v3_txt_read_by_delegated_agent": true,
+      "read_ranges_inclusive": [
+        [
+          1,
+          206
+        ]
+      ],
+      "display_units": [
+        {
+          "local_label": "ES15B14-U1",
+          "range_inclusive": [
+            1,
+            117
+          ],
+          "first_timestamp_text": "00:00:00",
+          "last_timestamp_text": "00:18:06",
+          "numbered_payload_sha256_utf8": "aa6b74cf2142dfe9e01fc9de05d0a9e6994c65ed0744fd14f8968f3f1e834bda",
+          "actually_displayed_untruncated_and_read": true,
+          "provider_chunk_id": "aa26e6"
+        },
+        {
+          "local_label": "ES15B14-U2",
+          "range_inclusive": [
+            118,
+            206
+          ],
+          "first_timestamp_text": "00:18:51",
+          "last_timestamp_text": "00:33:12",
+          "numbered_payload_sha256_utf8": "0189fc677bdadcc0caf32e43cbb44f266a7ed1ef24dcceb6a86dcbb6c5d2bb47",
+          "actually_displayed_untruncated_and_read": true,
+          "provider_chunk_id": "74b24c"
+        }
+      ],
+      "private_reading_record_sha256": "638c2ab7688629cdcfaeb9ea008283c77f337d993b766d7ed72a33ba0ec5fcbe",
+      "selection_catalog_sha256": "d16de80bc4063d0ae5f81eccd62d22568faaa96340e278cc6e3fb53f9104a3e6",
+      "selection_table_sha256": "a826d7dfe551b74d5b9663d60c7af6498d2f8ab882d5946ed40b99522d8f5ac6",
+      "prior_exact_proof_in_selection_snapshot": "False",
+      "rss_duration": "33:31",
+      "verified_duration_seconds": 2010.009104,
+      "verified_first_timestamp": "00:00:00",
+      "verified_last_timestamp": "00:33:12",
+      "verified_status_historical": "verified",
+      "whole_audio_listened": false,
+      "new_ASR_in_this_reading_batch": false,
+      "historical_literal_ASR_argv": "Not preserved; not reconstructed as fact."
+    },
+    {
+      "item_id": "ES15B15",
+      "guid": "90c32f89-2abe-478a-ac79-8c929b3b8ead",
+      "episode": null,
+      "version": "original_v3",
+      "title": "Anuncio Especial Gira Tradiciones Sabias 2026",
+      "author_rss": "Fundación Weston A. Price con Alberto Medina y Anette Ruiz",
+      "publication_date_rss": "Thu, 22 Oct 2026 01:31:00 +0000",
+      "language_catalog": "es",
+      "language_observed_in_saved_text": "Spanish",
+      "page_url": "https://sabiastradiciones.libsyn.com/gira-tradiciones-sabias-2026",
+      "media_url": "https://traffic.libsyn.com/secure/sabiastradiciones/Anuncio_Gira_TS_Oct._2026.mp3?dest-id=863873",
+      "page_url_sha256_utf8_exact": "c338fc260310605d83969529d75fca98c34a734b71cd9c5cf12e0b341232020d",
+      "media_url_sha256_utf8_exact": "4d7a519e367c0b29c147f48a570dd04f88ec0026fb14632be4ca6ab71f1936f8",
+      "original4": {
+        "txt": {
+          "sha256": "4e83b46f9de9fc0877f94f4a242011de5ee0c94862cbb6aef056b1a56f772a9e",
+          "bytes": 9395
+        },
+        "mp3": {
+          "sha256": "bcb88d5abdced93fa5b33fd54ab16a3cc8427adc516fd2917890c333103bad6e",
+          "bytes": 10753702
+        },
+        "log": {
+          "sha256": "82679d32db5be793e0d249eada881014fe9f3eb70e8c23c026ac50cd1ba41c23",
+          "bytes": 421
+        },
+        "verified": {
+          "sha256": "8ea29dbcfc9de8a1d8a37fbddb720c8d5f99bffe1b2238b922173c8d8a2931ac",
+          "bytes": 370
+        }
+      },
+      "txt_lines": 92,
+      "txt_chars": 9266,
+      "whole_available_original_v3_txt_read_by_delegated_agent": true,
+      "read_ranges_inclusive": [
+        [
+          1,
+          92
+        ]
+      ],
+      "display_units": [
+        {
+          "local_label": "ES15B15-U1",
+          "range_inclusive": [
+            1,
+            92
+          ],
+          "first_timestamp_text": "00:00:05",
+          "last_timestamp_text": "00:11:23",
+          "numbered_payload_sha256_utf8": "fae4504683a79b297b2568edabe5a3c481ab69617408aac9793ee4049182ef96",
+          "actually_displayed_untruncated_and_read": true,
+          "provider_chunk_id": "7a64fd"
+        }
+      ],
+      "private_reading_record_sha256": "31ebfd47c94e837d185a8aa67a94ccb8d02526d1d0077dc5f451cac4a23cad12",
+      "selection_catalog_sha256": "d16de80bc4063d0ae5f81eccd62d22568faaa96340e278cc6e3fb53f9104a3e6",
+      "selection_table_sha256": "a826d7dfe551b74d5b9663d60c7af6498d2f8ab882d5946ed40b99522d8f5ac6",
+      "prior_exact_proof_in_selection_snapshot": "False",
+      "rss_duration": "11:32",
+      "verified_duration_seconds": 691.700188,
+      "verified_first_timestamp": "00:00:05",
+      "verified_last_timestamp": "00:11:23",
+      "verified_status_historical": "verified",
+      "whole_audio_listened": false,
+      "new_ASR_in_this_reading_batch": false,
+      "historical_literal_ASR_argv": "Not preserved; not reconstructed as fact."
+    },
+    {
+      "item_id": "ES15B16",
+      "guid": "0c3a7414-b499-43b2-9abd-f1095d9ff380",
+      "episode": null,
+      "version": "original_v3",
+      "title": "Anuncio Importante",
+      "author_rss": "Fundación Weston A. Price con Alberto Medina y Anette Ruiz",
+      "publication_date_rss": "Sun, 05 Jul 2026 17:40:00 +0000",
+      "language_catalog": "es",
+      "language_observed_in_saved_text": "Spanish",
+      "page_url": "https://sabiastradiciones.libsyn.com/anuncio-importante",
+      "media_url": "https://traffic.libsyn.com/secure/sabiastradiciones/PAUSA_Junio_2026.mp3?dest-id=863873",
+      "page_url_sha256_utf8_exact": "28e1b70e5db8e725f192e0b75e52816ded77a4dfc54e1a3a1ed7bdabc75f9f25",
+      "media_url_sha256_utf8_exact": "f23ff61a99cf395d3f3c5487872de5c7269ba7220baa75c0b80b2bf1f3a511e9",
+      "original4": {
+        "txt": {
+          "sha256": "16fd5d776d9c78e0abcdef1da8c6c7705316fdebba5e2fe3c27fe64bae4debfd",
+          "bytes": 517
+        },
+        "mp3": {
+          "sha256": "742e012d4d11f66baa4edf08861c1f5e818a1a6be21c493eb4dfb1bc887c464b",
+          "bytes": 1160866
+        },
+        "log": {
+          "sha256": "c6a66eb888d3c05a31fe2a0c7725078cafd9c16330e1441f2148bc18e0076686",
+          "bytes": 306
+        },
+        "verified": {
+          "sha256": "fac69a5408dba459c43b89d71844c45710e6b222c311eecf777b179480acf943",
+          "bytes": 330
+        }
+      },
+      "txt_lines": 4,
+      "txt_chars": 511,
+      "whole_available_original_v3_txt_read_by_delegated_agent": true,
+      "read_ranges_inclusive": [
+        [
+          1,
+          4
+        ]
+      ],
+      "display_units": [
+        {
+          "local_label": "ES15B16-U1",
+          "range_inclusive": [
+            1,
+            4
+          ],
+          "first_timestamp_text": "00:00:00",
+          "last_timestamp_text": "00:00:33",
+          "numbered_payload_sha256_utf8": "a2ad4ecc5d4aa04e5d751f3bb1601ee53b61595beb62f28a28eb3fff5bcf4002",
+          "actually_displayed_untruncated_and_read": true,
+          "provider_chunk_id": "7a64fd"
+        }
+      ],
+      "private_reading_record_sha256": "a46e75fa730b394a9b6cf8ebcf9423910eaf8be5c0ba2359a2317a493182985c",
+      "selection_catalog_sha256": "d16de80bc4063d0ae5f81eccd62d22568faaa96340e278cc6e3fb53f9104a3e6",
+      "selection_table_sha256": "a826d7dfe551b74d5b9663d60c7af6498d2f8ab882d5946ed40b99522d8f5ac6",
+      "prior_exact_proof_in_selection_snapshot": "False",
+      "rss_duration": "37",
+      "verified_duration_seconds": 36.933771,
+      "verified_first_timestamp": "00:00:00",
+      "verified_last_timestamp": "00:00:33",
+      "verified_status_historical": "verified",
+      "whole_audio_listened": false,
+      "new_ASR_in_this_reading_batch": false,
+      "historical_literal_ASR_argv": "Not preserved; not reconstructed as fact."
+    },
+    {
+      "item_id": "ES15B17",
+      "guid": "ac8212a6-4e54-41b3-85da-b3183a3063d6",
+      "episode": null,
+      "version": "original_v3",
+      "title": "Anuncio Importante sobre Pausa Temporera",
+      "author_rss": "Fundación Weston A. Price con Alberto Medina y Anette Ruiz",
+      "publication_date_rss": "Thu, 15 Aug 2024 21:31:00 +0000",
+      "language_catalog": "es",
+      "language_observed_in_saved_text": "Spanish/English mixed",
+      "page_url": "https://sabiastradiciones.libsyn.com/anuncio-importante-sobre-pausa-temporera",
+      "media_url": "https://traffic.libsyn.com/secure/sabiastradiciones/Anuncio_PAUSA_agosto.mp3?dest-id=863873",
+      "page_url_sha256_utf8_exact": "62238ca4934f8ecfba68c9e6aff93b8a667969f9285ffc870dc7feddde6d7b40",
+      "media_url_sha256_utf8_exact": "a189f7304138efff44f5f9ca1e415b30676e9efc51fe91a8a1420d6a5fe831f3",
+      "original4": {
+        "txt": {
+          "sha256": "f6c6e55ee009105096329c0bc362120d5bcc9f3d1dfc09b08ca1eb9b9aed0244",
+          "bytes": 3866
+        },
+        "mp3": {
+          "sha256": "738a6961c94f84913b2c8060939368bc9e5bec34e12abf08cf87bafaa768b001",
+          "bytes": 11360846
+        },
+        "log": {
+          "sha256": "303bf3b647c22d4f1045d77e7e441ed9cfd3c0fb3d012ed1709986568f07faf1",
+          "bytes": 375
+        },
+        "verified": {
+          "sha256": "3decf728efcf5ec59dcf4601faf8314c1c084ca7d8ebc3b45dcb38ec6852fbae",
+          "bytes": 377
+        }
+      },
+      "txt_lines": 22,
+      "txt_chars": 3823,
+      "whole_available_original_v3_txt_read_by_delegated_agent": true,
+      "read_ranges_inclusive": [
+        [
+          1,
+          22
+        ]
+      ],
+      "display_units": [
+        {
+          "local_label": "ES15B17-U1",
+          "range_inclusive": [
+            1,
+            22
+          ],
+          "first_timestamp_text": "00:00:04",
+          "last_timestamp_text": "00:05:54",
+          "numbered_payload_sha256_utf8": "a6e36fad24a2bd2229cad14763751a65504b71c1bf5d071817d73adb69e0540a",
+          "actually_displayed_untruncated_and_read": true,
+          "provider_chunk_id": "7a64fd"
+        }
+      ],
+      "private_reading_record_sha256": "36af4b46f2e9d4c854a20574608b91e0a035334574060fb15ff6df91a3feb90d",
+      "selection_catalog_sha256": "d16de80bc4063d0ae5f81eccd62d22568faaa96340e278cc6e3fb53f9104a3e6",
+      "selection_table_sha256": "a826d7dfe551b74d5b9663d60c7af6498d2f8ab882d5946ed40b99522d8f5ac6",
+      "prior_exact_proof_in_selection_snapshot": "False",
+      "rss_duration": "06:57",
+      "verified_duration_seconds": 416.247667,
+      "verified_first_timestamp": "00:00:04",
+      "verified_last_timestamp": "00:05:54",
+      "verified_status_historical": "verified",
+      "whole_audio_listened": false,
+      "new_ASR_in_this_reading_batch": false,
+      "historical_literal_ASR_argv": "Not preserved; not reconstructed as fact."
+    }
+  ],
+  "totals": {
+    "versions": 18,
+    "unique_GUIDs": 18,
+    "lines": 3943,
+    "chars": 564289,
+    "display_units": 47
+  },
+  "root_review": {
+    "package": "leitura-es-proximos15b-A-2026-12-08",
+    "versions": 18,
+    "unique_guids_in_batch": 18,
+    "global_guid_increment_after_preceding_published_batches": 18,
+    "global_read_guid_count_after_batch": 140,
+    "lines": 3943,
+    "chars": 564289,
+    "display_units_ranges_payloads_checked": 47,
+    "original_file_hashes_checked": 72,
+    "frozen_manifest_files_checked": 72,
+    "frozen_manifest_sha256": "6c7eea6cbe6a0714a8ca3bd615de0d6f58f030c756ce2bd3a73ce8f58f228916",
+    "root_full_derivatives_read": true,
+    "root_all_ASR_originals_reread": false,
+    "root_original_focal_ranges": {
+      "ES170": [
+        [
+          242,
+          251
+        ]
+      ],
+      "ES163": [
+        [
+          144,
+          171
+        ]
+      ],
+      "ES159": [
+        [
+          207,
+          228
+        ]
+      ],
+      "ES166": [
+        [
+          77,
+          85
+        ],
+        [
+          243,
+          246
+        ]
+      ]
+    },
+    "root_original_focal_tool_chunks": [
+      "1dd680",
+      "285ddc"
+    ],
+    "consulted_derivatives_fully_read": [
+      "source note",
+      "culinary notebook",
+      "inventory",
+      "QA final summary",
+      "frozen delivery instructions"
+    ],
+    "root_all_original_ASRs_reread": false
+  },
+  "frozen_delivery_manifest_sha256": "6c7eea6cbe6a0714a8ca3bd615de0d6f58f030c756ce2bd3a73ce8f58f228916",
+  "private_metadata_inventory_sha256": "d19fcb7072f48a37ad171f38e8efd49a5dbcb9dcb2972c7d9778fdb5684b60e4",
+  "private_QA_sha256": "724b875e8e535fc1958860b5bdf78ecd9d11c684655aec559fa891f6c35f30bc",
+  "selected_RSS_metadata_source_sha256": "35b873badf5f5eb6a311b5f6d04c68e995066b99af3515fec0dc346c59f0efd5",
+  "fixed_base_counts_after": {
+    "total_GUIDs": 426,
+    "total_ASR_versions": 435,
+    "GUIDs_with_exact_full_text_proof": 140,
+    "versions_with_exact_full_text_proof": 143,
+    "GUIDs_without_located_exact_proof": 286,
+    "versions_without_located_exact_proof": 292
+  },
+  "new_GUIDs_in_union_of_exact_proofs_for_fixed_base": 18,
+  "new_media_GUIDs_created": 0,
+  "extra_repair_versions_already_published_outside435": 2,
+  "limits": [
+    "Complete saved-text reading does not prove acoustic coverage or human transcription accuracy.",
+    "Historical commands not reconstructed. No reading transferred across versions, translations or linked objects.",
+    "Protected complete transcripts, private paths and details of private health anecdotes not published.",
+    "New culinary ASR repairs for ES176/177/166/159 have separate proofs when available, without retroactively changing V3."
+  ]
+}

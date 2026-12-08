@@ -8,6 +8,8 @@
 
 ### Cozinha
 
+- [Caderno quinze textos ES171–157 e três anúncios sem número: chucrute, pão, stevia, sorvete e molho](wiki/temas/receitas-wapf-audio-es18.md)
+
 - [Caderno quinze textos ES186–172: caldo, vinagres e aproveitamentos](wiki/temas/receitas-wapf-audio-es15.md)
 
 - [Feijão com orelha ou jarrete e menções de caldo nos vinte ASRs WAPF20c](wiki/temas/receitas-wapf-audio-en20c.md)
@@ -64,6 +66,8 @@
 - [Seis novas leituras de textos ASR da WAPF](raw/wapf-leitura-integral-6-2026-11-25.json), com [revisão integral ES144](raw/wapf-revisao-es144-2026-11-25.json) e [conferência localizada EN165](raw/wapf-revisao-en165-2026-11-25.json)
 
 ## Notas de fonte
+
+- [WAPF: leitura integral de quinze textos ES171–157 e três anúncios sem número](wiki/fontes/wapf-audio-es18-leituras.md)
 
 - [WAPF: leitura integral de quinze textos ES186–172](wiki/fontes/wapf-audio-es15-leituras.md)
 

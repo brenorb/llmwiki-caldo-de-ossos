@@ -1,13 +1,13 @@
 # Wise Traditions — conciliação de leituras de426 GUIDs
 
-O universo é a seleção fixa **237EN +189ES**, dentro dos RSS608EN/189ES. Há **435 versões ASR integrais** locais:426 originais, seis Ultra, duas V3chunk32 e uma execução isolada nova deEN181. A montagem corrigida de181 é derivação separada, sem nova passagem ASR integral. [Tabela atual de todas as435 versões](../../raw/wapf-audio-versoes435-es15-2026-12-08.tsv) · [Provas e estados por versão](../../raw/wapf-audio-leituras-conciliacao426-2026-11-26.json).
+O universo é a seleção fixa **237EN +189ES**, dentro dos RSS608EN/189ES. Há **435 versões ASR integrais** locais:426 originais, seis Ultra, duas V3chunk32 e uma execução isolada nova deEN181. A montagem corrigida de181 é derivação separada, sem nova passagem ASR integral. [Tabela atual de todas as435 versões](../../raw/wapf-audio-versoes435-es18-2026-12-08.tsv) · [Provas e estados por versão](../../raw/wapf-audio-leituras-conciliacao426-2026-11-26.json).
 
-| Controle | Base conciliada26/11 | Após181 e11novos,26/11 | Estado08/12,após ES15 |
+| Controle | Base conciliada26/11 | Após181 e11novos,26/11 | Estado08/12,após ES18 |
 |---|---:|---:|---:|
-| GUIDs com alguma versão integral e prova exata |39 (29EN/10ES)|51 (41EN/10ES)|**122 (97EN/25ES)**|
-| Versões ASR com prova exata de íntegra |42|54|**125**|
-| GUIDs sem declaração/prova integral localizada nesta base |387|375|**304**|
-| Versões sem prova exata integral localizada |393|381|**310**|
+| GUIDs com alguma versão integral e prova exata |39 (29EN/10ES)|51 (41EN/10ES)|**140 (97EN/43ES)**|
+| Versões ASR com prova exata de íntegra |42|54|**143**|
+| GUIDs sem declaração/prova integral localizada nesta base |387|375|**286**|
+| Versões sem prova exata integral localizada |393|381|**292**|
 
 Os [11 novos](wapf-audio-leitura11.md) somam4.171 linhas/402.467 caracteres; o revisor leu [181 integral](wapf-audio-en-181-leitura.md),332 linhas. Os12 GUIDs são distintos entre si e das39 provas anteriores. Nenhuma versão foi somada como episódio extra; o catálogo antigo permanece congelado e a atualização acrescenta deltas identificados porGUID/SHA. O revisor leu o parecer de conciliação completo e reconferiu todas as435 versões físicas e os entregáveis congelados; isso não é releitura de todas elas.
 
@@ -44,3 +44,5 @@ O [lote20c](wapf-audio-en20c-leituras.md) acrescenta20GUIDs/20versões após6902
 O [reparo posterior EN189/193](wapf-audio-reparo-en189193.md) usa`fscript --text --raw --local --model parakeet-ultra` nos doisMP3s inteiros, retornos0,17/17 e11/11blocos;566linhas/55.454caracteres novos lidos pelo agente. São **duas versões adicionais fora da base435**,112versões documentadas se incluídas, **zeroGUIDs novos**. V3 e provas históricas preservados; sem garantia de fidelidade, escuta integral ou intervalos de chunks inventados.
 
 O [lote es15, quinze textos ES186–172](wapf-audio-es15-leituras.md) acrescenta15 versões/15GUIDs à união de provas da base fixa após4282linhas/658470caracteres lidos integralmente por agente. Estado após este delta: **122GUIDs/125versões da base435**, com304GUIDs/310versões semprova exata localizada. [Inventário porGUID/SHA](../../raw/wapf-audio-es15-leituras-2026-12-08.json); original/ASR/leitura/escuta permanecem distintos. As2versões reparadas EN189/193 são adicionais fora435, semnovoGUID.
+
+O [lote es18, quinze textos ES171–157 e três anúncios sem número](wapf-audio-es18-leituras.md) acrescenta18 versões/18GUIDs à união de provas da base fixa após3943linhas/564289caracteres lidos integralmente por agente. Estado após este delta: **140GUIDs/143versões da base435**, com286GUIDs/292versões semprova exata localizada. [Inventário porGUID/SHA](../../raw/wapf-audio-es18-leituras-2026-12-08.json); original/ASR/leitura/escuta permanecem distintos. As2versões reparadas EN189/193 são adicionais fora435, semnovoGUID.

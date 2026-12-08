@@ -349,3 +349,7 @@ O [reparo EN189/193](fontes/wapf-audio-reparo-en189193.md) gerou2versões adicio
 ## Áudio WAPF: quinze textos ES186–172
 
 [Prova por versão e identidade](../raw/wapf-audio-es15-leituras-2026-12-08.json):15textos salvos inteiros por agente,4282linhas/658470caracteres; principal leu derivados e focais, conferiu60hashes originais, faixas/payloads e manifesto. São 15GUIDs adicionados à união de provas da base426, não novos episódios criados; **122GUIDs/125versões na base435** neste delta. [Caderno culinário](temas/receitas-wapf-audio-es15.md): medidas/ausências, açúcares/amidos, relatos e alegações separados. Propostas low carb não testadas; nenhum novo ensaio de caldo ou laudo composicional. Logs históricos preservados porhash, sem argv/modelo reconstruídos.
+
+## Áudio WAPF: quinze textos ES171–157 e três anúncios sem número
+
+[Prova por versão e identidade](../raw/wapf-audio-es18-leituras-2026-12-08.json):18textos salvos inteiros por agente,3943linhas/564289caracteres; principal leu derivados e focais, conferiu72hashes originais, faixas/payloads e manifesto. São 18GUIDs adicionados à união de provas da base426, não novos episódios criados; **140GUIDs/143versões na base435** neste delta. [Caderno culinário](temas/receitas-wapf-audio-es18.md): medidas/ausências, açúcares/amidos, relatos e alegações separados. Propostas low carb não testadas; nenhum novo ensaio de caldo ou laudo composicional. Logs históricos preservados porhash, sem argv/modelo reconstruídos.

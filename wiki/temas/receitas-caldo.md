@@ -296,3 +296,7 @@ O [método parcial deEN232 na slow cooker](receitas-wapf-audio-en10b.md#método-
 ## Açafrão e sementes de coentro
 
 O MDA sugere [uma pequena pitada de açafrão em caldo/sopa de frango e sementes secas de coentro em caldos](receitas-mark-bowls14.md#dois-usos-breves-de-especiarias-em-caldo). Não fornece volume, dose do coentro, sequência ou tempo; são variações de tempero, sem fórmula nova completa ou benefício clínico demonstrado.
+
+## Caldo com limão e menções dos ASRs espanhóis
+
+O [EP178](receitas-wapf-audio-es15.md#ep178--caldo-com-limão) sugere caldo de ossos com um pouco de limão, sem doses ou receita-base. O [segundo caderno](receitas-wapf-audio-es18.md#caldos-ossos-e-usos-alimentares) registra caldo em pão salgado, chucrute em sopa/caldo, carne/ossos/verduras cozidos por horas e caldinho de galo. Não há quantidades de água/ossos, tempos completos ou rendimento; escolha uma ficha medida desta página para cozinhar, sem converter as alegações digestivas em benefício demonstrado.

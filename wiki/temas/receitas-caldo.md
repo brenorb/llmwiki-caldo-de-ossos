@@ -1,5 +1,7 @@
 # Receitas de caldo de ossos
 
+A [sopa de frango com gengibre/cúrcuma de Priscilla Chamessian](receitas-mark-mda20.md#sopa-de-frango-gengibre-e-cúrcuma--r01) conserva 14–16 cups de água, frango de 3.5–4 lb, duas etapas de cocção e vegetais com medidas. Batata-doce OU batata pertencem ao original; a sugestão de omitir batata é da wiki e não tem macros recalculados. O mesmo caderno registra chili com caldo e molho com fécula.
+
 O [lotePDF10c](receitas-wapf-pdf10c.md) acrescenta menções de pho com caldo bovino de pasto, sopas com gemas e usos em menus; faltam fórmulas completas. O quadro de400pounds de ossos para stock E sobremesa é abastecimento de evento, sem volume final ou dose individual. Promessa comercial de10h de aparelho não foi adotada como protocolo.
 
 O [lote ES20f](receitas-wapf-audio-es20f.md) registra caldo de ossos por mínimo36horas noEP84, sem água/ossos/temperatura/equipamento dosados. Esse tempo não foi transferido às outras menções de caldo de pato, galinha ou textura cremosa; alegação de extração/nutrição não é análise de composição.

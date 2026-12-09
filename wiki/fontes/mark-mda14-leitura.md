@@ -1,5 +1,7 @@
 # Mark’s Daily Apple: quatorze corpos adicionais e um vídeo PK
 
+Atualização posterior: o [lote MDA20](mark-mda20-revalidacao.md) revalidou 17 das207URLs anteriores, com corpos normalizados iguais e HTMLs diferentes. A descrição abaixo conserva o alcance histórico da ingestão14 e não transfere essa revalidação às outras190.
+
 Consulta e aquisição em **08/12/2026**. O sitemap oficial fixado contém **224 URLs: 221 publicações e três páginas de navegação**. A conciliação exata com o inventário anterior de 207 publicações encontrou 14 URLs adicionais. Seus **14 corpos disponíveis foram lidos integralmente por agente**, incluindo referências, finais e créditos: **891 linhas/132.395 caracteres**. O principal revisou os derivados completos, as receitas e passagens focais; conferiu 28 hashes HTML/TXT e todas as identidades/faixas. Não fez segunda leitura integral dos 14 originais. [Inventário e conciliação](../../raw/mark-mda14-leitura-2026-12-08.json)
 
 A união 207+14 fecha as 221 URLs de publicação **deste sitemap**, usando as versões anteriormente lidas para as 207. Não houve revalidação em dezembro dos 207 corpos, nem fechamento do histórico de mais de 6000 páginas/posts. As datas históricas exibidas/schema, entre 2011 e 2024, foram preservadas separadas dos metadados de modificação de 2026. São 14 URLs adicionais no inventário; não 14 artigos recém-escritos em 2026. Imagens, destinos, estudos e livros citados têm leitura própria, sem transferência pelo link.

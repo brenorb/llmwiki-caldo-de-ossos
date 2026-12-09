@@ -1,0 +1,228 @@
+{
+  "source_manifest_sha256": "b90da69f9ca8cb1e40d0fa8b500126cb72fb3f5c4b7b2f5c17bc627209f1eb83",
+  "independent_QA_manifest_sha256": "924675b23b3f15201da3fbabd5a4aad8a4b09671f10a62c28b07289148dae123",
+  "source_counts": {
+    "bodies": 20,
+    "historical": 3,
+    "current_revalidated": 17,
+    "lines": 1338,
+    "chars": 193616,
+    "reading_units": 22,
+    "current_body_normalized_equal_to_old": 17,
+    "current_HTML_equal_to_old": 0,
+    "old207_not_revalidated_this_batch": 190,
+    "historical_site_integral_reading_claimed": false
+  },
+  "integrity": {
+    "status": "PASS",
+    "frozen_files_verified": 142,
+    "old_HTML_verified": 17,
+    "payloads_reconstructed": 22,
+    "body_lines": 1338,
+    "body_chars": 193616,
+    "historical_versions": 3,
+    "current_revalidations": 17,
+    "destination_records": 306,
+    "exact_URL_read_remissions": 11,
+    "historical_metadata_candidates": 138,
+    "whole_site_reading_claimed": false,
+    "principal_semantic_scope": "Three full derivative MDs, source focal reading; metadata/destinations mechanically checked, not fully semantically reread.",
+    "selected_HTML_and_TXT": 40
+  },
+  "independent_review_scope": {
+    "full_derivative_MDs": 3,
+    "focal_units": 25,
+    "unique_source_lines": 647,
+    "source_identities": 20,
+    "incidentally_complete_bodies": 7,
+    "large_JSONs_semantically_read_in_full": false
+  },
+  "principal_scope": {
+    "full_derivative_MDs": 3,
+    "parecer_and_proposals_read": true,
+    "focal_source_lines": 213,
+    "focal_versions": 9,
+    "full_source_bodies": [
+      "R01"
+    ],
+    "all20_bodies_reread": false,
+    "all_metadata_or_destinations_semantically_reread": false,
+    "provider_chunks": [
+      "8e999e",
+      "bfde57",
+      "b39844",
+      "647fda",
+      "c8e76c",
+      "3010b9",
+      "8de7ac",
+      "8d6f18",
+      "763e05"
+    ]
+  },
+  "exact_editorial_changes": [
+    {
+      "id": "A01",
+      "priority": "P2",
+      "kind": "complete existing culinary method",
+      "target_file": "publicavel/caderno-culinario-MDA20.md",
+      "target_sha256": "2d9a179b88ed3cf0a9c39929359e4284f4af3cbcbd86cf90d93904e8de14152b",
+      "line_1based": 35,
+      "old_exact_text": "**Alternativa adjacente oferecida pela própria fonte:** purê de batata OU batata-doce, sem gordura/leite antes de desidratar; reservar algumas cups da água de cocção, amassar úmido e secar em camada fina até quebradiço. Para reidratar, **½ cup do pó + ⅔ cup de água fervente**, cobrir **5–10 min**, depois acrescentar leite/manteiga/queijo/temperos sem doses e ajustar água. A fonte diz que funciona também com **couve-flor**, sem fornecer ajuste específico. Não é uma equivalência testada por nós nem receita com caldo obrigatoriamente.",
+      "proposed_text_own_words": "**Alternativa adjacente oferecida pela própria fonte:** descascar batatas OU batatas-doces e ferver até macias. Escorrer quase toda a água, reservando algumas cups da cocção; amassar com água suficiente para purê espesso, mais úmido que o normal. Sal/especiarias são opcionais antes de secar OU no preparo na trilha. Não juntar gordura, leite, manteiga ou creme antes de desidratar. Espalhar em camada fina, secar até quebradiço, quebrar OU moer em pó e guardar. Para reidratar, **½ cup do pó + ⅔ cup de água fervente**, cobrir **5–10 min**, depois acrescentar leite/manteiga/queijo/temperos sem doses e ajustar água. A fonte diz que funciona também com **couve-flor**, sem ajuste específico, mantendo gordura para a reidratação. Tempo/temperatura de desidratação e rendimento ausentes; conservação não validada. Não é equivalência testada por nós nem preparo com caldo obrigatório.",
+      "source": {
+        "id": "R02",
+        "URL": "https://www.marksdailyapple.com/p/easy-camping-meals-you-can-prepare-at-home",
+        "TXT_sha256": "f27544fac0478cbeb51dbd33dd61286785fa01c29ac0e76925fd40190ddae604",
+        "range_inclusive": [
+          48,
+          57
+        ]
+      },
+      "reason": "A ficha existente conservava medidas de reidratação, mas omitia descascar/ferver, sal/especiarias opcionais e quebrar/moer em pó, etapas expressas na mesma versão.",
+      "applied": false,
+      "applied_in_public_projection": true
+    },
+    {
+      "id": "A02",
+      "priority": "P2",
+      "kind": "preserve sweetener alternatives",
+      "target_file": "publicavel/caderno-culinario-MDA20.md",
+      "target_sha256": "2d9a179b88ed3cf0a9c39929359e4284f4af3cbcbd86cf90d93904e8de14152b",
+      "line_1based": 79,
+      "old_exact_text": "| R15 L17/L77; R16 L29; R17 L33 | Caldo salgado e colágeno em café em discussão sobre jejum. R15/R16 ilustram scoop sem gramagem; R17 não dá dose. Sem modo de preparo, tempo, rendimento ou demonstração sobre autofagia humana. |",
+      "proposed_text_own_words": "| R15 L17/L77; R16 L29; R17 L33 | Caldo salgado e colágeno em café em discussão sobre jejum. R15/R16 ilustram scoop sem gramagem; R17 não dá dose. Sem modo de preparo, tempo, rendimento ou demonstração sobre autofagia humana. |\n| R17 L28–35 | **Alternativas adjacentes para café:** stevia OU extrato de monk fruit, sem quantidade ou formulação. A fonte também cita canela/cacau e opções de gordura/leite, sem demonstrar que pertençam ao café com colágeno. Não transferir esses adoçantes ao jello/curry nem validar efeitos sobre glicemia/autofagia/jejum; são sugestões/opiniões editoriais, não preparo testado neste trabalho. |",
+      "source": {
+        "id": "R17",
+        "URL": "https://www.marksdailyapple.com/p/does-coffee-break-a-fast",
+        "TXT_sha256": "032a42fd17b7537e10e960ffc02e820004c42140455d92a90aea8d94c385c997",
+        "range_inclusive": [
+          28,
+          35
+        ]
+      },
+      "reason": "A alternativa nominal stevia/monk fruit é pertinente à preferência por adoçantes e não aparece no caderno, embora esteja na fonte lida.",
+      "applied": false,
+      "applied_in_public_projection": true
+    },
+    {
+      "id": "A03",
+      "priority": "P2",
+      "kind": "narrow absence claim",
+      "target_file": "publicavel/raw-MDA20-sanitizado.json",
+      "target_sha256": "eba27ee5c8f693b5122e4a6ac09410ecf4d87085154859f6b39d5a403a7b4951",
+      "line_1based": null,
+      "old_exact_text": "Café com colágeno e outros aditivos em discussão de jejum, sem dose ou método. A fonte admite incerteza do limiar humano e também faz afirmações causais; referências não abertas.",
+      "proposed_text_own_words": "Café com colágeno em discussão de jejum, sem dose ou método próprios para o colágeno. Outros aditivos aparecem separadamente: stevia/monk fruit sem doses e exemplos com unidades para creme/cacau. Alegações causais e limiar humano incerto permanecem opinião editorial, sem referências primárias abertas.",
+      "source": {
+        "id": "R17",
+        "URL": "https://www.marksdailyapple.com/p/does-coffee-break-a-fast",
+        "TXT_sha256": "032a42fd17b7537e10e960ffc02e820004c42140455d92a90aea8d94c385c997",
+        "range_inclusive": [
+          28,
+          35
+        ]
+      },
+      "reason": "Sem dose genericamente após café com colágeno e outros aditivos pode abranger indevidamente as unidades explícitas de outros exemplos; restringir ao objeto exato.",
+      "applied": false,
+      "applied_in_public_projection": true
+    },
+    {
+      "id": "A04",
+      "priority": "optional",
+      "kind": "adjacent low-carb-relevant extraction",
+      "target_file": "publicavel/caderno-culinario-MDA20.md",
+      "target_sha256": "2d9a179b88ed3cf0a9c39929359e4284f4af3cbcbd86cf90d93904e8de14152b",
+      "line_1based": 37,
+      "old_exact_text": "O texto também contém ovos reconstituídos e listas de alimentos/adições sem ingrediente-tema. São preparos adjacentes existentes, não ausências de fonte. Prazos ambientais de ovos/batatas/queijo e conservação de alimentos secos não são tratados como orientação sanitária validada.",
+      "proposed_text_own_words": "O texto também contém ovos reconstituídos e listas de alimentos/adições sem ingrediente-tema. São preparos adjacentes existentes, não ausências de fonte. Prazos ambientais de ovos/batatas/queijo e conservação de alimentos secos não são tratados como orientação sanitária validada.\n\n**Adjacente — ovos reconstituídos (R02 L36–41):** **1 parte de ovo em pó para 1.5 partes de água**, com leite em pó e manteiga em pó sem doses. Bater vigorosamente até liso/aerado; aquecer óleo OU manteiga em fogo médio-baixo, juntar mistura e vegetais reidratados opcionais, mexer continuamente e temperar/salgar durante a cocção; queijo opcional ao terminar. Sem duração ou rendimento. Não contém caldo/gelatina obrigatórios e não há macros para classificá-lo automaticamente como keto.",
+      "source": {
+        "id": "R02",
+        "URL": "https://www.marksdailyapple.com/p/easy-camping-meals-you-can-prepare-at-home",
+        "TXT_sha256": "f27544fac0478cbeb51dbd33dd61286785fa01c29ac0e76925fd40190ddae604",
+        "range_inclusive": [
+          36,
+          41
+        ]
+      },
+      "reason": "O corpo adjacente já é reconhecido no caderno; sugestão de ampliar utilidade culinária, sem fingir lacuna do alvo caldo.",
+      "applied": false,
+      "applied_in_public_projection": true
+    },
+    {
+      "id": "A05",
+      "priority": "optional",
+      "kind": "adjacent base without ingredient transfer",
+      "target_file": "publicavel/caderno-culinario-MDA20.md",
+      "target_sha256": "2d9a179b88ed3cf0a9c39929359e4284f4af3cbcbd86cf90d93904e8de14152b",
+      "line_1based": 82,
+      "old_exact_text": "**Negativo temático — R04:** a polpa jovem do coco é comparada à gelatina e chamada coconut jelly, sem gelatina animal. Existem receitas adjacentes de produtos de coco, que não devem ser declaradas ausentes; a extração temática não as transforma em caldo/colágeno.",
+      "proposed_text_own_words": "**Negativo temático — R04:** a polpa jovem do coco é comparada à gelatina e chamada coconut jelly, sem gelatina animal. Existem receitas adjacentes de produtos de coco, que não devem ser declaradas ausentes; a extração temática não as transforma em caldo/colágeno.\n\n**Adjacente — leite de coco (R04 L14–16):** **2.5 ounces de coco fresco finamente ralado + 1.5 cups de água quente**. Verter água no coco, infundir **5 min**, bater até liso e coar em peneira fina com cheesecloth OU nut bag; espremer bem e refrigerar. Sem temperatura numérica, rendimento ou prazo. É receita própria de leite de coco, não gelatina animal, e suas proporções não passam ao curry de R08/R10. R04 L21–22 também sugere creme de coco no lugar de leite para curry mais espesso; alternativamente refrigerar lata de leite de coco por algumas horas e separar a camada espessa, sem rendimento definido.",
+      "source": {
+        "id": "R04",
+        "URL": "https://www.marksdailyapple.com/p/the-wonderful-world-of-coconut-products",
+        "TXT_sha256": "52ac950d5eaa71f576cec6c0a768f7925b991dffcdc18570aef6776f13387884",
+        "range_inclusive": [
+          14,
+          22
+        ]
+      },
+      "reason": "Ampliação adjacente opcional com medidas completas; classificação negativo temático permanece correta. Não é nova prova integral de outra URL.",
+      "applied": false,
+      "applied_in_public_projection": true
+    },
+    {
+      "id": "A06",
+      "priority": "optional",
+      "kind": "adjacent measured preparation with sugar retained",
+      "target_file": "publicavel/caderno-culinario-MDA20.md",
+      "target_sha256": "2d9a179b88ed3cf0a9c39929359e4284f4af3cbcbd86cf90d93904e8de14152b",
+      "line_1based": 43,
+      "old_exact_text": "**Adjacente útil pela alternativa de adoçante:** farinha de avelã, cacau em pó, pedaços de chocolate **85%**, mel OU xilitol/outro adoçante e óleo de abacate; processar até espalhável e salgar a gosto. Sem doses, tempo ou rendimento. Não há prova de equivalência entre adoçantes ou cálculo de carboidratos. Outras fórmulas de farinha/bolas e orientações de amido resistente existem no corpo, fora da extração-alvo; não foram transformadas em receitas com caldo.",
+      "proposed_text_own_words": "**Adjacente útil pela alternativa de adoçante:** farinha de avelã, cacau em pó, pedaços de chocolate **85%**, mel OU xilitol/outro adoçante e óleo de abacate; processar até espalhável e salgar a gosto. Sem doses, tempo ou rendimento. Não há prova de equivalência entre adoçantes ou cálculo de carboidratos. Outras fórmulas de farinha/bolas e orientações de amido resistente existem no corpo, fora da extração-alvo; não foram transformadas em receitas com caldo.\n\n**Adjacente — bolas de farinha de tigernut (R05 L55):** farinha e manteiga de nozes em **2:1**, sem declarar se por massa ou volume; a fonte prefere manteiga de amendoim. Processar com sal e mel suficiente para modelar, fazer bolas e congelar. Variantes: pedaços de chocolate **85%** OU um pouco de whey. Sem duração/rendimento; mel é ingrediente açucarado e xilitol não foi oferecido para essa preparação. A farinha também é citada no iogurte grego sem proporção.",
+      "source": {
+        "id": "R05",
+        "URL": "https://www.marksdailyapple.com/p/8-primal-friendly-flours",
+        "TXT_sha256": "129d84273f2769a7c5b06e975a59d6f1a0089fab6d986601b8cf0968b31a93cc",
+        "range_inclusive": [
+          55,
+          55
+        ]
+      },
+      "reason": "Reconhece outra preparação adjacente medida sem transferir xilitol do creme de avelã, nem torná-la low carb por nome Primal.",
+      "applied": false,
+      "applied_in_public_projection": true
+    },
+    {
+      "id": "A07",
+      "priority": "optional",
+      "kind": "clarify exact locator of interrupted phrase",
+      "target_file": "publicavel/nota-leitura-MDA20.md",
+      "target_sha256": "9acdcdff68cc5e8d98d1aa02fccedaca9b2e3f43415bb3e11f6bcf1a2dd58e1d",
+      "line_1based": 24,
+      "old_exact_text": "O final disponível de H03 contém uma frase interrompida; não foi completado por outra versão.",
+      "proposed_text_own_words": "H03 L42 contém uma frase interrompida, seguida pelo restante do corpo até L63; a frase não foi completada por outra versão.",
+      "source": {
+        "id": "H03",
+        "URL": "https://www.marksdailyapple.com/collagen-benefits/",
+        "TXT_sha256": "ea4826e1e960430233e5f39742cba5425fd607708ef0528cd3ceae3cc23bd4b1",
+        "range_inclusive": [
+          40,
+          63
+        ]
+      },
+      "reason": "Precisar a localização evita sugerir que o corpo disponível termina na frase interrompida; finais/referências disponíveis foram preservados.",
+      "applied": false,
+      "applied_in_public_projection": true
+    }
+  ],
+  "additional_principal_change": "Qualitative original/source-alternative/wiki-proposal comparison table, untested and no macro recalculation.",
+  "raw_source_sha256": "eba27ee5c8f693b5122e4a6ac09410ecf4d87085154859f6b39d5a403a7b4951",
+  "raw_projection_sha256": "1ee4cc7a4d080d8e0443e855c57d1fb8a1cf5f8f0501c521cb70f35a6f1853cc",
+  "raw_changed_leaf_only": "/items/19/summary_own_words",
+  "new_URLs_beyond_current221": 0,
+  "current207_revalidated": 17,
+  "current207_not_revalidated_in_this_batch": 190,
+  "historical_available_versions_with_own_full_reading": 3,
+  "whole_historical_site_completed": false,
+  "frozen_packages_unchanged": true
+}

@@ -8,6 +8,8 @@
 
 ### Cozinha
 
+- [Mark’s Daily Apple: sopa, curry com gelatina, smoothie e comparação low carb](wiki/temas/receitas-mark-mda20.md)
+
 - [Banha com água ou sem água, bisquets e listas incertas: quatro retranscrições integrais](wiki/temas/receitas-wapf-reparo-culinario-es20d4.md)
 
 - [Gelatina no caldo, sopa com gemas, smoothie e outros usos: dez PDFs10c](wiki/temas/receitas-wapf-pdf10c.md)
@@ -108,6 +110,8 @@
 - [WAPF: leitura integral de quinze textos ES186–172](wiki/fontes/wapf-audio-es15-leituras.md)
 
 - [WAPF: vinte textos ASR completos, lote20c](wiki/fontes/wapf-audio-en20c-leituras.md) e [reparo EN189/193 com fscript, sem corte](wiki/fontes/wapf-audio-reparo-en189193.md)
+
+- [MDA: três históricos e 17 revalidações, com identidades e limites](wiki/fontes/mark-mda20-revalidacao.md)
 
 - [MDA:14 corpos adicionais, vídeo PK inteiro com fscript e conciliação221URLs](wiki/fontes/mark-mda14-leitura.md)
 

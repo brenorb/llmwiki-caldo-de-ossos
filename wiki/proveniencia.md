@@ -1,5 +1,7 @@
 # Proveniência e critérios de evidência
 
+A [integração MDA20](fontes/mark-mda20-revalidacao.md) registra vinte corpos disponíveis lidos por agente (1.338 linhas/193.616 caracteres/22 faixas): três capturas históricas e 17 GETs de URLs já inventariadas. Os 17 HTMLs diferem, mas os corpos normalizados são iguais aos antigos. [QA](../raw/mark-mda20-revisao-2026-12-08.json) distingue focais de revisão, sete precisões/ampliações, uma folha do raw alterada e tabela própria de adaptações não testadas. 138 candidatos históricos são metadados/triagem, sem declaração de 138 íntegras ou fechamento do site.
+
 Os [quatro reparos ES20d](fontes/wapf-audio-reparo-culinario-es20d4.md) usam fscript nos MP3s inteiros, sem teto de duração: 114 blocos com fechamento agregado e retorno 0, 1.298 linhas/200.390 caracteres lidos por A. [QA e projeção](../raw/wapf-audio-reparo-es20d4-revisao-2026-12-08.json) distinguem revisão focal de B/principal e oito precisões editoriais dos textos congelados. Vinte versões externas à base435 somam 238 ao incluir as 218 provas da base; nenhum GUID novo ou escuta.
 
 A [integraçãoPDF10c](fontes/wapf-pdf10c-leitura.md) conserva dez hashes/11URLs,749provas de página e os limites de paginação/legibilidade. [QA](../raw/wapf-pdf10c-revisao-2026-12-08.json) distingue leitura integral deC, revisão independente deA, focais do principal e identidade de1800arquivos. A correção de localizadores/qualificadores não apaga os estados congelados;759campos/1101valores não comprovam completude semântica.

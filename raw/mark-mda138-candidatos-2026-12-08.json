@@ -1,0 +1,2572 @@
+{
+  "scope": "Metadata reconciliation, not 5447 or 138 semantic body readings. Keyword candidates can be false positives. Prior inventory line hits are access remissions, not adopted reading proofs.",
+  "historical_sitemap_URLs": 5447,
+  "initial_triaged": 3398,
+  "later_verified": 2045,
+  "overlap": 0,
+  "union_triaged": 5443,
+  "metadata_candidates": 138,
+  "relevant_trigger_rows": 106,
+  "culinary_trigger_rows": 34,
+  "current221_same_last_component_candidates": 6,
+  "not_triaged_not_thematically_negative": [
+    "https://www.marksdailyapple.com/most-popular-posts/",
+    "https://www.marksdailyapple.com/marks-beach-sprints/",
+    "https://www.marksdailyapple.com/weekend-link-love-263/",
+    "https://www.marksdailyapple.com/weekend-link-love-216/"
+  ],
+  "items": [
+    {
+      "url": "https://www.marksdailyapple.com/sticks-stones-may-break-your-bones/",
+      "requested_url_sha256": "39ba782d4f6bc710ef3c246cd2dc953dbd497b3adc5f922f6295fe3886ade8c0",
+      "slug": "sticks-stones-may-break-your-bones",
+      "metadata_triggers": [
+        "bones"
+      ],
+      "historical_sitemap": "historico-post-sitemap.xml",
+      "lastmod_metadata": "2007-05-28T23:13:03+00:00",
+      "prior_body_triage_available": true,
+      "prior_public_inventory_sha256": "d43d0b249a4ee6fa4ef94fec1b895bece2a1ad4753ac3755a9085a75f105270d",
+      "prior_public_inventory_matching_lines": [
+        363
+      ],
+      "same_last_component_current221": [],
+      "last_component_is_not_URL_or_version_equivalence": true,
+      "own_integral_reading_this_batch": null,
+      "status": "Prior metadata/triage and inventory remissions only in this audit; exact historical integral proof not consolidated here"
+    },
+    {
+      "url": "https://www.marksdailyapple.com/sleepy-after-chicken-microwaving-bone-broth-safest-cafo-meat/",
+      "requested_url_sha256": "1434e397c07453d7cedf6d99bd35a20af72597c99612739a6b77b5d3cb5f3355",
+      "slug": "sleepy-after-chicken-microwaving-bone-broth-safest-cafo-meat",
+      "metadata_triggers": [
+        "bone"
+      ],
+      "historical_sitemap": "historico-post-sitemap.xml",
+      "lastmod_metadata": "2013-06-20T22:52:35+00:00",
+      "prior_body_triage_available": true,
+      "prior_public_inventory_sha256": "d43d0b249a4ee6fa4ef94fec1b895bece2a1ad4753ac3755a9085a75f105270d",
+      "prior_public_inventory_matching_lines": [],
+      "same_last_component_current221": [],
+      "last_component_is_not_URL_or_version_equivalence": true,
+      "own_integral_reading_this_batch": null,
+      "status": "Prior metadata/triage and inventory remissions only in this audit; exact historical integral proof not consolidated here"
+    },
+    {
+      "url": "https://www.marksdailyapple.com/homemade-turkey-stock/",
+      "requested_url_sha256": "6fbb1cd569f4b387ab2e02545715da7e71e82c93e57c43c175105964ff4214b0",
+      "slug": "homemade-turkey-stock",
+      "metadata_triggers": [
+        "stock"
+      ],
+      "historical_sitemap": "historico-post-sitemap.xml",
+      "lastmod_metadata": "2013-07-02T05:29:45+00:00",
+      "prior_body_triage_available": true,
+      "prior_public_inventory_sha256": "d43d0b249a4ee6fa4ef94fec1b895bece2a1ad4753ac3755a9085a75f105270d",
+      "prior_public_inventory_matching_lines": [
+        100
+      ],
+      "same_last_component_current221": [],
+      "last_component_is_not_URL_or_version_equivalence": true,
+      "own_integral_reading_this_batch": null,
+      "status": "Prior metadata/triage and inventory remissions only in this audit; exact historical integral proof not consolidated here"
+    },
+    {
+      "url": "https://www.marksdailyapple.com/ginger-and-lemongrass-meatballs-with-braised-scallions/",
+      "requested_url_sha256": "586f0d27151d98e9fea0b565f2423aa52ba68c04228dbf78f7d288d405cf9980",
+      "slug": "ginger-and-lemongrass-meatballs-with-braised-scallions",
+      "metadata_triggers": [
+        "braised"
+      ],
+      "historical_sitemap": "historico-post-sitemap.xml",
+      "lastmod_metadata": "2013-07-20T15:00:53+00:00",
+      "prior_body_triage_available": true,
+      "prior_public_inventory_sha256": "d43d0b249a4ee6fa4ef94fec1b895bece2a1ad4753ac3755a9085a75f105270d",
+      "prior_public_inventory_matching_lines": [],
+      "same_last_component_current221": [],
+      "last_component_is_not_URL_or_version_equivalence": true,
+      "own_integral_reading_this_batch": null,
+      "status": "Prior metadata/triage and inventory remissions only in this audit; exact historical integral proof not consolidated here"
+    },
+    {
+      "url": "https://www.marksdailyapple.com/reindeer-stew-with-rutabaga-puree-lingonberry-mash/",
+      "requested_url_sha256": "e77ec08f886c5ff4785ac76e12c4f80854df42f3edcb4387da53a6e10eeb370b",
+      "slug": "reindeer-stew-with-rutabaga-puree-lingonberry-mash",
+      "metadata_triggers": [
+        "stew"
+      ],
+      "historical_sitemap": "historico-post-sitemap.xml",
+      "lastmod_metadata": "2013-07-25T19:07:31+00:00",
+      "prior_body_triage_available": true,
+      "prior_public_inventory_sha256": "d43d0b249a4ee6fa4ef94fec1b895bece2a1ad4753ac3755a9085a75f105270d",
+      "prior_public_inventory_matching_lines": [],
+      "same_last_component_current221": [],
+      "last_component_is_not_URL_or_version_equivalence": true,
+      "own_integral_reading_this_batch": null,
+      "status": "Prior metadata/triage and inventory remissions only in this audit; exact historical integral proof not consolidated here"
+    },
+    {
+      "url": "https://www.marksdailyapple.com/dear-mark-industrial-duck-topical-seed-oils-and-costco-rotisserie-chicken-bones/",
+      "requested_url_sha256": "d90f20b52487a1fda65dcaf5821815fe315d8ecfe5138c107f556b073716a4e6",
+      "slug": "dear-mark-industrial-duck-topical-seed-oils-and-costco-rotisserie-chicken-bones",
+      "metadata_triggers": [
+        "bones"
+      ],
+      "historical_sitemap": "historico-post-sitemap.xml",
+      "lastmod_metadata": "2013-07-31T23:23:41+00:00",
+      "prior_body_triage_available": true,
+      "prior_public_inventory_sha256": "d43d0b249a4ee6fa4ef94fec1b895bece2a1ad4753ac3755a9085a75f105270d",
+      "prior_public_inventory_matching_lines": [],
+      "same_last_component_current221": [],
+      "last_component_is_not_URL_or_version_equivalence": true,
+      "own_integral_reading_this_batch": null,
+      "status": "Prior metadata/triage and inventory remissions only in this audit; exact historical integral proof not consolidated here"
+    },
+    {
+      "url": "https://www.marksdailyapple.com/salmon-mousse-gelatin-ring-and-raspberry-coconut-gelatin-dessert/",
+      "requested_url_sha256": "5df93884df8ed6d9f9e8fc052852b70afe2ba5b0594bb8e67c2dde01829a8a7e",
+      "slug": "salmon-mousse-gelatin-ring-and-raspberry-coconut-gelatin-dessert",
+      "metadata_triggers": [
+        "gelatin",
+        "gelatin"
+      ],
+      "historical_sitemap": "historico-post-sitemap.xml",
+      "lastmod_metadata": "2013-08-01T23:37:20+00:00",
+      "prior_body_triage_available": true,
+      "prior_public_inventory_sha256": "d43d0b249a4ee6fa4ef94fec1b895bece2a1ad4753ac3755a9085a75f105270d",
+      "prior_public_inventory_matching_lines": [
+        101,
+        803
+      ],
+      "same_last_component_current221": [],
+      "last_component_is_not_URL_or_version_equivalence": true,
+      "own_integral_reading_this_batch": null,
+      "status": "Prior metadata/triage and inventory remissions only in this audit; exact historical integral proof not consolidated here"
+    },
+    {
+      "url": "https://www.marksdailyapple.com/sauerbraten-a-classic-german-pot-roast/",
+      "requested_url_sha256": "f6892365ed6ea582c42f31f844f0acfe247a7a58256315f9fd22c791b08daf58",
+      "slug": "sauerbraten-a-classic-german-pot-roast",
+      "metadata_triggers": [
+        "pot-roast"
+      ],
+      "historical_sitemap": "historico-post-sitemap.xml",
+      "lastmod_metadata": "2013-08-24T15:00:44+00:00",
+      "prior_body_triage_available": true,
+      "prior_public_inventory_sha256": "d43d0b249a4ee6fa4ef94fec1b895bece2a1ad4753ac3755a9085a75f105270d",
+      "prior_public_inventory_matching_lines": [],
+      "same_last_component_current221": [],
+      "last_component_is_not_URL_or_version_equivalence": true,
+      "own_integral_reading_this_batch": null,
+      "status": "Prior metadata/triage and inventory remissions only in this audit; exact historical integral proof not consolidated here"
+    },
+    {
+      "url": "https://www.marksdailyapple.com/fish-soup-in-tomato-saffron-broth-with-broccoli-cauliflower-and-cabbage/",
+      "requested_url_sha256": "cba131b95c0bcc21eceb29e79b216825a556cb4885c0d83048c0699b0eac6030",
+      "slug": "fish-soup-in-tomato-saffron-broth-with-broccoli-cauliflower-and-cabbage",
+      "metadata_triggers": [
+        "soup",
+        "broth"
+      ],
+      "historical_sitemap": "historico-post-sitemap2.xml",
+      "lastmod_metadata": "2013-10-17T20:19:30+00:00",
+      "prior_body_triage_available": true,
+      "prior_public_inventory_sha256": "d43d0b249a4ee6fa4ef94fec1b895bece2a1ad4753ac3755a9085a75f105270d",
+      "prior_public_inventory_matching_lines": [
+        350
+      ],
+      "same_last_component_current221": [],
+      "last_component_is_not_URL_or_version_equivalence": true,
+      "own_integral_reading_this_batch": null,
+      "status": "Prior metadata/triage and inventory remissions only in this audit; exact historical integral proof not consolidated here"
+    },
+    {
+      "url": "https://www.marksdailyapple.com/aromatic-beef-soup-with-mushrooms-and-chard/",
+      "requested_url_sha256": "9b033a1d8d0ebc3a465a91dfa7c41817fbedbca47b9cc19b5bb02ed116dacf42",
+      "slug": "aromatic-beef-soup-with-mushrooms-and-chard",
+      "metadata_triggers": [
+        "soup"
+      ],
+      "historical_sitemap": "historico-post-sitemap2.xml",
+      "lastmod_metadata": "2013-10-18T00:45:04+00:00",
+      "prior_body_triage_available": true,
+      "prior_public_inventory_sha256": "d43d0b249a4ee6fa4ef94fec1b895bece2a1ad4753ac3755a9085a75f105270d",
+      "prior_public_inventory_matching_lines": [
+        349
+      ],
+      "same_last_component_current221": [],
+      "last_component_is_not_URL_or_version_equivalence": true,
+      "own_integral_reading_this_batch": null,
+      "status": "Prior metadata/triage and inventory remissions only in this audit; exact historical integral proof not consolidated here"
+    },
+    {
+      "url": "https://www.marksdailyapple.com/tails-tendons-and-tripe-a-guide-to-discovering-the-odd-bits/",
+      "requested_url_sha256": "fa66b9180357c8ccb81dcc7bb53259c279e5670168b03706f10468bfc58307d5",
+      "slug": "tails-tendons-and-tripe-a-guide-to-discovering-the-odd-bits",
+      "metadata_triggers": [
+        "tendons"
+      ],
+      "historical_sitemap": "historico-post-sitemap2.xml",
+      "lastmod_metadata": "2013-10-18T01:58:59+00:00",
+      "prior_body_triage_available": true,
+      "prior_public_inventory_sha256": "d43d0b249a4ee6fa4ef94fec1b895bece2a1ad4753ac3755a9085a75f105270d",
+      "prior_public_inventory_matching_lines": [
+        348
+      ],
+      "same_last_component_current221": [],
+      "last_component_is_not_URL_or_version_equivalence": true,
+      "own_integral_reading_this_batch": null,
+      "status": "Prior metadata/triage and inventory remissions only in this audit; exact historical integral proof not consolidated here"
+    },
+    {
+      "url": "https://www.marksdailyapple.com/braised-wild-boar-with-sauerkraut-and-bacon/",
+      "requested_url_sha256": "477576fb5fdb27ac63c2c5e00215a0fc3fd058de53ad2cd159555db424695fb6",
+      "slug": "braised-wild-boar-with-sauerkraut-and-bacon",
+      "metadata_triggers": [
+        "braised"
+      ],
+      "historical_sitemap": "historico-post-sitemap2.xml",
+      "lastmod_metadata": "2013-10-18T23:47:03+00:00",
+      "prior_body_triage_available": true,
+      "prior_public_inventory_sha256": "d43d0b249a4ee6fa4ef94fec1b895bece2a1ad4753ac3755a9085a75f105270d",
+      "prior_public_inventory_matching_lines": [
+        376
+      ],
+      "same_last_component_current221": [],
+      "last_component_is_not_URL_or_version_equivalence": true,
+      "own_integral_reading_this_batch": null,
+      "status": "Prior metadata/triage and inventory remissions only in this audit; exact historical integral proof not consolidated here"
+    },
+    {
+      "url": "https://www.marksdailyapple.com/dear-mark-coq10-gelatin-fruit-and-eggs-and-ldl/",
+      "requested_url_sha256": "a74f9cdf5ef7f4ebcb5fd7b01861a32fc77a1385a50e0621c36040b2406c6e7b",
+      "slug": "dear-mark-coq10-gelatin-fruit-and-eggs-and-ldl",
+      "metadata_triggers": [
+        "gelatin"
+      ],
+      "historical_sitemap": "historico-post-sitemap2.xml",
+      "lastmod_metadata": "2013-10-25T21:31:06+00:00",
+      "prior_body_triage_available": true,
+      "prior_public_inventory_sha256": "d43d0b249a4ee6fa4ef94fec1b895bece2a1ad4753ac3755a9085a75f105270d",
+      "prior_public_inventory_matching_lines": [
+        347
+      ],
+      "same_last_component_current221": [],
+      "last_component_is_not_URL_or_version_equivalence": true,
+      "own_integral_reading_this_batch": null,
+      "status": "Prior metadata/triage and inventory remissions only in this audit; exact historical integral proof not consolidated here"
+    },
+    {
+      "url": "https://www.marksdailyapple.com/curry-chicken-and-sweet-potato-stew/",
+      "requested_url_sha256": "92c7bb31e3e07e56381648af55f45855b8c1d7475dece5a713b1f06384465ff4",
+      "slug": "curry-chicken-and-sweet-potato-stew",
+      "metadata_triggers": [
+        "stew"
+      ],
+      "historical_sitemap": "historico-post-sitemap2.xml",
+      "lastmod_metadata": "2013-11-04T22:21:45+00:00",
+      "prior_body_triage_available": true,
+      "prior_public_inventory_sha256": "d43d0b249a4ee6fa4ef94fec1b895bece2a1ad4753ac3755a9085a75f105270d",
+      "prior_public_inventory_matching_lines": [
+        375
+      ],
+      "same_last_component_current221": [],
+      "last_component_is_not_URL_or_version_equivalence": true,
+      "own_integral_reading_this_batch": null,
+      "status": "Prior metadata/triage and inventory remissions only in this audit; exact historical integral proof not consolidated here"
+    },
+    {
+      "url": "https://www.marksdailyapple.com/stifado-octopus-braised-in-red-wine/",
+      "requested_url_sha256": "c74f8f6314f60d4994ee2d74c583766e25381c554459cad4a9da19fbe65b79f7",
+      "slug": "stifado-octopus-braised-in-red-wine",
+      "metadata_triggers": [
+        "braised"
+      ],
+      "historical_sitemap": "historico-post-sitemap2.xml",
+      "lastmod_metadata": "2013-11-04T22:40:29+00:00",
+      "prior_body_triage_available": true,
+      "prior_public_inventory_sha256": "d43d0b249a4ee6fa4ef94fec1b895bece2a1ad4753ac3755a9085a75f105270d",
+      "prior_public_inventory_matching_lines": [
+        374
+      ],
+      "same_last_component_current221": [],
+      "last_component_is_not_URL_or_version_equivalence": true,
+      "own_integral_reading_this_batch": null,
+      "status": "Prior metadata/triage and inventory remissions only in this audit; exact historical integral proof not consolidated here"
+    },
+    {
+      "url": "https://www.marksdailyapple.com/senegalese-chicken-stew-curried-chicken-salad/",
+      "requested_url_sha256": "2eb94e0365e080fa80b967f59665ce22ae93b4b24973277a356e7b1274df65f7",
+      "slug": "senegalese-chicken-stew-curried-chicken-salad",
+      "metadata_triggers": [
+        "stew"
+      ],
+      "historical_sitemap": "historico-post-sitemap2.xml",
+      "lastmod_metadata": "2013-11-04T22:47:05+00:00",
+      "prior_body_triage_available": true,
+      "prior_public_inventory_sha256": "d43d0b249a4ee6fa4ef94fec1b895bece2a1ad4753ac3755a9085a75f105270d",
+      "prior_public_inventory_matching_lines": [
+        373
+      ],
+      "same_last_component_current221": [],
+      "last_component_is_not_URL_or_version_equivalence": true,
+      "own_integral_reading_this_batch": null,
+      "status": "Prior metadata/triage and inventory remissions only in this audit; exact historical integral proof not consolidated here"
+    },
+    {
+      "url": "https://www.marksdailyapple.com/pork-beef-and-liver-terrine/",
+      "requested_url_sha256": "b026012134b8fd117f73064a16e34c71aa7521a782b99accdbeac8e7d12ab8fb",
+      "slug": "pork-beef-and-liver-terrine",
+      "metadata_triggers": [
+        "terrine"
+      ],
+      "historical_sitemap": "historico-post-sitemap2.xml",
+      "lastmod_metadata": "2013-11-06T00:11:06+00:00",
+      "prior_body_triage_available": true,
+      "prior_public_inventory_sha256": "d43d0b249a4ee6fa4ef94fec1b895bece2a1ad4753ac3755a9085a75f105270d",
+      "prior_public_inventory_matching_lines": [
+        372
+      ],
+      "same_last_component_current221": [],
+      "last_component_is_not_URL_or_version_equivalence": true,
+      "own_integral_reading_this_batch": null,
+      "status": "Prior metadata/triage and inventory remissions only in this audit; exact historical integral proof not consolidated here"
+    },
+    {
+      "url": "https://www.marksdailyapple.com/chilled-summer-soups/",
+      "requested_url_sha256": "77bd67ed0f5ced95bc001ea065dda1bbbdc67e0f539867b78ee1be275716fc0a",
+      "slug": "chilled-summer-soups",
+      "metadata_triggers": [
+        "soups"
+      ],
+      "historical_sitemap": "historico-post-sitemap2.xml",
+      "lastmod_metadata": "2013-11-07T00:31:38+00:00",
+      "prior_body_triage_available": true,
+      "prior_public_inventory_sha256": "d43d0b249a4ee6fa4ef94fec1b895bece2a1ad4753ac3755a9085a75f105270d",
+      "prior_public_inventory_matching_lines": [
+        371
+      ],
+      "same_last_component_current221": [],
+      "last_component_is_not_URL_or_version_equivalence": true,
+      "own_integral_reading_this_batch": null,
+      "status": "Prior metadata/triage and inventory remissions only in this audit; exact historical integral proof not consolidated here"
+    },
+    {
+      "url": "https://www.marksdailyapple.com/d-ribose-bean-sprouts-backyard-rabbits-the-protein-bone-loss-canard-and/",
+      "requested_url_sha256": "b7a50306c61607c05de618fcb20d04b2551a3862efd41087e3cece2d1bcb4dba",
+      "slug": "d-ribose-bean-sprouts-backyard-rabbits-the-protein-bone-loss-canard-and",
+      "metadata_triggers": [
+        "bone"
+      ],
+      "historical_sitemap": "historico-post-sitemap2.xml",
+      "lastmod_metadata": "2013-11-07T00:34:43+00:00",
+      "prior_body_triage_available": true,
+      "prior_public_inventory_sha256": "d43d0b249a4ee6fa4ef94fec1b895bece2a1ad4753ac3755a9085a75f105270d",
+      "prior_public_inventory_matching_lines": [
+        370
+      ],
+      "same_last_component_current221": [],
+      "last_component_is_not_URL_or_version_equivalence": true,
+      "own_integral_reading_this_batch": null,
+      "status": "Prior metadata/triage and inventory remissions only in this audit; exact historical integral proof not consolidated here"
+    },
+    {
+      "url": "https://www.marksdailyapple.com/beef-stew-and-chicken-soup-in-35-minutes-or-less/",
+      "requested_url_sha256": "e66337db33a23477a11f6445482f34047ca78e5db0d3ff4c488dd6ebe108ff2a",
+      "slug": "beef-stew-and-chicken-soup-in-35-minutes-or-less",
+      "metadata_triggers": [
+        "soup",
+        "stew"
+      ],
+      "historical_sitemap": "historico-post-sitemap2.xml",
+      "lastmod_metadata": "2013-11-15T00:12:25+00:00",
+      "prior_body_triage_available": true,
+      "prior_public_inventory_sha256": "d43d0b249a4ee6fa4ef94fec1b895bece2a1ad4753ac3755a9085a75f105270d",
+      "prior_public_inventory_matching_lines": [
+        346
+      ],
+      "same_last_component_current221": [],
+      "last_component_is_not_URL_or_version_equivalence": true,
+      "own_integral_reading_this_batch": null,
+      "status": "Prior metadata/triage and inventory remissions only in this audit; exact historical integral proof not consolidated here"
+    },
+    {
+      "url": "https://www.marksdailyapple.com/savory-goat-stew/",
+      "requested_url_sha256": "15c7a7db224c89bc2f1e6475faeada0c03158960b068680d03b8fa372d6c519f",
+      "slug": "savory-goat-stew",
+      "metadata_triggers": [
+        "stew"
+      ],
+      "historical_sitemap": "historico-post-sitemap2.xml",
+      "lastmod_metadata": "2013-11-15T23:12:16+00:00",
+      "prior_body_triage_available": true,
+      "prior_public_inventory_sha256": "d43d0b249a4ee6fa4ef94fec1b895bece2a1ad4753ac3755a9085a75f105270d",
+      "prior_public_inventory_matching_lines": [
+        369
+      ],
+      "same_last_component_current221": [],
+      "last_component_is_not_URL_or_version_equivalence": true,
+      "own_integral_reading_this_batch": null,
+      "status": "Prior metadata/triage and inventory remissions only in this audit; exact historical integral proof not consolidated here"
+    },
+    {
+      "url": "https://www.marksdailyapple.com/tender-braised-brisket-with-carmelized-onions-and-tomatoes/",
+      "requested_url_sha256": "49e35d0f2701055d46fe5c2d31f949f01d533c957964f24a52809820ab6f8714",
+      "slug": "tender-braised-brisket-with-carmelized-onions-and-tomatoes",
+      "metadata_triggers": [
+        "braised"
+      ],
+      "historical_sitemap": "historico-post-sitemap2.xml",
+      "lastmod_metadata": "2013-11-22T23:43:15+00:00",
+      "prior_body_triage_available": true,
+      "prior_public_inventory_sha256": "d43d0b249a4ee6fa4ef94fec1b895bece2a1ad4753ac3755a9085a75f105270d",
+      "prior_public_inventory_matching_lines": [
+        368
+      ],
+      "same_last_component_current221": [],
+      "last_component_is_not_URL_or_version_equivalence": true,
+      "own_integral_reading_this_batch": null,
+      "status": "Prior metadata/triage and inventory remissions only in this audit; exact historical integral proof not consolidated here"
+    },
+    {
+      "url": "https://www.marksdailyapple.com/bone-dating-life-span/",
+      "requested_url_sha256": "fd7871b55b1ab6c0a4084a72f030be1bfc11aaad2f68132bef13ce984be7120f",
+      "slug": "bone-dating-life-span",
+      "metadata_triggers": [
+        "bone"
+      ],
+      "historical_sitemap": "historico-post-sitemap2.xml",
+      "lastmod_metadata": "2013-12-19T00:06:31+00:00",
+      "prior_body_triage_available": true,
+      "prior_public_inventory_sha256": "d43d0b249a4ee6fa4ef94fec1b895bece2a1ad4753ac3755a9085a75f105270d",
+      "prior_public_inventory_matching_lines": [
+        724
+      ],
+      "same_last_component_current221": [],
+      "last_component_is_not_URL_or_version_equivalence": true,
+      "own_integral_reading_this_batch": null,
+      "status": "Prior metadata/triage and inventory remissions only in this audit; exact historical integral proof not consolidated here"
+    },
+    {
+      "url": "https://www.marksdailyapple.com/kombu-ginger-chicken-soup/",
+      "requested_url_sha256": "eecaae53a4e01bef25e88bc5f484834d9a7445c8ebe3463e52fe31c960b35b98",
+      "slug": "kombu-ginger-chicken-soup",
+      "metadata_triggers": [
+        "soup"
+      ],
+      "historical_sitemap": "historico-post-sitemap2.xml",
+      "lastmod_metadata": "2014-01-11T16:00:22+00:00",
+      "prior_body_triage_available": true,
+      "prior_public_inventory_sha256": "d43d0b249a4ee6fa4ef94fec1b895bece2a1ad4753ac3755a9085a75f105270d",
+      "prior_public_inventory_matching_lines": [
+        94
+      ],
+      "same_last_component_current221": [],
+      "last_component_is_not_URL_or_version_equivalence": true,
+      "own_integral_reading_this_batch": null,
+      "status": "Prior metadata/triage and inventory remissions only in this audit; exact historical integral proof not consolidated here"
+    },
+    {
+      "url": "https://www.marksdailyapple.com/braised-beef-short-rib-and-sweet-potato-squash-bake/",
+      "requested_url_sha256": "40eb93bcc6d16a907fd89b39deafafc2da6b3e6c2c28ee92f9b5d7a9cac147f1",
+      "slug": "braised-beef-short-rib-and-sweet-potato-squash-bake",
+      "metadata_triggers": [
+        "braised"
+      ],
+      "historical_sitemap": "historico-post-sitemap2.xml",
+      "lastmod_metadata": "2014-01-25T00:12:13+00:00",
+      "prior_body_triage_available": true,
+      "prior_public_inventory_sha256": "d43d0b249a4ee6fa4ef94fec1b895bece2a1ad4753ac3755a9085a75f105270d",
+      "prior_public_inventory_matching_lines": [
+        367
+      ],
+      "same_last_component_current221": [],
+      "last_component_is_not_URL_or_version_equivalence": true,
+      "own_integral_reading_this_batch": null,
+      "status": "Prior metadata/triage and inventory remissions only in this audit; exact historical integral proof not consolidated here"
+    },
+    {
+      "url": "https://www.marksdailyapple.com/the-perfect-pot-of-primal-soup/",
+      "requested_url_sha256": "3566dad57165364d93ce15610591456868f7be6c9d505b48c982b297c97bb007",
+      "slug": "the-perfect-pot-of-primal-soup",
+      "metadata_triggers": [
+        "soup"
+      ],
+      "historical_sitemap": "historico-post-sitemap2.xml",
+      "lastmod_metadata": "2014-01-28T22:32:35+00:00",
+      "prior_body_triage_available": true,
+      "prior_public_inventory_sha256": "d43d0b249a4ee6fa4ef94fec1b895bece2a1ad4753ac3755a9085a75f105270d",
+      "prior_public_inventory_matching_lines": [
+        345
+      ],
+      "same_last_component_current221": [],
+      "last_component_is_not_URL_or_version_equivalence": true,
+      "own_integral_reading_this_batch": null,
+      "status": "Prior metadata/triage and inventory remissions only in this audit; exact historical integral proof not consolidated here"
+    },
+    {
+      "url": "https://www.marksdailyapple.com/primal-paleo-ramen-soup/",
+      "requested_url_sha256": "5dfd7d25fa25b77551246985eee1b73c0ad603fdfeadcd4c05c93e9cfdea3bf1",
+      "slug": "primal-paleo-ramen-soup",
+      "metadata_triggers": [
+        "soup",
+        "ramen"
+      ],
+      "historical_sitemap": "historico-post-sitemap2.xml",
+      "lastmod_metadata": "2014-03-08T16:00:06+00:00",
+      "prior_body_triage_available": true,
+      "prior_public_inventory_sha256": "d43d0b249a4ee6fa4ef94fec1b895bece2a1ad4753ac3755a9085a75f105270d",
+      "prior_public_inventory_matching_lines": [],
+      "same_last_component_current221": [],
+      "last_component_is_not_URL_or_version_equivalence": true,
+      "own_integral_reading_this_batch": null,
+      "status": "Prior metadata/triage and inventory remissions only in this audit; exact historical integral proof not consolidated here"
+    },
+    {
+      "url": "https://www.marksdailyapple.com/bone-broth-nutrients-and-alternatives-to-agriculture/",
+      "requested_url_sha256": "3bd92310a3be32054515ad5265aeb6a86024cf92278f156679be52153d2bdd46",
+      "slug": "bone-broth-nutrients-and-alternatives-to-agriculture",
+      "metadata_triggers": [
+        "bone"
+      ],
+      "historical_sitemap": "historico-post-sitemap2.xml",
+      "lastmod_metadata": "2014-03-17T15:00:50+00:00",
+      "prior_body_triage_available": true,
+      "prior_public_inventory_sha256": "d43d0b249a4ee6fa4ef94fec1b895bece2a1ad4753ac3755a9085a75f105270d",
+      "prior_public_inventory_matching_lines": [
+        92
+      ],
+      "same_last_component_current221": [],
+      "last_component_is_not_URL_or_version_equivalence": true,
+      "own_integral_reading_this_batch": null,
+      "status": "Prior metadata/triage and inventory remissions only in this audit; exact historical integral proof not consolidated here"
+    },
+    {
+      "url": "https://www.marksdailyapple.com/homemade-beet-and-berry-jello/",
+      "requested_url_sha256": "fbe3301db9f9a455e08e24a4f857f09e79f45efc8aee98c229ae29d3017d1489",
+      "slug": "homemade-beet-and-berry-jello",
+      "metadata_triggers": [
+        "jello"
+      ],
+      "historical_sitemap": "historico-post-sitemap2.xml",
+      "lastmod_metadata": "2014-03-22T15:00:38+00:00",
+      "prior_body_triage_available": true,
+      "prior_public_inventory_sha256": "d43d0b249a4ee6fa4ef94fec1b895bece2a1ad4753ac3755a9085a75f105270d",
+      "prior_public_inventory_matching_lines": [
+        91
+      ],
+      "same_last_component_current221": [],
+      "last_component_is_not_URL_or_version_equivalence": true,
+      "own_integral_reading_this_batch": null,
+      "status": "Prior metadata/triage and inventory remissions only in this audit; exact historical integral proof not consolidated here"
+    },
+    {
+      "url": "https://www.marksdailyapple.com/chicken-and-shrimp-soup/",
+      "requested_url_sha256": "71383d7d5f8abbdc063f14313c0b3ca5941d83f8dd8a40fd01feca64c2be29ba",
+      "slug": "chicken-and-shrimp-soup",
+      "metadata_triggers": [
+        "soup"
+      ],
+      "historical_sitemap": "historico-post-sitemap2.xml",
+      "lastmod_metadata": "2014-03-27T19:08:27+00:00",
+      "prior_body_triage_available": true,
+      "prior_public_inventory_sha256": "d43d0b249a4ee6fa4ef94fec1b895bece2a1ad4753ac3755a9085a75f105270d",
+      "prior_public_inventory_matching_lines": [
+        344
+      ],
+      "same_last_component_current221": [],
+      "last_component_is_not_URL_or_version_equivalence": true,
+      "own_integral_reading_this_batch": null,
+      "status": "Prior metadata/triage and inventory remissions only in this audit; exact historical integral proof not consolidated here"
+    },
+    {
+      "url": "https://www.marksdailyapple.com/kombu-egg-soup/",
+      "requested_url_sha256": "4755ad9698bb49ff590e32e92013387aa3592cc59100c2cae6420e5adfa762a4",
+      "slug": "kombu-egg-soup",
+      "metadata_triggers": [
+        "soup"
+      ],
+      "historical_sitemap": "historico-post-sitemap2.xml",
+      "lastmod_metadata": "2014-03-27T19:13:15+00:00",
+      "prior_body_triage_available": true,
+      "prior_public_inventory_sha256": "d43d0b249a4ee6fa4ef94fec1b895bece2a1ad4753ac3755a9085a75f105270d",
+      "prior_public_inventory_matching_lines": [
+        343
+      ],
+      "same_last_component_current221": [],
+      "last_component_is_not_URL_or_version_equivalence": true,
+      "own_integral_reading_this_batch": null,
+      "status": "Prior metadata/triage and inventory remissions only in this audit; exact historical integral proof not consolidated here"
+    },
+    {
+      "url": "https://www.marksdailyapple.com/arctic-char-chowder/",
+      "requested_url_sha256": "927f8845c6e80f7d6aba0e63cdf1097e5e405e15c20d0660d8df32757dda2efb",
+      "slug": "arctic-char-chowder",
+      "metadata_triggers": [
+        "chowder"
+      ],
+      "historical_sitemap": "historico-post-sitemap2.xml",
+      "lastmod_metadata": "2014-03-27T19:18:36+00:00",
+      "prior_body_triage_available": true,
+      "prior_public_inventory_sha256": "d43d0b249a4ee6fa4ef94fec1b895bece2a1ad4753ac3755a9085a75f105270d",
+      "prior_public_inventory_matching_lines": [
+        342
+      ],
+      "same_last_component_current221": [],
+      "last_component_is_not_URL_or_version_equivalence": true,
+      "own_integral_reading_this_batch": null,
+      "status": "Prior metadata/triage and inventory remissions only in this audit; exact historical integral proof not consolidated here"
+    },
+    {
+      "url": "https://www.marksdailyapple.com/watercress-bacon-soup/",
+      "requested_url_sha256": "a54c2e0dd3321b96661657142818a8be4f1a7401c2cec1cf4e37a353eb194dc4",
+      "slug": "watercress-bacon-soup",
+      "metadata_triggers": [
+        "soup"
+      ],
+      "historical_sitemap": "historico-post-sitemap2.xml",
+      "lastmod_metadata": "2014-03-27T19:25:29+00:00",
+      "prior_body_triage_available": true,
+      "prior_public_inventory_sha256": "d43d0b249a4ee6fa4ef94fec1b895bece2a1ad4753ac3755a9085a75f105270d",
+      "prior_public_inventory_matching_lines": [
+        821
+      ],
+      "same_last_component_current221": [],
+      "last_component_is_not_URL_or_version_equivalence": true,
+      "own_integral_reading_this_batch": null,
+      "status": "Prior metadata/triage and inventory remissions only in this audit; exact historical integral proof not consolidated here"
+    },
+    {
+      "url": "https://www.marksdailyapple.com/ginger-soup-with-scallops-and-shrimp/",
+      "requested_url_sha256": "ee6031677e50a9ef05a786e840c1687aa18e4294690fb0b0af3085141c5b0833",
+      "slug": "ginger-soup-with-scallops-and-shrimp",
+      "metadata_triggers": [
+        "soup"
+      ],
+      "historical_sitemap": "historico-post-sitemap2.xml",
+      "lastmod_metadata": "2014-03-27T22:35:26+00:00",
+      "prior_body_triage_available": true,
+      "prior_public_inventory_sha256": "d43d0b249a4ee6fa4ef94fec1b895bece2a1ad4753ac3755a9085a75f105270d",
+      "prior_public_inventory_matching_lines": [
+        366
+      ],
+      "same_last_component_current221": [],
+      "last_component_is_not_URL_or_version_equivalence": true,
+      "own_integral_reading_this_batch": null,
+      "status": "Prior metadata/triage and inventory remissions only in this audit; exact historical integral proof not consolidated here"
+    },
+    {
+      "url": "https://www.marksdailyapple.com/beef-with-prunes-stew/",
+      "requested_url_sha256": "2072bc82d98fcff7d490efc033e55cc98c10f1d6249a7334d15bc86ffe27a433",
+      "slug": "beef-with-prunes-stew",
+      "metadata_triggers": [
+        "stew"
+      ],
+      "historical_sitemap": "historico-post-sitemap2.xml",
+      "lastmod_metadata": "2014-03-27T23:19:12+00:00",
+      "prior_body_triage_available": true,
+      "prior_public_inventory_sha256": "d43d0b249a4ee6fa4ef94fec1b895bece2a1ad4753ac3755a9085a75f105270d",
+      "prior_public_inventory_matching_lines": [
+        365
+      ],
+      "same_last_component_current221": [],
+      "last_component_is_not_URL_or_version_equivalence": true,
+      "own_integral_reading_this_batch": null,
+      "status": "Prior metadata/triage and inventory remissions only in this audit; exact historical integral proof not consolidated here"
+    },
+    {
+      "url": "https://www.marksdailyapple.com/homemade-chicken-stock/",
+      "requested_url_sha256": "531bf3e55eaa755dda08d7f628a60e17f743f70dea031ff2f37334107f93b7e6",
+      "slug": "homemade-chicken-stock",
+      "metadata_triggers": [
+        "stock"
+      ],
+      "historical_sitemap": "historico-post-sitemap2.xml",
+      "lastmod_metadata": "2014-04-01T22:53:15+00:00",
+      "prior_body_triage_available": true,
+      "prior_public_inventory_sha256": "d43d0b249a4ee6fa4ef94fec1b895bece2a1ad4753ac3755a9085a75f105270d",
+      "prior_public_inventory_matching_lines": [
+        341,
+        353
+      ],
+      "same_last_component_current221": [],
+      "last_component_is_not_URL_or_version_equivalence": true,
+      "own_integral_reading_this_batch": null,
+      "status": "Prior metadata/triage and inventory remissions only in this audit; exact historical integral proof not consolidated here"
+    },
+    {
+      "url": "https://www.marksdailyapple.com/calorie-restriction-bone-loss/",
+      "requested_url_sha256": "ced31543d9d18ae7745a7a679d27f62874f6b06dc195125b40983c6b65c72eb9",
+      "slug": "calorie-restriction-bone-loss",
+      "metadata_triggers": [
+        "bone"
+      ],
+      "historical_sitemap": "historico-post-sitemap3.xml",
+      "lastmod_metadata": "2014-04-10T20:55:24+00:00",
+      "prior_body_triage_available": true,
+      "prior_public_inventory_sha256": "d43d0b249a4ee6fa4ef94fec1b895bece2a1ad4753ac3755a9085a75f105270d",
+      "prior_public_inventory_matching_lines": [
+        364
+      ],
+      "same_last_component_current221": [],
+      "last_component_is_not_URL_or_version_equivalence": true,
+      "own_integral_reading_this_batch": null,
+      "status": "Prior metadata/triage and inventory remissions only in this audit; exact historical integral proof not consolidated here"
+    },
+    {
+      "url": "https://www.marksdailyapple.com/pressure-cooker-braised-short-ribs/",
+      "requested_url_sha256": "906e0bef71ab10307e98240cfb0c65912eef35d3f6672ce3dd00b0ac9eeab68f",
+      "slug": "pressure-cooker-braised-short-ribs",
+      "metadata_triggers": [
+        "braised"
+      ],
+      "historical_sitemap": "historico-post-sitemap3.xml",
+      "lastmod_metadata": "2014-05-03T15:00:50+00:00",
+      "prior_body_triage_available": true,
+      "prior_public_inventory_sha256": "d43d0b249a4ee6fa4ef94fec1b895bece2a1ad4753ac3755a9085a75f105270d",
+      "prior_public_inventory_matching_lines": [],
+      "same_last_component_current221": [],
+      "last_component_is_not_URL_or_version_equivalence": true,
+      "own_integral_reading_this_batch": null,
+      "status": "Prior metadata/triage and inventory remissions only in this audit; exact historical integral proof not consolidated here"
+    },
+    {
+      "url": "https://www.marksdailyapple.com/slow-cooker-harissa-stew/",
+      "requested_url_sha256": "3f68dd5f1d146935fd29ada4c68123d0818f26f8ea6b715c7d44fee972a1228c",
+      "slug": "slow-cooker-harissa-stew",
+      "metadata_triggers": [
+        "stew"
+      ],
+      "historical_sitemap": "historico-post-sitemap3.xml",
+      "lastmod_metadata": "2014-06-07T15:00:31+00:00",
+      "prior_body_triage_available": true,
+      "prior_public_inventory_sha256": "d43d0b249a4ee6fa4ef94fec1b895bece2a1ad4753ac3755a9085a75f105270d",
+      "prior_public_inventory_matching_lines": [],
+      "same_last_component_current221": [],
+      "last_component_is_not_URL_or_version_equivalence": true,
+      "own_integral_reading_this_batch": null,
+      "status": "Prior metadata/triage and inventory remissions only in this audit; exact historical integral proof not consolidated here"
+    },
+    {
+      "url": "https://www.marksdailyapple.com/changing-trajectories-and-magic-mineral-broth/",
+      "requested_url_sha256": "6db42004d11ca1057bc969982a0a850d7ff42457638280348ea5c6100db9e510",
+      "slug": "changing-trajectories-and-magic-mineral-broth",
+      "metadata_triggers": [
+        "broth"
+      ],
+      "historical_sitemap": "historico-post-sitemap3.xml",
+      "lastmod_metadata": "2014-06-19T18:26:28+00:00",
+      "prior_body_triage_available": true,
+      "prior_public_inventory_sha256": "d43d0b249a4ee6fa4ef94fec1b895bece2a1ad4753ac3755a9085a75f105270d",
+      "prior_public_inventory_matching_lines": [
+        96
+      ],
+      "same_last_component_current221": [],
+      "last_component_is_not_URL_or_version_equivalence": true,
+      "own_integral_reading_this_batch": null,
+      "status": "Prior metadata/triage and inventory remissions only in this audit; exact historical integral proof not consolidated here"
+    },
+    {
+      "url": "https://www.marksdailyapple.com/hot-and-sour-soup/",
+      "requested_url_sha256": "5a8fc6d5d9095b5df90a6b9776e87e74abac3741302993e4548a046827dd33fa",
+      "slug": "hot-and-sour-soup",
+      "metadata_triggers": [
+        "soup"
+      ],
+      "historical_sitemap": "historico-post-sitemap3.xml",
+      "lastmod_metadata": "2014-10-16T01:23:48+00:00",
+      "prior_body_triage_available": true,
+      "prior_public_inventory_sha256": "d43d0b249a4ee6fa4ef94fec1b895bece2a1ad4753ac3755a9085a75f105270d",
+      "prior_public_inventory_matching_lines": [
+        90
+      ],
+      "same_last_component_current221": [],
+      "last_component_is_not_URL_or_version_equivalence": true,
+      "own_integral_reading_this_batch": null,
+      "status": "Prior metadata/triage and inventory remissions only in this audit; exact historical integral proof not consolidated here"
+    },
+    {
+      "url": "https://www.marksdailyapple.com/braised-duck-and-kabocha-squash/",
+      "requested_url_sha256": "d1e3292e081552b807a694dcfabae0da694149f40248eda9ec8f2c46c345ff14",
+      "slug": "braised-duck-and-kabocha-squash",
+      "metadata_triggers": [
+        "braised"
+      ],
+      "historical_sitemap": "historico-post-sitemap3.xml",
+      "lastmod_metadata": "2014-12-13T16:00:35+00:00",
+      "prior_body_triage_available": true,
+      "prior_public_inventory_sha256": "d43d0b249a4ee6fa4ef94fec1b895bece2a1ad4753ac3755a9085a75f105270d",
+      "prior_public_inventory_matching_lines": [],
+      "same_last_component_current221": [],
+      "last_component_is_not_URL_or_version_equivalence": true,
+      "own_integral_reading_this_batch": null,
+      "status": "Prior metadata/triage and inventory remissions only in this audit; exact historical integral proof not consolidated here"
+    },
+    {
+      "url": "https://www.marksdailyapple.com/oven-baked-chowder/",
+      "requested_url_sha256": "a50ff2f7d0a9a55f9ddaa58b9c1d8d616d638c3e4b30b12b42b80e1a1acff18d",
+      "slug": "oven-baked-chowder",
+      "metadata_triggers": [
+        "chowder"
+      ],
+      "historical_sitemap": "historico-post-sitemap3.xml",
+      "lastmod_metadata": "2014-12-20T16:00:48+00:00",
+      "prior_body_triage_available": true,
+      "prior_public_inventory_sha256": "d43d0b249a4ee6fa4ef94fec1b895bece2a1ad4753ac3755a9085a75f105270d",
+      "prior_public_inventory_matching_lines": [],
+      "same_last_component_current221": [],
+      "last_component_is_not_URL_or_version_equivalence": true,
+      "own_integral_reading_this_batch": null,
+      "status": "Prior metadata/triage and inventory remissions only in this audit; exact historical integral proof not consolidated here"
+    },
+    {
+      "url": "https://www.marksdailyapple.com/pork-belly-and-kimchi-soup/",
+      "requested_url_sha256": "ac7cd565679a646464c0105268a8493460140af5bb2407225c92dc80a67f944d",
+      "slug": "pork-belly-and-kimchi-soup",
+      "metadata_triggers": [
+        "soup"
+      ],
+      "historical_sitemap": "historico-post-sitemap3.xml",
+      "lastmod_metadata": "2015-01-03T16:00:55+00:00",
+      "prior_body_triage_available": true,
+      "prior_public_inventory_sha256": "d43d0b249a4ee6fa4ef94fec1b895bece2a1ad4753ac3755a9085a75f105270d",
+      "prior_public_inventory_matching_lines": [
+        89
+      ],
+      "same_last_component_current221": [],
+      "last_component_is_not_URL_or_version_equivalence": true,
+      "own_integral_reading_this_batch": null,
+      "status": "Prior metadata/triage and inventory remissions only in this audit; exact historical integral proof not consolidated here"
+    },
+    {
+      "url": "https://www.marksdailyapple.com/rogan-josh-lamb-stew/",
+      "requested_url_sha256": "d9ddad5152a91f2e2aecd258b7ac97f9183a6c4bf057616bf730663ed04c8b7c",
+      "slug": "rogan-josh-lamb-stew",
+      "metadata_triggers": [
+        "stew"
+      ],
+      "historical_sitemap": "historico-post-sitemap3.xml",
+      "lastmod_metadata": "2015-02-15T19:51:08+00:00",
+      "prior_body_triage_available": true,
+      "prior_public_inventory_sha256": "d43d0b249a4ee6fa4ef94fec1b895bece2a1ad4753ac3755a9085a75f105270d",
+      "prior_public_inventory_matching_lines": [],
+      "same_last_component_current221": [],
+      "last_component_is_not_URL_or_version_equivalence": true,
+      "own_integral_reading_this_batch": null,
+      "status": "Prior metadata/triage and inventory remissions only in this audit; exact historical integral proof not consolidated here"
+    },
+    {
+      "url": "https://www.marksdailyapple.com/coconut-fish-soup-with-red-palm-oil/",
+      "requested_url_sha256": "006ab03348894821e4b5a108cbe2d8303f45da8fb86fb798a5bb27905816f4e7",
+      "slug": "coconut-fish-soup-with-red-palm-oil",
+      "metadata_triggers": [
+        "soup"
+      ],
+      "historical_sitemap": "historico-post-sitemap3.xml",
+      "lastmod_metadata": "2015-08-01T12:00:29+00:00",
+      "prior_body_triage_available": true,
+      "prior_public_inventory_sha256": "d43d0b249a4ee6fa4ef94fec1b895bece2a1ad4753ac3755a9085a75f105270d",
+      "prior_public_inventory_matching_lines": [
+        88
+      ],
+      "same_last_component_current221": [],
+      "last_component_is_not_URL_or_version_equivalence": true,
+      "own_integral_reading_this_batch": null,
+      "status": "Prior metadata/triage and inventory remissions only in this audit; exact historical integral proof not consolidated here"
+    },
+    {
+      "url": "https://www.marksdailyapple.com/healing-broken-bones-and-blended-soups/",
+      "requested_url_sha256": "3e3732572aa0f644c7ef1aebca485b5f83caa412c7b647295d01fcc5e35e2c64",
+      "slug": "healing-broken-bones-and-blended-soups",
+      "metadata_triggers": [
+        "bones",
+        "soups"
+      ],
+      "historical_sitemap": "historico-post-sitemap3.xml",
+      "lastmod_metadata": "2015-10-12T15:00:12+00:00",
+      "prior_body_triage_available": true,
+      "prior_public_inventory_sha256": "d43d0b249a4ee6fa4ef94fec1b895bece2a1ad4753ac3755a9085a75f105270d",
+      "prior_public_inventory_matching_lines": [
+        87
+      ],
+      "same_last_component_current221": [],
+      "last_component_is_not_URL_or_version_equivalence": true,
+      "own_integral_reading_this_batch": null,
+      "status": "Prior metadata/triage and inventory remissions only in this audit; exact historical integral proof not consolidated here"
+    },
+    {
+      "url": "https://www.marksdailyapple.com/beef-curry-stew-in-edible-acorn-squash-bowls/",
+      "requested_url_sha256": "93d8b1f8a8157196ebc02c2a2f909cb1be0e25e272e8c3abb7f7bd487883d8ff",
+      "slug": "beef-curry-stew-in-edible-acorn-squash-bowls",
+      "metadata_triggers": [
+        "stew"
+      ],
+      "historical_sitemap": "historico-post-sitemap3.xml",
+      "lastmod_metadata": "2015-10-17T15:00:29+00:00",
+      "prior_body_triage_available": true,
+      "prior_public_inventory_sha256": "d43d0b249a4ee6fa4ef94fec1b895bece2a1ad4753ac3755a9085a75f105270d",
+      "prior_public_inventory_matching_lines": [],
+      "same_last_component_current221": [],
+      "last_component_is_not_URL_or_version_equivalence": true,
+      "own_integral_reading_this_batch": null,
+      "status": "Prior metadata/triage and inventory remissions only in this audit; exact historical integral proof not consolidated here"
+    },
+    {
+      "url": "https://www.marksdailyapple.com/braised-turkey-legs-with-fennel-and-artichoke-hearts/",
+      "requested_url_sha256": "3b3be05944e5ba3714e1907fd385ce4f917f67e70bc0ac002142e6365fe17579",
+      "slug": "braised-turkey-legs-with-fennel-and-artichoke-hearts",
+      "metadata_triggers": [
+        "braised"
+      ],
+      "historical_sitemap": "historico-post-sitemap3.xml",
+      "lastmod_metadata": "2015-11-21T16:00:03+00:00",
+      "prior_body_triage_available": true,
+      "prior_public_inventory_sha256": "d43d0b249a4ee6fa4ef94fec1b895bece2a1ad4753ac3755a9085a75f105270d",
+      "prior_public_inventory_matching_lines": [],
+      "same_last_component_current221": [],
+      "last_component_is_not_URL_or_version_equivalence": true,
+      "own_integral_reading_this_batch": null,
+      "status": "Prior metadata/triage and inventory remissions only in this audit; exact historical integral proof not consolidated here"
+    },
+    {
+      "url": "https://www.marksdailyapple.com/slow-simmered-cabbage-soup/",
+      "requested_url_sha256": "54d88383fe303c4797ed421c90920739d95777f5da53195b3f47b7b442e602be",
+      "slug": "slow-simmered-cabbage-soup",
+      "metadata_triggers": [
+        "soup"
+      ],
+      "historical_sitemap": "historico-post-sitemap3.xml",
+      "lastmod_metadata": "2015-11-28T16:00:57+00:00",
+      "prior_body_triage_available": true,
+      "prior_public_inventory_sha256": "d43d0b249a4ee6fa4ef94fec1b895bece2a1ad4753ac3755a9085a75f105270d",
+      "prior_public_inventory_matching_lines": [
+        85
+      ],
+      "same_last_component_current221": [],
+      "last_component_is_not_URL_or_version_equivalence": true,
+      "own_integral_reading_this_batch": null,
+      "status": "Prior metadata/triage and inventory remissions only in this audit; exact historical integral proof not consolidated here"
+    },
+    {
+      "url": "https://www.marksdailyapple.com/roasted-bone-in-leg-of-lamb/",
+      "requested_url_sha256": "216c77c923e7710f859f127eaf97c6fdab78976c0b23712fe2eabbdf76cc1efb",
+      "slug": "roasted-bone-in-leg-of-lamb",
+      "metadata_triggers": [
+        "bone"
+      ],
+      "historical_sitemap": "historico-post-sitemap3.xml",
+      "lastmod_metadata": "2015-12-19T16:00:24+00:00",
+      "prior_body_triage_available": true,
+      "prior_public_inventory_sha256": "d43d0b249a4ee6fa4ef94fec1b895bece2a1ad4753ac3755a9085a75f105270d",
+      "prior_public_inventory_matching_lines": [],
+      "same_last_component_current221": [],
+      "last_component_is_not_URL_or_version_equivalence": true,
+      "own_integral_reading_this_batch": null,
+      "status": "Prior metadata/triage and inventory remissions only in this audit; exact historical integral proof not consolidated here"
+    },
+    {
+      "url": "https://www.marksdailyapple.com/dear-mark-a-few-collagen-questions/",
+      "requested_url_sha256": "ff0d7dca9d78f01fcaf5a0ebc2876eaf64ace41e99f6d3f6f9f6634b315b382e",
+      "slug": "dear-mark-a-few-collagen-questions",
+      "metadata_triggers": [
+        "collagen"
+      ],
+      "historical_sitemap": "historico-post-sitemap3.xml",
+      "lastmod_metadata": "2016-02-15T16:00:26+00:00",
+      "prior_body_triage_available": true,
+      "prior_public_inventory_sha256": "d43d0b249a4ee6fa4ef94fec1b895bece2a1ad4753ac3755a9085a75f105270d",
+      "prior_public_inventory_matching_lines": [
+        83
+      ],
+      "same_last_component_current221": [],
+      "last_component_is_not_URL_or_version_equivalence": true,
+      "own_integral_reading_this_batch": null,
+      "status": "Prior metadata/triage and inventory remissions only in this audit; exact historical integral proof not consolidated here"
+    },
+    {
+      "url": "https://www.marksdailyapple.com/vietnamese-short-rib-stew/",
+      "requested_url_sha256": "da8c8091fd450956d84b1c1d1a32d46d455ad0b698a9f2574a2c0d91fb7076bd",
+      "slug": "vietnamese-short-rib-stew",
+      "metadata_triggers": [
+        "stew"
+      ],
+      "historical_sitemap": "historico-post-sitemap3.xml",
+      "lastmod_metadata": "2016-02-13T16:00:36+00:00",
+      "prior_body_triage_available": true,
+      "prior_public_inventory_sha256": "d43d0b249a4ee6fa4ef94fec1b895bece2a1ad4753ac3755a9085a75f105270d",
+      "prior_public_inventory_matching_lines": [],
+      "same_last_component_current221": [],
+      "last_component_is_not_URL_or_version_equivalence": true,
+      "own_integral_reading_this_batch": null,
+      "status": "Prior metadata/triage and inventory remissions only in this audit; exact historical integral proof not consolidated here"
+    },
+    {
+      "url": "https://www.marksdailyapple.com/west-african-nut-stew/",
+      "requested_url_sha256": "fefe0dc07fc07320b609823314654f79c82ffca1948e6bc2daa721cde2f442d6",
+      "slug": "west-african-nut-stew",
+      "metadata_triggers": [
+        "stew"
+      ],
+      "historical_sitemap": "historico-post-sitemap3.xml",
+      "lastmod_metadata": "2016-03-19T15:00:58+00:00",
+      "prior_body_triage_available": true,
+      "prior_public_inventory_sha256": "d43d0b249a4ee6fa4ef94fec1b895bece2a1ad4753ac3755a9085a75f105270d",
+      "prior_public_inventory_matching_lines": [],
+      "same_last_component_current221": [],
+      "last_component_is_not_URL_or_version_equivalence": true,
+      "own_integral_reading_this_batch": null,
+      "status": "Prior metadata/triage and inventory remissions only in this audit; exact historical integral proof not consolidated here"
+    },
+    {
+      "url": "https://www.marksdailyapple.com/polish-hunters-stew-bigos/",
+      "requested_url_sha256": "b8b96c082db58c266412fc5d48f02a02e3f32e980c7983e8dee4850476c2ad59",
+      "slug": "polish-hunters-stew-bigos",
+      "metadata_triggers": [
+        "stew"
+      ],
+      "historical_sitemap": "historico-post-sitemap3.xml",
+      "lastmod_metadata": "2016-04-02T15:00:49+00:00",
+      "prior_body_triage_available": true,
+      "prior_public_inventory_sha256": "d43d0b249a4ee6fa4ef94fec1b895bece2a1ad4753ac3755a9085a75f105270d",
+      "prior_public_inventory_matching_lines": [],
+      "same_last_component_current221": [],
+      "last_component_is_not_URL_or_version_equivalence": true,
+      "own_integral_reading_this_batch": null,
+      "status": "Prior metadata/triage and inventory remissions only in this audit; exact historical integral proof not consolidated here"
+    },
+    {
+      "url": "https://www.marksdailyapple.com/8-primal-rules-for-building-better-bones/",
+      "requested_url_sha256": "700678b4b9eb59ae35197e3f8b79cdd9f3e33906b1a47876ab3c94afef152c9e",
+      "slug": "8-primal-rules-for-building-better-bones",
+      "metadata_triggers": [
+        "bones"
+      ],
+      "historical_sitemap": "historico-post-sitemap3.xml",
+      "lastmod_metadata": "2016-04-04T04:51:06+00:00",
+      "prior_body_triage_available": true,
+      "prior_public_inventory_sha256": "d43d0b249a4ee6fa4ef94fec1b895bece2a1ad4753ac3755a9085a75f105270d",
+      "prior_public_inventory_matching_lines": [],
+      "same_last_component_current221": [],
+      "last_component_is_not_URL_or_version_equivalence": true,
+      "own_integral_reading_this_batch": null,
+      "status": "Prior metadata/triage and inventory remissions only in this audit; exact historical integral proof not consolidated here"
+    },
+    {
+      "url": "https://www.marksdailyapple.com/lead-in-bone-broth-cooked-and-cooled-potatoes-and-stress-strategies/",
+      "requested_url_sha256": "f57aabce5634e453cc98fe382744fb7f7135b655fd1d31f89075038960489a84",
+      "slug": "lead-in-bone-broth-cooked-and-cooled-potatoes-and-stress-strategies",
+      "metadata_triggers": [
+        "bone"
+      ],
+      "historical_sitemap": "historico-post-sitemap3.xml",
+      "lastmod_metadata": "2016-05-09T15:00:34+00:00",
+      "prior_body_triage_available": true,
+      "prior_public_inventory_sha256": "d43d0b249a4ee6fa4ef94fec1b895bece2a1ad4753ac3755a9085a75f105270d",
+      "prior_public_inventory_matching_lines": [],
+      "same_last_component_current221": [],
+      "last_component_is_not_URL_or_version_equivalence": true,
+      "own_integral_reading_this_batch": null,
+      "status": "Prior metadata/triage and inventory remissions only in this audit; exact historical integral proof not consolidated here"
+    },
+    {
+      "url": "https://www.marksdailyapple.com/fish-head-broth/",
+      "requested_url_sha256": "a654072200b2870f188b7c3ac04930875be815ae7932dbae59cffdb64293b7c2",
+      "slug": "fish-head-broth",
+      "metadata_triggers": [
+        "broth"
+      ],
+      "historical_sitemap": "historico-post-sitemap3.xml",
+      "lastmod_metadata": "2016-06-25T15:00:41+00:00",
+      "prior_body_triage_available": true,
+      "prior_public_inventory_sha256": "d43d0b249a4ee6fa4ef94fec1b895bece2a1ad4753ac3755a9085a75f105270d",
+      "prior_public_inventory_matching_lines": [
+        78
+      ],
+      "same_last_component_current221": [],
+      "last_component_is_not_URL_or_version_equivalence": true,
+      "own_integral_reading_this_batch": null,
+      "status": "Prior metadata/triage and inventory remissions only in this audit; exact historical integral proof not consolidated here"
+    },
+    {
+      "url": "https://www.marksdailyapple.com/tendon-edition/",
+      "requested_url_sha256": "b824b8c9c70160f6389bc4879d225ab4277db9238ee1744b6f037b6e6f2ec7e9",
+      "slug": "tendon-edition",
+      "metadata_triggers": [
+        "tendon"
+      ],
+      "historical_sitemap": "historico-post-sitemap3.xml",
+      "lastmod_metadata": "2016-08-30T00:55:09+00:00",
+      "prior_body_triage_available": true,
+      "prior_public_inventory_sha256": "d43d0b249a4ee6fa4ef94fec1b895bece2a1ad4753ac3755a9085a75f105270d",
+      "prior_public_inventory_matching_lines": [],
+      "same_last_component_current221": [],
+      "last_component_is_not_URL_or_version_equivalence": true,
+      "own_integral_reading_this_batch": null,
+      "status": "Prior metadata/triage and inventory remissions only in this audit; exact historical integral proof not consolidated here"
+    },
+    {
+      "url": "https://www.marksdailyapple.com/bone-marrow-recipe/",
+      "requested_url_sha256": "4695a3bb793ef38074e5f33aa19cdd483260735eaea5dac018859995180c6031",
+      "slug": "bone-marrow-recipe",
+      "metadata_triggers": [
+        "bone"
+      ],
+      "historical_sitemap": "historico-post-sitemap4.xml",
+      "lastmod_metadata": "2016-09-16T21:13:11+00:00",
+      "prior_body_triage_available": true,
+      "prior_public_inventory_sha256": "d43d0b249a4ee6fa4ef94fec1b895bece2a1ad4753ac3755a9085a75f105270d",
+      "prior_public_inventory_matching_lines": [
+        725
+      ],
+      "same_last_component_current221": [],
+      "last_component_is_not_URL_or_version_equivalence": true,
+      "own_integral_reading_this_batch": null,
+      "status": "Prior metadata/triage and inventory remissions only in this audit; exact historical integral proof not consolidated here"
+    },
+    {
+      "url": "https://www.marksdailyapple.com/gummy-vitamins-heirloom-rice-regular-checkups/",
+      "requested_url_sha256": "1b26afc55fc283924a86408eb1d33ae1b66f380fe203ea86787d5ec53a63689e",
+      "slug": "gummy-vitamins-heirloom-rice-regular-checkups",
+      "metadata_triggers": [
+        "gummy"
+      ],
+      "historical_sitemap": "historico-post-sitemap4.xml",
+      "lastmod_metadata": "2016-09-16T22:55:04+00:00",
+      "prior_body_triage_available": true,
+      "prior_public_inventory_sha256": "d43d0b249a4ee6fa4ef94fec1b895bece2a1ad4753ac3755a9085a75f105270d",
+      "prior_public_inventory_matching_lines": [],
+      "same_last_component_current221": [],
+      "last_component_is_not_URL_or_version_equivalence": true,
+      "own_integral_reading_this_batch": null,
+      "status": "Prior metadata/triage and inventory remissions only in this audit; exact historical integral proof not consolidated here"
+    },
+    {
+      "url": "https://www.marksdailyapple.com/coconut-milk-oyster-stew/",
+      "requested_url_sha256": "65d7735cef2c88063971c96367ada95098610da8310607495439004b1c7b6654",
+      "slug": "coconut-milk-oyster-stew",
+      "metadata_triggers": [
+        "stew"
+      ],
+      "historical_sitemap": "historico-post-sitemap4.xml",
+      "lastmod_metadata": "2016-12-24T16:00:18+00:00",
+      "prior_body_triage_available": true,
+      "prior_public_inventory_sha256": "d43d0b249a4ee6fa4ef94fec1b895bece2a1ad4753ac3755a9085a75f105270d",
+      "prior_public_inventory_matching_lines": [],
+      "same_last_component_current221": [],
+      "last_component_is_not_URL_or_version_equivalence": true,
+      "own_integral_reading_this_batch": null,
+      "status": "Prior metadata/triage and inventory remissions only in this audit; exact historical integral proof not consolidated here"
+    },
+    {
+      "url": "https://www.marksdailyapple.com/bone-broth-questions-answers/",
+      "requested_url_sha256": "611bc94786bd8d48a4c999b9c0473361a93f49e5befb00c8a45cf9edf041a670",
+      "slug": "bone-broth-questions-answers",
+      "metadata_triggers": [
+        "bone"
+      ],
+      "historical_sitemap": "historico-post-sitemap4.xml",
+      "lastmod_metadata": "2017-01-19T22:59:08+00:00",
+      "prior_body_triage_available": true,
+      "prior_public_inventory_sha256": "d43d0b249a4ee6fa4ef94fec1b895bece2a1ad4753ac3755a9085a75f105270d",
+      "prior_public_inventory_matching_lines": [],
+      "same_last_component_current221": [],
+      "last_component_is_not_URL_or_version_equivalence": true,
+      "own_integral_reading_this_batch": null,
+      "status": "Prior metadata/triage and inventory remissions only in this audit; exact historical integral proof not consolidated here"
+    },
+    {
+      "url": "https://www.marksdailyapple.com/cooking-with-bones/",
+      "requested_url_sha256": "8bd8c51a95f0373a4a1308f507681de320b17a70e453756b65d154418bc0dd74",
+      "slug": "cooking-with-bones",
+      "metadata_triggers": [
+        "bones"
+      ],
+      "historical_sitemap": "historico-post-sitemap4.xml",
+      "lastmod_metadata": "2017-01-19T23:12:05+00:00",
+      "prior_body_triage_available": true,
+      "prior_public_inventory_sha256": "d43d0b249a4ee6fa4ef94fec1b895bece2a1ad4753ac3755a9085a75f105270d",
+      "prior_public_inventory_matching_lines": [
+        729
+      ],
+      "same_last_component_current221": [],
+      "last_component_is_not_URL_or_version_equivalence": true,
+      "own_integral_reading_this_batch": null,
+      "status": "Prior metadata/triage and inventory remissions only in this audit; exact historical integral proof not consolidated here"
+    },
+    {
+      "url": "https://www.marksdailyapple.com/chicken-bone-broth-four-ways/",
+      "requested_url_sha256": "11cac2982b2b14ccee3d858cb3120b14cb26d66b526135e900e1015d9ec903e9",
+      "slug": "chicken-bone-broth-four-ways",
+      "metadata_triggers": [
+        "bone"
+      ],
+      "historical_sitemap": "historico-post-sitemap4.xml",
+      "lastmod_metadata": "2017-01-23T16:24:49+00:00",
+      "prior_body_triage_available": true,
+      "prior_public_inventory_sha256": "d43d0b249a4ee6fa4ef94fec1b895bece2a1ad4753ac3755a9085a75f105270d",
+      "prior_public_inventory_matching_lines": [
+        81
+      ],
+      "same_last_component_current221": [],
+      "last_component_is_not_URL_or_version_equivalence": true,
+      "own_integral_reading_this_batch": null,
+      "status": "Prior metadata/triage and inventory remissions only in this audit; exact historical integral proof not consolidated here"
+    },
+    {
+      "url": "https://www.marksdailyapple.com/beef-bone-broth-variations/",
+      "requested_url_sha256": "7313acbd5cc3c7511948bffd7a46c4326dc4c3a7b846963eeffb167a12c19f3e",
+      "slug": "beef-bone-broth-variations",
+      "metadata_triggers": [
+        "bone"
+      ],
+      "historical_sitemap": "historico-post-sitemap4.xml",
+      "lastmod_metadata": "2017-01-23T16:30:16+00:00",
+      "prior_body_triage_available": true,
+      "prior_public_inventory_sha256": "d43d0b249a4ee6fa4ef94fec1b895bece2a1ad4753ac3755a9085a75f105270d",
+      "prior_public_inventory_matching_lines": [
+        82
+      ],
+      "same_last_component_current221": [],
+      "last_component_is_not_URL_or_version_equivalence": true,
+      "own_integral_reading_this_batch": null,
+      "status": "Prior metadata/triage and inventory remissions only in this audit; exact historical integral proof not consolidated here"
+    },
+    {
+      "url": "https://www.marksdailyapple.com/wonton-soup/",
+      "requested_url_sha256": "036e12cb4e93d60f6ff97c01d8dd45ca080fd5cf27a8605b011afbb11423dec2",
+      "slug": "wonton-soup",
+      "metadata_triggers": [
+        "soup"
+      ],
+      "historical_sitemap": "historico-post-sitemap4.xml",
+      "lastmod_metadata": "2017-02-28T23:29:42+00:00",
+      "prior_body_triage_available": true,
+      "prior_public_inventory_sha256": "d43d0b249a4ee6fa4ef94fec1b895bece2a1ad4753ac3755a9085a75f105270d",
+      "prior_public_inventory_matching_lines": [
+        75
+      ],
+      "same_last_component_current221": [],
+      "last_component_is_not_URL_or_version_equivalence": true,
+      "own_integral_reading_this_batch": null,
+      "status": "Prior metadata/triage and inventory remissions only in this audit; exact historical integral proof not consolidated here"
+    },
+    {
+      "url": "https://www.marksdailyapple.com/green-tea-chicken-soup/",
+      "requested_url_sha256": "0e20571836618b6cebfc1d87e26ff55b287ae6261b2c7e41c5c6ff857adcb772",
+      "slug": "green-tea-chicken-soup",
+      "metadata_triggers": [
+        "soup"
+      ],
+      "historical_sitemap": "historico-post-sitemap4.xml",
+      "lastmod_metadata": "2017-04-01T12:59:09+00:00",
+      "prior_body_triage_available": true,
+      "prior_public_inventory_sha256": "d43d0b249a4ee6fa4ef94fec1b895bece2a1ad4753ac3755a9085a75f105270d",
+      "prior_public_inventory_matching_lines": [
+        74
+      ],
+      "same_last_component_current221": [],
+      "last_component_is_not_URL_or_version_equivalence": true,
+      "own_integral_reading_this_batch": null,
+      "status": "Prior metadata/triage and inventory remissions only in this audit; exact historical integral proof not consolidated here"
+    },
+    {
+      "url": "https://www.marksdailyapple.com/seaweed-soup/",
+      "requested_url_sha256": "79029e8d6fc8688476e08944451835a1391492b6cdc0d8418dcb131c4db2a034",
+      "slug": "seaweed-soup",
+      "metadata_triggers": [
+        "soup"
+      ],
+      "historical_sitemap": "historico-post-sitemap4.xml",
+      "lastmod_metadata": "2017-04-22T15:00:47+00:00",
+      "prior_body_triage_available": true,
+      "prior_public_inventory_sha256": "d43d0b249a4ee6fa4ef94fec1b895bece2a1ad4753ac3755a9085a75f105270d",
+      "prior_public_inventory_matching_lines": [
+        72,
+        378
+      ],
+      "same_last_component_current221": [],
+      "last_component_is_not_URL_or_version_equivalence": true,
+      "own_integral_reading_this_batch": null,
+      "status": "Prior metadata/triage and inventory remissions only in this audit; exact historical integral proof not consolidated here"
+    },
+    {
+      "url": "https://www.marksdailyapple.com/instant-pot-lamb-and-sweet-potato-stew/",
+      "requested_url_sha256": "47d26e3690fb36ce913556755c33b1c38cf0809b5795400d4b232b7d0c9add57",
+      "slug": "instant-pot-lamb-and-sweet-potato-stew",
+      "metadata_triggers": [
+        "stew"
+      ],
+      "historical_sitemap": "historico-post-sitemap4.xml",
+      "lastmod_metadata": "2017-05-27T15:00:21+00:00",
+      "prior_body_triage_available": true,
+      "prior_public_inventory_sha256": "d43d0b249a4ee6fa4ef94fec1b895bece2a1ad4753ac3755a9085a75f105270d",
+      "prior_public_inventory_matching_lines": [
+        215
+      ],
+      "same_last_component_current221": [],
+      "last_component_is_not_URL_or_version_equivalence": true,
+      "own_integral_reading_this_batch": null,
+      "status": "Prior metadata/triage and inventory remissions only in this audit; exact historical integral proof not consolidated here"
+    },
+    {
+      "url": "https://www.marksdailyapple.com/fab-four-collagen-smoothies/",
+      "requested_url_sha256": "203a1aae069e37aa8e3ae46833dcb38d84304e013b8bf839a4061c2dde8e400a",
+      "slug": "fab-four-collagen-smoothies",
+      "metadata_triggers": [
+        "collagen"
+      ],
+      "historical_sitemap": "historico-post-sitemap4.xml",
+      "lastmod_metadata": "2017-06-24T15:00:32+00:00",
+      "prior_body_triage_available": true,
+      "prior_public_inventory_sha256": "d43d0b249a4ee6fa4ef94fec1b895bece2a1ad4753ac3755a9085a75f105270d",
+      "prior_public_inventory_matching_lines": [
+        71
+      ],
+      "same_last_component_current221": [],
+      "last_component_is_not_URL_or_version_equivalence": true,
+      "own_integral_reading_this_batch": null,
+      "status": "Prior metadata/triage and inventory remissions only in this audit; exact historical integral proof not consolidated here"
+    },
+    {
+      "url": "https://www.marksdailyapple.com/need-to-know-factors-for-bone-health/",
+      "requested_url_sha256": "96a3c479615ac76fca1268fa278ee7bd9a0532994a55d5d19f2da70edb8673d3",
+      "slug": "need-to-know-factors-for-bone-health",
+      "metadata_triggers": [
+        "bone"
+      ],
+      "historical_sitemap": "historico-post-sitemap4.xml",
+      "lastmod_metadata": "2017-07-14T15:07:34+00:00",
+      "prior_body_triage_available": true,
+      "prior_public_inventory_sha256": "d43d0b249a4ee6fa4ef94fec1b895bece2a1ad4753ac3755a9085a75f105270d",
+      "prior_public_inventory_matching_lines": [],
+      "same_last_component_current221": [],
+      "last_component_is_not_URL_or_version_equivalence": true,
+      "own_integral_reading_this_batch": null,
+      "status": "Prior metadata/triage and inventory remissions only in this audit; exact historical integral proof not consolidated here"
+    },
+    {
+      "url": "https://www.marksdailyapple.com/the-definitive-guide-to-bone-broth-benefits/",
+      "requested_url_sha256": "2b417fe7c2d96e08c93932bebcba65c6e47a56b5da0a4ead0e9cf74145e55a22",
+      "slug": "the-definitive-guide-to-bone-broth-benefits",
+      "metadata_triggers": [
+        "bone"
+      ],
+      "historical_sitemap": "historico-post-sitemap4.xml",
+      "lastmod_metadata": "2017-08-02T14:59:21+00:00",
+      "prior_body_triage_available": true,
+      "prior_public_inventory_sha256": "d43d0b249a4ee6fa4ef94fec1b895bece2a1ad4753ac3755a9085a75f105270d",
+      "prior_public_inventory_matching_lines": [
+        70
+      ],
+      "same_last_component_current221": [],
+      "last_component_is_not_URL_or_version_equivalence": true,
+      "own_integral_reading_this_batch": null,
+      "status": "Prior metadata/triage and inventory remissions only in this audit; exact historical integral proof not consolidated here"
+    },
+    {
+      "url": "https://www.marksdailyapple.com/primal-kitchen-collagen-fuel-fudgsicles/",
+      "requested_url_sha256": "7696e62a553929f9d6bfc2aeb55d5a1f07475f797c3d963277116debbfe44c29",
+      "slug": "primal-kitchen-collagen-fuel-fudgsicles",
+      "metadata_triggers": [
+        "collagen"
+      ],
+      "historical_sitemap": "historico-post-sitemap4.xml",
+      "lastmod_metadata": "2017-08-12T15:00:10+00:00",
+      "prior_body_triage_available": true,
+      "prior_public_inventory_sha256": "d43d0b249a4ee6fa4ef94fec1b895bece2a1ad4753ac3755a9085a75f105270d",
+      "prior_public_inventory_matching_lines": [
+        68
+      ],
+      "same_last_component_current221": [],
+      "last_component_is_not_URL_or_version_equivalence": true,
+      "own_integral_reading_this_batch": null,
+      "status": "Prior metadata/triage and inventory remissions only in this audit; exact historical integral proof not consolidated here"
+    },
+    {
+      "url": "https://www.marksdailyapple.com/coconut-and-red-palm-oil-salmon-chowder/",
+      "requested_url_sha256": "e98570cafc915ce7c67b100e52a63136dc832ce9d249b08b3089b4a16a1c62e7",
+      "slug": "coconut-and-red-palm-oil-salmon-chowder",
+      "metadata_triggers": [
+        "chowder"
+      ],
+      "historical_sitemap": "historico-post-sitemap4.xml",
+      "lastmod_metadata": "2017-10-07T16:06:56+00:00",
+      "prior_body_triage_available": true,
+      "prior_public_inventory_sha256": "d43d0b249a4ee6fa4ef94fec1b895bece2a1ad4753ac3755a9085a75f105270d",
+      "prior_public_inventory_matching_lines": [],
+      "same_last_component_current221": [],
+      "last_component_is_not_URL_or_version_equivalence": true,
+      "own_integral_reading_this_batch": null,
+      "status": "Prior metadata/triage and inventory remissions only in this audit; exact historical integral proof not consolidated here"
+    },
+    {
+      "url": "https://www.marksdailyapple.com/vanilla-coconut-collagen-bites/",
+      "requested_url_sha256": "08fb3c04f6f8009d39652af29b8fb23dc163da3a5a710744c45f3b478950fefc",
+      "slug": "vanilla-coconut-collagen-bites",
+      "metadata_triggers": [
+        "collagen"
+      ],
+      "historical_sitemap": "historico-post-sitemap4.xml",
+      "lastmod_metadata": "2017-10-28T15:00:08+00:00",
+      "prior_body_triage_available": true,
+      "prior_public_inventory_sha256": "d43d0b249a4ee6fa4ef94fec1b895bece2a1ad4753ac3755a9085a75f105270d",
+      "prior_public_inventory_matching_lines": [
+        67
+      ],
+      "same_last_component_current221": [],
+      "last_component_is_not_URL_or_version_equivalence": true,
+      "own_integral_reading_this_batch": null,
+      "status": "Prior metadata/triage and inventory remissions only in this audit; exact historical integral proof not consolidated here"
+    },
+    {
+      "url": "https://www.marksdailyapple.com/creamy-broccoli-spinach-soup/",
+      "requested_url_sha256": "62a3e310ed465f60394d59f0841f1e76ab155367e7ef027d32ef897b067d64c3",
+      "slug": "creamy-broccoli-spinach-soup",
+      "metadata_triggers": [
+        "soup"
+      ],
+      "historical_sitemap": "historico-post-sitemap4.xml",
+      "lastmod_metadata": "2017-12-04T23:07:44+00:00",
+      "prior_body_triage_available": true,
+      "prior_public_inventory_sha256": "d43d0b249a4ee6fa4ef94fec1b895bece2a1ad4753ac3755a9085a75f105270d",
+      "prior_public_inventory_matching_lines": [
+        63
+      ],
+      "same_last_component_current221": [],
+      "last_component_is_not_URL_or_version_equivalence": true,
+      "own_integral_reading_this_batch": null,
+      "status": "Prior metadata/triage and inventory remissions only in this audit; exact historical integral proof not consolidated here"
+    },
+    {
+      "url": "https://www.marksdailyapple.com/10-minute-seaweed-soup/",
+      "requested_url_sha256": "94f110e8b61aea70d29031876068d70ab639260759f0bf2adf0ff58c502b1cb6",
+      "slug": "10-minute-seaweed-soup",
+      "metadata_triggers": [
+        "soup"
+      ],
+      "historical_sitemap": "historico-post-sitemap4.xml",
+      "lastmod_metadata": "2018-01-19T22:05:54+00:00",
+      "prior_body_triage_available": true,
+      "prior_public_inventory_sha256": "d43d0b249a4ee6fa4ef94fec1b895bece2a1ad4753ac3755a9085a75f105270d",
+      "prior_public_inventory_matching_lines": [
+        378
+      ],
+      "same_last_component_current221": [],
+      "last_component_is_not_URL_or_version_equivalence": true,
+      "own_integral_reading_this_batch": null,
+      "status": "Prior metadata/triage and inventory remissions only in this audit; exact historical integral proof not consolidated here"
+    },
+    {
+      "url": "https://www.marksdailyapple.com/clams-in-creamy-mustard-broth/",
+      "requested_url_sha256": "b7e34725cb6939420a89c8ce98042bc969e2301b09523942724051c4ee7e032d",
+      "slug": "clams-in-creamy-mustard-broth",
+      "metadata_triggers": [
+        "broth"
+      ],
+      "historical_sitemap": "historico-post-sitemap4.xml",
+      "lastmod_metadata": "2018-02-17T14:00:43+00:00",
+      "prior_body_triage_available": true,
+      "prior_public_inventory_sha256": "d43d0b249a4ee6fa4ef94fec1b895bece2a1ad4753ac3755a9085a75f105270d",
+      "prior_public_inventory_matching_lines": [
+        60
+      ],
+      "same_last_component_current221": [],
+      "last_component_is_not_URL_or_version_equivalence": true,
+      "own_integral_reading_this_batch": null,
+      "status": "Prior metadata/triage and inventory remissions only in this audit; exact historical integral proof not consolidated here"
+    },
+    {
+      "url": "https://www.marksdailyapple.com/midweek-quick-cooking-chocolate-collagen-hot-cocoa/",
+      "requested_url_sha256": "bd478ed50d2f29830f54533ac44f98619c2ff9501e7a8c479f01e4d4799dcf24",
+      "slug": "midweek-quick-cooking-chocolate-collagen-hot-cocoa",
+      "metadata_triggers": [
+        "collagen"
+      ],
+      "historical_sitemap": "historico-post-sitemap4.xml",
+      "lastmod_metadata": "2018-02-21T15:53:24+00:00",
+      "prior_body_triage_available": true,
+      "prior_public_inventory_sha256": "d43d0b249a4ee6fa4ef94fec1b895bece2a1ad4753ac3755a9085a75f105270d",
+      "prior_public_inventory_matching_lines": [
+        59
+      ],
+      "same_last_component_current221": [],
+      "last_component_is_not_URL_or_version_equivalence": true,
+      "own_integral_reading_this_batch": null,
+      "status": "Prior metadata/triage and inventory remissions only in this audit; exact historical integral proof not consolidated here"
+    },
+    {
+      "url": "https://www.marksdailyapple.com/green-smoothie-collagen-peptides/",
+      "requested_url_sha256": "9b7202afe56ceda8f9668412cefba8618ef7f0ed0a34cedc70b70ebc994f705b",
+      "slug": "green-smoothie-collagen-peptides",
+      "metadata_triggers": [
+        "collagen"
+      ],
+      "historical_sitemap": "historico-post-sitemap4.xml",
+      "lastmod_metadata": "2018-03-14T16:32:28+00:00",
+      "prior_body_triage_available": true,
+      "prior_public_inventory_sha256": "d43d0b249a4ee6fa4ef94fec1b895bece2a1ad4753ac3755a9085a75f105270d",
+      "prior_public_inventory_matching_lines": [
+        379
+      ],
+      "same_last_component_current221": [],
+      "last_component_is_not_URL_or_version_equivalence": true,
+      "own_integral_reading_this_batch": "H01",
+      "status": "Exact body proof in this batch"
+    },
+    {
+      "url": "https://www.marksdailyapple.com/keto-earl-grey-collagen-fat-bombs/",
+      "requested_url_sha256": "5427ac52dba7f3f042181a0281b4c780f033acd2d46ae08958ba895cb92d6454",
+      "slug": "keto-earl-grey-collagen-fat-bombs",
+      "metadata_triggers": [
+        "grey"
+      ],
+      "historical_sitemap": "historico-post-sitemap4.xml",
+      "lastmod_metadata": "2018-03-31T15:00:45+00:00",
+      "prior_body_triage_available": true,
+      "prior_public_inventory_sha256": "d43d0b249a4ee6fa4ef94fec1b895bece2a1ad4753ac3755a9085a75f105270d",
+      "prior_public_inventory_matching_lines": [
+        57
+      ],
+      "same_last_component_current221": [],
+      "last_component_is_not_URL_or_version_equivalence": true,
+      "own_integral_reading_this_batch": null,
+      "status": "Prior metadata/triage and inventory remissions only in this audit; exact historical integral proof not consolidated here"
+    },
+    {
+      "url": "https://www.marksdailyapple.com/earl-gray-keto-latte/",
+      "requested_url_sha256": "d8cde582abfb9c3271fba51369db9a04546156ca1dfdfed84604e2027963b8e9",
+      "slug": "earl-gray-keto-latte",
+      "metadata_triggers": [
+        "gray"
+      ],
+      "historical_sitemap": "historico-post-sitemap4.xml",
+      "lastmod_metadata": "2018-04-04T15:03:00+00:00",
+      "prior_body_triage_available": true,
+      "prior_public_inventory_sha256": "d43d0b249a4ee6fa4ef94fec1b895bece2a1ad4753ac3755a9085a75f105270d",
+      "prior_public_inventory_matching_lines": [],
+      "same_last_component_current221": [],
+      "last_component_is_not_URL_or_version_equivalence": true,
+      "own_integral_reading_this_batch": null,
+      "status": "Prior metadata/triage and inventory remissions only in this audit; exact historical integral proof not consolidated here"
+    },
+    {
+      "url": "https://www.marksdailyapple.com/collagen-peptides-pan-sauce/",
+      "requested_url_sha256": "24739901339790504ccb06b7e1ddcee2d8782e0848c4591e46c5a16705547c46",
+      "slug": "collagen-peptides-pan-sauce",
+      "metadata_triggers": [
+        "collagen"
+      ],
+      "historical_sitemap": "historico-post-sitemap4.xml",
+      "lastmod_metadata": "2018-04-28T15:00:59+00:00",
+      "prior_body_triage_available": true,
+      "prior_public_inventory_sha256": "d43d0b249a4ee6fa4ef94fec1b895bece2a1ad4753ac3755a9085a75f105270d",
+      "prior_public_inventory_matching_lines": [
+        56
+      ],
+      "same_last_component_current221": [],
+      "last_component_is_not_URL_or_version_equivalence": true,
+      "own_integral_reading_this_batch": null,
+      "status": "Prior metadata/triage and inventory remissions only in this audit; exact historical integral proof not consolidated here"
+    },
+    {
+      "url": "https://www.marksdailyapple.com/matcha-collagen-fuel-latte/",
+      "requested_url_sha256": "c66785226bcdc53060096e8291838e6780f76ab64cab3b1e0d8065d5bb8636bf",
+      "slug": "matcha-collagen-fuel-latte",
+      "metadata_triggers": [
+        "collagen"
+      ],
+      "historical_sitemap": "historico-post-sitemap4.xml",
+      "lastmod_metadata": "2018-06-21T15:21:42+00:00",
+      "prior_body_triage_available": true,
+      "prior_public_inventory_sha256": "d43d0b249a4ee6fa4ef94fec1b895bece2a1ad4753ac3755a9085a75f105270d",
+      "prior_public_inventory_matching_lines": [
+        55
+      ],
+      "same_last_component_current221": [],
+      "last_component_is_not_URL_or_version_equivalence": true,
+      "own_integral_reading_this_batch": null,
+      "status": "Prior metadata/triage and inventory remissions only in this audit; exact historical integral proof not consolidated here"
+    },
+    {
+      "url": "https://www.marksdailyapple.com/strawberry-hibiscus-beauty-collagen-pops/",
+      "requested_url_sha256": "f39360d513cf215dfd11e8334215fd78ecdb1098338677300e91acd73a0fcc51",
+      "slug": "strawberry-hibiscus-beauty-collagen-pops",
+      "metadata_triggers": [
+        "collagen"
+      ],
+      "historical_sitemap": "historico-post-sitemap4.xml",
+      "lastmod_metadata": "2018-08-15T16:27:43+00:00",
+      "prior_body_triage_available": true,
+      "prior_public_inventory_sha256": "d43d0b249a4ee6fa4ef94fec1b895bece2a1ad4753ac3755a9085a75f105270d",
+      "prior_public_inventory_matching_lines": [
+        52
+      ],
+      "same_last_component_current221": [],
+      "last_component_is_not_URL_or_version_equivalence": true,
+      "own_integral_reading_this_batch": null,
+      "status": "Prior metadata/triage and inventory remissions only in this audit; exact historical integral proof not consolidated here"
+    },
+    {
+      "url": "https://www.marksdailyapple.com/roasted-bone-marrow-with-rosemary-and-garlic/",
+      "requested_url_sha256": "7387f678871cc5c42b5454ff5b6569a121f4979ed3a370a453fd91530be76c61",
+      "slug": "roasted-bone-marrow-with-rosemary-and-garlic",
+      "metadata_triggers": [
+        "bone"
+      ],
+      "historical_sitemap": "historico-post-sitemap4.xml",
+      "lastmod_metadata": "2018-10-13T15:00:46+00:00",
+      "prior_body_triage_available": true,
+      "prior_public_inventory_sha256": "d43d0b249a4ee6fa4ef94fec1b895bece2a1ad4753ac3755a9085a75f105270d",
+      "prior_public_inventory_matching_lines": [],
+      "same_last_component_current221": [],
+      "last_component_is_not_URL_or_version_equivalence": true,
+      "own_integral_reading_this_batch": null,
+      "status": "Prior metadata/triage and inventory remissions only in this audit; exact historical integral proof not consolidated here"
+    },
+    {
+      "url": "https://www.marksdailyapple.com/instant-pot-turkey-bone-broth/",
+      "requested_url_sha256": "921827a6fe1a3760dfd2637e0e21f7f1dbb60d6286f532f5d648029a39254b93",
+      "slug": "instant-pot-turkey-bone-broth",
+      "metadata_triggers": [
+        "bone"
+      ],
+      "historical_sitemap": "historico-post-sitemap4.xml",
+      "lastmod_metadata": "2018-11-21T14:00:28+00:00",
+      "prior_body_triage_available": true,
+      "prior_public_inventory_sha256": "d43d0b249a4ee6fa4ef94fec1b895bece2a1ad4753ac3755a9085a75f105270d",
+      "prior_public_inventory_matching_lines": [
+        49
+      ],
+      "same_last_component_current221": [],
+      "last_component_is_not_URL_or_version_equivalence": true,
+      "own_integral_reading_this_batch": null,
+      "status": "Prior metadata/triage and inventory remissions only in this audit; exact historical integral proof not consolidated here"
+    },
+    {
+      "url": "https://www.marksdailyapple.com/instant-pot-low-carb-chicken-noodle-soup/",
+      "requested_url_sha256": "09d4818e57ed8b0ee8b46b80271c76e425f058e494539157ae606c4b13692b6e",
+      "slug": "instant-pot-low-carb-chicken-noodle-soup",
+      "metadata_triggers": [
+        "soup"
+      ],
+      "historical_sitemap": "historico-post-sitemap4.xml",
+      "lastmod_metadata": "2019-01-04T21:06:49+00:00",
+      "prior_body_triage_available": true,
+      "prior_public_inventory_sha256": "d43d0b249a4ee6fa4ef94fec1b895bece2a1ad4753ac3755a9085a75f105270d",
+      "prior_public_inventory_matching_lines": [],
+      "same_last_component_current221": [],
+      "last_component_is_not_URL_or_version_equivalence": true,
+      "own_integral_reading_this_batch": null,
+      "status": "Prior metadata/triage and inventory remissions only in this audit; exact historical integral proof not consolidated here"
+    },
+    {
+      "url": "https://www.marksdailyapple.com/following-the-money-hiit-workouts-hiit-and-acl-recovery-spinach-collagen-timing/",
+      "requested_url_sha256": "fa1e621ac0b0cdf163eeff174397ff9eee6c826961a9d0f68259a3b9245738c4",
+      "slug": "following-the-money-hiit-workouts-hiit-and-acl-recovery-spinach-collagen-timing",
+      "metadata_triggers": [
+        "collagen"
+      ],
+      "historical_sitemap": "historico-post-sitemap4.xml",
+      "lastmod_metadata": "2019-09-16T21:59:24+00:00",
+      "prior_body_triage_available": true,
+      "prior_public_inventory_sha256": "d43d0b249a4ee6fa4ef94fec1b895bece2a1ad4753ac3755a9085a75f105270d",
+      "prior_public_inventory_matching_lines": [],
+      "same_last_component_current221": [],
+      "last_component_is_not_URL_or_version_equivalence": true,
+      "own_integral_reading_this_batch": null,
+      "status": "Prior metadata/triage and inventory remissions only in this audit; exact historical integral proof not consolidated here"
+    },
+    {
+      "url": "https://www.marksdailyapple.com/dear-mark-glycine-as-collagen-replacement-debt-as-disease-of-civilization/",
+      "requested_url_sha256": "eed6c01a99cebb62365b5bb8f9b9c75764793356e1226c090707726201fe6253",
+      "slug": "dear-mark-glycine-as-collagen-replacement-debt-as-disease-of-civilization",
+      "metadata_triggers": [
+        "glycine",
+        "collagen"
+      ],
+      "historical_sitemap": "historico-post-sitemap5.xml",
+      "lastmod_metadata": "2019-09-16T22:09:29+00:00",
+      "prior_body_triage_available": true,
+      "prior_public_inventory_sha256": "d43d0b249a4ee6fa4ef94fec1b895bece2a1ad4753ac3755a9085a75f105270d",
+      "prior_public_inventory_matching_lines": [],
+      "same_last_component_current221": [],
+      "last_component_is_not_URL_or_version_equivalence": true,
+      "own_integral_reading_this_batch": null,
+      "status": "Prior metadata/triage and inventory remissions only in this audit; exact historical integral proof not consolidated here"
+    },
+    {
+      "url": "https://www.marksdailyapple.com/big-new-coffee-study-letting-a-fever-run-its-course-collagen-dosage/",
+      "requested_url_sha256": "760d3a69eda39d847b0914994d886f1283491cd08b805a6da7ccc4be58ae0d7c",
+      "slug": "big-new-coffee-study-letting-a-fever-run-its-course-collagen-dosage",
+      "metadata_triggers": [
+        "collagen"
+      ],
+      "historical_sitemap": "historico-post-sitemap5.xml",
+      "lastmod_metadata": "2019-09-16T22:09:36+00:00",
+      "prior_body_triage_available": true,
+      "prior_public_inventory_sha256": "d43d0b249a4ee6fa4ef94fec1b895bece2a1ad4753ac3755a9085a75f105270d",
+      "prior_public_inventory_matching_lines": [],
+      "same_last_component_current221": [],
+      "last_component_is_not_URL_or_version_equivalence": true,
+      "own_integral_reading_this_batch": null,
+      "status": "Prior metadata/triage and inventory remissions only in this audit; exact historical integral proof not consolidated here"
+    },
+    {
+      "url": "https://www.marksdailyapple.com/dear-mark-collagen-peptides-fasting-vs-sleeping-dog-bone-broth-and-pork-broth/",
+      "requested_url_sha256": "1861a594b7b7ea8e95d89eab2c3e7e2c5c9512f2369c13d0ed672a16321cc3c1",
+      "slug": "dear-mark-collagen-peptides-fasting-vs-sleeping-dog-bone-broth-and-pork-broth",
+      "metadata_triggers": [
+        "collagen",
+        "bone",
+        "broth"
+      ],
+      "historical_sitemap": "historico-post-sitemap5.xml",
+      "lastmod_metadata": "2019-09-16T22:11:33+00:00",
+      "prior_body_triage_available": true,
+      "prior_public_inventory_sha256": "d43d0b249a4ee6fa4ef94fec1b895bece2a1ad4753ac3755a9085a75f105270d",
+      "prior_public_inventory_matching_lines": [],
+      "same_last_component_current221": [],
+      "last_component_is_not_URL_or_version_equivalence": true,
+      "own_integral_reading_this_batch": null,
+      "status": "Prior metadata/triage and inventory remissions only in this audit; exact historical integral proof not consolidated here"
+    },
+    {
+      "url": "https://www.marksdailyapple.com/low-fat-beats-high-fat-prunes-for-bone-health/",
+      "requested_url_sha256": "f04882178a3cb38c285aba974b9c19643d6975ab4f9e0ab2cd5cdece3193295f",
+      "slug": "low-fat-beats-high-fat-prunes-for-bone-health",
+      "metadata_triggers": [
+        "bone"
+      ],
+      "historical_sitemap": "historico-post-sitemap5.xml",
+      "lastmod_metadata": "2019-09-16T22:11:54+00:00",
+      "prior_body_triage_available": true,
+      "prior_public_inventory_sha256": "d43d0b249a4ee6fa4ef94fec1b895bece2a1ad4753ac3755a9085a75f105270d",
+      "prior_public_inventory_matching_lines": [],
+      "same_last_component_current221": [],
+      "last_component_is_not_URL_or_version_equivalence": true,
+      "own_integral_reading_this_batch": null,
+      "status": "Prior metadata/triage and inventory remissions only in this audit; exact historical integral proof not consolidated here"
+    },
+    {
+      "url": "https://www.marksdailyapple.com/dear-mark-coffee-alternatives-for-liver-health-vitamin-c-gelatin-vs-collagen-nac-my-favorite-way-to-cook-greens-and-potato-starch-breading/",
+      "requested_url_sha256": "9c42753a2dce9da8aa3686436978ccd80666b7c50ba0a8be1b67021f658d70f3",
+      "slug": "dear-mark-coffee-alternatives-for-liver-health-vitamin-c-gelatin-vs-collagen-nac-my-favorite-way-to-cook-greens-and-potato-starch-breading",
+      "metadata_triggers": [
+        "gelatin",
+        "collagen"
+      ],
+      "historical_sitemap": "historico-post-sitemap5.xml",
+      "lastmod_metadata": "2019-09-16T22:14:56+00:00",
+      "prior_body_triage_available": true,
+      "prior_public_inventory_sha256": "d43d0b249a4ee6fa4ef94fec1b895bece2a1ad4753ac3755a9085a75f105270d",
+      "prior_public_inventory_matching_lines": [],
+      "same_last_component_current221": [],
+      "last_component_is_not_URL_or_version_equivalence": true,
+      "own_integral_reading_this_batch": null,
+      "status": "Prior metadata/triage and inventory remissions only in this audit; exact historical integral proof not consolidated here"
+    },
+    {
+      "url": "https://www.marksdailyapple.com/protein-powder-dangers-fermented-polyphenols-whole-foods-farmed-salmon-and-k-cup-bone-broth/",
+      "requested_url_sha256": "6299602d0a28e6622b2cbef7cd2688db074af0280a8539fb3c10d3552befb56a",
+      "slug": "protein-powder-dangers-fermented-polyphenols-whole-foods-farmed-salmon-and-k-cup-bone-broth",
+      "metadata_triggers": [
+        "bone"
+      ],
+      "historical_sitemap": "historico-post-sitemap5.xml",
+      "lastmod_metadata": "2019-09-16T22:17:00+00:00",
+      "prior_body_triage_available": true,
+      "prior_public_inventory_sha256": "d43d0b249a4ee6fa4ef94fec1b895bece2a1ad4753ac3755a9085a75f105270d",
+      "prior_public_inventory_matching_lines": [],
+      "same_last_component_current221": [],
+      "last_component_is_not_URL_or_version_equivalence": true,
+      "own_integral_reading_this_batch": null,
+      "status": "Prior metadata/triage and inventory remissions only in this audit; exact historical integral proof not consolidated here"
+    },
+    {
+      "url": "https://www.marksdailyapple.com/instant-pot-sweet-potato-peanut-stew/",
+      "requested_url_sha256": "1f39fe7d04c04a35c69019fb919e52491f075bb44575437c8aba50343cb8e7e2",
+      "slug": "instant-pot-sweet-potato-peanut-stew",
+      "metadata_triggers": [
+        "stew"
+      ],
+      "historical_sitemap": "historico-post-sitemap5.xml",
+      "lastmod_metadata": "2019-09-19T21:51:42+00:00",
+      "prior_body_triage_available": true,
+      "prior_public_inventory_sha256": "d43d0b249a4ee6fa4ef94fec1b895bece2a1ad4753ac3755a9085a75f105270d",
+      "prior_public_inventory_matching_lines": [],
+      "same_last_component_current221": [],
+      "last_component_is_not_URL_or_version_equivalence": true,
+      "own_integral_reading_this_batch": null,
+      "status": "Prior metadata/triage and inventory remissions only in this audit; exact historical integral proof not consolidated here"
+    },
+    {
+      "url": "https://www.marksdailyapple.com/instant-pot-oxtail-stew/",
+      "requested_url_sha256": "04ed18b9a3caf54fa261fa3c1d054ae6cca5e479dd0605f44a0b359c3bc7a953",
+      "slug": "instant-pot-oxtail-stew",
+      "metadata_triggers": [
+        "oxtail"
+      ],
+      "historical_sitemap": "historico-post-sitemap5.xml",
+      "lastmod_metadata": "2019-09-19T22:04:26+00:00",
+      "prior_body_triage_available": true,
+      "prior_public_inventory_sha256": "d43d0b249a4ee6fa4ef94fec1b895bece2a1ad4753ac3755a9085a75f105270d",
+      "prior_public_inventory_matching_lines": [
+        170
+      ],
+      "same_last_component_current221": [],
+      "last_component_is_not_URL_or_version_equivalence": true,
+      "own_integral_reading_this_batch": null,
+      "status": "Prior metadata/triage and inventory remissions only in this audit; exact historical integral proof not consolidated here"
+    },
+    {
+      "url": "https://www.marksdailyapple.com/19-keto-soups/",
+      "requested_url_sha256": "f23a7adb44539faa6fd0da84ab1ab3faf306917116e71678ed45416099b10895",
+      "slug": "19-keto-soups",
+      "metadata_triggers": [
+        "soups"
+      ],
+      "historical_sitemap": "historico-post-sitemap5.xml",
+      "lastmod_metadata": "2019-09-19T22:13:17+00:00",
+      "prior_body_triage_available": true,
+      "prior_public_inventory_sha256": "d43d0b249a4ee6fa4ef94fec1b895bece2a1ad4753ac3755a9085a75f105270d",
+      "prior_public_inventory_matching_lines": [
+        45
+      ],
+      "same_last_component_current221": [],
+      "last_component_is_not_URL_or_version_equivalence": true,
+      "own_integral_reading_this_batch": null,
+      "status": "Prior metadata/triage and inventory remissions only in this audit; exact historical integral proof not consolidated here"
+    },
+    {
+      "url": "https://www.marksdailyapple.com/zucchini-soup/",
+      "requested_url_sha256": "efc0bddc5764c7301cfaa6fac18c1e1aabda38b0c22a4dd20f384eab7909d266",
+      "slug": "zucchini-soup",
+      "metadata_triggers": [
+        "soup"
+      ],
+      "historical_sitemap": "historico-post-sitemap5.xml",
+      "lastmod_metadata": "2019-09-19T22:36:46+00:00",
+      "prior_body_triage_available": true,
+      "prior_public_inventory_sha256": "d43d0b249a4ee6fa4ef94fec1b895bece2a1ad4753ac3755a9085a75f105270d",
+      "prior_public_inventory_matching_lines": [],
+      "same_last_component_current221": [],
+      "last_component_is_not_URL_or_version_equivalence": true,
+      "own_integral_reading_this_batch": null,
+      "status": "Prior metadata/triage and inventory remissions only in this audit; exact historical integral proof not consolidated here"
+    },
+    {
+      "url": "https://www.marksdailyapple.com/does-chicken-cause-cancer-should-you-neuter-dog-collagen-and-skipping-dinner/",
+      "requested_url_sha256": "b2564ce89e694a46f8cc0e5116c88a199f22acca50024c6174dac92e48b28fc4",
+      "slug": "does-chicken-cause-cancer-should-you-neuter-dog-collagen-and-skipping-dinner",
+      "metadata_triggers": [
+        "collagen"
+      ],
+      "historical_sitemap": "historico-post-sitemap5.xml",
+      "lastmod_metadata": "2019-09-19T23:34:22+00:00",
+      "prior_body_triage_available": true,
+      "prior_public_inventory_sha256": "d43d0b249a4ee6fa4ef94fec1b895bece2a1ad4753ac3755a9085a75f105270d",
+      "prior_public_inventory_matching_lines": [],
+      "same_last_component_current221": [],
+      "last_component_is_not_URL_or_version_equivalence": true,
+      "own_integral_reading_this_batch": null,
+      "status": "Prior metadata/triage and inventory remissions only in this audit; exact historical integral proof not consolidated here"
+    },
+    {
+      "url": "https://www.marksdailyapple.com/silky-celery-root-soup/",
+      "requested_url_sha256": "e7520d1d9db6ed39167228077a1b6d887da32bb5f7f8cf2188e0fb45ee760887",
+      "slug": "silky-celery-root-soup",
+      "metadata_triggers": [
+        "soup"
+      ],
+      "historical_sitemap": "historico-post-sitemap5.xml",
+      "lastmod_metadata": "2019-11-07T18:17:58+00:00",
+      "prior_body_triage_available": true,
+      "prior_public_inventory_sha256": "d43d0b249a4ee6fa4ef94fec1b895bece2a1ad4753ac3755a9085a75f105270d",
+      "prior_public_inventory_matching_lines": [],
+      "same_last_component_current221": [],
+      "last_component_is_not_URL_or_version_equivalence": true,
+      "own_integral_reading_this_batch": null,
+      "status": "Prior metadata/triage and inventory remissions only in this audit; exact historical integral proof not consolidated here"
+    },
+    {
+      "url": "https://www.marksdailyapple.com/collagen-or-glycine-keto-and-gallstones-raw-liver-and-more/",
+      "requested_url_sha256": "5f1c21d3a234e8e05146509a3b00adebe1996070a49387a4192209e2174d099d",
+      "slug": "collagen-or-glycine-keto-and-gallstones-raw-liver-and-more",
+      "metadata_triggers": [
+        "collagen",
+        "glycine"
+      ],
+      "historical_sitemap": "historico-post-sitemap5.xml",
+      "lastmod_metadata": "2019-11-21T16:10:29+00:00",
+      "prior_body_triage_available": true,
+      "prior_public_inventory_sha256": "d43d0b249a4ee6fa4ef94fec1b895bece2a1ad4753ac3755a9085a75f105270d",
+      "prior_public_inventory_matching_lines": [],
+      "same_last_component_current221": [],
+      "last_component_is_not_URL_or_version_equivalence": true,
+      "own_integral_reading_this_batch": null,
+      "status": "Prior metadata/triage and inventory remissions only in this audit; exact historical integral proof not consolidated here"
+    },
+    {
+      "url": "https://www.marksdailyapple.com/collagen-coffee/",
+      "requested_url_sha256": "02f907931f6663205dfe36a5ea9d072d5a88280b85fa806fc37ed1e45b8095db",
+      "slug": "collagen-coffee",
+      "metadata_triggers": [
+        "collagen"
+      ],
+      "historical_sitemap": "historico-post-sitemap5.xml",
+      "lastmod_metadata": "2020-02-05T02:29:53+00:00",
+      "prior_body_triage_available": true,
+      "prior_public_inventory_sha256": "d43d0b249a4ee6fa4ef94fec1b895bece2a1ad4753ac3755a9085a75f105270d",
+      "prior_public_inventory_matching_lines": [
+        27
+      ],
+      "same_last_component_current221": [],
+      "last_component_is_not_URL_or_version_equivalence": true,
+      "own_integral_reading_this_batch": null,
+      "status": "Prior metadata/triage and inventory remissions only in this audit; exact historical integral proof not consolidated here"
+    },
+    {
+      "url": "https://www.marksdailyapple.com/primal-and-keto-collagen-recipes/",
+      "requested_url_sha256": "7e40fb9bf727e28ab505aac15592850279982974e8f26701acf0e949852a81d9",
+      "slug": "primal-and-keto-collagen-recipes",
+      "metadata_triggers": [
+        "collagen"
+      ],
+      "historical_sitemap": "historico-post-sitemap5.xml",
+      "lastmod_metadata": "2020-02-25T17:00:19+00:00",
+      "prior_body_triage_available": true,
+      "prior_public_inventory_sha256": "d43d0b249a4ee6fa4ef94fec1b895bece2a1ad4753ac3755a9085a75f105270d",
+      "prior_public_inventory_matching_lines": [
+        37
+      ],
+      "same_last_component_current221": [],
+      "last_component_is_not_URL_or_version_equivalence": true,
+      "own_integral_reading_this_batch": null,
+      "status": "Prior metadata/triage and inventory remissions only in this audit; exact historical integral proof not consolidated here"
+    },
+    {
+      "url": "https://www.marksdailyapple.com/garlic-soup-with-mushrooms-and-chive-oil/",
+      "requested_url_sha256": "5fc8359ffc29442ffa933dca457b48088c141d1c46fcd32761ae234ac9c22a56",
+      "slug": "garlic-soup-with-mushrooms-and-chive-oil",
+      "metadata_triggers": [
+        "soup"
+      ],
+      "historical_sitemap": "historico-post-sitemap5.xml",
+      "lastmod_metadata": "2020-03-17T00:21:49+00:00",
+      "prior_body_triage_available": true,
+      "prior_public_inventory_sha256": "d43d0b249a4ee6fa4ef94fec1b895bece2a1ad4753ac3755a9085a75f105270d",
+      "prior_public_inventory_matching_lines": [
+        97
+      ],
+      "same_last_component_current221": [],
+      "last_component_is_not_URL_or_version_equivalence": true,
+      "own_integral_reading_this_batch": null,
+      "status": "Prior metadata/triage and inventory remissions only in this audit; exact historical integral proof not consolidated here"
+    },
+    {
+      "url": "https://www.marksdailyapple.com/soothing-soup-bone-broth-and-tea-recipes/",
+      "requested_url_sha256": "fe2b3cf8807e98e6e69b09a68b5c929ea98c72d571bb2a3df0db61e7eedf8399",
+      "slug": "soothing-soup-bone-broth-and-tea-recipes",
+      "metadata_triggers": [
+        "soup",
+        "broth"
+      ],
+      "historical_sitemap": "historico-post-sitemap5.xml",
+      "lastmod_metadata": "2020-03-19T16:00:50+00:00",
+      "prior_body_triage_available": true,
+      "prior_public_inventory_sha256": "d43d0b249a4ee6fa4ef94fec1b895bece2a1ad4753ac3755a9085a75f105270d",
+      "prior_public_inventory_matching_lines": [
+        36
+      ],
+      "same_last_component_current221": [],
+      "last_component_is_not_URL_or_version_equivalence": true,
+      "own_integral_reading_this_batch": null,
+      "status": "Prior metadata/triage and inventory remissions only in this audit; exact historical integral proof not consolidated here"
+    },
+    {
+      "url": "https://www.marksdailyapple.com/instant-pot-chicken-bone-broth-recipe-with-stovetop-option/",
+      "requested_url_sha256": "c3aaed270190f6ae81120f0f6b3e096b8c16417332a2afc8e2cca449b67ca92d",
+      "slug": "instant-pot-chicken-bone-broth-recipe-with-stovetop-option",
+      "metadata_triggers": [
+        "bone"
+      ],
+      "historical_sitemap": "historico-post-sitemap5.xml",
+      "lastmod_metadata": "2020-05-11T03:09:33+00:00",
+      "prior_body_triage_available": true,
+      "prior_public_inventory_sha256": "d43d0b249a4ee6fa4ef94fec1b895bece2a1ad4753ac3755a9085a75f105270d",
+      "prior_public_inventory_matching_lines": [
+        35
+      ],
+      "same_last_component_current221": [],
+      "last_component_is_not_URL_or_version_equivalence": true,
+      "own_integral_reading_this_batch": null,
+      "status": "Prior metadata/triage and inventory remissions only in this audit; exact historical integral proof not consolidated here"
+    },
+    {
+      "url": "https://www.marksdailyapple.com/collagen-benefits/",
+      "requested_url_sha256": "95483466029c78171ded110c32b45404f58484f7658af9ada0c630c285bf98c6",
+      "slug": "collagen-benefits",
+      "metadata_triggers": [
+        "collagen"
+      ],
+      "historical_sitemap": "historico-post-sitemap5.xml",
+      "lastmod_metadata": "2020-05-13T16:15:17+00:00",
+      "prior_body_triage_available": true,
+      "prior_public_inventory_sha256": "d43d0b249a4ee6fa4ef94fec1b895bece2a1ad4753ac3755a9085a75f105270d",
+      "prior_public_inventory_matching_lines": [
+        33,
+        377
+      ],
+      "same_last_component_current221": [],
+      "last_component_is_not_URL_or_version_equivalence": true,
+      "own_integral_reading_this_batch": "H03",
+      "status": "Exact body proof in this batch"
+    },
+    {
+      "url": "https://www.marksdailyapple.com/collagen-vs-whey-comparison/",
+      "requested_url_sha256": "c2f5368febd3f3a234d954505e3d3606cde27e7497624f1698dfad786684627b",
+      "slug": "collagen-vs-whey-comparison",
+      "metadata_triggers": [
+        "collagen"
+      ],
+      "historical_sitemap": "historico-post-sitemap5.xml",
+      "lastmod_metadata": "2020-05-13T16:16:04+00:00",
+      "prior_body_triage_available": true,
+      "prior_public_inventory_sha256": "d43d0b249a4ee6fa4ef94fec1b895bece2a1ad4753ac3755a9085a75f105270d",
+      "prior_public_inventory_matching_lines": [],
+      "same_last_component_current221": [
+        "https://www.marksdailyapple.com/p/collagen-vs-whey-comparison"
+      ],
+      "last_component_is_not_URL_or_version_equivalence": true,
+      "own_integral_reading_this_batch": null,
+      "status": "Prior metadata/triage and inventory remissions only in this audit; exact historical integral proof not consolidated here"
+    },
+    {
+      "url": "https://www.marksdailyapple.com/what-collagen-does-for-performance/",
+      "requested_url_sha256": "d98630e69549181fdc4f81fb0d19b9530ce85cf36e1cae379c169e22ffec5390",
+      "slug": "what-collagen-does-for-performance",
+      "metadata_triggers": [
+        "collagen"
+      ],
+      "historical_sitemap": "historico-post-sitemap5.xml",
+      "lastmod_metadata": "2020-05-13T16:16:26+00:00",
+      "prior_body_triage_available": true,
+      "prior_public_inventory_sha256": "d43d0b249a4ee6fa4ef94fec1b895bece2a1ad4753ac3755a9085a75f105270d",
+      "prior_public_inventory_matching_lines": [
+        61
+      ],
+      "same_last_component_current221": [],
+      "last_component_is_not_URL_or_version_equivalence": true,
+      "own_integral_reading_this_batch": null,
+      "status": "Prior metadata/triage and inventory remissions only in this audit; exact historical integral proof not consolidated here"
+    },
+    {
+      "url": "https://www.marksdailyapple.com/questions-about-collagen/",
+      "requested_url_sha256": "922ea572e85803401eee442f60a20655282618fbfee621ffcaaa61c567fde16a",
+      "slug": "questions-about-collagen",
+      "metadata_triggers": [
+        "collagen"
+      ],
+      "historical_sitemap": "historico-post-sitemap5.xml",
+      "lastmod_metadata": "2020-05-13T16:17:04+00:00",
+      "prior_body_triage_available": true,
+      "prior_public_inventory_sha256": "d43d0b249a4ee6fa4ef94fec1b895bece2a1ad4753ac3755a9085a75f105270d",
+      "prior_public_inventory_matching_lines": [
+        30,
+        65
+      ],
+      "same_last_component_current221": [],
+      "last_component_is_not_URL_or_version_equivalence": true,
+      "own_integral_reading_this_batch": null,
+      "status": "Prior metadata/triage and inventory remissions only in this audit; exact historical integral proof not consolidated here"
+    },
+    {
+      "url": "https://www.marksdailyapple.com/10-reasons-to-eat-more-collagen/",
+      "requested_url_sha256": "140208f06f74323d1d1db9277e1a3a26f251398277f947815b123bbf60608e66",
+      "slug": "10-reasons-to-eat-more-collagen",
+      "metadata_triggers": [
+        "collagen"
+      ],
+      "historical_sitemap": "historico-post-sitemap5.xml",
+      "lastmod_metadata": "2020-08-24T19:33:39+00:00",
+      "prior_body_triage_available": true,
+      "prior_public_inventory_sha256": "d43d0b249a4ee6fa4ef94fec1b895bece2a1ad4753ac3755a9085a75f105270d",
+      "prior_public_inventory_matching_lines": [
+        84
+      ],
+      "same_last_component_current221": [
+        "https://www.marksdailyapple.com/p/10-reasons-to-eat-more-collagen"
+      ],
+      "last_component_is_not_URL_or_version_equivalence": true,
+      "own_integral_reading_this_batch": null,
+      "status": "Prior metadata/triage and inventory remissions only in this audit; exact historical integral proof not consolidated here"
+    },
+    {
+      "url": "https://www.marksdailyapple.com/turmeric-kale-soup-with-ground-lamb/",
+      "requested_url_sha256": "f589ea30e9c1480c0e389c9fbe6721a6141157d2a8deae0f6a0912cca92a8da4",
+      "slug": "turmeric-kale-soup-with-ground-lamb",
+      "metadata_triggers": [
+        "soup"
+      ],
+      "historical_sitemap": "historico-post-sitemap5.xml",
+      "lastmod_metadata": "2020-08-28T15:07:12+00:00",
+      "prior_body_triage_available": true,
+      "prior_public_inventory_sha256": "d43d0b249a4ee6fa4ef94fec1b895bece2a1ad4753ac3755a9085a75f105270d",
+      "prior_public_inventory_matching_lines": [
+        77
+      ],
+      "same_last_component_current221": [],
+      "last_component_is_not_URL_or_version_equivalence": true,
+      "own_integral_reading_this_batch": null,
+      "status": "Prior metadata/triage and inventory remissions only in this audit; exact historical integral proof not consolidated here"
+    },
+    {
+      "url": "https://www.marksdailyapple.com/collagen-benefits-science/",
+      "requested_url_sha256": "813bafba0b42ff788ee79ddb21e7e220a65b3d99a3a96db8bd5214e65ef38ae2",
+      "slug": "collagen-benefits-science",
+      "metadata_triggers": [
+        "collagen"
+      ],
+      "historical_sitemap": "historico-post-sitemap5.xml",
+      "lastmod_metadata": "2020-09-01T16:52:52+00:00",
+      "prior_body_triage_available": true,
+      "prior_public_inventory_sha256": "d43d0b249a4ee6fa4ef94fec1b895bece2a1ad4753ac3755a9085a75f105270d",
+      "prior_public_inventory_matching_lines": [],
+      "same_last_component_current221": [],
+      "last_component_is_not_URL_or_version_equivalence": true,
+      "own_integral_reading_this_batch": null,
+      "status": "Prior metadata/triage and inventory remissions only in this audit; exact historical integral proof not consolidated here"
+    },
+    {
+      "url": "https://www.marksdailyapple.com/minestrone-inspired-soup-with-quick-chicken-stock/",
+      "requested_url_sha256": "78862b392320acdca3346c52e05535e9d691bdb3290becd3967beca58be31b66",
+      "slug": "minestrone-inspired-soup-with-quick-chicken-stock",
+      "metadata_triggers": [
+        "soup",
+        "stock"
+      ],
+      "historical_sitemap": "historico-post-sitemap5.xml",
+      "lastmod_metadata": "2020-10-14T19:16:56+00:00",
+      "prior_body_triage_available": true,
+      "prior_public_inventory_sha256": "d43d0b249a4ee6fa4ef94fec1b895bece2a1ad4753ac3755a9085a75f105270d",
+      "prior_public_inventory_matching_lines": [
+        99
+      ],
+      "same_last_component_current221": [],
+      "last_component_is_not_URL_or_version_equivalence": true,
+      "own_integral_reading_this_batch": null,
+      "status": "Prior metadata/triage and inventory remissions only in this audit; exact historical integral proof not consolidated here"
+    },
+    {
+      "url": "https://www.marksdailyapple.com/does-bone-broth-break-a-fast/",
+      "requested_url_sha256": "b344284e2398c941fad1994eea3ef53c56f09e23da794c8daeae5b4ca1fe6f95",
+      "slug": "does-bone-broth-break-a-fast",
+      "metadata_triggers": [
+        "bone"
+      ],
+      "historical_sitemap": "historico-post-sitemap5.xml",
+      "lastmod_metadata": "2020-12-23T18:05:56+00:00",
+      "prior_body_triage_available": true,
+      "prior_public_inventory_sha256": "d43d0b249a4ee6fa4ef94fec1b895bece2a1ad4753ac3755a9085a75f105270d",
+      "prior_public_inventory_matching_lines": [
+        48
+      ],
+      "same_last_component_current221": [],
+      "last_component_is_not_URL_or_version_equivalence": true,
+      "own_integral_reading_this_batch": null,
+      "status": "Prior metadata/triage and inventory remissions only in this audit; exact historical integral proof not consolidated here"
+    },
+    {
+      "url": "https://www.marksdailyapple.com/vegetarian-collagen/",
+      "requested_url_sha256": "b9c9286da42e54b74d7525bc4ab6d4a2f8a4b581417bd3f1b090077a6aa8b01a",
+      "slug": "vegetarian-collagen",
+      "metadata_triggers": [
+        "collagen"
+      ],
+      "historical_sitemap": "historico-post-sitemap6.xml",
+      "lastmod_metadata": "2021-01-05T20:03:07+00:00",
+      "prior_body_triage_available": true,
+      "prior_public_inventory_sha256": "d43d0b249a4ee6fa4ef94fec1b895bece2a1ad4753ac3755a9085a75f105270d",
+      "prior_public_inventory_matching_lines": [
+        46
+      ],
+      "same_last_component_current221": [
+        "https://www.marksdailyapple.com/p/vegetarian-collagen"
+      ],
+      "last_component_is_not_URL_or_version_equivalence": true,
+      "own_integral_reading_this_batch": null,
+      "status": "Prior metadata/triage and inventory remissions only in this audit; exact historical integral proof not consolidated here"
+    },
+    {
+      "url": "https://www.marksdailyapple.com/why-training-your-tendons-is-important-and-11-ways-to-do-it/",
+      "requested_url_sha256": "fc559f83f4fe5b31e787f84cb794ee12322c3e783b2f505a80337c6489f5113a",
+      "slug": "why-training-your-tendons-is-important-and-11-ways-to-do-it",
+      "metadata_triggers": [
+        "tendons"
+      ],
+      "historical_sitemap": "historico-post-sitemap6.xml",
+      "lastmod_metadata": "2021-01-20T20:13:21+00:00",
+      "prior_body_triage_available": true,
+      "prior_public_inventory_sha256": "d43d0b249a4ee6fa4ef94fec1b895bece2a1ad4753ac3755a9085a75f105270d",
+      "prior_public_inventory_matching_lines": [],
+      "same_last_component_current221": [],
+      "last_component_is_not_URL_or_version_equivalence": true,
+      "own_integral_reading_this_batch": null,
+      "status": "Prior metadata/triage and inventory remissions only in this audit; exact historical integral proof not consolidated here"
+    },
+    {
+      "url": "https://www.marksdailyapple.com/chocolate-collagen-pudding/",
+      "requested_url_sha256": "5e201daf7845e690ad140512340df5ad707b64d984f3c39b84b5474b53de5ad9",
+      "slug": "chocolate-collagen-pudding",
+      "metadata_triggers": [
+        "collagen"
+      ],
+      "historical_sitemap": "historico-post-sitemap6.xml",
+      "lastmod_metadata": "2021-04-08T03:46:14+00:00",
+      "prior_body_triage_available": true,
+      "prior_public_inventory_sha256": "d43d0b249a4ee6fa4ef94fec1b895bece2a1ad4753ac3755a9085a75f105270d",
+      "prior_public_inventory_matching_lines": [
+        41
+      ],
+      "same_last_component_current221": [],
+      "last_component_is_not_URL_or_version_equivalence": true,
+      "own_integral_reading_this_batch": null,
+      "status": "Prior metadata/triage and inventory remissions only in this audit; exact historical integral proof not consolidated here"
+    },
+    {
+      "url": "https://www.marksdailyapple.com/definitive-guide-to-collagen-peptides-protein/",
+      "requested_url_sha256": "8421601632bb191344f7791c51d81855595195f690eaf5bb8bddba2abb54408b",
+      "slug": "definitive-guide-to-collagen-peptides-protein",
+      "metadata_triggers": [
+        "collagen"
+      ],
+      "historical_sitemap": "historico-post-sitemap6.xml",
+      "lastmod_metadata": "2021-07-30T04:59:25+00:00",
+      "prior_body_triage_available": true,
+      "prior_public_inventory_sha256": "d43d0b249a4ee6fa4ef94fec1b895bece2a1ad4753ac3755a9085a75f105270d",
+      "prior_public_inventory_matching_lines": [],
+      "same_last_component_current221": [
+        "https://www.marksdailyapple.com/p/definitive-guide-to-collagen-peptides-protein"
+      ],
+      "last_component_is_not_URL_or_version_equivalence": true,
+      "own_integral_reading_this_batch": null,
+      "status": "Prior metadata/triage and inventory remissions only in this audit; exact historical integral proof not consolidated here"
+    },
+    {
+      "url": "https://www.marksdailyapple.com/pressure-cooker-beef-pho-recipe/",
+      "requested_url_sha256": "9bcf6d1c79c3b386942085674784e69c4af843a56d7fb27a4c07a383b1334249",
+      "slug": "pressure-cooker-beef-pho-recipe",
+      "metadata_triggers": [
+        "pho"
+      ],
+      "historical_sitemap": "historico-post-sitemap6.xml",
+      "lastmod_metadata": "2021-08-02T17:53:30+00:00",
+      "prior_body_triage_available": true,
+      "prior_public_inventory_sha256": "d43d0b249a4ee6fa4ef94fec1b895bece2a1ad4753ac3755a9085a75f105270d",
+      "prior_public_inventory_matching_lines": [],
+      "same_last_component_current221": [],
+      "last_component_is_not_URL_or_version_equivalence": true,
+      "own_integral_reading_this_batch": null,
+      "status": "Prior metadata/triage and inventory remissions only in this audit; exact historical integral proof not consolidated here"
+    },
+    {
+      "url": "https://www.marksdailyapple.com/how-to-use-collagen-powder/",
+      "requested_url_sha256": "7645569ed63186d39fb97e3e4a496366d1b25e9e14188d8f524cfb628ab7dc9e",
+      "slug": "how-to-use-collagen-powder",
+      "metadata_triggers": [
+        "collagen"
+      ],
+      "historical_sitemap": "historico-post-sitemap6.xml",
+      "lastmod_metadata": "2021-08-02T17:53:55+00:00",
+      "prior_body_triage_available": true,
+      "prior_public_inventory_sha256": "d43d0b249a4ee6fa4ef94fec1b895bece2a1ad4753ac3755a9085a75f105270d",
+      "prior_public_inventory_matching_lines": [
+        380
+      ],
+      "same_last_component_current221": [],
+      "last_component_is_not_URL_or_version_equivalence": true,
+      "own_integral_reading_this_batch": "H02",
+      "status": "Exact body proof in this batch"
+    },
+    {
+      "url": "https://www.marksdailyapple.com/20-more-questions-about-the-benefits-of-collagen-supplements/",
+      "requested_url_sha256": "5ec0c41b870c900bf0b1d17503cf7528cdc8763539acbe1de00c9d7eace9335c",
+      "slug": "20-more-questions-about-the-benefits-of-collagen-supplements",
+      "metadata_triggers": [
+        "collagen"
+      ],
+      "historical_sitemap": "historico-post-sitemap6.xml",
+      "lastmod_metadata": "2021-08-17T16:00:54+00:00",
+      "prior_body_triage_available": true,
+      "prior_public_inventory_sha256": "d43d0b249a4ee6fa4ef94fec1b895bece2a1ad4753ac3755a9085a75f105270d",
+      "prior_public_inventory_matching_lines": [
+        29
+      ],
+      "same_last_component_current221": [],
+      "last_component_is_not_URL_or_version_equivalence": true,
+      "own_integral_reading_this_batch": null,
+      "status": "Prior metadata/triage and inventory remissions only in this audit; exact historical integral proof not consolidated here"
+    },
+    {
+      "url": "https://www.marksdailyapple.com/one-pot-braised-pork-and-root-vegetables-and-butternut-squash/",
+      "requested_url_sha256": "21a8c589f72135637a72b216038851604d9d9f6d11179682cdc0cea49c6dfab3",
+      "slug": "one-pot-braised-pork-and-root-vegetables-and-butternut-squash",
+      "metadata_triggers": [
+        "braised"
+      ],
+      "historical_sitemap": "historico-post-sitemap6.xml",
+      "lastmod_metadata": "2021-10-27T19:21:50+00:00",
+      "prior_body_triage_available": true,
+      "prior_public_inventory_sha256": "d43d0b249a4ee6fa4ef94fec1b895bece2a1ad4753ac3755a9085a75f105270d",
+      "prior_public_inventory_matching_lines": [],
+      "same_last_component_current221": [],
+      "last_component_is_not_URL_or_version_equivalence": true,
+      "own_integral_reading_this_batch": null,
+      "status": "Prior metadata/triage and inventory remissions only in this audit; exact historical integral proof not consolidated here"
+    },
+    {
+      "url": "https://www.marksdailyapple.com/questions-about-collagen-supplements/",
+      "requested_url_sha256": "e014bf866a168ae842844f5d26ab092141b6b06ab006d105413b962ce662e69b",
+      "slug": "questions-about-collagen-supplements",
+      "metadata_triggers": [
+        "collagen"
+      ],
+      "historical_sitemap": "historico-post-sitemap6.xml",
+      "lastmod_metadata": "2021-11-12T20:20:30+00:00",
+      "prior_body_triage_available": true,
+      "prior_public_inventory_sha256": "d43d0b249a4ee6fa4ef94fec1b895bece2a1ad4753ac3755a9085a75f105270d",
+      "prior_public_inventory_matching_lines": [
+        30
+      ],
+      "same_last_component_current221": [
+        "https://www.marksdailyapple.com/p/questions-about-collagen-supplements"
+      ],
+      "last_component_is_not_URL_or_version_equivalence": true,
+      "own_integral_reading_this_batch": null,
+      "status": "Prior metadata/triage and inventory remissions only in this audit; exact historical integral proof not consolidated here"
+    },
+    {
+      "url": "https://www.marksdailyapple.com/maintaining-bone-density-as-you-age/",
+      "requested_url_sha256": "107e7ee62341a5c722c6617d792eaac6631721fb8a61a8eb690af2c27be77aa2",
+      "slug": "maintaining-bone-density-as-you-age",
+      "metadata_triggers": [
+        "bone"
+      ],
+      "historical_sitemap": "historico-post-sitemap6.xml",
+      "lastmod_metadata": "2021-11-18T06:11:09+00:00",
+      "prior_body_triage_available": true,
+      "prior_public_inventory_sha256": "d43d0b249a4ee6fa4ef94fec1b895bece2a1ad4753ac3755a9085a75f105270d",
+      "prior_public_inventory_matching_lines": [
+        120
+      ],
+      "same_last_component_current221": [],
+      "last_component_is_not_URL_or_version_equivalence": true,
+      "own_integral_reading_this_batch": null,
+      "status": "Prior metadata/triage and inventory remissions only in this audit; exact historical integral proof not consolidated here"
+    },
+    {
+      "url": "https://www.marksdailyapple.com/bone-broth-latte-recipe/",
+      "requested_url_sha256": "ed1ba6f750c22b97648f4f87117621e2234e5a445e74da6e70950f68ccbefc8d",
+      "slug": "bone-broth-latte-recipe",
+      "metadata_triggers": [
+        "bone"
+      ],
+      "historical_sitemap": "historico-post-sitemap6.xml",
+      "lastmod_metadata": "2022-01-19T17:28:41+00:00",
+      "prior_body_triage_available": true,
+      "prior_public_inventory_sha256": "d43d0b249a4ee6fa4ef94fec1b895bece2a1ad4753ac3755a9085a75f105270d",
+      "prior_public_inventory_matching_lines": [
+        351
+      ],
+      "same_last_component_current221": [],
+      "last_component_is_not_URL_or_version_equivalence": true,
+      "own_integral_reading_this_batch": null,
+      "status": "Prior metadata/triage and inventory remissions only in this audit; exact historical integral proof not consolidated here"
+    },
+    {
+      "url": "https://www.marksdailyapple.com/london-fog-earl-grey-tea-latte-recipe/",
+      "requested_url_sha256": "91ebc1bed658e0a52c667a7aba2ffa3d3239410b4407ff3d961189fe428db617",
+      "slug": "london-fog-earl-grey-tea-latte-recipe",
+      "metadata_triggers": [
+        "grey"
+      ],
+      "historical_sitemap": "historico-post-sitemap6.xml",
+      "lastmod_metadata": "2022-01-29T17:00:48+00:00",
+      "prior_body_triage_available": true,
+      "prior_public_inventory_sha256": "d43d0b249a4ee6fa4ef94fec1b895bece2a1ad4753ac3755a9085a75f105270d",
+      "prior_public_inventory_matching_lines": [],
+      "same_last_component_current221": [],
+      "last_component_is_not_URL_or_version_equivalence": true,
+      "own_integral_reading_this_batch": null,
+      "status": "Prior metadata/triage and inventory remissions only in this audit; exact historical integral proof not consolidated here"
+    },
+    {
+      "url": "https://www.marksdailyapple.com/ginger-turmeric-chicken-soup-recipe/",
+      "requested_url_sha256": "337b6ae9f735ccf1f8173556ff0d644dae47e15ba6372d1043f9f85c256306ae",
+      "slug": "ginger-turmeric-chicken-soup-recipe",
+      "metadata_triggers": [
+        "soup"
+      ],
+      "historical_sitemap": "historico-post-sitemap6.xml",
+      "lastmod_metadata": "2022-02-05T17:00:54+00:00",
+      "prior_body_triage_available": true,
+      "prior_public_inventory_sha256": "d43d0b249a4ee6fa4ef94fec1b895bece2a1ad4753ac3755a9085a75f105270d",
+      "prior_public_inventory_matching_lines": [
+        31
+      ],
+      "same_last_component_current221": [
+        "https://www.marksdailyapple.com/p/ginger-turmeric-chicken-soup-recipe"
+      ],
+      "last_component_is_not_URL_or_version_equivalence": true,
+      "own_integral_reading_this_batch": null,
+      "status": "Prior metadata/triage and inventory remissions only in this audit; exact historical integral proof not consolidated here"
+    },
+    {
+      "url": "https://www.marksdailyapple.com/butternut-squash-soup-recipe/",
+      "requested_url_sha256": "440ed6803daf1f35ec65d85b472e0e196d02b21d411734ac97038c372809dd07",
+      "slug": "butternut-squash-soup-recipe",
+      "metadata_triggers": [
+        "soup"
+      ],
+      "historical_sitemap": "historico-post-sitemap6.xml",
+      "lastmod_metadata": "2022-03-14T16:45:56+00:00",
+      "prior_body_triage_available": true,
+      "prior_public_inventory_sha256": "d43d0b249a4ee6fa4ef94fec1b895bece2a1ad4753ac3755a9085a75f105270d",
+      "prior_public_inventory_matching_lines": [
+        26
+      ],
+      "same_last_component_current221": [],
+      "last_component_is_not_URL_or_version_equivalence": true,
+      "own_integral_reading_this_batch": null,
+      "status": "Prior metadata/triage and inventory remissions only in this audit; exact historical integral proof not consolidated here"
+    },
+    {
+      "url": "https://www.marksdailyapple.com/collagen-coffee-chocolate-bomb-recipe/",
+      "requested_url_sha256": "f3f3af44bdae47151cb4f48d12c03034d0812043b55db6ebe0543eda272fcae2",
+      "slug": "collagen-coffee-chocolate-bomb-recipe",
+      "metadata_triggers": [
+        "collagen"
+      ],
+      "historical_sitemap": "historico-post-sitemap6.xml",
+      "lastmod_metadata": "2022-03-24T18:45:05+00:00",
+      "prior_body_triage_available": true,
+      "prior_public_inventory_sha256": "d43d0b249a4ee6fa4ef94fec1b895bece2a1ad4753ac3755a9085a75f105270d",
+      "prior_public_inventory_matching_lines": [
+        27
+      ],
+      "same_last_component_current221": [],
+      "last_component_is_not_URL_or_version_equivalence": true,
+      "own_integral_reading_this_batch": null,
+      "status": "Prior metadata/triage and inventory remissions only in this audit; exact historical integral proof not consolidated here"
+    },
+    {
+      "url": "https://www.marksdailyapple.com/tomato-soup-with-spicy-mini-meatballs/",
+      "requested_url_sha256": "6e23be6ea54f121ed289372351b39ef8b63220e00b2df39427a4c7f40b6931d0",
+      "slug": "tomato-soup-with-spicy-mini-meatballs",
+      "metadata_triggers": [
+        "soup"
+      ],
+      "historical_sitemap": "historico-post-sitemap6.xml",
+      "lastmod_metadata": "2022-04-04T16:51:55+00:00",
+      "prior_body_triage_available": true,
+      "prior_public_inventory_sha256": "d43d0b249a4ee6fa4ef94fec1b895bece2a1ad4753ac3755a9085a75f105270d",
+      "prior_public_inventory_matching_lines": [],
+      "same_last_component_current221": [],
+      "last_component_is_not_URL_or_version_equivalence": true,
+      "own_integral_reading_this_batch": null,
+      "status": "Prior metadata/triage and inventory remissions only in this audit; exact historical integral proof not consolidated here"
+    },
+    {
+      "url": "https://www.marksdailyapple.com/dear-mark-dehydrated-vegetables-cooked-versus-raw-and-premature-graying-and-copper/",
+      "requested_url_sha256": "28b0b6c895cc6c204005c435d2fbd051841282d657e242e8a5c2228931fd73fb",
+      "slug": "dear-mark-dehydrated-vegetables-cooked-versus-raw-and-premature-graying-and-copper",
+      "metadata_triggers": [
+        "graying",
+        "copper"
+      ],
+      "historical_sitemap": "historico-post-sitemap6.xml",
+      "lastmod_metadata": "2022-04-21T18:19:40+00:00",
+      "prior_body_triage_available": true,
+      "prior_public_inventory_sha256": "d43d0b249a4ee6fa4ef94fec1b895bece2a1ad4753ac3755a9085a75f105270d",
+      "prior_public_inventory_matching_lines": [
+        733
+      ],
+      "same_last_component_current221": [],
+      "last_component_is_not_URL_or_version_equivalence": true,
+      "own_integral_reading_this_batch": null,
+      "status": "Prior metadata/triage and inventory remissions only in this audit; exact historical integral proof not consolidated here"
+    },
+    {
+      "url": "https://www.marksdailyapple.com/different-types-of-collagen/",
+      "requested_url_sha256": "af20ede537b6734c40c016e4d211e06506c9adddd3ff43063582968673754b24",
+      "slug": "different-types-of-collagen",
+      "metadata_triggers": [
+        "collagen"
+      ],
+      "historical_sitemap": "historico-post-sitemap6.xml",
+      "lastmod_metadata": "2022-06-07T17:14:00+00:00",
+      "prior_body_triage_available": true,
+      "prior_public_inventory_sha256": "d43d0b249a4ee6fa4ef94fec1b895bece2a1ad4753ac3755a9085a75f105270d",
+      "prior_public_inventory_matching_lines": [
+        32
+      ],
+      "same_last_component_current221": [],
+      "last_component_is_not_URL_or_version_equivalence": true,
+      "own_integral_reading_this_batch": null,
+      "status": "Prior metadata/triage and inventory remissions only in this audit; exact historical integral proof not consolidated here"
+    },
+    {
+      "url": "https://www.marksdailyapple.com/west-african-peanut-stew/",
+      "requested_url_sha256": "e80a55a03f4f22d82a15d3a566c6323c06e6bcd58e32af6f43e6306b69ab3965",
+      "slug": "west-african-peanut-stew",
+      "metadata_triggers": [
+        "stew"
+      ],
+      "historical_sitemap": "historico-post-sitemap6.xml",
+      "lastmod_metadata": "2022-06-23T21:24:57+00:00",
+      "prior_body_triage_available": true,
+      "prior_public_inventory_sha256": "d43d0b249a4ee6fa4ef94fec1b895bece2a1ad4753ac3755a9085a75f105270d",
+      "prior_public_inventory_matching_lines": [],
+      "same_last_component_current221": [],
+      "last_component_is_not_URL_or_version_equivalence": true,
+      "own_integral_reading_this_batch": null,
+      "status": "Prior metadata/triage and inventory remissions only in this audit; exact historical integral proof not consolidated here"
+    },
+    {
+      "url": "https://www.marksdailyapple.com/keto-beef-stew/",
+      "requested_url_sha256": "b4d4b65c3c49bea8c0dae8b18b008d0d0a465968612fd9157710a7c13afcbcd8",
+      "slug": "keto-beef-stew",
+      "metadata_triggers": [
+        "stew"
+      ],
+      "historical_sitemap": "historico-post-sitemap6.xml",
+      "lastmod_metadata": "2022-09-26T22:03:59+00:00",
+      "prior_body_triage_available": true,
+      "prior_public_inventory_sha256": "d43d0b249a4ee6fa4ef94fec1b895bece2a1ad4753ac3755a9085a75f105270d",
+      "prior_public_inventory_matching_lines": [],
+      "same_last_component_current221": [],
+      "last_component_is_not_URL_or_version_equivalence": true,
+      "own_integral_reading_this_batch": null,
+      "status": "Prior metadata/triage and inventory remissions only in this audit; exact historical integral proof not consolidated here"
+    },
+    {
+      "url": "https://www.marksdailyapple.com/fall-soup-recipes/",
+      "requested_url_sha256": "449cfa7c06f4cd3a902b36495b4bc1f6cf0bf6c35ac04fdd24594c3161d8c0a4",
+      "slug": "fall-soup-recipes",
+      "metadata_triggers": [
+        "soup"
+      ],
+      "historical_sitemap": "historico-post-sitemap6.xml",
+      "lastmod_metadata": "2023-10-13T19:46:32+00:00",
+      "prior_body_triage_available": true,
+      "prior_public_inventory_sha256": "d43d0b249a4ee6fa4ef94fec1b895bece2a1ad4753ac3755a9085a75f105270d",
+      "prior_public_inventory_matching_lines": [
+        25
+      ],
+      "same_last_component_current221": [],
+      "last_component_is_not_URL_or_version_equivalence": true,
+      "own_integral_reading_this_batch": null,
+      "status": "Prior metadata/triage and inventory remissions only in this audit; exact historical integral proof not consolidated here"
+    }
+  ]
+}

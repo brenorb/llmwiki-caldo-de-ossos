@@ -1,5 +1,7 @@
 # Gelatinas, mousses, balas e bebidas com caldo
 
+O [caderno MDA20](receitas-mark-mda20.md#curry-com-gelatina--r08-l58-e-r10-l40) preserva curry com cerca de duas tablespoons de gelatina e jello de chá/café com adoçante não calórico, ambos com proporções incompletas. A alternativa stevia/monk fruit pertence ao exemplo separado de café; não é dose publicada para o jello. Peptídeos não substituem a função gelificante da gelatina.
+
 Quatro guias no [lotePDF10c](receitas-wapf-pdf10c.md) mandam acrescentar1–2colheres de chá de gelatina a caldo enlatado, sem volume-base ou gramas; não há proporção porxícara. Menus de panna cotta não dão fórmula nem vinculam a gelatina geral do evento a uma sobremesa específica. Coco, coulis, maple e ausência de glúten não permitem certificar keto.
 
 A [gelatina de pata doEP83](receitas-wapf-audio-es20f.md#ep83) é descrita como pata bovina com açúcar, sem proporções ou extração. Nenhum adoçante não açucarado foi proposto na fonte; uma troca seria nossa, qualitativa e não testada. Não foi fundida com as gelatinas colombiana ou espanhola de outroepisódio.

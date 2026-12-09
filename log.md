@@ -1487,3 +1487,12 @@ OQA mantém759campos/1101valores/109ocorrências numéricas na regra original; c
 Os [reparos ES20d](wiki/fontes/wapf-audio-reparo-culinario-es20d4.md) processam EP121/131/133/118 inteiros com fscript text/raw/local, Redux, blocos de 120s e sobreposição de 2s. Os quatro retornos 0 e fechamentos agregados somam 114 blocos. A leu 1.298 linhas/200.390 caracteres/16 unidades; B revisou 15 entradas e 454 linhas focais de oito versões; principal leu os três MD, propostas e 92 linhas focais de quatro versões. Foram conferidos 122 arquivos congelados, 16 originais e 16 payloads de leitura.
 
 O [caderno](wiki/temas/receitas-wapf-reparo-culinario-es20d4.md) mantém água/sem água separadas, bisquets com medidas e forno ausente, lista proteica contraditória e órgãos como itens de uma mesa alegada. A projeção incorpora oito precisões: condição da alegação de vitamina D, ação incerta sobre fibra e pendurar já presente no V3. Nada disso comprova composição, benefício ou processo seguro. Base212GUIDs/218versões preservada; extras16→20 e total234→238, sem novo GUID. Pesquisa completa do universo solicitado continua.
+
+
+## [2026-12-08] ingestão | MDA20: históricos, revalidação e comparação low carb
+
+Foram incorporados [três corpos históricos e17revalidações](wiki/fontes/mark-mda20-revalidacao.md),1.338linhas/193.616caracteres/22faixas integrais porB. Os17GETs200 mantêm corpos normalizados iguais e HTMLs diferentes; zero URL adicional ao sitemap224/221. As outras190das207 não foram revalidadas neste lote. A fila138 é de metadados/triagem, não prova integral do histórico.
+
+O [caderno](wiki/temas/receitas-mark-mda20.md) preserva smoothie, sopa de frango, chili, purê, molho com fécula, curry com gelatina e alternativas de adoçante. A revisão completa o purê, acrescenta stevia/monk fruit no café separado, restringe uma ausência de dose ao colágeno e registra ovos/leite de coco/bolas como adjacentes; H03L42 continua interrompido, com corpo atéL63. Tabela própria compara alterações low carb não testadas, sem macros inventados.
+
+A revisou3MD/25focais647linhas únicas nas20fontes, sete corpos completos incidentalmente; principal3MD+parecer/propostas+213focais9versões(R01inteiro). JSONs grandes conferidos mecanicamente/focalmente, sem íntegra semântica alegada.142arquivos de origem+noveQA e22payloads conferidos. Uma folha do raw corrigida, congelados intactos. Não foram validados estudos, composição, efeitos de jejum ou conservação. O universo completo solicitado permanece em andamento.

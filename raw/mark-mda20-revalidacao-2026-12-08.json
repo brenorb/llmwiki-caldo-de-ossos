@@ -1,0 +1,2698 @@
+{
+  "scope": "Twenty available editorial bodies read by agent B: three previously triaged historical captures and seventeen current version revalidations; no CUA, ASR or wiki changes.",
+  "fixed_catalog_sha256": "d09c367c1ceed1caa9c97139588346e7895bcef80dd2c0ce42a818981f063714",
+  "current_sitemap_sha256": "1b0990cb50958d5e391cd83684c85b708eca6ebec4991ec6fcc4083e0cb135b9",
+  "current_sitemap_urls": 224,
+  "current_posts": 221,
+  "new_URLs_beyond_prior207plus14": 0,
+  "counts": {
+    "bodies": 20,
+    "historical": 3,
+    "current_revalidated": 17,
+    "lines": 1338,
+    "chars": 193616,
+    "reading_units": 22,
+    "current_body_normalized_equal_to_old": 17,
+    "current_HTML_equal_to_old": 0,
+    "old207_not_revalidated_this_batch": 190,
+    "historical_site_integral_reading_claimed": false
+  },
+  "limits": "No complete historical-site reading claimed. Metadata and prior triage do not establish integral reading. References, destinations, images, comments and media were not read by association. Publication and modification dates remain distinct; first-person voice does not replace authorship credit. Historical captures are not current HTTP acquisitions. Clinical quantities remain in private critical notes.",
+  "items": [
+    {
+      "id": "H01",
+      "url": "https://www.marksdailyapple.com/green-smoothie-collagen-peptides/",
+      "kind": "historical_available_body_full_reading_proof_review",
+      "title": "Green Smoothie",
+      "html_sha256": "d703bc5649b18df8575c36ca0aeeff5ae8ed9d837126db6c7c4eaa17e13fcf2d",
+      "txt_sha256": "8bf805f9baef2e90c32aa0e0d62faa98530b87616f64e7b718ebf9f4d13d167f",
+      "normalized_body_sha256": "0f6f56c9d2b74fe04cf25e2a71e93ab9ab504db0b5d0f1c8247dfa61c8f0e7b5",
+      "full_read_ranges_inclusive": [
+        [
+          1,
+          58
+        ]
+      ],
+      "lines": 58,
+      "chars": 1985,
+      "observed_language": "English",
+      "reader": "agent B, not human",
+      "whole_available_selected_editorial_body_read": true,
+      "reading_payloads": [
+        {
+          "ranges": [
+            [
+              1,
+              58
+            ]
+          ],
+          "numbered_payload_sha256_utf8": "18fa0f3cfd60ab2ff57d188481c694871e6c788a1bf95c30728bddc6a934bd3e"
+        }
+      ],
+      "metadata": {
+        "meta_author": "Editorial Team",
+        "schema_authors": [],
+        "datePublished_schema": null,
+        "dateModified_schema": null,
+        "article_published_meta": "2018-03-13T14:36:06+00:00",
+        "article_modified_meta": "2018-03-14T16:32:28+00:00",
+        "isAccessibleForFree": null,
+        "body_credit": "Editorial Team, explicit header"
+      },
+      "summary_own_words": "Smoothie com dois scoops de peptídeos, kefir ou alternativa, espinafre, abacaxi, manjericão e gelo. O card duplicado corresponde a uma receita; os valores nutricionais são publicados pela fonte, sem laudo.",
+      "links": [
+        {
+          "requested_url_sha256": "d44d8b0bc773c19f28c0652b83f70b038c696d26b2d01174cc81144f5de3e533",
+          "scope": "Nonarticle contact/share/profile locator omitted; not read",
+          "read_id": null
+        },
+        {
+          "requested_url_sha256": "17f988533bab029549dc74a591573852a109d33698fd4f108a52b15e3c777d7f",
+          "scope": "Nonarticle contact/share/profile locator omitted; not read",
+          "read_id": null
+        },
+        {
+          "requested_url_sha256": "e1f3c5612153015637312e18189a1d051f857bad3231c8279a516a44ef75d230",
+          "scope": "Nonarticle contact/share/profile locator omitted; not read",
+          "read_id": null
+        },
+        {
+          "requested_url_sha256": "1f9d0d9e2c0b273d127a6f0cd0578a3ecafae96ab0ae815ba8af3c5a169953e8",
+          "scope": "Nonarticle contact/share/profile locator omitted; not read",
+          "read_id": null
+        },
+        {
+          "requested_url_sha256": "b8cbb58e1e8c4449df41850dc15b4bbf3147ed3bacb7c1d02a9d5e52bda8bb1a",
+          "scope": "Nonarticle contact/share/profile locator omitted; not read",
+          "read_id": null
+        },
+        {
+          "url": "https://www.marksdailyapple.com/green-smoothie-collagen-peptides/print-recipe/128111/",
+          "scope": "destination not read in this batch",
+          "read_id": null
+        },
+        {
+          "url": "https://www.marksdailyapple.com/green-smoothie-collagen-peptides/#tasty-recipes-128111-jump-target",
+          "scope": "internal fragment",
+          "read_id": null
+        },
+        {
+          "url": "https://www.primalkitchen.com/collections/collagen-protein/products/collagen-peptides?utm_source=mda&utm_medium=blog&utm_campaign=article",
+          "scope": "destination not read in this batch",
+          "read_id": null
+        },
+        {
+          "url": "https://www.marksdailyapple.com/green-smoothie-collagen-peptides/#respond",
+          "scope": "internal fragment",
+          "read_id": null
+        },
+        {
+          "requested_url_sha256": "78fd70f0c32bcb32bca00f8931d22bdc4ca66450e1bfa15e31fdc8fefd288f29",
+          "scope": "Nonarticle contact/share/profile locator omitted; not read",
+          "read_id": null
+        },
+        {
+          "requested_url_sha256": "2f1dfeafb0bb59de18ad1fb2415296ec830337cf358d91bd0c15969da674a58a",
+          "scope": "Nonarticle contact/share/profile locator omitted; not read",
+          "read_id": null
+        },
+        {
+          "requested_url_sha256": "4f5fb79192fc70e5a96a8d89520090484b85774ebbe8be383362efc3f34b992c",
+          "scope": "Nonarticle contact/share/profile locator omitted; not read",
+          "read_id": null
+        },
+        {
+          "url": "https://www.marksdailyapple.com/keto-meal-plan/",
+          "scope": "destination not read in this batch",
+          "read_id": null
+        },
+        {
+          "url": "https://www.marksdailyapple.com/keto-shopping-list/",
+          "scope": "destination not read in this batch",
+          "read_id": null
+        },
+        {
+          "url": "https://www.marksdailyapple.com/what-to-eat-keto/",
+          "scope": "destination not read in this batch",
+          "read_id": null
+        },
+        {
+          "url": "https://www.marksdailyapple.com/eating-healthy-college/",
+          "scope": "destination not read in this batch",
+          "read_id": null
+        },
+        {
+          "requested_url_sha256": "d172f4304f7a71671c620978e6e4a98ef24323a327bd486cb4fc2803de91a7e1",
+          "scope": "Nonarticle contact/share/profile locator omitted; not read",
+          "read_id": null
+        }
+      ],
+      "images_not_visually_examined": 8,
+      "clinical_primary_studies_examined": 0,
+      "clinical_details": "Quantitative clinical recommendations/context remain in private critical notes; no clinical protocol or broth efficacy endorsed.",
+      "historical_replay": "https://web.archive.org/web/20230922192658id_/https://www.marksdailyapple.com/green-smoothie-collagen-peptides/",
+      "current_HTTP_revalidation_performed": false,
+      "prior_scope": "Previously triaged historical body; not a newly discovered URL; exact new reading proof does not retroactively upgrade old triage.",
+      "title_observed_HTML": "Green Smoothie | Mark's Daily Apple clock cutlery flag folder instagram pinterest facebook print squares heart heart solid",
+      "capture_timestamp_from_replay": "20230922192658"
+    },
+    {
+      "id": "H02",
+      "url": "https://www.marksdailyapple.com/how-to-use-collagen-powder/",
+      "kind": "historical_available_body_full_reading_proof_review",
+      "title": "How to Use Collagen Powder: 12 Interesting Uses that Go Beyond Smoothies | Mark's Daily Apple",
+      "html_sha256": "8d55eb04ad729a5450449bf6ffe7f039519d398b8d0a92edb822eafe11ec1f42",
+      "txt_sha256": "233d4ddc5a3857d8280ae350c724835c7cb6f23784df8512eb51c727d744d9e2",
+      "normalized_body_sha256": "74445cba3038dd3fc2aa115ac70a0f4209cc1125e3b4a0d177e1ca357030e78d",
+      "full_read_ranges_inclusive": [
+        [
+          1,
+          32
+        ]
+      ],
+      "lines": 32,
+      "chars": 4966,
+      "observed_language": "English",
+      "reader": "agent B, not human",
+      "whole_available_selected_editorial_body_read": true,
+      "reading_payloads": [
+        {
+          "ranges": [
+            [
+              1,
+              32
+            ]
+          ],
+          "numbered_payload_sha256_utf8": "9baeb62cd4157af857ec18240c3c43e855c6b75ae1192af569a84879d27b5fa6"
+        }
+      ],
+      "metadata": {
+        "meta_author": "Editorial Team",
+        "schema_authors": [],
+        "datePublished_schema": null,
+        "dateModified_schema": null,
+        "article_published_meta": "2021-01-19T17:48:08+00:00",
+        "article_modified_meta": "2021-08-02T17:53:55+00:00",
+        "isAccessibleForFree": null,
+        "body_credit": "Editorial Team, explicit header"
+      },
+      "summary_own_words": "Doze categorias culinárias com destinos não abertos e sem fórmulas completas. As quantidades por porção e por scoop pertencem a produtos diferentes, sem transferência para H01.",
+      "links": [
+        {
+          "requested_url_sha256": "3a74a3286706b7f0718b7e56b2ba52072fa43424abd96470a2079341bc0229c4",
+          "scope": "Nonarticle contact/share/profile locator omitted; not read",
+          "read_id": null
+        },
+        {
+          "requested_url_sha256": "96d48bc9bc55e7a8edd44ba0b14051e5137b3b9b7bb7f664989a7a30be8f1e71",
+          "scope": "Nonarticle contact/share/profile locator omitted; not read",
+          "read_id": null
+        },
+        {
+          "requested_url_sha256": "b01d09f7eb50b20a06f23437eeb1e57e01476d3d06258f6b30e7e4cd6c4f36b6",
+          "scope": "Nonarticle contact/share/profile locator omitted; not read",
+          "read_id": null
+        },
+        {
+          "requested_url_sha256": "4b48b2219a9e4be2b4b0ca8ace3a8f2534821f8060b54a6c285ca9e043bb4e3a",
+          "scope": "Nonarticle contact/share/profile locator omitted; not read",
+          "read_id": null
+        },
+        {
+          "requested_url_sha256": "774ba4aacba3ee5eec0639601c010f44fb09d551f73cdced98249545416a474f",
+          "scope": "Nonarticle contact/share/profile locator omitted; not read",
+          "read_id": null
+        },
+        {
+          "url": "https://www.marksdailyapple.com/how-to-use-collagen-powder/print/",
+          "scope": "destination not read in this batch",
+          "read_id": null
+        },
+        {
+          "url": "https://www.primalkitchen.com/blogs/recipes/creamy-cashew-collagen-creamer?utm_source=mda&utm_medium=blog&utm_campaign=article",
+          "scope": "destination not read in this batch",
+          "read_id": null
+        },
+        {
+          "url": "https://www.primalkitchen.com/blogs/recipes/2-ingredient-macadamia-nut-butter?utm_source=mda&utm_medium=blog&utm_campaign=article",
+          "scope": "destination not read in this batch",
+          "read_id": null
+        },
+        {
+          "url": "https://www.primalkitchen.com/collections/collagen-nut-and-seed-bar?utm_source=mda&utm_medium=blog&utm_campaign=article",
+          "scope": "destination not read in this batch",
+          "read_id": null
+        },
+        {
+          "url": "https://www.marksdailyapple.com/dairy-free-dalgona-whipped-coffee-recipe/",
+          "scope": "destination not read in this batch",
+          "read_id": null
+        },
+        {
+          "url": "https://www.primalkitchen.com/blogs/recipes/mark-sisson-s-vanilla-collagen-hemp-latte?utm_source=mda&utm_medium=blog&utm_campaign=article",
+          "scope": "destination not read in this batch",
+          "read_id": null
+        },
+        {
+          "url": "https://www.primalkitchen.com/collections/collagen-protein/products/chai-tea-collagen-keto-latte?utm_source=mda&utm_medium=blog&utm_campaign=article",
+          "scope": "destination not read in this batch",
+          "read_id": null
+        },
+        {
+          "url": "https://www.primalkitchen.com/collections/collagen-protein/products/matcha-collagen-keto-latte?utm_source=mda&utm_medium=blog&utm_campaign=article",
+          "scope": "destination not read in this batch",
+          "read_id": null
+        },
+        {
+          "url": "https://www.primalkitchen.com/blogs/recipes/collagen-gummies?utm_source=mda&utm_medium=blog&utm_campaign=article",
+          "scope": "destination not read in this batch",
+          "read_id": null
+        },
+        {
+          "url": "https://www.primalkitchen.com/collections/collagen-protein/products/collagen-quench-triple-berry?utm_source=mda&utm_medium=blog&utm_campaign=article",
+          "scope": "destination not read in this batch",
+          "read_id": null
+        },
+        {
+          "url": "https://www.primalkitchen.com/blogs/recipes/tropical-collagen-mojito?utm_source=mda&utm_medium=blog&utm_campaign=article",
+          "scope": "destination not read in this batch",
+          "read_id": null
+        },
+        {
+          "url": "https://www.marksdailyapple.com/keto-fridge-fudge",
+          "scope": "destination not read in this batch",
+          "read_id": null
+        },
+        {
+          "url": "https://www.primalkitchen.com/blogs/recipes/keto-chocolate-hazelnut-truffles?utm_source=mda&utm_medium=blog&utm_campaign=article",
+          "scope": "destination not read in this batch",
+          "read_id": null
+        },
+        {
+          "url": "https://www.primalkitchen.com/blogs/recipes/easy-gluten-free-keto-donut-holes?utm_source=mda&utm_medium=blog&utm_campaign=article",
+          "scope": "destination not read in this batch",
+          "read_id": null
+        },
+        {
+          "url": "https://www.primalkitchen.com/blogs/recipes/sweet-potato-soup-with-collagen-peptides?utm_source=mda&utm_medium=blog&utm_campaign=article",
+          "scope": "destination not read in this batch",
+          "read_id": null
+        },
+        {
+          "url": "https://www.marksdailyapple.com/collagen-peptides-pan-sauce/",
+          "scope": "destination not read in this batch",
+          "read_id": null
+        },
+        {
+          "url": "https://www.primalkitchen.com/blogs/recipes/keto-pumpkin-pie-bars?utm_source=mda&utm_medium=blog&utm_campaign=article",
+          "scope": "destination not read in this batch",
+          "read_id": null
+        },
+        {
+          "url": "https://www.primalkitchen.com/blogs/recipes/berry-cobbler?utm_source=mda&utm_medium=blog&utm_campaign=article",
+          "scope": "destination not read in this batch",
+          "read_id": null
+        },
+        {
+          "url": "https://www.marksdailyapple.com/keto-earl-grey-collagen-fat-bombs/",
+          "scope": "destination not read in this batch",
+          "read_id": null
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=fvm3nOi3rpA&t=78s",
+          "scope": "destination not read in this batch",
+          "read_id": null
+        },
+        {
+          "url": "https://www.primalkitchen.com/blogs/recipes/pitaya-berry-smoothie-bowl-with-collagen?utm_source=mda&utm_medium=blog&utm_campaign=article",
+          "scope": "destination not read in this batch",
+          "read_id": null
+        },
+        {
+          "url": "https://www.marksdailyapple.com/keto-coffee-popsicles/",
+          "scope": "destination not read in this batch",
+          "read_id": null
+        },
+        {
+          "url": "https://www.primalkitchen.com/blogs/recipes/matcha-ice-cream-no-dairy-with-recipe-video?utm_source=mda&utm_medium=blog&utm_campaign=article",
+          "scope": "destination not read in this batch",
+          "read_id": null
+        },
+        {
+          "url": "https://www.marksdailyapple.com/tag/collagen/",
+          "scope": "destination not read in this batch",
+          "read_id": null
+        },
+        {
+          "requested_url_sha256": "4e8d6e1fa699adba89c273c1866bdb2f0c62c750168e032946566ed79b9dcbbb",
+          "scope": "Nonarticle contact/share/profile locator omitted; not read",
+          "read_id": null
+        },
+        {
+          "url": "https://www.marksdailyapple.com/collagen-coffee-chocolate-bomb-recipe/",
+          "scope": "destination not read in this batch",
+          "read_id": null
+        },
+        {
+          "url": "https://www.marksdailyapple.com/20-more-questions-about-the-benefits-of-collagen-supplements/",
+          "scope": "destination not read in this batch",
+          "read_id": null
+        },
+        {
+          "url": "https://www.marksdailyapple.com/questions-about-collagen-supplements/",
+          "scope": "destination not read in this batch",
+          "read_id": null
+        },
+        {
+          "url": "https://www.marksdailyapple.com/different-types-of-collagen/",
+          "scope": "destination not read in this batch",
+          "read_id": null
+        },
+        {
+          "requested_url_sha256": "d172f4304f7a71671c620978e6e4a98ef24323a327bd486cb4fc2803de91a7e1",
+          "scope": "Nonarticle contact/share/profile locator omitted; not read",
+          "read_id": null
+        }
+      ],
+      "images_not_visually_examined": 14,
+      "clinical_primary_studies_examined": 0,
+      "clinical_details": "Quantitative clinical recommendations/context remain in private critical notes; no clinical protocol or broth efficacy endorsed.",
+      "historical_replay": "https://web.archive.org/web/20231114023712id_/https://www.marksdailyapple.com/how-to-use-collagen-powder/",
+      "current_HTTP_revalidation_performed": false,
+      "prior_scope": "Previously triaged historical body; not a newly discovered URL; exact new reading proof does not retroactively upgrade old triage.",
+      "capture_timestamp_from_replay": "20231114023712"
+    },
+    {
+      "id": "H03",
+      "url": "https://www.marksdailyapple.com/collagen-benefits/",
+      "kind": "historical_available_body_full_reading_proof_review",
+      "title": "Collagen for Skin: The Truth Behind the Benefits | Mark's Daily Apple",
+      "html_sha256": "f4188705ed06b2fdab39917b9817c855e416108d68e2b991f61946a2e8bdc91e",
+      "txt_sha256": "ea4826e1e960430233e5f39742cba5425fd607708ef0528cd3ceae3cc23bd4b1",
+      "normalized_body_sha256": "95484e7a1a8cf537ec7370cee492b3c7a20b6f2272a0252aaed0cc20acc51f6c",
+      "full_read_ranges_inclusive": [
+        [
+          1,
+          63
+        ]
+      ],
+      "lines": 63,
+      "chars": 11575,
+      "observed_language": "English",
+      "reader": "agent B, not human",
+      "whole_available_selected_editorial_body_read": true,
+      "reading_payloads": [
+        {
+          "ranges": [
+            [
+              1,
+              63
+            ]
+          ],
+          "numbered_payload_sha256_utf8": "20454c33626b3fbda17566e8b0760536a184ea274a52bc2da844f4fac4e5bfb6"
+        }
+      ],
+      "metadata": {
+        "meta_author": "Mark Sisson",
+        "schema_authors": [],
+        "datePublished_schema": null,
+        "dateModified_schema": null,
+        "article_published_meta": "2017-11-14T15:54:44+00:00",
+        "article_modified_meta": "2020-05-13T16:15:17+00:00",
+        "isAccessibleForFree": null,
+        "body_credit": "Mark Sisson, explicit header/bio"
+      },
+      "summary_own_words": "Usos qualitativos de caldo e tecidos animais, sem receita medida. Estudos secundariamente citados, extrapolações e promoção de produto do autor não demonstram eficácia do caldo.",
+      "links": [
+        {
+          "requested_url_sha256": "273b0d40780617cf2c7517dbc16cd00a197eec03f0f2d54b2fccfb50a44f9f2c",
+          "scope": "Nonarticle contact/share/profile locator omitted; not read",
+          "read_id": null
+        },
+        {
+          "requested_url_sha256": "28f3ef4aee51daea3a811f31a84ce15baeeede62dd7921639b48121ae3305a48",
+          "scope": "Nonarticle contact/share/profile locator omitted; not read",
+          "read_id": null
+        },
+        {
+          "requested_url_sha256": "d61b5c3600770d0c7164b7c2ac28859d373eacec4299bbe823080e0d58216056",
+          "scope": "Nonarticle contact/share/profile locator omitted; not read",
+          "read_id": null
+        },
+        {
+          "requested_url_sha256": "409525936e4a2575e59ce5c304ebb4defe8ee58f05c20f70aacec92362dceb9c",
+          "scope": "Nonarticle contact/share/profile locator omitted; not read",
+          "read_id": null
+        },
+        {
+          "requested_url_sha256": "02e0e738454fdb600ba03c4dda3bc3f25045717fd421960154eba0ac92106b48",
+          "scope": "Nonarticle contact/share/profile locator omitted; not read",
+          "read_id": null
+        },
+        {
+          "url": "https://www.marksdailyapple.com/collagen-benefits/print/",
+          "scope": "destination not read in this batch",
+          "read_id": null
+        },
+        {
+          "url": "https://www.ncbi.nlm.nih.gov/books/NBK21582/",
+          "scope": "destination not read in this batch",
+          "read_id": null
+        },
+        {
+          "url": "https://www.marksdailyapple.com/definitive-guide-to-collagen-peptides-protein/",
+          "scope": "destination not read in this batch",
+          "read_id": null
+        },
+        {
+          "url": "https://www.sciencedirect.com/science/article/pii/S0006291X0900518X",
+          "scope": "destination not read in this batch",
+          "read_id": null
+        },
+        {
+          "url": "https://www.ncbi.nlm.nih.gov/pubmed/20093739",
+          "scope": "destination not read in this batch",
+          "read_id": null
+        },
+        {
+          "url": "https://pubs.acs.org/doi/abs/10.1021/jf050206p",
+          "scope": "destination not read in this batch",
+          "read_id": null
+        },
+        {
+          "url": "https://ajcn.nutrition.org/content/105/1/136.short",
+          "scope": "destination not read in this batch",
+          "read_id": null
+        },
+        {
+          "url": "https://www.ncbi.nlm.nih.gov/pubmed/22879455",
+          "scope": "destination not read in this batch",
+          "read_id": null
+        },
+        {
+          "url": "https://www.sciencedirect.com/science/article/pii/S0002944010622055",
+          "scope": "destination not read in this batch",
+          "read_id": null
+        },
+        {
+          "url": "https://www.ncbi.nlm.nih.gov/pubmed/24401291",
+          "scope": "destination not read in this batch",
+          "read_id": null
+        },
+        {
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3426261/",
+          "scope": "destination not read in this batch",
+          "read_id": null
+        },
+        {
+          "url": "https://cdn.awsli.com.br/71/71274/arquivos/collagen-hydrolisa-vit-elastici-skin-dermis-echogenicity.pdf",
+          "scope": "destination not read in this batch",
+          "read_id": null
+        },
+        {
+          "url": "https://www.sciencedirect.com/science/article/pii/S0738081X07001903",
+          "scope": "destination not read in this batch",
+          "read_id": null
+        },
+        {
+          "url": "https://www.tandfonline.com/doi/abs/10.3109/09546634.2010.544709",
+          "scope": "destination not read in this batch",
+          "read_id": null
+        },
+        {
+          "url": "https://www.karger.com/article/Abstract/351376",
+          "scope": "destination not read in this batch",
+          "read_id": null
+        },
+        {
+          "url": "https://www.karger.com/Article/Abstract/464470",
+          "scope": "destination not read in this batch",
+          "read_id": null
+        },
+        {
+          "url": "https://www.marksdailyapple.com/fab-four-collagen-smoothies/",
+          "scope": "destination not read in this batch",
+          "read_id": null
+        },
+        {
+          "url": "https://www.koreamed.org/SearchBasic.php?RID=0106KJCN/2008.13.6.912&DT=1",
+          "scope": "destination not read in this batch",
+          "read_id": null
+        },
+        {
+          "url": "https://www.tandfonline.com/doi/abs/10.1080/14764170410003057",
+          "scope": "destination not read in this batch",
+          "read_id": null
+        },
+        {
+          "url": "https://onlinelibrary.wiley.com/doi/10.1002/cbin.10872/full",
+          "scope": "destination not read in this batch",
+          "read_id": null
+        },
+        {
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4685482/",
+          "scope": "destination not read in this batch",
+          "read_id": null
+        },
+        {
+          "url": "https://www.marksdailyapple.com/dear-mark-collagen-peptides-fasting-vs-sleeping-dog-bone-broth-and-pork-broth/",
+          "scope": "destination not read in this batch",
+          "read_id": null
+        },
+        {
+          "url": "https://www.sciencedirect.com/science/article/pii/S0022202X15407985",
+          "scope": "destination not read in this batch",
+          "read_id": null
+        },
+        {
+          "url": "https://www.sciencedirect.com/science/article/pii/S0308814609000387",
+          "scope": "destination not read in this batch",
+          "read_id": null
+        },
+        {
+          "url": "https://onlinelibrary.wiley.com/doi/10.1111/j.1750-3841.2009.01236.x/full",
+          "scope": "destination not read in this batch",
+          "read_id": null
+        },
+        {
+          "url": "https://www.ncbi.nlm.nih.gov/pubmed/22293292",
+          "scope": "destination not read in this batch",
+          "read_id": null
+        },
+        {
+          "url": "https://link.springer.com/article/10.1007/s00726-013-1493-1",
+          "scope": "destination not read in this batch",
+          "read_id": null
+        },
+        {
+          "url": "https://www.ncbi.nlm.nih.gov/pubmed/7065145",
+          "scope": "destination not read in this batch",
+          "read_id": null
+        },
+        {
+          "url": "https://onlinelibrary.wiley.com/doi/10.1002/jsfa.4435/full",
+          "scope": "destination not read in this batch",
+          "read_id": null
+        },
+        {
+          "url": "https://www.marksdailyapple.com/dear-mark-coffee-alternatives-for-liver-health-vitamin-c-gelatin-vs-collagen-nac-my-favorite-way-to-cook-greens-and-potato-starch-breading/",
+          "scope": "destination not read in this batch",
+          "read_id": null
+        },
+        {
+          "url": "https://www.marksdailyapple.com/chicken-bone-broth-four-ways/",
+          "scope": "destination not read in this batch",
+          "read_id": null
+        },
+        {
+          "url": "https://offers.kettleandfire.co/marksisson",
+          "scope": "destination not read in this batch",
+          "read_id": null
+        },
+        {
+          "url": "https://www.primalblueprint.com/primal-kitchen/collagen-fuel/?utm_source=mda&utm_medium=blog&utm_campaign=article",
+          "scope": "destination not read in this batch",
+          "read_id": null
+        },
+        {
+          "url": "https://www.marksdailyapple.com/10-reasons-to-eat-more-collagen/",
+          "scope": "destination not read in this batch",
+          "read_id": null
+        },
+        {
+          "url": "https://www.marksdailyapple.com/tag/skinhair/",
+          "scope": "destination not read in this batch",
+          "read_id": null
+        },
+        {
+          "url": "https://www.primalkitchen.com/?utm_source=mda&utm_medium=blog&utm_campaign=article",
+          "scope": "destination not read in this batch",
+          "read_id": null
+        },
+        {
+          "requested_url_sha256": "a18d3c91b9a22090485e53c5e419604cb8b36f457a8cfb9494940520ede577d1",
+          "scope": "Nonarticle contact/share/profile locator omitted; not read",
+          "read_id": null
+        },
+        {
+          "url": "https://www.marksdailyapple.com/natural-eczema-treatments/",
+          "scope": "destination not read in this batch",
+          "read_id": null
+        },
+        {
+          "url": "https://www.marksdailyapple.com/psoriasis-causes-treatments/",
+          "scope": "destination not read in this batch",
+          "read_id": null
+        },
+        {
+          "url": "https://www.marksdailyapple.com/how-to-treat-acne-naturally/",
+          "scope": "destination not read in this batch",
+          "read_id": null
+        },
+        {
+          "url": "https://www.marksdailyapple.com/primal-skincare/",
+          "scope": "destination not read in this batch",
+          "read_id": null
+        },
+        {
+          "requested_url_sha256": "d172f4304f7a71671c620978e6e4a98ef24323a327bd486cb4fc2803de91a7e1",
+          "scope": "Nonarticle contact/share/profile locator omitted; not read",
+          "read_id": null
+        }
+      ],
+      "images_not_visually_examined": 10,
+      "clinical_primary_studies_examined": 0,
+      "clinical_details": "Quantitative clinical recommendations/context remain in private critical notes; no clinical protocol or broth efficacy endorsed.",
+      "historical_replay": "https://web.archive.org/web/20231129120331id_/https://www.marksdailyapple.com/collagen-benefits/",
+      "current_HTTP_revalidation_performed": false,
+      "prior_scope": "Previously triaged historical body; not a newly discovered URL; exact new reading proof does not retroactively upgrade old triage.",
+      "capture_timestamp_from_replay": "20231129120331"
+    },
+    {
+      "id": "R01",
+      "url": "https://www.marksdailyapple.com/p/ginger-turmeric-chicken-soup-recipe",
+      "kind": "current_version_revalidation_of_prior207",
+      "title": "Ginger Turmeric Chicken Soup Recipe | Mark's Daily Apple",
+      "html_sha256": "7d7bbbe9d07391d4472514cb3e109ec22e998c859a2d8b8d1b138336abe27d77",
+      "txt_sha256": "ece39dbd67e496170c6d248fe74f3a8f6ddbdc0615cfcf5c4574beee78aa8c65",
+      "normalized_body_sha256": "7dad4d479cc6145b3688686fc9cca2da0dad315b91766cfff71bb8296d1c2bd8",
+      "full_read_ranges_inclusive": [
+        [
+          1,
+          62
+        ]
+      ],
+      "lines": 62,
+      "chars": 5839,
+      "observed_language": "English",
+      "reader": "agent B, not human",
+      "whole_available_selected_editorial_body_read": true,
+      "reading_payloads": [
+        {
+          "range": [
+            1,
+            62
+          ],
+          "payload_sha256_utf8": "4e0cc2eb0117d48cb4a59b42351fb80958b5e6667f924a32576ae39bc6e08fd8"
+        }
+      ],
+      "metadata": {
+        "meta_author": "Mark's Daily Apple",
+        "schema_authors": [
+          "Mark's Daily Apple"
+        ],
+        "datePublished_schema": "2022-02-05T12:00:00+00:00",
+        "dateModified_schema": "2022-02-05T12:00:00+00:00",
+        "article_published_meta": null,
+        "article_modified_meta": "2026-10-21T16:48:48.903Z",
+        "isAccessibleForFree": true,
+        "body_credit": "Priscilla Chamessian, explicit final credit"
+      },
+      "summary_own_words": "Sopa com caldo de frango inteiro e vegetais ralados, com medidas e tempos preservados. Crédito específico a Priscilla Chamessian; rendimento numérico e macros ausentes. O relato de indisposição não é ensaio.",
+      "links": [
+        {
+          "url": "https://substackcdn.com/image/fetch/$s_!oBXh!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F1aa5b2e9-7bd3-4213-8260-4bce1e902844_700x467.jpeg",
+          "scope": "destination not read in this batch",
+          "read_id": null
+        },
+        {
+          "url": "https://substackcdn.com/image/fetch/$s_!CIXQ!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fdef09e6d-f7dd-4ca8-9f8c-d8e2c04fbbf2_700x467.jpeg",
+          "scope": "destination not read in this batch",
+          "read_id": null
+        },
+        {
+          "url": "https://substackcdn.com/image/fetch/$s_!Al9f!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ffe1a3d6b-ecfd-4243-a6b3-66525ad0e1d9_700x467.jpeg",
+          "scope": "destination not read in this batch",
+          "read_id": null
+        },
+        {
+          "url": "https://substackcdn.com/image/fetch/$s_!kv3p!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F0c715687-c07d-4c0f-b208-cba147ac14ef_700x467.jpeg",
+          "scope": "destination not read in this batch",
+          "read_id": null
+        },
+        {
+          "url": "https://substackcdn.com/image/fetch/$s_!39Ta!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc3c051f3-2665-4c95-bfb2-efb6822f2d3c_700x467.jpeg",
+          "scope": "destination not read in this batch",
+          "read_id": null
+        },
+        {
+          "url": "https://substackcdn.com/image/fetch/$s_!sgB4!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9a6c7d77-97dc-40b5-aba2-2165104f42a6_700x467.jpeg",
+          "scope": "destination not read in this batch",
+          "read_id": null
+        },
+        {
+          "url": "https://substackcdn.com/image/fetch/$s_!9EQo!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fda987b16-2320-46f5-9ba0-9057e252e16d_700x467.jpeg",
+          "scope": "destination not read in this batch",
+          "read_id": null
+        },
+        {
+          "url": "https://substackcdn.com/image/fetch/$s_!2JzY!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F5ac1e3e6-1561-471e-b2da-07ecfcca57b0_700x467.jpeg",
+          "scope": "destination not read in this batch",
+          "read_id": null
+        },
+        {
+          "url": "https://substackcdn.com/image/fetch/$s_!s2k3!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc5d4adf4-9e23-4214-bc12-84e6bf65112b_700x467.jpeg",
+          "scope": "destination not read in this batch",
+          "read_id": null
+        },
+        {
+          "url": "https://substackcdn.com/image/fetch/$s_!p4Ix!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa5c46582-3de3-4468-989f-23f785cc72ae_700x467.jpeg",
+          "scope": "destination not read in this batch",
+          "read_id": null
+        },
+        {
+          "url": "https://substackcdn.com/image/fetch/$s_!0HQ8!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F6ddecd2a-b208-4d8b-9df8-f5bee9961c12_700x467.jpeg",
+          "scope": "destination not read in this batch",
+          "read_id": null
+        },
+        {
+          "url": "https://substackcdn.com/image/fetch/$s_!4uFB!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F1e12f86b-4fd2-4941-a3d6-652188f16cb4_700x467.jpeg",
+          "scope": "destination not read in this batch",
+          "read_id": null
+        },
+        {
+          "requested_url_sha256": "24ffa14425f82d666f9972a75948b346c62648af4a0ee89c59075e1d6ae64e34",
+          "scope": "Nonarticle contact/share/profile locator omitted; not read",
+          "read_id": null
+        },
+        {
+          "requested_url_sha256": "1b3f2c6c1070ee15ae0532d7f55c18d835558610184f65101319871213a507ce",
+          "scope": "Nonarticle contact/share/profile locator omitted; not read",
+          "read_id": null
+        },
+        {
+          "url": "https://www.primalkitchen.com/pages/marks-daily-apple",
+          "scope": "destination not read in this batch",
+          "read_id": null
+        },
+        {
+          "url": "https://www.marksdailyapple.com/?utm_source=substack&utm_medium=email&utm_content=share&action=share",
+          "scope": "destination not read in this batch",
+          "read_id": null
+        },
+        {
+          "url": "https://substackcdn.com/image/fetch/$s_!A9ah!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fad24100f-1d56-4815-a8e7-628dc3070d2b_1200x419.png",
+          "scope": "destination not read in this batch",
+          "read_id": null
+        }
+      ],
+      "images_not_visually_examined": 14,
+      "clinical_primary_studies_examined": 0,
+      "clinical_details": "Quantitative clinical recommendations/context remain in private critical notes; no clinical protocol or broth efficacy endorsed.",
+      "current_http_status": 200,
+      "http_returncode": 0,
+      "retrieved_utc": "2026-12-08T22:59:02.975854+00:00",
+      "effective_url": "https://www.marksdailyapple.com/p/ginger-turmeric-chicken-soup-recipe",
+      "old_index207": 49,
+      "old_html_sha256": "c86727aac512ce8da8cfc65e82ef5aa459a071384c1f9864990f7e4599613aeb",
+      "old_txt_sha256": "9d9f2b7e78b18855c1566549c0f3ae86e42d67ff22da3de35e85d4ab964e6301",
+      "old_body_same_extractor_normalized_sha256": "7dad4d479cc6145b3688686fc9cca2da0dad315b91766cfff71bb8296d1c2bd8",
+      "same_normalized_body_as_old": true,
+      "same_HTML_as_old": false
+    },
+    {
+      "id": "R02",
+      "url": "https://www.marksdailyapple.com/p/easy-camping-meals-you-can-prepare-at-home",
+      "kind": "current_version_revalidation_of_prior207",
+      "title": "Easy Camping Meals You Can Prepare at Home | Mark's Daily Apple",
+      "html_sha256": "72e77d52c04068f55f152d9c842fecfc0522089b67893a6e2025d7320f3ca0dd",
+      "txt_sha256": "f27544fac0478cbeb51dbd33dd61286785fa01c29ac0e76925fd40190ddae604",
+      "normalized_body_sha256": "a63ba861fe4bacca12e4046913fdb426edde5304f0f7765f040097ae37e9f719",
+      "full_read_ranges_inclusive": [
+        [
+          1,
+          99
+        ]
+      ],
+      "lines": 99,
+      "chars": 9081,
+      "observed_language": "English",
+      "reader": "agent B, not human",
+      "whole_available_selected_editorial_body_read": true,
+      "reading_payloads": [
+        {
+          "range": [
+            1,
+            99
+          ],
+          "payload_sha256_utf8": "0dfaed4747cf4b04676fa660ef5ec2d4bfc468420e43749911ba900120ad560e"
+        }
+      ],
+      "metadata": {
+        "meta_author": "Mark's Daily Apple",
+        "schema_authors": [
+          "Mark's Daily Apple"
+        ],
+        "datePublished_schema": "2022-04-27T12:00:00+00:00",
+        "dateModified_schema": "2022-04-27T12:00:00+00:00",
+        "article_published_meta": null,
+        "article_modified_meta": "2026-07-02T00:23:52.845Z",
+        "isAccessibleForFree": true,
+        "body_credit": "No separate personal byline found in body; first-person voice alone not substituted for metadata"
+      },
+      "summary_own_words": "Chili com caldo de ossos suficiente para cobrir e secagem sem parâmetros completos; usos de pós e reidratação geral. Alternativa adjacente de purê e couve-flor com medidas. Conservação não validada.",
+      "links": [
+        {
+          "url": "https://substackcdn.com/image/fetch/$s_!9Haw!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F54bf6c75-88d8-4d47-8d85-981f3638f80d_1200x800.jpeg",
+          "scope": "destination not read in this batch",
+          "read_id": null
+        },
+        {
+          "url": "https://www.primalkitchen.com/blogs/recipes/how-to-make-pemmican",
+          "scope": "destination not read in this batch",
+          "read_id": null
+        },
+        {
+          "url": "https://www.marksdailyapple.com/p/easy-camping-meals-you-can-prepare-at-home?utm_source=substack&utm_medium=email&utm_content=share&action=share",
+          "scope": "destination not read in this batch",
+          "read_id": null
+        },
+        {
+          "url": "https://www.marksdailyapple.com/p/best-chili-recipe",
+          "scope": "destination not read in this batch",
+          "read_id": null
+        },
+        {
+          "url": "https://substackcdn.com/image/fetch/$s_!rESc!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F7e19e363-4b87-47d0-b684-440772f2df4f_6000x4000.jpeg",
+          "scope": "destination not read in this batch",
+          "read_id": null
+        },
+        {
+          "url": "https://www.primalkitchen.com/pages/marks-daily-apple",
+          "scope": "destination not read in this batch",
+          "read_id": null
+        },
+        {
+          "url": "https://www.marksdailyapple.com/?utm_source=substack&utm_medium=email&utm_content=share&action=share",
+          "scope": "destination not read in this batch",
+          "read_id": null
+        },
+        {
+          "url": "https://substackcdn.com/image/fetch/$s_!A9ah!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fad24100f-1d56-4815-a8e7-628dc3070d2b_1200x419.png",
+          "scope": "destination not read in this batch",
+          "read_id": null
+        }
+      ],
+      "images_not_visually_examined": 3,
+      "clinical_primary_studies_examined": 0,
+      "clinical_details": "Quantitative clinical recommendations/context remain in private critical notes; no clinical protocol or broth efficacy endorsed.",
+      "current_http_status": 200,
+      "http_returncode": 0,
+      "retrieved_utc": "2026-12-08T22:59:02.994467+00:00",
+      "effective_url": "https://www.marksdailyapple.com/p/easy-camping-meals-you-can-prepare-at-home",
+      "old_index207": 44,
+      "old_html_sha256": "901d7331c4a16b7f0a12141df7304355e8881d337677b60decff1fac61ab47b4",
+      "old_txt_sha256": "2cc8f2b48f4cf80a970a4aacfea46792b0ec4552090395a225b0e63c91257d97",
+      "old_body_same_extractor_normalized_sha256": "a63ba861fe4bacca12e4046913fdb426edde5304f0f7765f040097ae37e9f719",
+      "same_normalized_body_as_old": true,
+      "same_HTML_as_old": false
+    },
+    {
+      "id": "R03",
+      "url": "https://www.marksdailyapple.com/p/fall-vegetables",
+      "kind": "current_version_revalidation_of_prior207",
+      "title": "Seasonal Eating: Fall Vegetables | Mark's Daily Apple",
+      "html_sha256": "6050a19f805be3ccc33b5b9793c0cae5888ee633e977179fa43904dea3526198",
+      "txt_sha256": "6ccd1d06cfd1274471c8d4dbd866192ceb46e2c2b324ca6a2acc3320d561d1ef",
+      "normalized_body_sha256": "b52a9acf5a5d47fe2e9e7918dba1a399c61ff1cda9c3621a97fdff8afde81f3a",
+      "full_read_ranges_inclusive": [
+        [
+          1,
+          51
+        ]
+      ],
+      "lines": 51,
+      "chars": 7361,
+      "observed_language": "English",
+      "reader": "agent B, not human",
+      "whole_available_selected_editorial_body_read": true,
+      "reading_payloads": [
+        {
+          "range": [
+            1,
+            51
+          ],
+          "payload_sha256_utf8": "eb90cf91f8a7bf5b992dd129206c7e4bd7b2e18adbd53839010daf9ff7822463"
+        }
+      ],
+      "metadata": {
+        "meta_author": "Mark's Daily Apple",
+        "schema_authors": [
+          "Mark's Daily Apple"
+        ],
+        "datePublished_schema": "2008-09-23T12:00:00+00:00",
+        "dateModified_schema": "2008-09-23T12:00:00+00:00",
+        "article_published_meta": null,
+        "article_modified_meta": "2026-09-18T22:00:13.741Z",
+        "isAccessibleForFree": true,
+        "body_credit": "No separate personal byline found in body; first-person voice alone not substituted for metadata"
+      },
+      "summary_own_words": "Folhas de aipo-rábano sugeridas no caldo, sem dose. Os outros vegetais e métodos de conservação são adjacentes existentes, sem constituírem ingredientes obrigatórios do caldo.",
+      "links": [
+        {
+          "url": "https://www.marksdailyapple.com/p/the-definitive-guide-to-keto",
+          "scope": "destination not read in this batch",
+          "read_id": null
+        },
+        {
+          "url": "https://www.marksdailyapple.com/p/potatoes-primal-diet",
+          "scope": "destination not read in this batch",
+          "read_id": null
+        },
+        {
+          "url": "https://www.aces.edu/blog/topics/lawn-garden/harvesting-and-curing-sweet-potatoes",
+          "scope": "destination not read in this batch",
+          "read_id": null
+        },
+        {
+          "url": "https://www.primalkitchen.com/pages/marks-daily-apple",
+          "scope": "destination not read in this batch",
+          "read_id": null
+        },
+        {
+          "url": "https://www.marksdailyapple.com/?utm_source=substack&utm_medium=email&utm_content=share&action=share",
+          "scope": "destination not read in this batch",
+          "read_id": null
+        },
+        {
+          "url": "https://substackcdn.com/image/fetch/$s_!A9ah!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fad24100f-1d56-4815-a8e7-628dc3070d2b_1200x419.png",
+          "scope": "destination not read in this batch",
+          "read_id": null
+        }
+      ],
+      "images_not_visually_examined": 2,
+      "clinical_primary_studies_examined": 0,
+      "clinical_details": "Quantitative clinical recommendations/context remain in private critical notes; no clinical protocol or broth efficacy endorsed.",
+      "current_http_status": 200,
+      "http_returncode": 0,
+      "retrieved_utc": "2026-12-08T22:59:02.976005+00:00",
+      "effective_url": "https://www.marksdailyapple.com/p/fall-vegetables",
+      "old_index207": 202,
+      "old_html_sha256": "c6ecd069111829bfac2c5b6a786d1f04d9d3a6b0e2d26673ad71ddb0b460ca41",
+      "old_txt_sha256": "1b224fec3339203ec70bad11457106716fa022cbce068b31daf6c28c68934c65",
+      "old_body_same_extractor_normalized_sha256": "b52a9acf5a5d47fe2e9e7918dba1a399c61ff1cda9c3621a97fdff8afde81f3a",
+      "same_normalized_body_as_old": true,
+      "same_HTML_as_old": false
+    },
+    {
+      "id": "R04",
+      "url": "https://www.marksdailyapple.com/p/the-wonderful-world-of-coconut-products",
+      "kind": "current_version_revalidation_of_prior207",
+      "title": "The Wonderful World of Coconut Products | Mark's Daily Apple",
+      "html_sha256": "e71716cb3cd7ea2d37a87a611af44596b41d9ea9f5c96871dcac25cee8babcc1",
+      "txt_sha256": "52ac950d5eaa71f576cec6c0a768f7925b991dffcdc18570aef6776f13387884",
+      "normalized_body_sha256": "ec1b358f2d44e2b71293dfa5f66cb65269f437797fdea0b1f47f22cc31faa4b0",
+      "full_read_ranges_inclusive": [
+        [
+          1,
+          41
+        ]
+      ],
+      "lines": 41,
+      "chars": 8131,
+      "observed_language": "English",
+      "reader": "agent B, not human",
+      "whole_available_selected_editorial_body_read": true,
+      "reading_payloads": [
+        {
+          "range": [
+            1,
+            41
+          ],
+          "payload_sha256_utf8": "b4041c77a7f8623d60420a8f9c39c34a3a72b60ced7cfe9d8bffc57c76219f96"
+        }
+      ],
+      "metadata": {
+        "meta_author": "Mark's Daily Apple",
+        "schema_authors": [
+          "Mark's Daily Apple"
+        ],
+        "datePublished_schema": "2010-01-19T12:00:00+00:00",
+        "dateModified_schema": "2010-01-19T12:00:00+00:00",
+        "article_published_meta": null,
+        "article_modified_meta": "2026-10-07T22:36:52.110Z",
+        "isAccessibleForFree": true,
+        "body_credit": "No separate personal byline found in body; first-person voice alone not substituted for metadata"
+      },
+      "summary_own_words": "Negativo temático: a expressão coconut jelly compara a polpa jovem do coco à gelatina; não fornece gelatina animal. Há preparos adjacentes de coco, fora do alvo.",
+      "links": [
+        {
+          "url": "https://www.marksdailyapple.com/p/the-definitive-guide-to-saturated-fatty-acids",
+          "scope": "destination not read in this batch",
+          "read_id": null
+        },
+        {
+          "url": "https://marksdailyapple.com/p/the-definitive-guide-to-keto",
+          "scope": "destination not read in this batch",
+          "read_id": null
+        },
+        {
+          "url": "https://www.primalkitchen.com/products/avocado-oil",
+          "scope": "destination not read in this batch",
+          "read_id": null
+        },
+        {
+          "url": "https://www.marksdailyapple.com/p/coconut",
+          "scope": "destination not read in this batch",
+          "read_id": null
+        },
+        {
+          "url": "https://www.marksdailyapple.com/p/10-tips-for-making-the-best-coconut-butter-ever",
+          "scope": "destination not read in this batch",
+          "read_id": null
+        },
+        {
+          "url": "https://www.marksdailyapple.com/p/coconut-flour-benefits-and-uses",
+          "scope": "destination not read in this batch",
+          "read_id": null
+        },
+        {
+          "url": "https://www.marksdailyapple.com/p/8-primal-friendly-flours",
+          "scope": "exact separate body read in this batch",
+          "read_id": "R05"
+        },
+        {
+          "url": "https://www.primalkitchen.com/pages/marks-daily-apple",
+          "scope": "destination not read in this batch",
+          "read_id": null
+        },
+        {
+          "url": "https://www.marksdailyapple.com/?utm_source=substack&utm_medium=email&utm_content=share&action=share",
+          "scope": "destination not read in this batch",
+          "read_id": null
+        },
+        {
+          "url": "https://substackcdn.com/image/fetch/$s_!A9ah!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fad24100f-1d56-4815-a8e7-628dc3070d2b_1200x419.png",
+          "scope": "destination not read in this batch",
+          "read_id": null
+        }
+      ],
+      "images_not_visually_examined": 2,
+      "clinical_primary_studies_examined": 0,
+      "clinical_details": "Quantitative clinical recommendations/context remain in private critical notes; no clinical protocol or broth efficacy endorsed.",
+      "current_http_status": 200,
+      "http_returncode": 0,
+      "retrieved_utc": "2026-12-08T22:59:03.355101+00:00",
+      "effective_url": "https://www.marksdailyapple.com/p/the-wonderful-world-of-coconut-products",
+      "old_index207": 196,
+      "old_html_sha256": "7e422c7965eb869504f6ce012a8d47528eea5086a7389245cee24eff3410ba9a",
+      "old_txt_sha256": "c7927a05725615383fd31cb6e585eda555c356f72a72e4f5717c20ee555eedc2",
+      "old_body_same_extractor_normalized_sha256": "ec1b358f2d44e2b71293dfa5f66cb65269f437797fdea0b1f47f22cc31faa4b0",
+      "same_normalized_body_as_old": true,
+      "same_HTML_as_old": false
+    },
+    {
+      "id": "R05",
+      "url": "https://www.marksdailyapple.com/p/8-primal-friendly-flours",
+      "kind": "current_version_revalidation_of_prior207",
+      "title": "8 Primal-Friendly Flours | Mark's Daily Apple",
+      "html_sha256": "441d3f7f908207cc23e7404f5234b928299b61f6f471133a6ac070a594f9a9cb",
+      "txt_sha256": "129d84273f2769a7c5b06e975a59d6f1a0089fab6d986601b8cf0968b31a93cc",
+      "normalized_body_sha256": "78d61c024bacbfa5e8a86ef7dfa81c9d98e5203e675acf8fcdb4a704d22beabb",
+      "full_read_ranges_inclusive": [
+        [
+          1,
+          82
+        ]
+      ],
+      "lines": 82,
+      "chars": 10669,
+      "observed_language": "English",
+      "reader": "agent B, not human",
+      "whole_available_selected_editorial_body_read": true,
+      "reading_payloads": [
+        {
+          "range": [
+            1,
+            82
+          ],
+          "payload_sha256_utf8": "ffd398077428ae4031ab63f991f26df13704127bd0161810087cb617a5ba7ad2"
+        }
+      ],
+      "metadata": {
+        "meta_author": "Mark's Daily Apple",
+        "schema_authors": [
+          "Mark's Daily Apple"
+        ],
+        "datePublished_schema": "2017-05-23T12:00:00+00:00",
+        "dateModified_schema": "2017-05-23T12:00:00+00:00",
+        "article_published_meta": null,
+        "article_modified_meta": "2026-10-07T23:09:29.166Z",
+        "isAccessibleForFree": true,
+        "body_credit": "No separate personal byline found in body; first-person voice alone not substituted for metadata"
+      },
+      "summary_own_words": "Molho engrossado com fécula de batata em caldo, água, leite ou creme, sem volume. Creme adjacente de avelã e chocolate com mel ou xilitol, sem doses; não é equivalência testada.",
+      "links": [
+        {
+          "url": "https://www.marksdailyapple.com/p/coconut-flour-benefits-and-uses",
+          "scope": "destination not read in this batch",
+          "read_id": null
+        },
+        {
+          "url": "https://www.marksdailyapple.com/?utm_source=substack&utm_medium=email&utm_content=share&action=share",
+          "scope": "destination not read in this batch",
+          "read_id": null
+        },
+        {
+          "url": "https://www.marksdailyapple.com/p/how-to-establish-a-healthy-gut-in-your-primal",
+          "scope": "destination not read in this batch",
+          "read_id": null
+        },
+        {
+          "url": "https://www.primalkitchen.com/pages/marks-daily-apple",
+          "scope": "destination not read in this batch",
+          "read_id": null
+        },
+        {
+          "url": "https://substackcdn.com/image/fetch/$s_!A9ah!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fad24100f-1d56-4815-a8e7-628dc3070d2b_1200x419.png",
+          "scope": "destination not read in this batch",
+          "read_id": null
+        }
+      ],
+      "images_not_visually_examined": 2,
+      "clinical_primary_studies_examined": 0,
+      "clinical_details": "Quantitative clinical recommendations/context remain in private critical notes; no clinical protocol or broth efficacy endorsed.",
+      "current_http_status": 200,
+      "http_returncode": 0,
+      "retrieved_utc": "2026-12-08T22:59:03.422169+00:00",
+      "effective_url": "https://www.marksdailyapple.com/p/8-primal-friendly-flours",
+      "old_index207": 122,
+      "old_html_sha256": "13fe252edc4931521f803c38b8841a1d50642eb4b93357f5896deb1990a92a6b",
+      "old_txt_sha256": "94a72ff3d4a6f5f2657b6dc70001061a88e7c8ead08d28a526fb240b5f98f10f",
+      "old_body_same_extractor_normalized_sha256": "78d61c024bacbfa5e8a86ef7dfa81c9d98e5203e675acf8fcdb4a704d22beabb",
+      "same_normalized_body_as_old": true,
+      "same_HTML_as_old": false
+    },
+    {
+      "id": "R06",
+      "url": "https://www.marksdailyapple.com/p/10-ways-to-optimize-your-meat-consumption",
+      "kind": "current_version_revalidation_of_prior207",
+      "title": "10 Ways to Optimize Your Meat Consumption | Mark's Daily Apple",
+      "html_sha256": "421f9b5cc31ea6c951fe67102e1f7cb335059eda5b7b76d015a8bc4e0b435089",
+      "txt_sha256": "2bce14345e128b7e4f847561745c34098d84ede2d04f62118edf9b8f60ec037d",
+      "normalized_body_sha256": "01c1cc81b08bd55a70193ea1ff2afe4034bdf859e3433aa93644bdcf7cd4cd66",
+      "full_read_ranges_inclusive": [
+        [
+          1,
+          63
+        ]
+      ],
+      "lines": 63,
+      "chars": 9846,
+      "observed_language": "English",
+      "reader": "agent B, not human",
+      "whole_available_selected_editorial_body_read": true,
+      "reading_payloads": [
+        {
+          "range": [
+            1,
+            63
+          ],
+          "payload_sha256_utf8": "eadd853ed0491ce0440a2c143add69a890de72f9a74a255676a256ccc09f9d4b"
+        }
+      ],
+      "metadata": {
+        "meta_author": "Mark's Daily Apple",
+        "schema_authors": [
+          "Mark's Daily Apple"
+        ],
+        "datePublished_schema": "2016-09-27T12:00:00+00:00",
+        "dateModified_schema": "2016-09-27T12:00:00+00:00",
+        "article_published_meta": null,
+        "article_modified_meta": "2026-08-04T22:46:35.194Z",
+        "isAccessibleForFree": true,
+        "body_credit": "No separate personal byline found in body; first-person voice alone not substituted for metadata"
+      },
+      "summary_own_words": "Cozinha úmida, ossos, tutano, caldo, pele e cortes colagenosos. Snacks de gelatina com chá verde sem fórmula completa. Alegações metabólicas e causais não são ensaios de caldo.",
+      "links": [
+        {
+          "url": "https://substackcdn.com/image/fetch/$s_!14MF!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F7405c5e4-f59b-446b-8f72-365bb8627d3d_1280x883.webp",
+          "scope": "destination not read in this batch",
+          "read_id": null
+        },
+        {
+          "url": "https://perfecthealthdiet.com/2015/01/neu5gc-red-meat-human-disease-part/",
+          "scope": "destination not read in this batch",
+          "read_id": null
+        },
+        {
+          "url": "https://www.ncbi.nlm.nih.gov/pubmed/12896910",
+          "scope": "destination not read in this batch",
+          "read_id": null
+        },
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/25744414/",
+          "scope": "destination not read in this batch",
+          "read_id": null
+        },
+        {
+          "url": "https://marksdailyapple.com/p/hormesis-how-certain-kinds-of-stress-can",
+          "scope": "destination not read in this batch",
+          "read_id": null
+        },
+        {
+          "url": "https://www.marksdailyapple.com/p/10-ways-to-optimize-your-meat-consumption?utm_source=substack&utm_medium=email&utm_content=share&action=share",
+          "scope": "destination not read in this batch",
+          "read_id": null
+        },
+        {
+          "url": "https://www.ncbi.nlm.nih.gov/pubmed/27468708/",
+          "scope": "destination not read in this batch",
+          "read_id": null
+        },
+        {
+          "url": "https://marksdailyapple.com/p/do-you-really-need-to-eat-vegetables-to-be",
+          "scope": "destination not read in this batch",
+          "read_id": null
+        },
+        {
+          "url": "https://www.ncbi.nlm.nih.gov/pubmed/11532863",
+          "scope": "destination not read in this batch",
+          "read_id": null
+        },
+        {
+          "url": "https://www.ncbi.nlm.nih.gov/pubmed/10578481",
+          "scope": "destination not read in this batch",
+          "read_id": null
+        },
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6516426/",
+          "scope": "destination not read in this batch",
+          "read_id": null
+        },
+        {
+          "url": "https://www.primalkitchen.com/collections/collagen-protein",
+          "scope": "destination not read in this batch",
+          "read_id": null
+        },
+        {
+          "url": "https://www.ncbi.nlm.nih.gov/pubmed/20416762",
+          "scope": "destination not read in this batch",
+          "read_id": null
+        },
+        {
+          "url": "https://marksdailyapple.com/p/12-signs-you-need-to-eat-more-protein",
+          "scope": "destination not read in this batch",
+          "read_id": null
+        },
+        {
+          "url": "https://marksdailyapple.com/p/8-signs-you-probably-dont-need-more-protein",
+          "scope": "destination not read in this batch",
+          "read_id": null
+        },
+        {
+          "url": "https://marksdailyapple.com/p/the-definitive-guide-to-protein",
+          "scope": "destination not read in this batch",
+          "read_id": null
+        },
+        {
+          "url": "https://www.primalkitchen.com/pages/marks-daily-apple",
+          "scope": "destination not read in this batch",
+          "read_id": null
+        },
+        {
+          "url": "https://www.marksdailyapple.com/?utm_source=substack&utm_medium=email&utm_content=share&action=share",
+          "scope": "destination not read in this batch",
+          "read_id": null
+        },
+        {
+          "url": "https://substackcdn.com/image/fetch/$s_!A9ah!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fad24100f-1d56-4815-a8e7-628dc3070d2b_1200x419.png",
+          "scope": "destination not read in this batch",
+          "read_id": null
+        }
+      ],
+      "images_not_visually_examined": 2,
+      "clinical_primary_studies_examined": 0,
+      "clinical_details": "Quantitative clinical recommendations/context remain in private critical notes; no clinical protocol or broth efficacy endorsed.",
+      "current_http_status": 200,
+      "http_returncode": 0,
+      "retrieved_utc": "2026-12-08T22:59:03.434939+00:00",
+      "effective_url": "https://www.marksdailyapple.com/p/10-ways-to-optimize-your-meat-consumption",
+      "old_index207": 133,
+      "old_html_sha256": "01401980338b24637012c23a4df7e1520c7ee21763de2490ce3c185376fae7b9",
+      "old_txt_sha256": "6eccc21fe80bce7c2821ef655db082cf29293bbec97286c83c667f8e6f8a23fc",
+      "old_body_same_extractor_normalized_sha256": "01c1cc81b08bd55a70193ea1ff2afe4034bdf859e3433aa93644bdcf7cd4cd66",
+      "same_normalized_body_as_old": true,
+      "same_HTML_as_old": false
+    },
+    {
+      "id": "R07",
+      "url": "https://www.marksdailyapple.com/p/the-definitive-guide-to-the-carnivore-diet",
+      "kind": "current_version_revalidation_of_prior207",
+      "title": "The Definitive Guide to the Carnivore Diet | Mark",
+      "html_sha256": "a1cc81a1b18cc29e322d2ee436344fa480a87f3a893f15e94d33352143c1dbff",
+      "txt_sha256": "d62ebb84aeaf73544bbdacd8ee6175642ca6c4aad944cf21375f3753e07c271c",
+      "normalized_body_sha256": "fe69f8c3938988fa7128153dab7a6c6b831b5da57ab9fc66a1e512112ec093b5",
+      "full_read_ranges_inclusive": [
+        [
+          1,
+          52
+        ],
+        [
+          53,
+          106
+        ]
+      ],
+      "lines": 106,
+      "chars": 21502,
+      "observed_language": "English",
+      "reader": "agent B, not human",
+      "whole_available_selected_editorial_body_read": true,
+      "reading_payloads": [
+        {
+          "range": [
+            1,
+            52
+          ],
+          "payload_sha256_utf8": "74711e64f087cabc7e41f738f38f98b333b74bfb72b79a2dbf00fd36aabec7ef"
+        },
+        {
+          "range": [
+            53,
+            106
+          ],
+          "payload_sha256_utf8": "8d2ea59ecd722ecf90a2178cf0d0f92e05e899707c183fbb983aae70cdd36c90"
+        }
+      ],
+      "metadata": {
+        "meta_author": "Mark's Daily Apple",
+        "schema_authors": [
+          "Mark's Daily Apple"
+        ],
+        "datePublished_schema": "2020-10-21T12:00:00+00:00",
+        "dateModified_schema": "2020-10-21T12:00:00+00:00",
+        "article_published_meta": null,
+        "article_modified_meta": "2026-06-18T23:23:00.014Z",
+        "isAccessibleForFree": true,
+        "body_credit": "No separate personal byline found in body; first-person voice alone not substituted for metadata"
+      },
+      "summary_own_words": "Listas de caldo, tutano e tecidos; extração histórica de gordura sem receita adulta. O guia combina alegações amplas com reconhecimento de deficiências e dúvida sobre sustentabilidade vitalícia.",
+      "links": [
+        {
+          "url": "https://www.marksdailyapple.com/?utm_source=substack&utm_medium=email&utm_content=share&action=share",
+          "scope": "destination not read in this batch",
+          "read_id": null
+        },
+        {
+          "url": "https://marksdailyapple.com/p/the-definitive-guide-to-keto",
+          "scope": "destination not read in this batch",
+          "read_id": null
+        },
+        {
+          "url": "https://substackcdn.com/image/fetch/$s_!hZI9!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb3668275-cb67-4675-ae41-331112e72c88_4281x2854.jpeg",
+          "scope": "destination not read in this batch",
+          "read_id": null
+        },
+        {
+          "url": "https://www.primalkitchen.com/products/primal-damage-control",
+          "scope": "destination not read in this batch",
+          "read_id": null
+        },
+        {
+          "url": "https://drinklmnt.com/",
+          "scope": "destination not read in this batch",
+          "read_id": null
+        },
+        {
+          "url": "https://www.primalkitchen.com/pages/marks-daily-apple",
+          "scope": "destination not read in this batch",
+          "read_id": null
+        },
+        {
+          "url": "https://substackcdn.com/image/fetch/$s_!A9ah!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fad24100f-1d56-4815-a8e7-628dc3070d2b_1200x419.png",
+          "scope": "destination not read in this batch",
+          "read_id": null
+        }
+      ],
+      "images_not_visually_examined": 3,
+      "clinical_primary_studies_examined": 0,
+      "clinical_details": "Quantitative clinical recommendations/context remain in private critical notes; no clinical protocol or broth efficacy endorsed.",
+      "current_http_status": 200,
+      "http_returncode": 0,
+      "retrieved_utc": "2026-12-08T22:59:03.842978+00:00",
+      "effective_url": "https://www.marksdailyapple.com/p/the-definitive-guide-to-the-carnivore-diet",
+      "old_index207": 69,
+      "old_html_sha256": "c3f672abc8b2dfb10ea5571afb78b20859049162979fe3dd34d24de624d87c32",
+      "old_txt_sha256": "a55a95d54e3ab5a307bc31414d99dfbee503e2d8214d3960fbcd7f1edc1f6109",
+      "old_body_same_extractor_normalized_sha256": "fe69f8c3938988fa7128153dab7a6c6b831b5da57ab9fc66a1e512112ec093b5",
+      "same_normalized_body_as_old": true,
+      "same_HTML_as_old": false
+    },
+    {
+      "id": "R08",
+      "url": "https://www.marksdailyapple.com/p/definitive-guide-to-collagen-peptides-protein",
+      "kind": "current_version_revalidation_of_prior207",
+      "title": "The Definitive Guide to Collagen - Mark's Daily Apple",
+      "html_sha256": "d023a708dc7d4019232efdd1b866198079f6778ad40d4e6de167160c6c20b20c",
+      "txt_sha256": "b9cf1f26c4b51a4ade9900392f78dcb62b43f3d081e1c90e3d8a777b547eeac3",
+      "normalized_body_sha256": "a7bd5d03cdadf095f36b91e23f1e5e3fd1b504b97906d9a2c753f0e3b5570f4a",
+      "full_read_ranges_inclusive": [
+        [
+          1,
+          65
+        ],
+        [
+          66,
+          122
+        ]
+      ],
+      "lines": 122,
+      "chars": 16309,
+      "observed_language": "English",
+      "reader": "agent B, not human",
+      "whole_available_selected_editorial_body_read": true,
+      "reading_payloads": [
+        {
+          "range": [
+            1,
+            65
+          ],
+          "payload_sha256_utf8": "2538388d6f3f9d98f5872216eb77d7865ea1a9b2632d6b086d67be5dc512d417"
+        },
+        {
+          "range": [
+            66,
+            122
+          ],
+          "payload_sha256_utf8": "05c58b0b58c366c89a88414e64d50dde025d6be7b8381d452cab751d2bce99f4"
+        }
+      ],
+      "metadata": {
+        "meta_author": "Mark's Daily Apple",
+        "schema_authors": [
+          "Mark's Daily Apple"
+        ],
+        "datePublished_schema": "2020-05-13T12:00:00+00:00",
+        "dateModified_schema": "2020-05-13T12:00:00+00:00",
+        "article_published_meta": null,
+        "article_modified_meta": "2026-06-18T23:29:04.336Z",
+        "isAccessibleForFree": true,
+        "body_credit": "No separate personal byline found in body; first-person voice alone not substituted for metadata"
+      },
+      "summary_own_words": "Curry com cerca de duas tablespoons de gelatina, molhos e gel de infusão ou café com adoçante não calórico. Relato de sono e estudos de glicina ou suplementos não demonstram efeito do caldo.",
+      "links": [
+        {
+          "url": "https://www.marksdailyapple.com/p/definitive-guide-to-collagen-peptides-protein?utm_source=substack&utm_medium=email&utm_content=share&action=share",
+          "scope": "destination not read in this batch",
+          "read_id": null
+        },
+        {
+          "url": "https://www.primalkitchen.com/collections/collagen-protein/products/collagen-peptides",
+          "scope": "destination not read in this batch",
+          "read_id": null
+        },
+        {
+          "url": "https://substackcdn.com/image/fetch/$s_!Qo8N!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F18c93268-f190-4ff6-a87b-c4e43c520e56_540x407.jpeg",
+          "scope": "destination not read in this batch",
+          "read_id": null
+        },
+        {
+          "url": "https://www.primalkitchen.com/pages/marks-daily-apple",
+          "scope": "destination not read in this batch",
+          "read_id": null
+        },
+        {
+          "url": "https://www.marksdailyapple.com/?utm_source=substack&utm_medium=email&utm_content=share&action=share",
+          "scope": "destination not read in this batch",
+          "read_id": null
+        },
+        {
+          "url": "https://substackcdn.com/image/fetch/$s_!A9ah!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fad24100f-1d56-4815-a8e7-628dc3070d2b_1200x419.png",
+          "scope": "destination not read in this batch",
+          "read_id": null
+        }
+      ],
+      "images_not_visually_examined": 3,
+      "clinical_primary_studies_examined": 0,
+      "clinical_details": "Quantitative clinical recommendations/context remain in private critical notes; no clinical protocol or broth efficacy endorsed.",
+      "current_http_status": 200,
+      "http_returncode": 0,
+      "retrieved_utc": "2026-12-08T22:59:03.749912+00:00",
+      "effective_url": "https://www.marksdailyapple.com/p/definitive-guide-to-collagen-peptides-protein",
+      "old_index207": 83,
+      "old_html_sha256": "484b124d0f6b899afbd150078896e2b8a5e488696800897421f24a752f3cc6f0",
+      "old_txt_sha256": "b1e68b810d7e4c7166cfae5470a776bbdfb9fa76f3989b3b7ebab43f09e4c51d",
+      "old_body_same_extractor_normalized_sha256": "a7bd5d03cdadf095f36b91e23f1e5e3fd1b504b97906d9a2c753f0e3b5570f4a",
+      "same_normalized_body_as_old": true,
+      "same_HTML_as_old": false
+    },
+    {
+      "id": "R09",
+      "url": "https://www.marksdailyapple.com/p/questions-about-collagen-supplements",
+      "kind": "current_version_revalidation_of_prior207",
+      "title": "Collagen Peptides FAQ: 20 Questions about Collagen | Mark's Daily Apple",
+      "html_sha256": "8fdb2aab99375080aff3780342bfd19aa556f55edc4981849efeea45ea4bcf21",
+      "txt_sha256": "f68d350de9177c304f5bc84b4b4936da35fb167f4bed2e5b61401663308da305",
+      "normalized_body_sha256": "9f800f0fb80aa47fbd54da2a3ff795f80e8b431f3987af1b2edc784d874b4e92",
+      "full_read_ranges_inclusive": [
+        [
+          1,
+          63
+        ]
+      ],
+      "lines": 63,
+      "chars": 9629,
+      "observed_language": "English",
+      "reader": "agent B, not human",
+      "whole_available_selected_editorial_body_read": true,
+      "reading_payloads": [
+        {
+          "range": [
+            1,
+            63
+          ],
+          "payload_sha256_utf8": "b05e6a7ce9d7798093fdbe7ca35326a7df4e8da74e86b6e12324428dd42abd42"
+        }
+      ],
+      "metadata": {
+        "meta_author": "Mark's Daily Apple",
+        "schema_authors": [
+          "Mark's Daily Apple"
+        ],
+        "datePublished_schema": "2021-08-03T12:00:00+00:00",
+        "dateModified_schema": "2021-08-03T12:00:00+00:00",
+        "article_published_meta": null,
+        "article_modified_meta": "2026-08-19T23:10:03.128Z",
+        "isAccessibleForFree": true,
+        "body_credit": "No separate personal byline found in body; first-person voice alone not substituted for metadata"
+      },
+      "summary_own_words": "FAQ distingue gelatina, peptídeos e caldo; reconhece falta de dose ótima e variação entre lotes. Menções de géis e espessantes sem receitas; estimativas não são composição confirmada.",
+      "links": [
+        {
+          "url": "https://www.marksdailyapple.com/p/definitive-guide-to-collagen-peptides-protein",
+          "scope": "exact separate body read in this batch",
+          "read_id": "R08"
+        },
+        {
+          "url": "https://substackcdn.com/image/fetch/$s_!nxWA!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fdbf79d5a-088a-45f8-ada3-1f5ad7f3d811_1280x854.webp",
+          "scope": "destination not read in this batch",
+          "read_id": null
+        },
+        {
+          "url": "https://www.marksdailyapple.com/p/vegetarian-collagen",
+          "scope": "exact separate body read in this batch",
+          "read_id": "R11"
+        },
+        {
+          "url": "https://www.primalkitchen.com/pages/marks-daily-apple",
+          "scope": "destination not read in this batch",
+          "read_id": null
+        },
+        {
+          "url": "https://www.marksdailyapple.com/?utm_source=substack&utm_medium=email&utm_content=share&action=share",
+          "scope": "destination not read in this batch",
+          "read_id": null
+        },
+        {
+          "url": "https://substackcdn.com/image/fetch/$s_!A9ah!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fad24100f-1d56-4815-a8e7-628dc3070d2b_1200x419.png",
+          "scope": "destination not read in this batch",
+          "read_id": null
+        }
+      ],
+      "images_not_visually_examined": 2,
+      "clinical_primary_studies_examined": 0,
+      "clinical_details": "Quantitative clinical recommendations/context remain in private critical notes; no clinical protocol or broth efficacy endorsed.",
+      "current_http_status": 200,
+      "http_returncode": 0,
+      "retrieved_utc": "2026-12-08T22:59:04.034751+00:00",
+      "effective_url": "https://www.marksdailyapple.com/p/questions-about-collagen-supplements",
+      "old_index207": 60,
+      "old_html_sha256": "d6f3e1b7997756dc7e5463cb8453707f877cda1e21eabce37c04ff9c695022e3",
+      "old_txt_sha256": "b3b46684260db9834518bbfb2d7377ea0601b73313d67a064fa122d8b72454e8",
+      "old_body_same_extractor_normalized_sha256": "9f800f0fb80aa47fbd54da2a3ff795f80e8b431f3987af1b2edc784d874b4e92",
+      "same_normalized_body_as_old": true,
+      "same_HTML_as_old": false
+    },
+    {
+      "id": "R10",
+      "url": "https://www.marksdailyapple.com/p/10-reasons-to-eat-more-collagen",
+      "kind": "current_version_revalidation_of_prior207",
+      "title": "10 Reasons to Eat More Collagen | Mark's Daily Apple",
+      "html_sha256": "9b8986ff64a347cb598553a2a1b638622719dab96284e71903b13d526bb5240a",
+      "txt_sha256": "35ef63a848ad12de3461e11c9fe659707cc04bf9df7bcbbbbd0cb60455139b7b",
+      "normalized_body_sha256": "523aeaaac9305df20e221dea2d569f5d6dacf6583718ead9c9e6b722f43b5a23",
+      "full_read_ranges_inclusive": [
+        [
+          1,
+          49
+        ]
+      ],
+      "lines": 49,
+      "chars": 10283,
+      "observed_language": "English",
+      "reader": "agent B, not human",
+      "whole_available_selected_editorial_body_read": true,
+      "reading_payloads": [
+        {
+          "range": [
+            1,
+            49
+          ],
+          "payload_sha256_utf8": "f9967a35bec7bdf11890896305b66110733fe31b364bbc091259fea0a7a8c427"
+        }
+      ],
+      "metadata": {
+        "meta_author": "Mark's Daily Apple",
+        "schema_authors": [
+          "Mark's Daily Apple"
+        ],
+        "datePublished_schema": "2016-02-10T12:00:00+00:00",
+        "dateModified_schema": "2016-02-10T12:00:00+00:00",
+        "article_published_meta": null,
+        "article_modified_meta": "2026-09-14T23:23:45.424Z",
+        "isAccessibleForFree": true,
+        "body_credit": "No separate personal byline found in body; first-person voice alone not substituted for metadata"
+      },
+      "summary_own_words": "Mesmo curry descrito em outra versão lida separadamente, sem doses dos demais ingredientes. Relatos de tendão e sono e estudos animais ou de suplementos não demonstram eficácia do caldo.",
+      "links": [
+        {
+          "url": "https://www.marksdailyapple.com/p/definitive-guide-to-collagen-peptides-protein",
+          "scope": "exact separate body read in this batch",
+          "read_id": "R08"
+        },
+        {
+          "url": "https://www.ncbi.nlm.nih.gov/pubmed/20093739",
+          "scope": "destination not read in this batch",
+          "read_id": null
+        },
+        {
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC436502/",
+          "scope": "destination not read in this batch",
+          "read_id": null
+        },
+        {
+          "url": "https://www.sciencedirect.com/science/article/pii/S1568163723000818",
+          "scope": "destination not read in this batch",
+          "read_id": null
+        },
+        {
+          "url": "https://www.ncbi.nlm.nih.gov/pubmed/25948672",
+          "scope": "destination not read in this batch",
+          "read_id": null
+        },
+        {
+          "url": "https://www.ncbi.nlm.nih.gov/pubmed/26467133",
+          "scope": "destination not read in this batch",
+          "read_id": null
+        },
+        {
+          "url": "https://www.ncbi.nlm.nih.gov/pubmed/26353786",
+          "scope": "destination not read in this batch",
+          "read_id": null
+        },
+        {
+          "url": "https://www.marksdailyapple.com/p/10-reasons-to-eat-more-collagen?utm_source=substack&utm_medium=email&utm_content=share&action=share",
+          "scope": "destination not read in this batch",
+          "read_id": null
+        },
+        {
+          "url": "https://www.ncbi.nlm.nih.gov/pubmed/22293292",
+          "scope": "destination not read in this batch",
+          "read_id": null
+        },
+        {
+          "url": "https://www.ncbi.nlm.nih.gov/pubmed/22529837",
+          "scope": "destination not read in this batch",
+          "read_id": null
+        },
+        {
+          "url": "https://www.ncbi.nlm.nih.gov/pubmed/25156668",
+          "scope": "destination not read in this batch",
+          "read_id": null
+        },
+        {
+          "url": "https://www.tandfonline.com/doi/abs/10.1185/030079908X291967",
+          "scope": "destination not read in this batch",
+          "read_id": null
+        },
+        {
+          "url": "https://www.ncbi.nlm.nih.gov/pubmed/25905589",
+          "scope": "destination not read in this batch",
+          "read_id": null
+        },
+        {
+          "url": "https://www.koreamed.org/SearchBasic.php?RID=0106KJCN/2008.13.6.912&DT=1",
+          "scope": "destination not read in this batch",
+          "read_id": null
+        },
+        {
+          "url": "https://www.ncbi.nlm.nih.gov/pubmed/24401291",
+          "scope": "destination not read in this batch",
+          "read_id": null
+        },
+        {
+          "url": "https://www.karger.com/article/fulltext/351376",
+          "scope": "destination not read in this batch",
+          "read_id": null
+        },
+        {
+          "url": "https://www.ncbi.nlm.nih.gov/pubmed/22879455",
+          "scope": "destination not read in this batch",
+          "read_id": null
+        },
+        {
+          "url": "https://www.ncbi.nlm.nih.gov/pubmed/14625992",
+          "scope": "destination not read in this batch",
+          "read_id": null
+        },
+        {
+          "url": "https://www.ncbi.nlm.nih.gov/pubmed/16557055",
+          "scope": "destination not read in this batch",
+          "read_id": null
+        },
+        {
+          "url": "https://www.medscape.com/viewarticle/586468_3",
+          "scope": "destination not read in this batch",
+          "read_id": null
+        },
+        {
+          "url": "https://www.marksdailyapple.com/?utm_source=substack&utm_medium=email&utm_content=share&action=share",
+          "scope": "destination not read in this batch",
+          "read_id": null
+        },
+        {
+          "url": "https://www.marksdailyapple.com/p/questions-about-collagen-supplements",
+          "scope": "exact separate body read in this batch",
+          "read_id": "R09"
+        },
+        {
+          "url": "https://www.primalkitchen.com/collections/collagen-protein",
+          "scope": "destination not read in this batch",
+          "read_id": null
+        },
+        {
+          "url": "https://www.primalkitchen.com/pages/marks-daily-apple",
+          "scope": "destination not read in this batch",
+          "read_id": null
+        },
+        {
+          "url": "https://substackcdn.com/image/fetch/$s_!A9ah!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fad24100f-1d56-4815-a8e7-628dc3070d2b_1200x419.png",
+          "scope": "destination not read in this batch",
+          "read_id": null
+        }
+      ],
+      "images_not_visually_examined": 2,
+      "clinical_primary_studies_examined": 0,
+      "clinical_details": "Quantitative clinical recommendations/context remain in private critical notes; no clinical protocol or broth efficacy endorsed.",
+      "current_http_status": 200,
+      "http_returncode": 0,
+      "retrieved_utc": "2026-12-08T22:59:04.138286+00:00",
+      "effective_url": "https://www.marksdailyapple.com/p/10-reasons-to-eat-more-collagen",
+      "old_index207": 143,
+      "old_html_sha256": "de87ed58fee942f0eab1b22b3fafcddd5b13d6f1e72ccd9afefbeddba3ebe37c",
+      "old_txt_sha256": "a4e4b6a75cf3e2ad3cb20e780f788a39b39901d92bbd2315836e2fa5b5b22b1f",
+      "old_body_same_extractor_normalized_sha256": "523aeaaac9305df20e221dea2d569f5d6dacf6583718ead9c9e6b722f43b5a23",
+      "same_normalized_body_as_old": true,
+      "same_HTML_as_old": false
+    },
+    {
+      "id": "R11",
+      "url": "https://www.marksdailyapple.com/p/vegetarian-collagen",
+      "kind": "current_version_revalidation_of_prior207",
+      "title": "Does Vegetarian Collagen Exist? - Mark's Daily Apple",
+      "html_sha256": "2128a0e411b9da578b315298ad14283675cc015949ff4b1468a015b3a10f1232",
+      "txt_sha256": "7347d9ca19e3f531dceadded392edf8cd4afcc13d083e88664c76c3d721fb3b3",
+      "normalized_body_sha256": "3827ee8e31b20527558870123cb4230867c4b623bf221d779a0aed4688caafb3",
+      "full_read_ranges_inclusive": [
+        [
+          1,
+          46
+        ]
+      ],
+      "lines": 46,
+      "chars": 7757,
+      "observed_language": "English",
+      "reader": "agent B, not human",
+      "whole_available_selected_editorial_body_read": true,
+      "reading_payloads": [
+        {
+          "range": [
+            1,
+            46
+          ],
+          "payload_sha256_utf8": "8825155205aa5af824bf4a883597365edb65d1ab87924d806a299e6f1513c46e"
+        }
+      ],
+      "metadata": {
+        "meta_author": "Mark's Daily Apple",
+        "schema_authors": [
+          "Mark's Daily Apple"
+        ],
+        "datePublished_schema": "2019-01-30T12:00:00+00:00",
+        "dateModified_schema": "2019-01-30T12:00:00+00:00",
+        "article_published_meta": null,
+        "article_modified_meta": "2026-09-02T00:21:56.770Z",
+        "isAccessibleForFree": true,
+        "body_credit": "No separate personal byline found in body; first-person voice alone not substituted for metadata"
+      },
+      "summary_own_words": "Origem marinha ou animal e alternativa conceitual de aminoácidos, sem cozinha. Cobre, vitamina C e lisina aparecem em alimentos distintos; estudos e afirmações de mercado não foram revalidados.",
+      "links": [
+        {
+          "url": "https://substackcdn.com/image/fetch/$s_!pKq-!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F0db8a3f2-ffc8-4ee9-b374-20fb9f8b1d9b_1280x883.webp",
+          "scope": "destination not read in this batch",
+          "read_id": null
+        },
+        {
+          "url": "https://www.marksdailyapple.com/p/definitive-guide-to-collagen-peptides-protein",
+          "scope": "exact separate body read in this batch",
+          "read_id": "R08"
+        },
+        {
+          "url": "https://www.ncbi.nlm.nih.gov/pubmed/20093739",
+          "scope": "destination not read in this batch",
+          "read_id": null
+        },
+        {
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC436502/",
+          "scope": "destination not read in this batch",
+          "read_id": null
+        },
+        {
+          "url": "https://www.japsonline.com/admin/php/uploads/1466_pdf.pdf",
+          "scope": "destination not read in this batch",
+          "read_id": null
+        },
+        {
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4486571/",
+          "scope": "destination not read in this batch",
+          "read_id": null
+        },
+        {
+          "url": "https://www.ncbi.nlm.nih.gov/pubmed/26840887",
+          "scope": "destination not read in this batch",
+          "read_id": null
+        },
+        {
+          "url": "https://www.ncbi.nlm.nih.gov/pubmed/21164551",
+          "scope": "destination not read in this batch",
+          "read_id": null
+        },
+        {
+          "url": "https://pubs.acs.org/doi/abs/10.1021/jf9031487?journalCode=jafcau",
+          "scope": "destination not read in this batch",
+          "read_id": null
+        },
+        {
+          "url": "https://jn.nutrition.org/content/129/10/1891.full",
+          "scope": "destination not read in this batch",
+          "read_id": null
+        },
+        {
+          "url": "https://pubs.acs.org/doi/abs/10.1021/jf050206p",
+          "scope": "destination not read in this batch",
+          "read_id": null
+        },
+        {
+          "url": "https://link.springer.com/article/10.1111/j.1479-8425.2007.00262.x",
+          "scope": "destination not read in this batch",
+          "read_id": null
+        },
+        {
+          "url": "https://www.marksdailyapple.com/?utm_source=substack&utm_medium=email&utm_content=share&action=share",
+          "scope": "destination not read in this batch",
+          "read_id": null
+        },
+        {
+          "url": "https://www.ncbi.nlm.nih.gov/pubmed/6110524",
+          "scope": "destination not read in this batch",
+          "read_id": null
+        },
+        {
+          "url": "https://marksdailyapple.com/p/the-definitive-guide-to-chocolate",
+          "scope": "destination not read in this batch",
+          "read_id": null
+        },
+        {
+          "url": "https://www.primalkitchen.com/pages/marks-daily-apple",
+          "scope": "destination not read in this batch",
+          "read_id": null
+        },
+        {
+          "url": "https://substackcdn.com/image/fetch/$s_!A9ah!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fad24100f-1d56-4815-a8e7-628dc3070d2b_1200x419.png",
+          "scope": "destination not read in this batch",
+          "read_id": null
+        }
+      ],
+      "images_not_visually_examined": 2,
+      "clinical_primary_studies_examined": 0,
+      "clinical_details": "Quantitative clinical recommendations/context remain in private critical notes; no clinical protocol or broth efficacy endorsed.",
+      "current_http_status": 200,
+      "http_returncode": 0,
+      "retrieved_utc": "2026-12-08T22:59:04.204654+00:00",
+      "effective_url": "https://www.marksdailyapple.com/p/vegetarian-collagen",
+      "old_index207": 104,
+      "old_html_sha256": "3c4c2abfbe1b2aa416cdf20c66bd10860161b472b95a5cb850c7f86058ebc487",
+      "old_txt_sha256": "50bd3ca280581250419814098694ce7b615913ff4e104a9e36de673f5f0f0c76",
+      "old_body_same_extractor_normalized_sha256": "3827ee8e31b20527558870123cb4230867c4b623bf221d779a0aed4688caafb3",
+      "same_normalized_body_as_old": true,
+      "same_HTML_as_old": false
+    },
+    {
+      "id": "R12",
+      "url": "https://www.marksdailyapple.com/p/collagen-vs-whey-follow-up",
+      "kind": "current_version_revalidation_of_prior207",
+      "title": "Dear Mark: Collagen vs. Whey Follow-Up",
+      "html_sha256": "db48d275e981d0b273452cbffb435bfa19c9c65f671a209d58036e360956dfcf",
+      "txt_sha256": "6c60d30f792f1fda4cca6119b05fc9a8e0d8d53cf951e4a9b29d422c9d42e8d5",
+      "normalized_body_sha256": "1b3378aacdff3b1a74802e05913a4115bc0dd1d5499e081905345b208a87a92e",
+      "full_read_ranges_inclusive": [
+        [
+          1,
+          55
+        ]
+      ],
+      "lines": 55,
+      "chars": 9100,
+      "observed_language": "English",
+      "reader": "agent B, not human",
+      "whole_available_selected_editorial_body_read": true,
+      "reading_payloads": [
+        {
+          "range": [
+            1,
+            55
+          ],
+          "payload_sha256_utf8": "15975b6724dd45b076588e779767b2c66905aabf16c740230ba018428aa8933e"
+        }
+      ],
+      "metadata": {
+        "meta_author": "Mark's Daily Apple",
+        "schema_authors": [
+          "Mark's Daily Apple"
+        ],
+        "datePublished_schema": "2019-07-23T12:00:00+00:00",
+        "dateModified_schema": "2019-07-23T12:00:00+00:00",
+        "article_published_meta": null,
+        "article_modified_meta": "2026-08-19T19:54:49.733Z",
+        "isAccessibleForFree": true,
+        "body_credit": "No separate personal byline found in body; first-person voice alone not substituted for metadata"
+      },
+      "summary_own_words": "Vozes de leitores e autor separadas. Molhos, smoothie em proporção 50/50, pho e arroz com caldo são citados sem fórmula completa. Valores de glicina e preços são alegações da versão.",
+      "links": [
+        {
+          "url": "https://www.marksdailyapple.com/p/collagen-vs-whey-comparison",
+          "scope": "exact separate body read in this batch",
+          "read_id": "R13"
+        },
+        {
+          "url": "https://substackcdn.com/image/fetch/$s_!Fy5o!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F45ab7028-a512-4019-9395-bfd609228bba_1157x781.webp",
+          "scope": "destination not read in this batch",
+          "read_id": null
+        },
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/26267777/",
+          "scope": "destination not read in this batch",
+          "read_id": null
+        },
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/27852613/",
+          "scope": "destination not read in this batch",
+          "read_id": null
+        },
+        {
+          "url": "https://marksdailyapple.com/p/why-training-your-tendons-is-important-and-11",
+          "scope": "destination not read in this batch",
+          "read_id": null
+        },
+        {
+          "url": "https://pubs.acs.org/doi/abs/10.1021/jf9031487?journalCode=jafcau",
+          "scope": "destination not read in this batch",
+          "read_id": null
+        },
+        {
+          "url": "https://jn.nutrition.org/content/129/10/1891.full",
+          "scope": "destination not read in this batch",
+          "read_id": null
+        },
+        {
+          "url": "https://pubs.acs.org/doi/abs/10.1021/jf050206p",
+          "scope": "destination not read in this batch",
+          "read_id": null
+        },
+        {
+          "url": "https://link.springer.com/article/10.1111/j.1479-8425.2007.00262.x",
+          "scope": "destination not read in this batch",
+          "read_id": null
+        },
+        {
+          "url": "https://www.ncbi.nlm.nih.gov/pubmed/26267777",
+          "scope": "destination not read in this batch",
+          "read_id": null
+        },
+        {
+          "url": "https://www.ncbi.nlm.nih.gov/pubmed/27852613",
+          "scope": "destination not read in this batch",
+          "read_id": null
+        },
+        {
+          "url": "https://www.primalkitchen.com/pages/marks-daily-apple",
+          "scope": "destination not read in this batch",
+          "read_id": null
+        },
+        {
+          "url": "https://www.marksdailyapple.com/?utm_source=substack&utm_medium=email&utm_content=share&action=share",
+          "scope": "destination not read in this batch",
+          "read_id": null
+        },
+        {
+          "url": "https://substackcdn.com/image/fetch/$s_!A9ah!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fad24100f-1d56-4815-a8e7-628dc3070d2b_1200x419.png",
+          "scope": "destination not read in this batch",
+          "read_id": null
+        }
+      ],
+      "images_not_visually_examined": 2,
+      "clinical_primary_studies_examined": 0,
+      "clinical_details": "Quantitative clinical recommendations/context remain in private critical notes; no clinical protocol or broth efficacy endorsed.",
+      "current_http_status": 200,
+      "http_returncode": 0,
+      "retrieved_utc": "2026-12-08T22:59:04.430236+00:00",
+      "effective_url": "https://www.marksdailyapple.com/p/collagen-vs-whey-follow-up",
+      "old_index207": 92,
+      "old_html_sha256": "e39f354030797c0b8e27bf59df7ac47f12036c840a8959fbf92d82837f9af8da",
+      "old_txt_sha256": "4b1edade079352a02db03f1f2b78ee3c966b640c9f3705192463fae1917d119d",
+      "old_body_same_extractor_normalized_sha256": "1b3378aacdff3b1a74802e05913a4115bc0dd1d5499e081905345b208a87a92e",
+      "same_normalized_body_as_old": true,
+      "same_HTML_as_old": false
+    },
+    {
+      "id": "R13",
+      "url": "https://www.marksdailyapple.com/p/collagen-vs-whey-comparison",
+      "kind": "current_version_revalidation_of_prior207",
+      "title": "Collagen vs. Whey: Which Protein is Best For Your Needs? | Mark's Daily Apple",
+      "html_sha256": "ccbca5d302dd5b17c5c7665c8b47621705938bc18c37980140e895339968d4ac",
+      "txt_sha256": "01110c4fe07ef5ab727ba9d183e45f8c509d8bb4b2d9f114a2060d3a29461fd6",
+      "normalized_body_sha256": "aa6f34d8d4b6be1e4f7ecab5b1981d18e656bc138244240964bd9fa5df4ef415",
+      "full_read_ranges_inclusive": [
+        [
+          1,
+          72
+        ]
+      ],
+      "lines": 72,
+      "chars": 14758,
+      "observed_language": "English",
+      "reader": "agent B, not human",
+      "whole_available_selected_editorial_body_read": true,
+      "reading_payloads": [
+        {
+          "range": [
+            1,
+            72
+          ],
+          "payload_sha256_utf8": "694043647173d49fb7e23228061977ce08c052625901adbfd4f6d2bc132dcee9"
+        }
+      ],
+      "metadata": {
+        "meta_author": "Mark's Daily Apple",
+        "schema_authors": [
+          "Mark's Daily Apple"
+        ],
+        "datePublished_schema": "2019-07-17T12:00:00+00:00",
+        "dateModified_schema": "2019-07-17T12:00:00+00:00",
+        "article_published_meta": null,
+        "article_modified_meta": "2026-08-04T00:25:01.559Z",
+        "isAccessibleForFree": true,
+        "body_credit": "No separate personal byline found in body; first-person voice alone not substituted for metadata"
+      },
+      "summary_own_words": "Comparação de whey e colágeno, relatos e promoção comercial. Caldo e oxtails apenas nomeados. Bebida em contexto clínico permanece no registro crítico, sem fórmula terapêutica pública.",
+      "links": [
+        {
+          "url": "https://substackcdn.com/image/fetch/$s_!8REK!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F49613ddf-8548-4b4c-9189-c45ec9e31349_1280x883.webp",
+          "scope": "destination not read in this batch",
+          "read_id": null
+        },
+        {
+          "url": "https://www.ncbi.nlm.nih.gov/pubmed/25154204",
+          "scope": "destination not read in this batch",
+          "read_id": null
+        },
+        {
+          "url": "https://www.ncbi.nlm.nih.gov/pubmed/12036812",
+          "scope": "destination not read in this batch",
+          "read_id": null
+        },
+        {
+          "url": "https://onlinelibrary.wiley.com/doi/full/10.1111/nbu.12543",
+          "scope": "destination not read in this batch",
+          "read_id": null
+        },
+        {
+          "url": "https://www.ncbi.nlm.nih.gov/pubmed/20377924",
+          "scope": "destination not read in this batch",
+          "read_id": null
+        },
+        {
+          "url": "https://www.ncbi.nlm.nih.gov/pubmed/19471293",
+          "scope": "destination not read in this batch",
+          "read_id": null
+        },
+        {
+          "url": "https://www.ncbi.nlm.nih.gov/pubmed/12575908",
+          "scope": "destination not read in this batch",
+          "read_id": null
+        },
+        {
+          "url": "https://www.ncbi.nlm.nih.gov/pubmed/19874634",
+          "scope": "destination not read in this batch",
+          "read_id": null
+        },
+        {
+          "url": "https://www.ncbi.nlm.nih.gov/pubmed/23768612",
+          "scope": "destination not read in this batch",
+          "read_id": null
+        },
+        {
+          "url": "https://link.springer.com/article/10.1007/s00125-014-3305-x",
+          "scope": "destination not read in this batch",
+          "read_id": null
+        },
+        {
+          "url": "https://www.ncbi.nlm.nih.gov/pubmed/21288612",
+          "scope": "destination not read in this batch",
+          "read_id": null
+        },
+        {
+          "url": "https://www.ncbi.nlm.nih.gov/pubmed/19638084",
+          "scope": "destination not read in this batch",
+          "read_id": null
+        },
+        {
+          "url": "https://www.ncbi.nlm.nih.gov/pubmed/16157243",
+          "scope": "destination not read in this batch",
+          "read_id": null
+        },
+        {
+          "url": "https://ajcn.nutrition.org/content/75/6/1051.full",
+          "scope": "destination not read in this batch",
+          "read_id": null
+        },
+        {
+          "url": "https://www.ncbi.nlm.nih.gov/pubmed/23748211",
+          "scope": "destination not read in this batch",
+          "read_id": null
+        },
+        {
+          "url": "https://www.ncbi.nlm.nih.gov/pubmed/19093266",
+          "scope": "destination not read in this batch",
+          "read_id": null
+        },
+        {
+          "url": "https://www.ncbi.nlm.nih.gov/pubmed/23016584",
+          "scope": "destination not read in this batch",
+          "read_id": null
+        },
+        {
+          "url": "https://www.ncbi.nlm.nih.gov/pubmed/24867408",
+          "scope": "destination not read in this batch",
+          "read_id": null
+        },
+        {
+          "url": "https://www.ncbi.nlm.nih.gov/pubmed/11205219",
+          "scope": "destination not read in this batch",
+          "read_id": null
+        },
+        {
+          "url": "https://www.ncbi.nlm.nih.gov/pubmed/18996868",
+          "scope": "destination not read in this batch",
+          "read_id": null
+        },
+        {
+          "url": "https://www.ncbi.nlm.nih.gov/pubmed/16014759",
+          "scope": "destination not read in this batch",
+          "read_id": null
+        },
+        {
+          "url": "https://www.ncbi.nlm.nih.gov/pubmed/11990003",
+          "scope": "destination not read in this batch",
+          "read_id": null
+        },
+        {
+          "url": "https://www.ncbi.nlm.nih.gov/pubmed/23167434",
+          "scope": "destination not read in this batch",
+          "read_id": null
+        },
+        {
+          "url": "https://www.ncbi.nlm.nih.gov/pubmed/15051858",
+          "scope": "destination not read in this batch",
+          "read_id": null
+        },
+        {
+          "url": "https://www.ncbi.nlm.nih.gov/pubmed/21367943",
+          "scope": "destination not read in this batch",
+          "read_id": null
+        },
+        {
+          "url": "https://www.ncbi.nlm.nih.gov/pubmed/20368372",
+          "scope": "destination not read in this batch",
+          "read_id": null
+        },
+        {
+          "url": "https://www.ncbi.nlm.nih.gov/pubmed/22038507",
+          "scope": "destination not read in this batch",
+          "read_id": null
+        },
+        {
+          "url": "https://www.ncbi.nlm.nih.gov/pubmed/20338413",
+          "scope": "destination not read in this batch",
+          "read_id": null
+        },
+        {
+          "url": "https://www.marksdailyapple.com/p/collagen-vs-whey-comparison?utm_source=substack&utm_medium=email&utm_content=share&action=share",
+          "scope": "destination not read in this batch",
+          "read_id": null
+        },
+        {
+          "url": "https://marksdailyapple.com/p/definitive-guide-to-collagen-peptides-protein",
+          "scope": "destination not read in this batch",
+          "read_id": null
+        },
+        {
+          "url": "https://www.ncbi.nlm.nih.gov/pubmed/20093739",
+          "scope": "destination not read in this batch",
+          "read_id": null
+        },
+        {
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC436502/",
+          "scope": "destination not read in this batch",
+          "read_id": null
+        },
+        {
+          "url": "https://www.ncbi.nlm.nih.gov/pubmed/22293292",
+          "scope": "destination not read in this batch",
+          "read_id": null
+        },
+        {
+          "url": "https://www.ncbi.nlm.nih.gov/pubmed/22529837",
+          "scope": "destination not read in this batch",
+          "read_id": null
+        },
+        {
+          "url": "https://www.ncbi.nlm.nih.gov/pubmed/25948672",
+          "scope": "destination not read in this batch",
+          "read_id": null
+        },
+        {
+          "url": "https://www.ncbi.nlm.nih.gov/pubmed/26467133",
+          "scope": "destination not read in this batch",
+          "read_id": null
+        },
+        {
+          "url": "https://journals.plos.org/plosgenetics/article?id=10.1371%2Fjournal.pgen.1007633",
+          "scope": "destination not read in this batch",
+          "read_id": null
+        },
+        {
+          "url": "https://www.fasebj.org/doi/abs/10.1096/fasebj.25.1_supplement.528.2",
+          "scope": "destination not read in this batch",
+          "read_id": null
+        },
+        {
+          "url": "https://www.primalkitchen.com/products/primal-fuel-protein-powder-chocolate",
+          "scope": "destination not read in this batch",
+          "read_id": null
+        },
+        {
+          "url": "https://www.primalkitchen.com/collections/collagen-protein/products/collagen-peptides?utm_source=mda&utm_medium=blog&utm_campaign=collagenpeptides",
+          "scope": "destination not read in this batch",
+          "read_id": null
+        },
+        {
+          "url": "https://www.primalkitchen.com/pages/marks-daily-apple",
+          "scope": "destination not read in this batch",
+          "read_id": null
+        },
+        {
+          "url": "https://substackcdn.com/image/fetch/$s_!A9ah!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fad24100f-1d56-4815-a8e7-628dc3070d2b_1200x419.png",
+          "scope": "destination not read in this batch",
+          "read_id": null
+        }
+      ],
+      "images_not_visually_examined": 2,
+      "clinical_primary_studies_examined": 0,
+      "clinical_details": "Quantitative clinical recommendations/context remain in private critical notes; no clinical protocol or broth efficacy endorsed.",
+      "current_http_status": 200,
+      "http_returncode": 0,
+      "retrieved_utc": "2026-12-08T22:59:04.640016+00:00",
+      "effective_url": "https://www.marksdailyapple.com/p/collagen-vs-whey-comparison",
+      "old_index207": 93,
+      "old_html_sha256": "d5538b13b6fe9e9f71d4673fd39638a612eba0fe011a59929f58395afc2d95bf",
+      "old_txt_sha256": "c487b8ccfa3ee9887938ac194b29a4638f0ccf0f34550adbb30c6fbc782cec68",
+      "old_body_same_extractor_normalized_sha256": "aa6f34d8d4b6be1e4f7ecab5b1981d18e656bc138244240964bd9fa5df4ef415",
+      "same_normalized_body_as_old": true,
+      "same_HTML_as_old": false
+    },
+    {
+      "id": "R14",
+      "url": "https://www.marksdailyapple.com/p/colostrum-vs-collagen-which-one-should",
+      "kind": "current_version_revalidation_of_prior207",
+      "title": "Colostrum vs. Collagen: Which One Should You Take? | Mark's Daily Apple",
+      "html_sha256": "961e4a0864b9958b54be76a04593631f3aef7de438361e4b9cb70fee9f70e987",
+      "txt_sha256": "98fbfdf5c4fe8a77b6a182aa344a859d3961a2aedf90a88312f51ec776138c6e",
+      "normalized_body_sha256": "e22931e850ef207dbf699820e72791c9fbe0b89508f1b4b8b92852f5c026b5f3",
+      "full_read_ranges_inclusive": [
+        [
+          1,
+          47
+        ]
+      ],
+      "lines": 47,
+      "chars": 7132,
+      "observed_language": "English",
+      "reader": "agent B, not human",
+      "whole_available_selected_editorial_body_read": true,
+      "reading_payloads": [
+        {
+          "range": [
+            1,
+            47
+          ],
+          "payload_sha256_utf8": "39a005d5aa6a4ad24d971ba11b9d883a44ed7b695ad55581b16df98a84f6893b"
+        }
+      ],
+      "metadata": {
+        "meta_author": "Mark's Daily Apple",
+        "schema_authors": [
+          "Mark's Daily Apple"
+        ],
+        "datePublished_schema": "2026-10-01T01:01:25+00:00",
+        "dateModified_schema": "2026-10-01T01:01:25+00:00",
+        "article_published_meta": null,
+        "article_modified_meta": "2026-10-21T16:34:36.239Z",
+        "isAccessibleForFree": true,
+        "body_credit": "No separate personal byline found in body; first-person voice alone not substituted for metadata"
+      },
+      "summary_own_words": "Colostro, colágeno, whey e lactoferrina discutidos por mecanismo e opinião. Caldo, carnes gelatinosas e ensopados sem receita. Recomendação universal não é conclusão de ensaio deste lote.",
+      "links": [
+        {
+          "url": "https://substackcdn.com/image/fetch/$s_!pova!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F48877bae-e2bf-487e-af5e-c4f8cb2e205c_6048x4024.jpeg",
+          "scope": "destination not read in this batch",
+          "read_id": null
+        },
+        {
+          "url": "https://marksdailyapple.com/p/definitive-guide-to-collagen-peptides-protein",
+          "scope": "destination not read in this batch",
+          "read_id": null
+        },
+        {
+          "url": "https://www.marksdailyapple.com/p/colostrum-vs-collagen-which-one-should?utm_source=substack&utm_medium=email&utm_content=share&action=share",
+          "scope": "destination not read in this batch",
+          "read_id": null
+        },
+        {
+          "url": "https://marksdailyapple.com/p/questions-about-collagen-supplements",
+          "scope": "destination not read in this batch",
+          "read_id": null
+        },
+        {
+          "url": "https://www.primalkitchen.com/pages/marks-daily-apple",
+          "scope": "destination not read in this batch",
+          "read_id": null
+        },
+        {
+          "url": "https://www.marksdailyapple.com/?utm_source=substack&utm_medium=email&utm_content=share&action=share",
+          "scope": "destination not read in this batch",
+          "read_id": null
+        },
+        {
+          "url": "http://marksdailyapple.com",
+          "scope": "destination not read in this batch",
+          "read_id": null
+        }
+      ],
+      "images_not_visually_examined": 2,
+      "clinical_primary_studies_examined": 0,
+      "clinical_details": "Quantitative clinical recommendations/context remain in private critical notes; no clinical protocol or broth efficacy endorsed.",
+      "current_http_status": 200,
+      "http_returncode": 0,
+      "retrieved_utc": "2026-12-08T22:59:04.617622+00:00",
+      "effective_url": "https://www.marksdailyapple.com/p/colostrum-vs-collagen-which-one-should",
+      "old_index207": 1,
+      "old_html_sha256": "c1b41a13f4bf33a5704b659ba5d88f4d0e24f37d9522eec1e5a119e85b8fd66b",
+      "old_txt_sha256": "a2f200882fe09b7ec9c8f103593365fbb4ad36eedca590e25c23d442fff69317",
+      "old_body_same_extractor_normalized_sha256": "e22931e850ef207dbf699820e72791c9fbe0b89508f1b4b8b92852f5c026b5f3",
+      "same_normalized_body_as_old": true,
+      "same_HTML_as_old": false
+    },
+    {
+      "id": "R15",
+      "url": "https://www.marksdailyapple.com/p/the-definitive-guide-to-what-breaks-a-fast",
+      "kind": "current_version_revalidation_of_prior207",
+      "title": "The Definitive Guide To What Breaks a Fast",
+      "html_sha256": "27c054f81b0bb78dc79ea709cb37a0069513d1a58e4fb73d3eaaad763c8a253d",
+      "txt_sha256": "a9074e4e1c8ce33ae6ef782d05aeda80665853376bede2dc08a19442901d5fa4",
+      "normalized_body_sha256": "28d0a31155d37a838f66f8ec966f3e48554567f1b8d5821b691703ea9b012cbe",
+      "full_read_ranges_inclusive": [
+        [
+          1,
+          108
+        ]
+      ],
+      "lines": 108,
+      "chars": 12247,
+      "observed_language": "English",
+      "reader": "agent B, not human",
+      "whole_available_selected_editorial_body_read": true,
+      "reading_payloads": [
+        {
+          "range": [
+            1,
+            108
+          ],
+          "payload_sha256_utf8": "41e8cc99d1d120a577bbc011a7c0f2ed65bab62c8f261ddd2fc5c15d8dd1e1b3"
+        }
+      ],
+      "metadata": {
+        "meta_author": "Mark's Daily Apple",
+        "schema_authors": [
+          "Mark's Daily Apple"
+        ],
+        "datePublished_schema": "2019-04-03T12:00:00+00:00",
+        "dateModified_schema": "2019-04-03T12:00:00+00:00",
+        "article_published_meta": null,
+        "article_modified_meta": "2026-06-18T23:31:11.374Z",
+        "isAccessibleForFree": true,
+        "body_credit": "No separate personal byline found in body; first-person voice alone not substituted for metadata"
+      },
+      "summary_own_words": "Opiniões sobre jejum, caldo salgado e colágeno em café. A fonte admite baixa aplicabilidade de estudo animal; não oferece fórmula de caldo ou avaliação humana de autofagia.",
+      "links": [
+        {
+          "url": "https://www.marksdailyapple.com/p/do-supplements-break-a-fast",
+          "scope": "exact separate body read in this batch",
+          "read_id": "R16"
+        },
+        {
+          "url": "https://www.marksdailyapple.com/p/health-benefits-cinnamon",
+          "scope": "destination not read in this batch",
+          "read_id": null
+        },
+        {
+          "url": "https://www.marksdailyapple.com/?utm_source=substack&utm_medium=email&utm_content=share&action=share",
+          "scope": "destination not read in this batch",
+          "read_id": null
+        },
+        {
+          "url": "https://www.primalkitchen.com/pages/marks-daily-apple",
+          "scope": "destination not read in this batch",
+          "read_id": null
+        },
+        {
+          "url": "https://substackcdn.com/image/fetch/$s_!A9ah!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fad24100f-1d56-4815-a8e7-628dc3070d2b_1200x419.png",
+          "scope": "destination not read in this batch",
+          "read_id": null
+        }
+      ],
+      "images_not_visually_examined": 2,
+      "clinical_primary_studies_examined": 0,
+      "clinical_details": "Quantitative clinical recommendations/context remain in private critical notes; no clinical protocol or broth efficacy endorsed.",
+      "current_http_status": 200,
+      "http_returncode": 0,
+      "retrieved_utc": "2026-12-08T22:59:04.815398+00:00",
+      "effective_url": "https://www.marksdailyapple.com/p/the-definitive-guide-to-what-breaks-a-fast",
+      "old_index207": 101,
+      "old_html_sha256": "0d6b77ab6a7642898997f79dd6c989662d277f45422e0acefba2286f4aa79f52",
+      "old_txt_sha256": "ae1e3e6001506cbc52c690da91c64260ae8369d0d2e61679ef043322217383ab",
+      "old_body_same_extractor_normalized_sha256": "28d0a31155d37a838f66f8ec966f3e48554567f1b8d5821b691703ea9b012cbe",
+      "same_normalized_body_as_old": true,
+      "same_HTML_as_old": false
+    },
+    {
+      "id": "R16",
+      "url": "https://www.marksdailyapple.com/p/do-supplements-break-a-fast",
+      "kind": "current_version_revalidation_of_prior207",
+      "title": "What Breaks a Fast: Supplement Edition",
+      "html_sha256": "4a9cae3ef7e35102264a9f8971681e96e318beeab83b879127ff97d809d311a0",
+      "txt_sha256": "842895da15023f6d969dab0fb63cc24fefffd50aac19e50a015af5c1e2d27960",
+      "normalized_body_sha256": "1cf3e3cdffee486020d4664bf4bf0e43be12fc7264ffe3e9b25c0252f3683e80",
+      "full_read_ranges_inclusive": [
+        [
+          1,
+          58
+        ]
+      ],
+      "lines": 58,
+      "chars": 6571,
+      "observed_language": "English",
+      "reader": "agent B, not human",
+      "whole_available_selected_editorial_body_read": true,
+      "reading_payloads": [
+        {
+          "range": [
+            1,
+            58
+          ],
+          "payload_sha256_utf8": "a6c9da92462ba7cf961e94813374345faf99b7795dd0d397ee957697e6c5b0ce"
+        }
+      ],
+      "metadata": {
+        "meta_author": "Mark's Daily Apple",
+        "schema_authors": [
+          "Mark's Daily Apple"
+        ],
+        "datePublished_schema": "2019-04-17T12:00:00+00:00",
+        "dateModified_schema": "2019-04-17T12:00:00+00:00",
+        "article_published_meta": null,
+        "article_modified_meta": "2026-06-19T21:47:15.945Z",
+        "isAccessibleForFree": true,
+        "body_credit": "No separate personal byline found in body; first-person voice alone not substituted for metadata"
+      },
+      "summary_own_words": "Suplementos e jejum; composição hipotética de gummies sem produto identificado ou receita. Colágeno no café é exemplo sem dose culinária, não ensaio.",
+      "links": [
+        {
+          "url": "https://marksdailyapple.substack.com/p/the-definitive-guide-to-what-breaks-a-fast",
+          "scope": "destination not read in this batch",
+          "read_id": null
+        },
+        {
+          "url": "https://www.primalkitchen.com/pages/marks-daily-apple",
+          "scope": "destination not read in this batch",
+          "read_id": null
+        },
+        {
+          "url": "https://www.marksdailyapple.com/?utm_source=substack&utm_medium=email&utm_content=share&action=share",
+          "scope": "destination not read in this batch",
+          "read_id": null
+        },
+        {
+          "url": "https://substackcdn.com/image/fetch/$s_!A9ah!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fad24100f-1d56-4815-a8e7-628dc3070d2b_1200x419.png",
+          "scope": "destination not read in this batch",
+          "read_id": null
+        }
+      ],
+      "images_not_visually_examined": 2,
+      "clinical_primary_studies_examined": 0,
+      "clinical_details": "Quantitative clinical recommendations/context remain in private critical notes; no clinical protocol or broth efficacy endorsed.",
+      "current_http_status": 200,
+      "http_returncode": 0,
+      "retrieved_utc": "2026-12-08T22:59:05.014110+00:00",
+      "effective_url": "https://www.marksdailyapple.com/p/do-supplements-break-a-fast",
+      "old_index207": 100,
+      "old_html_sha256": "8813d38dec56f3d03244972803e5db04bd7a91c602235b63e93fa971b1cfef8c",
+      "old_txt_sha256": "cce2e79f0fee1355bcd132e02f838f8428af51003bc69d7bad04bce32ed1a237",
+      "old_body_same_extractor_normalized_sha256": "1cf3e3cdffee486020d4664bf4bf0e43be12fc7264ffe3e9b25c0252f3683e80",
+      "same_normalized_body_as_old": true,
+      "same_HTML_as_old": false
+    },
+    {
+      "id": "R17",
+      "url": "https://www.marksdailyapple.com/p/does-coffee-break-a-fast",
+      "kind": "current_version_revalidation_of_prior207",
+      "title": "Can You Drink Coffee While Fasting? | Mark's Daily Apple",
+      "html_sha256": "9eacf84c568235908726cf72fd3536056ad862764b71fae8138ca34bec2a4b8d",
+      "txt_sha256": "032a42fd17b7537e10e960ffc02e820004c42140455d92a90aea8d94c385c997",
+      "normalized_body_sha256": "53abd15caebb00ca2592b4fd126dfab2852c8bcf428e843212f4f3c451d3c68c",
+      "full_read_ranges_inclusive": [
+        [
+          1,
+          61
+        ]
+      ],
+      "lines": 61,
+      "chars": 8875,
+      "observed_language": "English",
+      "reader": "agent B, not human",
+      "whole_available_selected_editorial_body_read": true,
+      "reading_payloads": [
+        {
+          "range": [
+            1,
+            61
+          ],
+          "payload_sha256_utf8": "a48e78fbabedefc66ae419a7cb9868c04136a8c7169c760c85891a2e9586decb"
+        }
+      ],
+      "metadata": {
+        "meta_author": "Mark's Daily Apple",
+        "schema_authors": [
+          "Mark's Daily Apple"
+        ],
+        "datePublished_schema": "2018-04-24T12:00:00+00:00",
+        "dateModified_schema": "2018-04-24T12:00:00+00:00",
+        "article_published_meta": null,
+        "article_modified_meta": "2026-07-30T00:31:44.906Z",
+        "isAccessibleForFree": true,
+        "body_credit": "No separate personal byline found in body; first-person voice alone not substituted for metadata"
+      },
+      "summary_own_words": "Café com colágeno em discussão de jejum, sem dose ou método próprios para o colágeno. Outros aditivos aparecem separadamente: stevia/monk fruit sem doses e exemplos com unidades para creme/cacau. Alegações causais e limiar humano incerto permanecem opinião editorial, sem referências primárias abertas.",
+      "links": [
+        {
+          "url": "https://substackcdn.com/image/fetch/$s_!xv9z!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F39d54ba8-7dcb-4a5b-a59d-b0ac899185f3_1280x883.webp",
+          "scope": "destination not read in this batch",
+          "read_id": null
+        },
+        {
+          "url": "https://www.marksdailyapple.com/p/does-coffee-break-a-fast?utm_source=substack&utm_medium=email&utm_content=share&action=share",
+          "scope": "destination not read in this batch",
+          "read_id": null
+        },
+        {
+          "url": "https://www.primalkitchen.com/collections/collagen-protein",
+          "scope": "destination not read in this batch",
+          "read_id": null
+        },
+        {
+          "url": "https://www.marksdailyapple.com/p/definitive-guide-to-collagen-peptides-protein",
+          "scope": "exact separate body read in this batch",
+          "read_id": "R08"
+        },
+        {
+          "url": "https://www.marksdailyapple.com/p/the-definitive-guide-to-what-breaks-a-fast",
+          "scope": "exact separate body read in this batch",
+          "read_id": "R15"
+        },
+        {
+          "url": "https://www.marksdailyapple.com/p/do-supplements-break-a-fast",
+          "scope": "exact separate body read in this batch",
+          "read_id": "R16"
+        },
+        {
+          "url": "https://www.primalkitchen.com/pages/marks-daily-apple",
+          "scope": "destination not read in this batch",
+          "read_id": null
+        },
+        {
+          "url": "https://www.marksdailyapple.com/?utm_source=substack&utm_medium=email&utm_content=share&action=share",
+          "scope": "destination not read in this batch",
+          "read_id": null
+        },
+        {
+          "url": "https://substackcdn.com/image/fetch/$s_!A9ah!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fad24100f-1d56-4815-a8e7-628dc3070d2b_1200x419.png",
+          "scope": "destination not read in this batch",
+          "read_id": null
+        }
+      ],
+      "images_not_visually_examined": 2,
+      "clinical_primary_studies_examined": 0,
+      "clinical_details": "Quantitative clinical recommendations/context remain in private critical notes; no clinical protocol or broth efficacy endorsed.",
+      "current_http_status": 200,
+      "http_returncode": 0,
+      "retrieved_utc": "2026-12-08T22:59:05.014002+00:00",
+      "effective_url": "https://www.marksdailyapple.com/p/does-coffee-break-a-fast",
+      "old_index207": 111,
+      "old_html_sha256": "20b575d83ea148bd3b7da93c85dc6f83342631635b110fa72decbea23ccc7d5d",
+      "old_txt_sha256": "85ac7b7b5eb3de8768ceb77c17c1fa801a08ed146dd892889b127112460c744f",
+      "old_body_same_extractor_normalized_sha256": "53abd15caebb00ca2592b4fd126dfab2852c8bcf428e843212f4f3c451d3c68c",
+      "same_normalized_body_as_old": true,
+      "same_HTML_as_old": false
+    }
+  ]
+}

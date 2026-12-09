@@ -1,0 +1,1682 @@
+{
+  "scope": "Four justified whole-file repair ASR versions of existing ES20d GUIDs, separate from original_v3 exact full reading proofs. No listening. Not a newGUID or base435 increment.",
+  "fixed_catalog_sha256": "6a350d6d38696eb8fb17142f9a18b70d38578e869189858447d8fbdd0a8e0b76",
+  "original20d_manifest_sha256": "3fff53647171d7f0e427514b13c0168af03d2d542f387c82e5267cbf5493edbc",
+  "counts": {
+    "new_versions_outside435": 4,
+    "new_GUIDs": 0,
+    "original_files_rechecked": 16,
+    "whole_new_texts_read": 4,
+    "lines": 1298,
+    "chars": 200390,
+    "display_units": 16
+  },
+  "model": "parakeet-redux",
+  "model_reason": "Cached multilingual parakeet-redux materially improved160/161 and prior culinary repairs; flags validated by actual prior runs.",
+  "no_audio_cuts": true,
+  "one_heavy_execution_at_a_time": true,
+  "no_Git_or_wiki_publication": true,
+  "primary_studies_or_nutrient_assays_examined": 0,
+  "items": [
+    {
+      "episode": 121,
+      "guid": "ca64638b-b1a1-4680-9b80-8b23f0032e81",
+      "version": "repair_culinary20d_redux_raw_120s_2s_2026-12-08",
+      "new_GUID": false,
+      "rss": {
+        "guid": "ca64638b-b1a1-4680-9b80-8b23f0032e81",
+        "title": "121: La revolución de la manteca con Galia Kleiman, de la Cocina de Galia",
+        "author": "Fundacion Weston A. Price con Alberto Medina y Anette Ruiz",
+        "pubDate": "Wed, 13 Aug 2025 09:00:00 +0000",
+        "page": "https://sabiastradiciones.libsyn.com/121-la-revolucin-de-la-manteca-con-galia-kleiman-de-la-cocina-de-galia",
+        "media": "https://traffic.libsyn.com/secure/sabiastradiciones/Ep._121_-_Galia_Manteca.mp3?dest-id=863873",
+        "duration": "54:05",
+        "length": "43254837"
+      },
+      "identity_sha256_utf8": {
+        "guid": "4c49ceb5980ee2534757632f8d14578a1c4a2f10083e93fdf089113a14195eee",
+        "page_url": "5723f33eab51520fb178dc8191352f9afd7f9398ea08ee596e385b47177df6b0",
+        "media_url": "77a09b7b23747886eab95d8b632e1debd4937c7f7454214027f3475806168872"
+      },
+      "original_version": "original_v3",
+      "original_four_files": {
+        "txt": {
+          "file_basename": "es-121.txt",
+          "sha256": "a7e7243f1d86dd62622d198011eb5ee317d06d0301463c9179d8d190136e6700",
+          "bytes": 43116
+        },
+        "mp3": {
+          "file_basename": "es-121.mp3",
+          "sha256": "974fa361a3e25aa8f83bcf9172c78830bdbe4424c881439f51be255fcd3c1e6d",
+          "bytes": 43254837
+        },
+        "log": {
+          "file_basename": "es-121.log",
+          "sha256": "d8aaf896a8070a0f4a10d0975752e417ff58f05447c2436dc1cb0cdc6337d13f",
+          "bytes": 943
+        },
+        "verified": {
+          "file_basename": "es-121.verified.json",
+          "sha256": "fd40e5621c398866b9dd1f8525c76c3c038b04179d06e717cb7b728ed3136956",
+          "bytes": 442
+        }
+      },
+      "original_exact_full_proof": {
+        "package": "leitura-es-proximos20d-A-2026-12-08",
+        "record": "ES20D13.json",
+        "sha256": "7d40bc8d8d118e708d5f2fad0f2c381fc076d305a5587b9b08568ee808f95695",
+        "manifest_sha256": "3fff53647171d7f0e427514b13c0168af03d2d542f387c82e5267cbf5493edbc"
+      },
+      "source_metadata_sha256": {
+        "rss": "35b873badf5f5eb6a311b5f6d04c68e995066b99af3515fec0dc346c59f0efd5",
+        "audio_catalogue": "d16de80bc4063d0ae5f81eccd62d22568faaa96340e278cc6e3fb53f9104a3e6"
+      },
+      "diagnosis_before_generation": {
+        "material_defect": "Método de derretimento de gordura perde ligação água/pedaços/fogo/tempo emL166–168, com salto36:08→37:08; instrução térmica literal18°C conflita com discussão200/182a188. Não corrigir18→180antes de nova prova.",
+        "original_ranges": [
+          {
+            "range_inclusive": [
+              163,
+              169
+            ],
+            "numbered_payload_sha256_utf8": "e14f27fe94d54077059ec7479796b456a381776f715cec008f5e89fdade77d36",
+            "first_line_timestamp": "00:34:40",
+            "last_line_timestamp": "00:37:08"
+          },
+          {
+            "range_inclusive": [
+              209,
+              215
+            ],
+            "numbered_payload_sha256_utf8": "9ed0ef7ba8fdd5c076d5f234a80f5c2ad2dc791d0120d39b0796e02758191a51",
+            "first_line_timestamp": "00:47:07",
+            "last_line_timestamp": "00:47:57"
+          }
+        ],
+        "diagnostic_tool_chunk": "38beef",
+        "absence_alone_not_reason": true
+      },
+      "ffprobe": {
+        "argv_paths_redacted": [
+          "ffprobe",
+          "-v",
+          "error",
+          "-show_format",
+          "-show_streams",
+          "-of",
+          "json",
+          "<input:es-121.mp3>"
+        ],
+        "returncode": 0,
+        "duration_seconds": 3244.540839,
+        "record_basename": "es-121.ffprobe.json",
+        "sha256": "d7c0ae68de216a9ae4d975a3fba8cfed52c486fc231e75015c1b4f21180080d5",
+        "audio_streams": [
+          {
+            "codec_name": "mp3",
+            "sample_rate": "44100",
+            "channels": 2
+          }
+        ]
+      },
+      "actual_run": {
+        "record_basename": "es-121.run.json",
+        "record_sha256": "4891fa37c4c0870f6c5885480e3334507a323a80eedd3becc50dcb24c9112ec0",
+        "argv_paths_redacted": [
+          "fscript",
+          "<input:es-121.mp3>",
+          "<output:es-121-redux-raw.txt>",
+          "--text",
+          "--raw",
+          "--local",
+          "--model",
+          "parakeet-redux",
+          "--device",
+          "auto",
+          "--chunk",
+          "120",
+          "--overlap",
+          "2"
+        ],
+        "argv_note": "All non-path tokens/argument order are actual. Exact absolute paths remain only in the hashed private run record, not reconstructed or published.",
+        "actual_flags_in_order": [
+          "--text",
+          "--raw",
+          "--local",
+          "--model",
+          "parakeet-redux",
+          "--device",
+          "auto",
+          "--chunk",
+          "120",
+          "--overlap",
+          "2"
+        ],
+        "environment_overrides": {
+          "HF_HUB_OFFLINE": "1",
+          "TRANSFORMERS_OFFLINE": "1",
+          "UV_OFFLINE": "1"
+        },
+        "start_utc": "2026-12-08T23:09:39.574196+00:00",
+        "end_utc": "2026-12-08T23:11:50.387514+00:00",
+        "wall_seconds": 130.81284695817158,
+        "returncode": 0,
+        "whole_file": true,
+        "duration_ceiling_or_cut": false,
+        "declared_chunks": [
+          "28"
+        ],
+        "completed_chunk_messages": [
+          [
+            "1",
+            "28"
+          ],
+          [
+            "2",
+            "28"
+          ],
+          [
+            "3",
+            "28"
+          ],
+          [
+            "4",
+            "28"
+          ],
+          [
+            "5",
+            "28"
+          ],
+          [
+            "6",
+            "28"
+          ],
+          [
+            "7",
+            "28"
+          ],
+          [
+            "8",
+            "28"
+          ],
+          [
+            "9",
+            "28"
+          ],
+          [
+            "10",
+            "28"
+          ],
+          [
+            "11",
+            "28"
+          ],
+          [
+            "12",
+            "28"
+          ],
+          [
+            "13",
+            "28"
+          ],
+          [
+            "14",
+            "28"
+          ],
+          [
+            "15",
+            "28"
+          ],
+          [
+            "16",
+            "28"
+          ],
+          [
+            "17",
+            "28"
+          ],
+          [
+            "18",
+            "28"
+          ],
+          [
+            "19",
+            "28"
+          ],
+          [
+            "20",
+            "28"
+          ],
+          [
+            "21",
+            "28"
+          ],
+          [
+            "22",
+            "28"
+          ],
+          [
+            "23",
+            "28"
+          ],
+          [
+            "24",
+            "28"
+          ],
+          [
+            "25",
+            "28"
+          ],
+          [
+            "26",
+            "28"
+          ],
+          [
+            "27",
+            "28"
+          ],
+          [
+            "28",
+            "28"
+          ]
+        ],
+        "completion_messages": [
+          "28"
+        ],
+        "last_observed_completed_chunk": [
+          "28",
+          "28"
+        ],
+        "stdout_log": {
+          "file": "es-121.stdout.log",
+          "sha256": "1f785435b7aa3c02a814f7b98aed9214130fc8679d4bb0d91979853d097c4469",
+          "bytes": 163
+        },
+        "stderr_log": {
+          "file": "es-121.stderr.log",
+          "sha256": "2f73d290501a331c80205e519941100d466c52736b9285fcb777ddb02a91f991",
+          "bytes": 1124
+        },
+        "prior_terminal_failed_attempts": [],
+        "restarts_due_timeout": 0
+      },
+      "new_txt": {
+        "file": "es-121-redux-raw.txt",
+        "sha256": "6cd867a57e9877f960b4fdf405fc89bb73a3d750b333dbfde9757628980a2597",
+        "bytes": 47016,
+        "lines": 299,
+        "chars": 46365
+      },
+      "actual_language": "Spanish predominant with minor localized ASR noise",
+      "observed_language_notes": "Espanhol predominante muito mais legível; alguns nomes e termos distorcidos/regressões de timestamps, sem escuta.",
+      "whole_available_new_asr_read": true,
+      "read_ranges_inclusive": [
+        [
+          1,
+          299
+        ]
+      ],
+      "display_units": [
+        {
+          "local_label": "EP121-REDUX-U1",
+          "range_inclusive": [
+            1,
+            93
+          ],
+          "numbered_payload_sha256_utf8": "917eaca045e97b8fa5df8b6f0191f213de78f9cb7ed8cde3909fb25f89767bee",
+          "provider_chunk_id": "af75ec",
+          "actually_displayed_untruncated_and_read": true
+        },
+        {
+          "local_label": "EP121-REDUX-U2",
+          "range_inclusive": [
+            94,
+            189
+          ],
+          "numbered_payload_sha256_utf8": "96ff812169a79cf7a5457d06888502c08395d3c3dd89cc9c8f903c3b325cda0c",
+          "provider_chunk_id": "586e9f",
+          "actually_displayed_untruncated_and_read": true
+        },
+        {
+          "local_label": "EP121-REDUX-U3",
+          "range_inclusive": [
+            190,
+            294
+          ],
+          "numbered_payload_sha256_utf8": "e1a51db8343542308b2a51fd96ed3eb12117192bbd27b647cd253a0b6206ee89",
+          "provider_chunk_id": "e1fd11",
+          "actually_displayed_untruncated_and_read": true
+        },
+        {
+          "local_label": "EP121-REDUX-U4",
+          "range_inclusive": [
+            295,
+            299
+          ],
+          "numbered_payload_sha256_utf8": "3fa2335ad1f17a10d5284dc9559716b43c552ff9ea3c61b9e00d7bb91dcee195",
+          "provider_chunk_id": "50f3ab",
+          "actually_displayed_untruncated_and_read": true
+        }
+      ],
+      "first_timestamp_text": "00:00:01",
+      "last_timestamp_text": "00:53:56",
+      "timestamp_regressions": 2,
+      "gaps_over120s_between_start_markers": [],
+      "gap_note": "Start-marker interval is not by itself proof of an audio omission; utterance timing/noise must remain uncertain.",
+      "proof": {
+        "reader": "delegated_agent",
+        "record_basename": "EP121-redux.json",
+        "record_sha256": "c09bf33cc2535a6ef3d9878e007904555421db2d9253c11615b3e03bd41f967d",
+        "manifest_sha256": "839d505f539d2176db393ac8f728fa15de5e63a40af9386b6fc8a1b73b267ab4",
+        "listening": false,
+        "reading_transferred_from_other_version": false,
+        "discarded_truncated_attempts": []
+      },
+      "summary_own_words": "História/uso de banha, gordura animal e indústria, renderização, bisquets e batatas fritas; alegações nutritivas e tópicas.",
+      "culinary_own_words": "Recupera a função/seqüência da água para derreter sem fritar, coar com colher e metal OU manta de cielo, variante lenta sem água e sólidos dourados. Bisquetsmantêm2tazasfarinha/6cucharadasbanha/1tazaleite;forno/fermentossemmedidas. Novo parâmetro180/tantosdiverge de18°Coriginal sem corrigi-lo.",
+      "preparations": [
+        {
+          "preparo": "Derreter banha/sebo com água",
+          "classe": "método culinário parcial recuperado; resfriamento/conservação críticos",
+          "localizador": "L177–205/33:40–38:32",
+          "ingredientes_medidas": "Gordura suína OU bovina, abdominal/visceral ou outros pedaços; retirar fáscia/nervos/partes não gordurosas e picar cubinhos OU moer. Água sem volume: fala em encher panela de águaL194, não proporção numérica.",
+          "metodo_tempo_rendimento": "Pequena quantidade em panela de ferro fundido/fundo grosso: gordura+água, derreter lentamente sem fritar; gordura sobe, colher da superfície quando toda derretida; coar em metal muito fino OU manta de cielo. Transferir para metal OU vidro temperado, evitando plástico segundo a fala. Sem potência/temperatura/tempo do derretimento ou rendimento.",
+          "variantes_limites": "Recupera função da água e coagem em pano antes perdida. Esfriar em ambiente quase um dia e tampar/refrigerar é relato, não protocolo sanitário; proteger luz/oxigênio, barro fresco/escuro histórico sem validade. Porco por mais6mesesL142é autonomia familiar, não validade do pote."
+        },
+        {
+          "preparo": "Variante panela lenta e cracklings",
+          "classe": "método culinário parcial recuperado",
+          "localizador": "L206–208/38:41–38:55",
+          "ingredientes_medidas": "Panela cheia de pedacinhos de gordura sem massa; SEMágua nesta variante.",
+          "metodo_tempo_rendimento": "Temperatura muito baixa por muito tempo até toda gordura líquida, coar; sólidos remanescentes podem continuar fritando até dourar, virando chicharroncito. Sem ajuste numérico/tempo/rendimento.",
+          "variantes_limites": "Maior quantidade é motivo da variante, não rendimento. Novo texto recupera fim de frase dos sólidos, sem inserir forno ou temperatura."
+        },
+        {
+          "preparo": "Bisquets de banha fria",
+          "classe": "receita adjacente parcial; medidas completas disponíveis",
+          "localizador": "L228–239/43:13–44:57",
+          "ingredientes_medidas": "2tazas de farinha de trigo orgânica para todo uso OU farinha sem glúten sem conversão; bicarbonato, fermento em pó sem alumínio e sal SEMdoses;6cucharadas de banha bem fria;1taza de leite OU leite misturado com kefir, sem proporção; banha derretida para pincelar, sem dose.",
+          "metodo_tempo_rendimento": "Misturar farinha, banha bem fria e demais ingredientes, formar massa; fazer bolinhas em bandeja de muffins OU bandeja estendida/cortar círculos com molde. Assar, sem temperatura/tempo/tamanho/espessura/rendimento. Gordura fria em grumos é explicação de camadas.",
+          "variantes_limites": "Massa madre citada como possibilidadeL230sem dosagem/receita/conversão; sem glúten não implica baixo amido/lowcarb. Ausências de fermentos/forno persistem legítimas no bloco legível."
+        },
+        {
+          "preparo": "Batatas em duas frituras e temperaturas alegadas",
+          "classe": "técnica parcial; números ASR divergentes entre versões",
+          "localizador": "L239–259/44:57–48:20",
+          "ingredientes_medidas": "Batatas; banha suína OU sebo bovino OU gordura de pato, sem massas, corte, sal ou proporção.",
+          "metodo_tempo_rendimento": "Fritar uma vez, retirar ainda não completamente fritas, escorrer pouco e retornar para segunda fritura; sem tempo/temperatura operacional/rendimento. Pontos de fumaça alegados: sebo cerca200grauscentígradosL250;banha182a188L251sem escala repetida; pato cerca200L257sem escala repetida.",
+          "variantes_limites": "NovoL254–255diz menos de180 / tantos grados centígrados, notação fragmentada preservada, não simplesmente menos180°Cexato. Originalv3L214diz18°Ce fica intacto. Isto é diferença entre ASRs, sem escuta/rótulo/ensaio para validar temperatura ou fumaça."
+        },
+        {
+          "preparo": "Usos de banha em massas/conservação",
+          "classe": "menções culinárias/históricas sem fórmulas",
+          "localizador": "L31–50;105–106;142–150;241–246;269–277",
+          "ingredientes_medidas": "Tamales massa de milho+banha, doces OU salgados; chalupas/fritura de massa de milho; tortillas de farinha trigo+banha; confeitaria. Recobrir embutidos/conservar carne/uso em queijo históricos. Manteiga de cacau alternativa histórica; frango/peru/bovino e manteiga do leite como fontes sem fórmulas próprias.",
+          "metodo_tempo_rendimento": "Não há preparo completo de massas/recheios, açúcar dosado, temperatura/tempo, cura ou rendimento. Memória McDonalds até1990é história alegada, não receita.",
+          "variantes_limites": "Conservação de carne/queijo sem controle não vira protocolo; gorduras de outros animais não herdam método como prova de receita própria."
+        },
+        {
+          "preparo": "Produtos de caldo de ossos e fermentos",
+          "classe": "propaganda comercial sem fórmula",
+          "localizador": "L11/01:37",
+          "ingredientes_medidas": "Caldo de ossos e fermentos anunciados como produtos de marca, sem ingredientes/medidas/rótulo.",
+          "metodo_tempo_rendimento": "Nenhuma produção, diluição, método, tempo/temperatura ou rendimento de caldo/fermento.",
+          "variantes_limites": "Não ensaio de colágeno, dose de nutrientes ou prova de propriedades funcionais; não promover anúncio a receita."
+        },
+        {
+          "preparo": "Unguentos/sabão/humectante e exposição solar",
+          "classe": "cosmética/clínica crítica, não ficha alimentar operacional",
+          "localizador": "L33–35;52–71/08:58–12:51;L209–227/39:33–43:04",
+          "ingredientes_medidas": "Banha suína/sebo bovino como base; plantago/ASRoyantén OUcalêndula em unguentos, sem dose; manteiga de cacau/óleo de coco como alternativas de sabão/veículo sem receita.",
+          "metodo_tempo_rendimento": "Uso tópico e relatos familiares de sol, sem preparo de produto, tempo, concentração, fator proteção ou ensaio clínico. Noveanos é duração de produzir umectante, não validade.",
+          "variantes_limites": "Não fitoterapia oral/receita culinária, orientação de abandonar protetor solar ou eficácia/toxicidade comprovada. Identificação vegetal não validada."
+        }
+      ],
+      "ads_and_outro": "L2–5sorteio de livro Sano de Por Vida com mais80páginas/ganhadorEP123, sem abrir livro ou publicar contatos/endereço. L11marca caldo de ossos/fermentos e credenciais;L100EP22/110referidos sem transferir prova. L130–138pacote gratuito/folheto/doações/Salud10desconto10dólares. L284–299recursos/membresia/canais/aviso informativo, sem contatos/casos privados.",
+      "comparison_with_original_frozen_proof": [
+        {
+          "original": "original_v3L166–168/35:24–36:08 e salto para37:08, água/processo perdido",
+          "new": "ReduxL183–200/34:40–37:41recupera preparação da gordura, panela ferro/fundo grosso, água para derreter lentamente sem fritar, gordura superficial retirada com colher e coada em metal OU manta de cielo",
+          "resolution": "Melhoria material de relações/método, sem dose de água, tempo ou temperatura novos."
+        },
+        {
+          "original": "original_v3L180fimcracklingsruidoso",
+          "new": "ReduxL208/38:55distinguepanela lentaSEMágua/baixa por longo tempo e sólidos continuando a fritar até dourar",
+          "resolution": "Fim recuperado, sem números/técnica adicional inferidos."
+        },
+        {
+          "original": "original_v3L214menosde18grauscentígrados",
+          "new": "ReduxL254–255/47:36–47:43menosde180 seguido tantosgradoscentígrados",
+          "resolution": "Diferença ASR preservada literalmente; não corrigir frozen18°C, nem apresentar180como número exato sem a ressalva tantos."
+        },
+        {
+          "original": "original_v3biscuits2tazas/6cucharadas/1taza, faltavam fermentos/forno",
+          "new": "ReduxL234–239repete medidas e alternativas; bicarbonato/fermento/sal e forno ainda sem quantidade/temperatura/tempo",
+          "resolution": "Ausência de parâmetros persiste, sem completar receita."
+        }
+      ],
+      "evidence_and_uncertainties": [
+        "Nenhum estudo primário/laudo/rótulo/livro examinado; alegações nutritivas/benefícios/inocuidade ficam atribuídas.",
+        "L82–83 atribui 10 mil unidades de vitamina D por cucharada à banha de porcos criados ao ar livre, com sol e muita pastura/folhas verdes; não é valor geral de toda banha nem laudo examinado. L84 alega cem vezes o valor governamental e L85 alega 40 a 50% de monoinsaturados; não são composição medida neste QA ou doses recomendadas.",
+        "L254–255novo180/tantosgradoscentígrados permanece fragmentado; sebo200°Cé referência de fumaça alegada, não temperatura operacional validada.",
+        "Resfriar quaseumdiaemambienteL201e conserva em barroL205não são protocolo sanitário.",
+        "Ofertas infantis/sunscreen, fitoterapia/sabão/tópico separados criticamente;sem nomes privados/contatos emderivados.",
+        "Sem escuta; versão adicional do mesmoGUID, zeroGUIDnovo/base435incremento."
+      ]
+    },
+    {
+      "episode": 131,
+      "guid": "3e826ff7-4247-4e1b-8b4b-d18d14feae04",
+      "version": "repair_culinary20d_redux_raw_120s_2s_2026-12-08",
+      "new_GUID": false,
+      "rss": {
+        "guid": "3e826ff7-4247-4e1b-8b4b-d18d14feae04",
+        "title": "131: ¿Cuán seguros, efectivos o necesarios son los productos, drogas y procedimientos quirúrgicos para adelgazar? con el Dr. Diego Martínez Conde",
+        "author": "Fundación Weston A. Price con Alberto Medina y Anette Ruiz",
+        "pubDate": "Wed, 22 Oct 2025 09:00:00 +0000",
+        "page": "https://sabiastradiciones.libsyn.com/131-cun-seguros-efectivos-o-necesarios-son-los-productos-drogas-y-procedimientos-quirrgicos-para-adelgazar-con-el-dr-diego-martnez-conde",
+        "media": "https://traffic.libsyn.com/secure/sabiastradiciones/Ep._131-_Diego_Obesidad_Parte3.mp3?dest-id=863873",
+        "duration": "55:00",
+        "length": "43128495"
+      },
+      "identity_sha256_utf8": {
+        "guid": "e785262ea91c4669a6b1f87bf4b6225ee1846acb513b73c6aa607e0b07856bc5",
+        "page_url": "1575c1c8cfdb1c7ada56a13e7fed0dbbc4d2f06fa9330c14d6d42f275988c807",
+        "media_url": "87ac3510757f8e6c32c8b6c40be39d9ca8b75e96743cc6482ddb65d2683648ab"
+      },
+      "original_version": "original_v3",
+      "original_four_files": {
+        "txt": {
+          "file_basename": "es-131.txt",
+          "sha256": "2293c9639b3def7c2bb687461f1da97f69508566185b35649fd7fdf25b8c5ddc",
+          "bytes": 42007
+        },
+        "mp3": {
+          "file_basename": "es-131.mp3",
+          "sha256": "99b088e98ba66e97145be67be19530b36858063d4beaeb49fdc9ce8213027c68",
+          "bytes": 43128495
+        },
+        "log": {
+          "file_basename": "es-131.log",
+          "sha256": "53ad95a1c9db0392069d9d609dc60c819a40b4c3625149457eef29e4bf3aa5a5",
+          "bytes": 943
+        },
+        "verified": {
+          "file_basename": "es-131.verified.json",
+          "sha256": "958d001f88f07197a2192f256971f42ec73341975e7a04c1de863da9fda9c3ca",
+          "bytes": 583
+        }
+      },
+      "original_exact_full_proof": {
+        "package": "leitura-es-proximos20d-A-2026-12-08",
+        "record": "ES20D03.json",
+        "sha256": "04a7d05e833ce92972c9e746586ba4fb373592f273f70a05545884a0bed928a7",
+        "manifest_sha256": "3fff53647171d7f0e427514b13c0168af03d2d542f387c82e5267cbf5493edbc"
+      },
+      "source_metadata_sha256": {
+        "rss": "35b873badf5f5eb6a311b5f6d04c68e995066b99af3515fec0dc346c59f0efd5",
+        "audio_catalogue": "d16de80bc4063d0ae5f81eccd62d22568faaa96340e278cc6e3fb53f9104a3e6"
+      },
+      "diagnosis_before_generation": {
+        "material_defect": "Exemplo comercial de proteína lista res/cacao/café/maltilol/stevia e afirma três ingredientes, impedindo determinar lista; relações proteína/carboidrato/insulina se perdem em inglês desconexo. Não é ausência legítima de dose, nem exame de rótulo.",
+        "original_ranges": [
+          {
+            "range_inclusive": [
+              113,
+              119
+            ],
+            "numbered_payload_sha256_utf8": "961d55ce4564cf277c51703d957a7d4ad7dc7b00e7f4005d9545e190ca524fb7",
+            "first_line_timestamp": "00:14:09",
+            "last_line_timestamp": "00:14:39"
+          },
+          {
+            "range_inclusive": [
+              128,
+              132
+            ],
+            "numbered_payload_sha256_utf8": "2eb00fcd30dcbb8f90521531151be770673b60f659ebe7195b6bde12e410c694",
+            "first_line_timestamp": "00:15:54",
+            "last_line_timestamp": "00:17:20"
+          }
+        ],
+        "diagnostic_tool_chunk": "38beef",
+        "absence_alone_not_reason": true
+      },
+      "ffprobe": {
+        "argv_paths_redacted": [
+          "ffprobe",
+          "-v",
+          "error",
+          "-show_format",
+          "-show_streams",
+          "-of",
+          "json",
+          "<input:es-131.mp3>"
+        ],
+        "returncode": 0,
+        "duration_seconds": 3299.479274,
+        "record_basename": "es-131.ffprobe.json",
+        "sha256": "896602c41fbbe8c71121c198093d432b5961b3f8036555d4906a6e16f05074a5",
+        "audio_streams": [
+          {
+            "codec_name": "mp3",
+            "sample_rate": "44100",
+            "channels": 2
+          }
+        ]
+      },
+      "actual_run": {
+        "record_basename": "es-131.run.json",
+        "record_sha256": "2e49ca7a921426715508afe8536e869455022f198925c000e92cd642d46fb992",
+        "argv_paths_redacted": [
+          "fscript",
+          "<input:es-131.mp3>",
+          "<output:es-131-redux-raw.txt>",
+          "--text",
+          "--raw",
+          "--local",
+          "--model",
+          "parakeet-redux",
+          "--device",
+          "auto",
+          "--chunk",
+          "120",
+          "--overlap",
+          "2"
+        ],
+        "argv_note": "All non-path tokens/argument order are actual. Exact absolute paths remain only in the hashed private run record, not reconstructed or published.",
+        "actual_flags_in_order": [
+          "--text",
+          "--raw",
+          "--local",
+          "--model",
+          "parakeet-redux",
+          "--device",
+          "auto",
+          "--chunk",
+          "120",
+          "--overlap",
+          "2"
+        ],
+        "environment_overrides": {
+          "HF_HUB_OFFLINE": "1",
+          "TRANSFORMERS_OFFLINE": "1",
+          "UV_OFFLINE": "1"
+        },
+        "start_utc": "2026-12-08T23:12:02.157376+00:00",
+        "end_utc": "2026-12-08T23:14:06.493682+00:00",
+        "wall_seconds": 124.33586362516508,
+        "returncode": 0,
+        "whole_file": true,
+        "duration_ceiling_or_cut": false,
+        "declared_chunks": [
+          "28"
+        ],
+        "completed_chunk_messages": [
+          [
+            "1",
+            "28"
+          ],
+          [
+            "2",
+            "28"
+          ],
+          [
+            "3",
+            "28"
+          ],
+          [
+            "4",
+            "28"
+          ],
+          [
+            "5",
+            "28"
+          ],
+          [
+            "6",
+            "28"
+          ],
+          [
+            "7",
+            "28"
+          ],
+          [
+            "8",
+            "28"
+          ],
+          [
+            "9",
+            "28"
+          ],
+          [
+            "10",
+            "28"
+          ],
+          [
+            "11",
+            "28"
+          ],
+          [
+            "12",
+            "28"
+          ],
+          [
+            "13",
+            "28"
+          ],
+          [
+            "14",
+            "28"
+          ],
+          [
+            "15",
+            "28"
+          ],
+          [
+            "16",
+            "28"
+          ],
+          [
+            "17",
+            "28"
+          ],
+          [
+            "18",
+            "28"
+          ],
+          [
+            "19",
+            "28"
+          ],
+          [
+            "20",
+            "28"
+          ],
+          [
+            "21",
+            "28"
+          ],
+          [
+            "22",
+            "28"
+          ],
+          [
+            "23",
+            "28"
+          ],
+          [
+            "24",
+            "28"
+          ],
+          [
+            "25",
+            "28"
+          ],
+          [
+            "26",
+            "28"
+          ],
+          [
+            "27",
+            "28"
+          ],
+          [
+            "28",
+            "28"
+          ]
+        ],
+        "completion_messages": [
+          "28"
+        ],
+        "last_observed_completed_chunk": [
+          "28",
+          "28"
+        ],
+        "stdout_log": {
+          "file": "es-131.stdout.log",
+          "sha256": "8f2d3076c7dc842e367b5b16db1a8fbc28e62f58a6a160fa9f135e0620ffe316",
+          "bytes": 163
+        },
+        "stderr_log": {
+          "file": "es-131.stderr.log",
+          "sha256": "452b5f7c5243cdd1f817bc84aadb91e4719537b0108bae41b5886c0a90a2ed1b",
+          "bytes": 1124
+        },
+        "prior_terminal_failed_attempts": [],
+        "restarts_due_timeout": 0
+      },
+      "new_txt": {
+        "file": "es-131-redux-raw.txt",
+        "sha256": "b66b9ad3f98e109688473b7ebeac72e7e9705a62cb58635e747491873e5f1fb6",
+        "bytes": 53989,
+        "lines": 355,
+        "chars": 53033
+      },
+      "actual_language": "Spanish predominant with localized ASR noise",
+      "observed_language_notes": "Espanhol predominante após reparo; nomes comerciais/adoçantes, alguns termos clínicos e trechos ainda ruidosos. Sem escuta.",
+      "whole_available_new_asr_read": true,
+      "read_ranges_inclusive": [
+        [
+          1,
+          355
+        ]
+      ],
+      "display_units": [
+        {
+          "local_label": "EP131-REDUX-U1",
+          "range_inclusive": [
+            1,
+            104
+          ],
+          "numbered_payload_sha256_utf8": "583e17f1a1afa460d47e220f61cb4d7e02aff5646b136bc7151fa651ba7b8c77",
+          "provider_chunk_id": "c7010f",
+          "actually_displayed_untruncated_and_read": true
+        },
+        {
+          "local_label": "EP131-REDUX-U2",
+          "range_inclusive": [
+            105,
+            197
+          ],
+          "numbered_payload_sha256_utf8": "3a0de781d546420411ef081df8b220d4ff1a29fd535eedc929e42ac7585589d9",
+          "provider_chunk_id": "4e087b",
+          "actually_displayed_untruncated_and_read": true
+        },
+        {
+          "local_label": "EP131-REDUX-U3",
+          "range_inclusive": [
+            198,
+            293
+          ],
+          "numbered_payload_sha256_utf8": "8a3ab3e8c64a1821df7ef6077a64d8997dedd23a441e8b66922b4d3b470f50c5",
+          "provider_chunk_id": "185baf",
+          "actually_displayed_untruncated_and_read": true
+        },
+        {
+          "local_label": "EP131-REDUX-U4",
+          "range_inclusive": [
+            294,
+            355
+          ],
+          "numbered_payload_sha256_utf8": "1ec3123655bf21bbc01af3d3a2820363362f76073937e99784224865917a0af3",
+          "provider_chunk_id": "9f0030",
+          "actually_displayed_untruncated_and_read": true
+        }
+      ],
+      "first_timestamp_text": "00:00:00",
+      "last_timestamp_text": "00:54:51",
+      "timestamp_regressions": 1,
+      "gaps_over120s_between_start_markers": [],
+      "gap_note": "Start-marker interval is not by itself proof of an audio omission; utterance timing/noise must remain uncertain.",
+      "proof": {
+        "reader": "delegated_agent",
+        "record_basename": "EP131-redux.json",
+        "record_sha256": "046d1accd7eb810712cba14789eecb3d804fec239792afa133f5a57813d5a092",
+        "manifest_sha256": "08297020d7d6301c07c585243aedb8542ebd7e07d124c8dcfd71f56ed497ed65",
+        "listening": false,
+        "reading_transferred_from_other_version": false,
+        "discarded_truncated_attempts": []
+      },
+      "summary_own_words": "Barras/pós proteicos, adoçantes/rótulos, sucos verdes, cirurgias/fármacos de emagrecimento e saúde mental como conversa clínica e promoção.",
+      "culinary_own_words": "Três conjuntos próprios: proteínas de soro/carne/caldo e adoçantes com lista comercial ainda contraditória; exemplos de compra; juicing com meioquilo de cenoura recuperado criticamente. Nenhuma fórmula de caldo/gelatina ou dose de suplemento.",
+      "preparations": [
+        {
+          "preparo": "Proteína comercial de carne/caldo e adoçantes",
+          "classe": "produto/opinião, não receita de caldo ou ficha industrial",
+          "localizador": "L47–52/07:43–08:53;L76–105/12:15–16:22",
+          "ingredientes_medidas": "Soro de leite OU proteína bovina OU de caldo de ossos, sem dose/líquido. Soro puro, opcional baunilha OU cacau e adoçante genericamente. Adoçantes ASR alulosa, esteria, fruta almona emL49, sem certificar nomes dos dois últimos. Exemplo de marcaL89–90: res, cacao, correção para res, café y maltilol; depois esterio e conta três ingredientes.",
+          "metodo_tempo_rendimento": "Nenhuma formulação/diluição/produção do pó ou caldo, tempo/temperatura/rendimento. Lista e opiniões de compra não são receita.",
+          "variantes_limites": "Contradição cacao/café/maltilol/esterio/três ingredientes PERSISTE. Não transferir stevia do original para certificar esterio do Redux; sem rótulo/ensaio. Menção de3dias/5dias só licuadoL99é regime alegado, não método/preparo ou recomendação clínica. Adoçantes sem equivalências/doses/segurança demonstrada."
+        },
+        {
+          "preparo": "Rótulos e alimentos de compra",
+          "classe": "menções culinárias/comerciais sem fórmulas",
+          "localizador": "L38–45/07:01–07:39;L59–74/10:03–12:11",
+          "ingredientes_medidas": "Peito de peru: peru/água/sal OU só peru; salmão defumado sem açúcar e talvez erva, sem lista inequívoca. Carnitas de porco na refeição, corrigindo barbacoa; amêndoas OU amendoim simples/amendoim+sal, casca sem óleo segundo opinião; chicharrón de porco como compra. Sem doses.",
+          "metodo_tempo_rendimento": "Nenhuma cocção, salga, defumação, conservação, tempo/temperatura ou rendimento.",
+          "variantes_limites": "Não fabricar receita de rótulo/carnitas. L54bebida comercial1%de suco é alegação de rótulo sem exame/composição/lei examinados."
+        },
+        {
+          "preparo": "Suco verde e de cenoura",
+          "classe": "contexto terapêutico crítico, não protocolo operacional",
+          "localizador": "L108–151/17:06–24:57",
+          "ingredientes_medidas": "Folhas verdes/espinafre, cenoura e chuchu como exemplos; comer uma cenoura, um maço de espinafre e um chuchu é comparação de saciedade com extrair, não fórmula. L136menciona MEIO QUILO de cenoura para concentrar, sem volume de bebida/água/combinação.",
+          "metodo_tempo_rendimento": "Extração/juicing discutida sem preparo completo/rendimento; intervalos clínicos alegados: máximo três mesesL139, três,quatro meses em vida celularL139–141,15ou20dias versus trêsmesesL147, melhoras cada15dias/uma semanaL150. Não são duração de extração/cozimento/validade.",
+          "variantes_limites": "Recupera a medida de meio quilo e relações antes perdidas, sem validar detox, oxalatos, ginecologia ou consumo. L144 registra literalmente “darle la fibra”; a ação permanece ruidosa/incerta. Não se certifica retirar, descartar ou adicionar fibra, nem se monta regime."
+        }
+      ],
+      "ads_and_outro": "Credenciais/ginásios e marcas/lojas citados; marca de proteína emL89apresentada como não comercial mas funciona como promoção/exemplo, sem rótulo examinado. L188–198pacote gratuito/folheto/doações/Salud10desconto10dólares. L310referências a conversas anteriores não transferidas. L338–355canais/recursos/membresia/aviso, sem contatos ou casos privados.",
+      "comparison_with_original_frozen_proof": [
+        {
+          "original": "original_v3L116–118lista res/cacao/café/maltilol/stevia/três ingredientes",
+          "new": "ReduxL89–90res/cacao corrigido para café/maltilol, depois esterio e três ingredientes",
+          "resolution": "Contradição e nome do adoçante não resolvidos; não escolher lista nem promover esterio a stevia por prova da outraASR."
+        },
+        {
+          "original": "original_v3L128–136perdia proteína/carboidrato/insulina e transição de sucos",
+          "new": "ReduxL99–108recupera regime alegado3/5dias e oposição mistura alta em carboidratos/isolado;L108–151sucos com contexto e MEIOQUILOcenouraL136",
+          "resolution": "Relações melhoram e aparece medida culinária contextual, sem receita nem regime validado."
+        },
+        {
+          "original": "original_v3L132–162sem duração recuperável do juicing",
+          "new": "ReduxL139–150alega limite trêsmeses,15/20dias/seguimento15dias, comparação celular tres,cuatro meses",
+          "resolution": "Tempos clínicos atribuídos preservados separadamente; não são cocção/validade e não recomendação."
+        }
+      ],
+      "evidence_and_uncertainties": [
+        "Lista comercial continua contraditória, sem rótulo adicional, e nomes esteria/frutaalmona/esterio não certificados.",
+        "Alegações sem efeito insulínico ou adverso de adoçantes não foram verificadas em estudos/ensaios de produto; sem equivalência de dose.",
+        "As instruções clínicas/fármacos/suicídio/Europa/cirurgia/psicologia são opiniões e referências não examinadas, sem diretriz atual/ensaio/regulamento ou prontuário. Não aconselhar suspensão/uso/dose pelo podcast.",
+        "Meioquilo de cenoura é exemplo de concentração, não receita operacional de bebida; não inventar espinafre+cenoura+chuchu como mistura ou água.",
+        "L139–141tres,cuatro meses é notação literal de alegação fisiológica, não converter para3–4.",
+        "L323dieta plátanos com atum/solo ar são exemplos retóricos, sem fórmula alimentar. Matcha/cafeínaL303–306são exemplos de neuroquímica, sem receita.",
+        "Nenhum estudo primário, laudo nutricional/composição ou rótulo examinado; versão adicional do mesmoGUID, semescuta/novoGUID/base435incremento."
+      ]
+    },
+    {
+      "episode": 133,
+      "guid": "13d856fb-1e06-4b91-b9b9-4234d4371d5e",
+      "version": "repair_culinary20d_redux_raw_120s_2s_2026-12-08",
+      "new_GUID": false,
+      "rss": {
+        "guid": "13d856fb-1e06-4b91-b9b9-4234d4371d5e",
+        "title": "133: Desmontando mitos y medias verdades sobre la producción y el consumo de carne, con Alejandro Carrillo de Rancho Las Damas",
+        "author": "Fundación Weston A. Price con Alberto Medina y Anette Ruiz",
+        "pubDate": "Wed, 05 Nov 2025 09:00:00 +0000",
+        "page": "https://sabiastradiciones.libsyn.com/132-desmontando-mitos-y-medias-verdades-sobre-la-produccin-y-el-consumo-de-carne-con-alejandro-carrillo-de-rancho-las-damas",
+        "media": "https://traffic.libsyn.com/secure/sabiastradiciones/EP._133-_Ganaderia_Carne_Alejandro.mp3?dest-id=863873",
+        "duration": "56:35",
+        "length": "45189772"
+      },
+      "identity_sha256_utf8": {
+        "guid": "00291a59534ed1f4bd234a667d23b7312d5ee7ad13fdbf5ac8c5f85ae8612c55",
+        "page_url": "5365dc036902e5cfdf3d311b38a50996ccf32bc13eef5523e94401ecf754f436",
+        "media_url": "9a3241d998bfc6b0bb89b6125242ae70d5ae57b95341f3a6d90be3723090686a"
+      },
+      "original_version": "original_v3",
+      "original_four_files": {
+        "txt": {
+          "file_basename": "es-133.txt",
+          "sha256": "aeda34e703170d4b95d1b8ea7fa82b9b2b98a939a172c1ad1cee6b4e26f487ea",
+          "bytes": 50322
+        },
+        "mp3": {
+          "file_basename": "es-133.mp3",
+          "sha256": "ac61e2faddf08b81da82fec963a819d24546f6ef366b7e0c5987c914bfc335c1",
+          "bytes": 45189772
+        },
+        "log": {
+          "file_basename": "es-133.log",
+          "sha256": "b01c71cb5d49b40eb8d930732a763c43c8a1eacacd9fa14bdee70e30260547c4",
+          "bytes": 968
+        },
+        "verified": {
+          "file_basename": "es-133.verified.json",
+          "sha256": "115a746e7251d65c075193b9b852aaf45e5f70eeed2de71221ac335e3ab0ee48",
+          "bytes": 548
+        }
+      },
+      "original_exact_full_proof": {
+        "package": "leitura-es-proximos20d-A-2026-12-08",
+        "record": "ES20D01.json",
+        "sha256": "28d392ba6b93a822deb8786ab23f35a390d72de0be3294eb8465cc28cea2ca08",
+        "manifest_sha256": "3fff53647171d7f0e427514b13c0168af03d2d542f387c82e5267cbf5493edbc"
+      },
+      "source_metadata_sha256": {
+        "rss": "35b873badf5f5eb6a311b5f6d04c68e995066b99af3515fec0dc346c59f0efd5",
+        "audio_catalogue": "d16de80bc4063d0ae5f81eccd62d22568faaa96340e278cc6e3fb53f9104a3e6"
+      },
+      "diagnosis_before_generation": {
+        "material_defect": "Processo de carne seca emL148 tem oração ponen sentas a joder e perde ação/condições;L209órgãos/fígado/coração/rim mistura inglês sem relações de alimentos/consumo/receita. Perda material de método/relações, não só nomes ES.",
+        "original_ranges": [
+          {
+            "range_inclusive": [
+              145,
+              151
+            ],
+            "numbered_payload_sha256_utf8": "ce8e154045e8bccb77de797fab4a2a7128842ccaa2e25f5bbaf41ba286fe6fa6",
+            "first_line_timestamp": "00:20:35",
+            "last_line_timestamp": "00:23:41"
+          },
+          {
+            "range_inclusive": [
+              207,
+              210
+            ],
+            "numbered_payload_sha256_utf8": "a2913090d31c5f80f20c732f142822f62bf5281ade764e754cfb11a591dcee9e",
+            "first_line_timestamp": "00:29:24",
+            "last_line_timestamp": "00:31:28"
+          }
+        ],
+        "diagnostic_tool_chunk": "38beef",
+        "absence_alone_not_reason": true
+      },
+      "ffprobe": {
+        "argv_paths_redacted": [
+          "ffprobe",
+          "-v",
+          "error",
+          "-show_format",
+          "-show_streams",
+          "-of",
+          "json",
+          "<input:es-133.mp3>"
+        ],
+        "returncode": 0,
+        "duration_seconds": 3394.383379,
+        "record_basename": "es-133.ffprobe.json",
+        "sha256": "04522b35883df0e8ca1d65627ab75db9f4879949911c9abbc269a14bfa78dc86",
+        "audio_streams": [
+          {
+            "codec_name": "mp3",
+            "sample_rate": "44100",
+            "channels": 2
+          }
+        ]
+      },
+      "actual_run": {
+        "record_basename": "es-133.run.json",
+        "record_sha256": "7de7e7747254ee9e3dfb44633e84d0618fe0b29aa26f26dfbed3957690600b58",
+        "argv_paths_redacted": [
+          "fscript",
+          "<input:es-133.mp3>",
+          "<output:es-133-redux-raw.txt>",
+          "--text",
+          "--raw",
+          "--local",
+          "--model",
+          "parakeet-redux",
+          "--device",
+          "auto",
+          "--chunk",
+          "120",
+          "--overlap",
+          "2"
+        ],
+        "argv_note": "All non-path tokens/argument order are actual. Exact absolute paths remain only in the hashed private run record, not reconstructed or published.",
+        "actual_flags_in_order": [
+          "--text",
+          "--raw",
+          "--local",
+          "--model",
+          "parakeet-redux",
+          "--device",
+          "auto",
+          "--chunk",
+          "120",
+          "--overlap",
+          "2"
+        ],
+        "environment_overrides": {
+          "HF_HUB_OFFLINE": "1",
+          "TRANSFORMERS_OFFLINE": "1",
+          "UV_OFFLINE": "1"
+        },
+        "start_utc": "2026-12-08T23:14:15.911976+00:00",
+        "end_utc": "2026-12-08T23:16:28.239456+00:00",
+        "wall_seconds": 132.32706191693433,
+        "returncode": 0,
+        "whole_file": true,
+        "duration_ceiling_or_cut": false,
+        "declared_chunks": [
+          "29"
+        ],
+        "completed_chunk_messages": [
+          [
+            "1",
+            "29"
+          ],
+          [
+            "2",
+            "29"
+          ],
+          [
+            "3",
+            "29"
+          ],
+          [
+            "4",
+            "29"
+          ],
+          [
+            "5",
+            "29"
+          ],
+          [
+            "6",
+            "29"
+          ],
+          [
+            "7",
+            "29"
+          ],
+          [
+            "8",
+            "29"
+          ],
+          [
+            "9",
+            "29"
+          ],
+          [
+            "10",
+            "29"
+          ],
+          [
+            "11",
+            "29"
+          ],
+          [
+            "12",
+            "29"
+          ],
+          [
+            "13",
+            "29"
+          ],
+          [
+            "14",
+            "29"
+          ],
+          [
+            "15",
+            "29"
+          ],
+          [
+            "16",
+            "29"
+          ],
+          [
+            "17",
+            "29"
+          ],
+          [
+            "18",
+            "29"
+          ],
+          [
+            "19",
+            "29"
+          ],
+          [
+            "20",
+            "29"
+          ],
+          [
+            "21",
+            "29"
+          ],
+          [
+            "22",
+            "29"
+          ],
+          [
+            "23",
+            "29"
+          ],
+          [
+            "24",
+            "29"
+          ],
+          [
+            "25",
+            "29"
+          ],
+          [
+            "26",
+            "29"
+          ],
+          [
+            "27",
+            "29"
+          ],
+          [
+            "28",
+            "29"
+          ],
+          [
+            "29",
+            "29"
+          ]
+        ],
+        "completion_messages": [
+          "29"
+        ],
+        "last_observed_completed_chunk": [
+          "29",
+          "29"
+        ],
+        "stdout_log": {
+          "file": "es-133.stdout.log",
+          "sha256": "0e0124c2283249120fd8e1ab25eac1cce6392f8f04653d72881f6850f673a1d1",
+          "bytes": 163
+        },
+        "stderr_log": {
+          "file": "es-133.stderr.log",
+          "sha256": "df8a1e520191a7952cf1cf5b9c04943ac1c778e83908d65136919a42a41584cb",
+          "bytes": 1149
+        },
+        "prior_terminal_failed_attempts": [],
+        "restarts_due_timeout": 0
+      },
+      "new_txt": {
+        "file": "es-133-redux-raw.txt",
+        "sha256": "fcb55a6c4db0f2673e015259b90d9d99afb483827bd822cb26fc1ae98e09d905",
+        "bytes": 52194,
+        "lines": 311,
+        "chars": 51266
+      },
+      "actual_language": "Spanish predominant with localized ASR noise",
+      "observed_language_notes": "Espanhol predominante, método de carne e contexto de órgãos muito mais claros; ruído persiste em nomes e transições, sem escuta.",
+      "whole_available_new_asr_read": true,
+      "read_ranges_inclusive": [
+        [
+          1,
+          311
+        ]
+      ],
+      "display_units": [
+        {
+          "local_label": "EP133-REDUX-U1",
+          "range_inclusive": [
+            1,
+            93
+          ],
+          "numbered_payload_sha256_utf8": "8463776e2729b1d20c101c623ba66e160d927af4dfd86f31eb01afe6ba46bac6",
+          "provider_chunk_id": "e979ac",
+          "actually_displayed_untruncated_and_read": true
+        },
+        {
+          "local_label": "EP133-REDUX-U2",
+          "range_inclusive": [
+            94,
+            174
+          ],
+          "numbered_payload_sha256_utf8": "889836fd8333506969d4d2b671c49946cfc6654d239d737f9a1e8ad58a883f54",
+          "provider_chunk_id": "14bd81",
+          "actually_displayed_untruncated_and_read": true
+        },
+        {
+          "local_label": "EP133-REDUX-U3",
+          "range_inclusive": [
+            175,
+            266
+          ],
+          "numbered_payload_sha256_utf8": "369d76db94bda308f51097b124d84d047c9732f3a1fe3fdf37bb1657b8d884eb",
+          "provider_chunk_id": "e049e6",
+          "actually_displayed_untruncated_and_read": true
+        },
+        {
+          "local_label": "EP133-REDUX-U4",
+          "range_inclusive": [
+            267,
+            311
+          ],
+          "numbered_payload_sha256_utf8": "e76dccbc47a04ab703a9d3be795975d571973d3aae758876a71239652c0313a9",
+          "provider_chunk_id": "60ea15",
+          "actually_displayed_untruncated_and_read": true
+        }
+      ],
+      "first_timestamp_text": "00:00:01",
+      "last_timestamp_text": "00:56:18",
+      "timestamp_regressions": 0,
+      "gaps_over120s_between_start_markers": [],
+      "gap_note": "Start-marker interval is not by itself proof of an audio omission; utterance timing/noise must remain uncertain.",
+      "proof": {
+        "reader": "delegated_agent",
+        "record_basename": "EP133-redux.json",
+        "record_sha256": "292eedc69e167403172c560ec12454607cf6aa00069467995405e56597a5ce88",
+        "manifest_sha256": "01bb66e3f43e75d167ff329614b02ea4d658b7e180fde914d16fd936aa2b0009",
+        "listening": false,
+        "reading_transferred_from_other_version": false,
+        "discarded_truncated_attempts": []
+      },
+      "summary_own_words": "Defesa de pecuária regenerativa, alegações ecológicas/nutritivas, rótulos e relatos de carne seca, sal/gorduras e cosméticos de sebo.",
+      "culinary_own_words": "O novo texto torna legíveis corte ASR tazajos, sal e sequência da carne seca; pendurar já constava do V3. A transição sobre umidade continua ruidosa e sem parâmetros seguros. Vísceras são itens separados de mesa em relato infantil, não patê. Sem fórmula de caldo/gelatina ou rendimento de gordura.",
+      "preparations": [
+        {
+          "preparo": "Carne seca salgada com gordura",
+          "classe": "preparo parcial recuperado; conservação não operacional",
+          "localizador": "L118–123/23:24–24:49",
+          "ingredientes_medidas": "Carne bovina no contexto da criação, gordura mantida por preferência; SAL explicitamente recuperado; corte ASR tazajos, sem massa/espessura/dose de sal.",
+          "metodo_tempo_rendimento": "Colocar em tazajos, adicionar sal e pendurar é seqüência legívelL118;L119transição da retirada de umidade ainda ruidosa. Mandou processar na cidade e prefere gordura das próprias vacas pelo sabor; sem tempo, temperatura, umidade, tratamento, validade ou rendimento.",
+          "variantes_limites": "Não inventar cura/desidratação/forno/controles sanitários ou transformar em método seguro. Identificação de corte tazajos fica ASR, não espessura confirmada."
+        },
+        {
+          "preparo": "Carne com sal e gorduras para cozinhar",
+          "classe": "usos culinários sem fórmula",
+          "localizador": "L120–123/24:01–24:49;L208–225/42:20–44:18",
+          "ingredientes_medidas": "Carne com puro/pouco sal; banha suína e sebo bovino, sem doses; manteiga do leite perguntada, sem processo.",
+          "metodo_tempo_rendimento": "Sem método/tempo/temperatura/rendimento de carne ou renderização. Pergunta sobre quanta gordura/manteiga por animal não recebe produção numérica. Cinco anos é duração de hábito, não tempo de preparo.",
+          "variantes_limites": "Saúde articular/adequação a calor/opiniões sobre gordura não são estudos ou temperaturas validadas. Ração diversa das vacas não é mistura de ingredientes humanos."
+        },
+        {
+          "preparo": "Mesa com vísceras/doces em estudo alegado",
+          "classe": "contexto infantil/experimental referido, não receita ou estudo examinado",
+          "localizador": "L153–157/29:31–30:44",
+          "ingredientes_medidas": "Fígado, coração, rim, doces e bolos no relato de mesa de orfanato; sem quantidades/espécie/processamento.",
+          "metodo_tempo_rendimento": "O entrevistado atribui a seleção alimentar espontânea a experimento mencionado por Fred Provenza, admitindo não saber quem fez. Sem dados/métodos/publicação examinados; nenhum preparo/tempo/rendimento.",
+          "variantes_limites": "Reparo resolve que eram itens distintos em mesa, não patê/mistura ou dieta de órgãos. Não validar adequação infantil, diabetes ou instinto de escolher nutrientes; sem nomes privados de crianças."
+        },
+        {
+          "preparo": "Sabão/creme de sebo",
+          "classe": "cosmética crítica, não receita alimentar",
+          "localizador": "L229–237/44:30–45:11",
+          "ingredientes_medidas": "Sabão e creme de sebo bovino comprados/trazidos para família, sem formulação/doses.",
+          "metodo_tempo_rendimento": "Uso tópico e mudança de opinião após um mês narrados; sem produção/método/concentração/validade.",
+          "variantes_limites": "Um mês é experiência, não validade/tempo de preparo. Não eficácia/inocuidade ou alimento comprovados."
+        }
+      ],
+      "ads_and_outro": "Divulgação de rancho/serviços/cursos/assessorias e produtos; Beyond Labels livro/podcast recomendadoL186–188sem abertura. Estudos/palestras Fred Provenza e Christine Jones citados sem exame; prova não transferida. L143–152pacote gratuito/folheto/doações/Salud10/desconto10dólares;L297–311canais/recursos/membresia/aviso. Contatos e identidades privadas omitidos.",
+      "comparison_with_original_frozen_proof": [
+        {
+          "original": "original_v3 L148 tem passagem corrompida antes de “y la cuelgas”, que já era legível; sal e corte não ficam inequívocos nesse trecho.",
+          "new": "ReduxL118/23:24carne em tazajos, adicionar sal e pendurar;L119resíduo ruidoso sobre umidade",
+          "resolution": "Sal, corte ASR e ligação da sequência tornam-se legíveis; pendurar já aparecia no V3. Espessura, tempo, ambiente e validade continuam sem prova. Não validar processo."
+        },
+        {
+          "original": "original_v3L209/29:46–31:28inglês ruidoso e órgãos sem relação",
+          "new": "ReduxL153–164/29:31–31:23explica mesa de experimento alegado com fígado/coração/rim/doces/bolos e seleção espontânea infantil",
+          "resolution": "Órgãos são itens de mesa do relato, não receita culinária; nenhum estudo primário examinado."
+        },
+        {
+          "original": "original_v3literais30,40e50,100ambíguos",
+          "new": "ReduxL97mantém30,40plantas;L10150a100tipos explícitos para rebanho",
+          "resolution": "Manter notação de cada versão; não corrigir original ou transformar plantas de ração em alimentos humanos."
+        }
+      ],
+      "evidence_and_uncertainties": [
+        "L119/23:36parte da frase sobre perder umidade é ruidosa; nenhum tempo/temperatura/humidade de cura deve ser preenchido.",
+        "L153–157estudo de orfanato sem identificação/autor certo, não comprovação de seleção nutricional nem prescrição infantil.",
+        "L97/19:01literal30,40plantas eL283–28430,40anos preservados sem faixa normalizada;L21212,3,4idades ruidosas não viram introdução alimentar.",
+        "L100/13950%diferença nutricional eL41: 2→18 polegadas/hora/30milacres/12milhectares/100milpessoas são alegações sem estudo/dados próprios examinados, não rendimento culinário ou teor.",
+        "Sem artigo primário, laudo de carne/nutrientes, rótulo/certificação/regulação ou cosmetologia examinados.",
+        "Sem escuta; versão adicional mesmoGUID, semGUIDnovo/base435incremento."
+      ]
+    },
+    {
+      "episode": 118,
+      "guid": "de1a5790-5951-4d58-ba9f-f8c6f0dbc186",
+      "version": "repair_culinary20d_redux_raw_120s_2s_2026-12-08",
+      "new_GUID": false,
+      "rss": {
+        "guid": "de1a5790-5951-4d58-ba9f-f8c6f0dbc186",
+        "title": "118: El potencial del silvopastoreo para la producción de alimentos y restauración ecológica con David Lynch, de Rancho El Risueño",
+        "author": "Fundacion Weston A. Price con Alberto Medina y Anette Ruiz",
+        "pubDate": "Wed, 23 Jul 2025 09:00:00 +0000",
+        "page": "https://sabiastradiciones.libsyn.com/118-silvopastoreo-en-un-bosque-seco-tropical-de-mxico-con-david-lynch-de-rancho-el-risueo",
+        "media": "https://traffic.libsyn.com/secure/sabiastradiciones/Ep._118_-_Silvopastoreo1.mp3?dest-id=863873",
+        "duration": "56:09",
+        "length": "43835669"
+      },
+      "identity_sha256_utf8": {
+        "guid": "6310281f1f9c789a6e8c0ca56518c6a1915b4d2f17d5dad45fd0e7de981b8d0f",
+        "page_url": "9417d00e99bafb312f018811007b948baae1a618d63af79fbb2fc58576cc2b9f",
+        "media_url": "4addf9efa5b64efd6c2aafdab13c7e69491b4afcd399c46f2df61a49dc7b5e49"
+      },
+      "original_version": "original_v3",
+      "original_four_files": {
+        "txt": {
+          "file_basename": "es-118.txt",
+          "sha256": "f4e7aae8c67dcc82cbaac9decc4d0d3110e41aa564a88826e8150c00c0304bf2",
+          "bytes": 20883
+        },
+        "mp3": {
+          "file_basename": "es-118.mp3",
+          "sha256": "be868539f0afd2ac32e12bacab6140cb1105497680003e13da4d794ffecb4741",
+          "bytes": 43835669
+        },
+        "log": {
+          "file_basename": "es-118.log",
+          "sha256": "5ddadcb48039309fe626c3948afa5832173eb1461efa6de347bb478b239b0970",
+          "bytes": 968
+        },
+        "verified": {
+          "file_basename": "es-118.verified.json",
+          "sha256": "543d11ed2ad26bab80d4e1b250566d660ce0a44393980605ba4aef6535ba12dc",
+          "bytes": 521
+        }
+      },
+      "original_exact_full_proof": {
+        "package": "leitura-es-proximos20d-A-2026-12-08",
+        "record": "ES20D16.json",
+        "sha256": "45467cb8436426ff26f3b0802345e20bb5fe8bac0320e730a9dc971d0cd7121b",
+        "manifest_sha256": "3fff53647171d7f0e427514b13c0168af03d2d542f387c82e5267cbf5493edbc"
+      },
+      "source_metadata_sha256": {
+        "rss": "35b873badf5f5eb6a311b5f6d04c68e995066b99af3515fec0dc346c59f0efd5",
+        "audio_catalogue": "d16de80bc4063d0ae5f81eccd62d22568faaa96340e278cc6e3fb53f9104a3e6"
+      },
+      "diagnosis_before_generation": {
+        "material_defect": "Transformação comercial de porco em tamales/chicharrones/carnitasL111–116 ocorre em bloco dominado por inglês desconexo, perde relações de rendimento/processamento/venda. Recuperar escopo culinário/comercial sem pressupor que exista receita ou medidas na fala.",
+        "original_ranges": [
+          {
+            "range_inclusive": [
+              110,
+              117
+            ],
+            "numbered_payload_sha256_utf8": "271bad8d84365dfd7be7b2d35edb5b351ccbc42ed45c3474571d51cc8df4f0ae",
+            "first_line_timestamp": "00:48:48",
+            "last_line_timestamp": "00:52:38"
+          }
+        ],
+        "diagnostic_tool_chunk": "38beef",
+        "absence_alone_not_reason": true
+      },
+      "ffprobe": {
+        "argv_paths_redacted": [
+          "ffprobe",
+          "-v",
+          "error",
+          "-show_format",
+          "-show_streams",
+          "-of",
+          "json",
+          "<input:es-118.mp3>"
+        ],
+        "returncode": 0,
+        "duration_seconds": 3368.883129,
+        "record_basename": "es-118.ffprobe.json",
+        "sha256": "9cbd4ff911819f6d4802544dec786d5d2f5dda7527f961b0a2a969bdeaed72bf",
+        "audio_streams": [
+          {
+            "codec_name": "mp3",
+            "sample_rate": "44100",
+            "channels": 2
+          }
+        ]
+      },
+      "actual_run": {
+        "record_basename": "es-118.run.json",
+        "record_sha256": "d55daa8d36b8d2931e4da166f4892a3444287d7b76aaf5f6e3e557afc1ab0e53",
+        "argv_paths_redacted": [
+          "fscript",
+          "<input:es-118.mp3>",
+          "<output:es-118-redux-raw.txt>",
+          "--text",
+          "--raw",
+          "--local",
+          "--model",
+          "parakeet-redux",
+          "--device",
+          "auto",
+          "--chunk",
+          "120",
+          "--overlap",
+          "2"
+        ],
+        "argv_note": "All non-path tokens/argument order are actual. Exact absolute paths remain only in the hashed private run record, not reconstructed or published.",
+        "actual_flags_in_order": [
+          "--text",
+          "--raw",
+          "--local",
+          "--model",
+          "parakeet-redux",
+          "--device",
+          "auto",
+          "--chunk",
+          "120",
+          "--overlap",
+          "2"
+        ],
+        "environment_overrides": {
+          "HF_HUB_OFFLINE": "1",
+          "TRANSFORMERS_OFFLINE": "1",
+          "UV_OFFLINE": "1"
+        },
+        "start_utc": "2026-12-08T23:16:41.329826+00:00",
+        "end_utc": "2026-12-08T23:18:49.738326+00:00",
+        "wall_seconds": 128.40804512496106,
+        "returncode": 0,
+        "whole_file": true,
+        "duration_ceiling_or_cut": false,
+        "declared_chunks": [
+          "29"
+        ],
+        "completed_chunk_messages": [
+          [
+            "1",
+            "29"
+          ],
+          [
+            "2",
+            "29"
+          ],
+          [
+            "3",
+            "29"
+          ],
+          [
+            "4",
+            "29"
+          ],
+          [
+            "5",
+            "29"
+          ],
+          [
+            "6",
+            "29"
+          ],
+          [
+            "7",
+            "29"
+          ],
+          [
+            "8",
+            "29"
+          ],
+          [
+            "9",
+            "29"
+          ],
+          [
+            "10",
+            "29"
+          ],
+          [
+            "11",
+            "29"
+          ],
+          [
+            "12",
+            "29"
+          ],
+          [
+            "13",
+            "29"
+          ],
+          [
+            "14",
+            "29"
+          ],
+          [
+            "15",
+            "29"
+          ],
+          [
+            "16",
+            "29"
+          ],
+          [
+            "17",
+            "29"
+          ],
+          [
+            "18",
+            "29"
+          ],
+          [
+            "19",
+            "29"
+          ],
+          [
+            "20",
+            "29"
+          ],
+          [
+            "21",
+            "29"
+          ],
+          [
+            "22",
+            "29"
+          ],
+          [
+            "23",
+            "29"
+          ],
+          [
+            "24",
+            "29"
+          ],
+          [
+            "25",
+            "29"
+          ],
+          [
+            "26",
+            "29"
+          ],
+          [
+            "27",
+            "29"
+          ],
+          [
+            "28",
+            "29"
+          ],
+          [
+            "29",
+            "29"
+          ]
+        ],
+        "completion_messages": [
+          "29"
+        ],
+        "last_observed_completed_chunk": [
+          "29",
+          "29"
+        ],
+        "stdout_log": {
+          "file": "es-118.stdout.log",
+          "sha256": "3b6e4fcc73f04ec5298fd39cc1979cbdd2d49582ac3dfb19a75f9becb0260b1a",
+          "bytes": 163
+        },
+        "stderr_log": {
+          "file": "es-118.stderr.log",
+          "sha256": "23282f9c9e64f3e8591e69c68b386a7899f1e12621927a937066d4d9ad8fddb9",
+          "bytes": 1149
+        },
+        "prior_terminal_failed_attempts": [],
+        "restarts_due_timeout": 0
+      },
+      "new_txt": {
+        "file": "es-118-redux-raw.txt",
+        "sha256": "ab570dfb439a04302ae0a416bb96606c3abc84eb6145999f1dbddeb519955e63",
+        "bytes": 50521,
+        "lines": 333,
+        "chars": 49726
+      },
+      "actual_language": "Spanish predominant with localized minor ASR noise",
+      "observed_language_notes": "Espanhol predominante muito mais legível que original EN/ruído dominante; nomes e algumas palavras ainda incertos, sem escuta.",
+      "whole_available_new_asr_read": true,
+      "read_ranges_inclusive": [
+        [
+          1,
+          333
+        ]
+      ],
+      "display_units": [
+        {
+          "local_label": "EP118-REDUX-U1",
+          "range_inclusive": [
+            1,
+            107
+          ],
+          "numbered_payload_sha256_utf8": "22606f2e608f3d795a0b0f9427d86f7a01cdfc39835fdcbdc84a96f590a55714",
+          "provider_chunk_id": "740c5f",
+          "actually_displayed_untruncated_and_read": true
+        },
+        {
+          "local_label": "EP118-REDUX-U2",
+          "range_inclusive": [
+            108,
+            203
+          ],
+          "numbered_payload_sha256_utf8": "80274035505b792a5a4c8ffea3a671df331c2333d19e1366ef618926d0cf0c71",
+          "provider_chunk_id": "66d876",
+          "actually_displayed_untruncated_and_read": true
+        },
+        {
+          "local_label": "EP118-REDUX-U3",
+          "range_inclusive": [
+            204,
+            300
+          ],
+          "numbered_payload_sha256_utf8": "6b6cd37dfb2f8f9fd54846896bf318a0fe46a0377e2945dc5888714bdcff7b04",
+          "provider_chunk_id": "ba19a7",
+          "actually_displayed_untruncated_and_read": true
+        },
+        {
+          "local_label": "EP118-REDUX-U4",
+          "range_inclusive": [
+            301,
+            333
+          ],
+          "numbered_payload_sha256_utf8": "ef7e1b5b7e50fa5351a25d7eaadbdb917e76bbc0e60bfac1677a310f51dcdf4a",
+          "provider_chunk_id": "261575",
+          "actually_displayed_untruncated_and_read": true
+        }
+      ],
+      "first_timestamp_text": "00:00:00",
+      "last_timestamp_text": "00:55:46",
+      "timestamp_regressions": 1,
+      "gaps_over120s_between_start_markers": [],
+      "gap_note": "Start-marker interval is not by itself proof of an audio omission; utterance timing/noise must remain uncertain.",
+      "proof": {
+        "reader": "delegated_agent",
+        "record_basename": "EP118-redux.json",
+        "record_sha256": "c0cc26e5e2890b2432a58132a54710d47ba4c1dae69c696ac0db3ae0e97b822f",
+        "manifest_sha256": "0848ee73066190bc65a658de18fa1e1beeb8744402155a57b56b02fe566c251e",
+        "listening": false,
+        "reading_transferred_from_other_version": false,
+        "discarded_truncated_attempts": []
+      },
+      "summary_own_words": "Silvopastoreio silvestre, árvores/animais/contexto ecológico, criação de porcos/bovinos e desafios de transformar/vender produtos do rancho.",
+      "culinary_own_words": "Reparo esclarece transformação comercial em tamales, chicharrones e carnitas sem receita. Produto suíno tem mais gordura/rendimento diferente segundo relato, exigindo venda direta; nenhum parâmetro de caldo/gelatina ou preparo culinário operacional.",
+      "preparations": [
+        {
+          "preparo": "Tamales, chicharrones e carnitas comerciais",
+          "classe": "menção de transformação/venda, sem receita",
+          "localizador": "L285–301/49:09–51:58",
+          "ingredientes_medidas": "Produtos do porco do rancho; nenhuma massa de milho, gordura adicionada, água, sal, recheio ou quantidade ditada. Gordura do porco é característica comercial mencionada, não formulação.",
+          "metodo_tempo_rendimento": "L290–293 esclarece porco mais gordo e rendimento distinto sem anabólicos segundo fala, rejeição por canais convencionais, venda direta e transformação até tamales/chicharrones/carnitas. Sem método de cozer/fritar, temperatura, tempo, conservação ou rendimento medido.",
+          "variantes_limites": "Melhoria de relação comercial não prova existência de receita na fala. Não importar massas/banha/carnitas de outro episódio ou rendimento de porco. Cinco/dez anos são desenvolvimento econômico/genético do projeto, não preparo."
+        }
+      ],
+      "ads_and_outro": "Credenciais/projeto Rancho El Risueño e genética/assessoria/divulgação. EP115 citadoL195 sem transferência de leitura; estudo futuro prometidoL230–231 não localizado/examinado. L152–162 pacote gratuito/folheto/doações/Salud10/desconto10dólares. L317–333 canais/recursos/membresia/aviso; contatos e identidade de trabalhador/familiares privados omitidos.",
+      "comparison_with_original_frozen_proof": [
+        {
+          "original": "original_v3L111–116/49:10–51:14 inglês desconexo na transformação/venda",
+          "new": "ReduxL285–301/49:09–51:58 liga produto suíno mais gordo/rendimento distinto a canais de venda direta e transformação em três produtos",
+          "resolution": "Escopo comercial recuperado; ausência de medidas/método persiste em fala legível, não preencher receita."
+        },
+        {
+          "original": "original_v3L24–52 e72–76 perdiam manejo e funções de árvores;L91–95 estudo perdido",
+          "new": "ReduxL36–80 definição de árvores/pasto silvestre, L145–150rotação, L168–188árvores/sombra/fungos/minerais, L223–232diversidade e estudo citado",
+          "resolution": "Relações ecológicas ficam legíveis, mas sem exame de estudo primário; dieta animal não vira receita humana."
+        }
+      ],
+      "evidence_and_uncertainties": [
+        "Nenhum estudo primário, laudo de nutrientes/composição/segurança, rótulo ou receita externa examinados. Ganhos ecológicos/fitonutrientes ficam alegações e experiências.",
+        "Mais60plantas consumidas pelo rebanho/mais100noecosistema e20espécies leguminosas são contagens alegadas de ambiente/ração, não ingredientes/quantidades de alimento humano.",
+        "L145uma semana por parcela/retorno um ou dois anos eL301cincoadez/dezanos são manejo/desenvolvimento do rancho, não conservação/cocção.",
+        "Etanol de milho é combustível industrial, não preparo alimentar; venadosL189–195explicitamente não são comidos.",
+        "Não há perda culinária remanescente que autorize retranscrever novamente; ausência de fórmula agora é negativa no texto legível, não certeza de áudio.",
+        "Versão adicional do mesmoGUID, sem escuta/novoGUID/base435incremento."
+      ]
+    }
+  ]
+}

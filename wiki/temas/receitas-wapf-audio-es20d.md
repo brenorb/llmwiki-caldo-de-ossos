@@ -1,5 +1,7 @@
 # Banha, biscuits, frituras e produtos com proteína de caldo
 
+Uma [nova versão integral por fscript](receitas-wapf-reparo-culinario-es20d4.md) esclarece água/coagem, sal/corte da carne e relações comerciais, mantendo dúvidas de números e ingredientes. A página abaixo documenta os original_v3 e conserva seus limites próprios; nenhuma palavra foi transferida entre versões.
+
 | Preparação ou escolha | O que o episódio fornece | Carboidratos e alternativas |
 |---|---|---|
 | Gordura derretida/coada | Limpeza, corte e coagem; variante lenta sem água, sem duração numérica. A etapa da panela comum está corrompida. | Não há açúcar/amido acrescentado nesse método descrito. Não há análise de composição nem processo completo validado. |

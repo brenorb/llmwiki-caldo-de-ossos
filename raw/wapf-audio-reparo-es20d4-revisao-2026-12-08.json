@@ -1,0 +1,138 @@
+{
+  "scope": "Public projection of four whole-file fscript repairs; no primary nutritional/clinical verification or listening.",
+  "source_manifest_sha256": "f704643f5239200efa6ca9ae66641a7bd9606bd25822074159009e6dec3b8975",
+  "independent_QA_manifest_sha256": "68dd4d6692a5fb9fb9fe0d9b4acfb85fed8489a6db101a93e600f1f30e59659a",
+  "source_files_verified": 62,
+  "independent_QA_files_verified": 60,
+  "original_files_verified": 16,
+  "reading_payloads_verified": 16,
+  "source_full_reading": {
+    "new_versions_outside435": 4,
+    "new_GUIDs": 0,
+    "original_files_rechecked": 16,
+    "whole_new_texts_read": 4,
+    "lines": 1298,
+    "chars": 200390,
+    "display_units": 16
+  },
+  "independent_QA_scope": {
+    "source_manifest_sha256": "f704643f5239200efa6ca9ae66641a7bd9606bd25822074159009e6dec3b8975",
+    "source_files_rechecked_unchanged": 62,
+    "originals16_rechecked": true,
+    "full_A_payload_proofs_reconstructed": 16,
+    "A_lines": 1298,
+    "A_characters": 200390,
+    "global_done_blocks": 114,
+    "B_focal_units": 20,
+    "B_unique_focal_lines": 454,
+    "B_whole_episode_reading_count": 0,
+    "B_reading_or_processing_transferred_between_versions": false,
+    "MDs_fully_read": 3,
+    "MD_lines": 89,
+    "raw_narratives_all15_read": true,
+    "culinary_entries_confronted": 15,
+    "proposed_editorial_findings": [
+      "F1",
+      "F2",
+      "F3"
+    ],
+    "technical_advisory": "F4",
+    "public_privacy_local_links": "PASS",
+    "new_GUIDs": 0,
+    "new_versions_outside435": 4,
+    "base435_increment": 0,
+    "Git_wiki_or_frozen_changes": false,
+    "exact_GUID_and_page_media_UTF8_hashes": true,
+    "scope_limit": "Culinary focal QA, not entire fourASRs read again; broader ecological/clinical claims are attributed and primary studies not validated. Ads/outros full reading remains A proof, not new B integral."
+  },
+  "principal_scope": {
+    "complete_derivative_MDs": 3,
+    "proposal_file_read": true,
+    "focal_lines": 92,
+    "focal_versions": 4,
+    "whole_episode_reread": false,
+    "listening": false,
+    "provider_chunks": [
+      "2d9e7c",
+      "d483cf",
+      "c449a0",
+      "fe07a7"
+    ]
+  },
+  "actual_whole_file_runs_checked": 4,
+  "aggregate_done_blocks": 114,
+  "individual_progress_messages_are_not_completion_proof": true,
+  "base435_table_changed": false,
+  "base_exact_read_GUIDs": 212,
+  "base_exact_read_versions": 218,
+  "extra_versions_before": 16,
+  "extra_versions_after": 20,
+  "total_versions_with_extras": 238,
+  "new_GUIDs": 0,
+  "public_raw_source_sha256": "d12084b7372fa2c03e33815b3c353f01726991d855fc6e081257e1087fd69693",
+  "public_raw_projected_sha256": "38899c89cbfa02a0cb6f80f5264ba71c5cb74f41f3994dbddf84fb8c896a6ec4",
+  "exact_editorial_changes": [
+    {
+      "finding": "F1",
+      "file": "reparos4-sanitizados.json",
+      "pointer": "/items/0/evidence_and_uncertainties/1",
+      "before": "L82alega10milunidadesvitaminaDporcucharada;L84cemvezes;L8540a50%monoinsaturados são composição alegada, não ensaio localizado/dose calculada/recomendação.",
+      "after": "L82–83 atribui 10 mil unidades de vitamina D por cucharada à banha de porcos criados ao ar livre, com sol e muita pastura/folhas verdes; não é valor geral de toda banha nem laudo examinado. L84 alega cem vezes o valor governamental e L85 alega 40 a 50% de monoinsaturados; não são composição medida neste QA ou doses recomendadas.",
+      "evidence": "Redux121 L82–85, hash6cd867a57e9877f960b4fdf405fc89bb73a3d750b333dbfde9757628980a2597"
+    },
+    {
+      "finding": "F1",
+      "file": "caderno-reparo4-ASR.md",
+      "exact_before": "**10 mil unidades de vitamina D por cucharada**, “cem vezes” e **40 a 50%** monoinsaturados são composição alegada, sem laudo examinado ou dose recomendada.",
+      "exact_after": "**10 mil unidades de vitamina D por cucharada** é alegação limitada, na fala, à banha de porcos criados ao ar livre, com sol e muita pastura/folhas verdes (L82–83). “Cem vezes” e **40 a 50%** monoinsaturados também são composição alegada, sem laudo examinado ou dose recomendada; não se estabelece valor geral para toda banha.",
+      "evidence": "Redux121 L82–85"
+    },
+    {
+      "finding": "F2",
+      "file": "reparos4-sanitizados.json",
+      "pointer": "/items/1/preparations/2/variantes_limites",
+      "before": "Recupera medida meioquilo e relações antes perdidas, sem validar detox/oxalatos/ginecologia ou consumo. Sem descartar fibra como instrução: falaL144nega que tirá-la pareça inteligente; não montar regime.",
+      "after": "Recupera a medida de meio quilo e relações antes perdidas, sem validar detox, oxalatos, ginecologia ou consumo. L144 registra literalmente “darle la fibra”; a ação permanece ruidosa/incerta. Não se certifica retirar, descartar ou adicionar fibra, nem se monta regime.",
+      "evidence": "Redux131 L133–150, especialmenteL144, hashb66b9ad3f98e109688473b7ebeac72e7e9705a62cb58635e747491873e5f1fb6"
+    },
+    {
+      "finding": "F2",
+      "file": "caderno-reparo4-ASR.md",
+      "exact_before": "O texto critica tirar fibra; não se extrai disso uma instrução de descartá-la.",
+      "exact_after": "O trecho sobre fibra permanece ruidoso: L144 registra “darle la fibra”, sem ação inequívoca. Não se certifica retirar, descartar ou adicionar fibra.",
+      "evidence": "Redux131 L144, sem completar a frase por outra ASR"
+    },
+    {
+      "finding": "F3",
+      "file": "reparos4-sanitizados.json",
+      "pointer": "/items/2/comparison_with_original_frozen_proof/0/original",
+      "before": "original_v3L148oração ponen sentas a joder da carne seca sem ação recuperável",
+      "after": "original_v3 L148 tem passagem corrompida antes de “y la cuelgas”, que já era legível; sal e corte não ficam inequívocos nesse trecho.",
+      "evidence": "V3 133 L148, hashaeda34e703170d4b95d1b8ea7fa82b9b2b98a939a172c1ad1cee6b4e26f487ea; Redux133L118–119 hashfcb55a6c4db0f2673e015259b90d9d99afb483827bd822cb26fc1ae98e09d905"
+    },
+    {
+      "finding": "F3",
+      "file": "reparos4-sanitizados.json",
+      "pointer": "/items/2/comparison_with_original_frozen_proof/0/resolution",
+      "before": "Sal e seqüência recuperados; corte/espessura/tempo/ambiente/validade continuam sem prova. Não validar processo.",
+      "after": "Sal, corte ASR e ligação da sequência tornam-se legíveis; pendurar já aparecia no V3. Espessura, tempo, ambiente e validade continuam sem prova. Não validar processo.",
+      "evidence": "V3 133L148 / Redux133L118–119"
+    },
+    {
+      "finding": "F3",
+      "file": "reparos4-sanitizados.json",
+      "pointer": "/items/2/culinary_own_words",
+      "before": "Recupera sal e pendurar carne em tazajos; perda de umidade ainda com frase ruidosa e sem parâmetros seguros. Bloco de vísceras é relato de estudo em mesa infantil com itens separados, não receita de patê. Sem caldo/gelatina ou rendimento de gordura.",
+      "after": "O novo texto torna legíveis corte ASR tazajos, sal e sequência da carne seca; pendurar já constava do V3. A transição sobre umidade continua ruidosa e sem parâmetros seguros. Vísceras são itens separados de mesa em relato infantil, não patê. Sem fórmula de caldo/gelatina ou rendimento de gordura.",
+      "evidence": "V3 133L148 / Redux133L118–123;153–157"
+    },
+    {
+      "finding": "F3",
+      "file": "caderno-reparo4-ASR.md",
+      "exact_before": "A nova ASR recupera carne no contexto bovino, corte “tazajos”, **adicionar sal e pendurar**.",
+      "exact_after": "A nova ASR torna legíveis, no contexto bovino, corte “tazajos”, **adicionar sal e pendurar**. Pendurar já aparecia no V3 L148; o sal e a ligação da sequência ficam mais claros no Redux.",
+      "evidence": "V3 133L148 / Redux133L118–119"
+    }
+  ],
+  "frozen_sources_unchanged": true
+}

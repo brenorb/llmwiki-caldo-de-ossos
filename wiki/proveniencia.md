@@ -1,5 +1,7 @@
 # Proveniência e critérios de evidência
 
+Os [quatro reparos ES20d](fontes/wapf-audio-reparo-culinario-es20d4.md) usam fscript nos MP3s inteiros, sem teto de duração: 114 blocos com fechamento agregado e retorno 0, 1.298 linhas/200.390 caracteres lidos por A. [QA e projeção](../raw/wapf-audio-reparo-es20d4-revisao-2026-12-08.json) distinguem revisão focal de B/principal e oito precisões editoriais dos textos congelados. Vinte versões externas à base435 somam 238 ao incluir as 218 provas da base; nenhum GUID novo ou escuta.
+
 A [integraçãoPDF10c](fontes/wapf-pdf10c-leitura.md) conserva dez hashes/11URLs,749provas de página e os limites de paginação/legibilidade. [QA](../raw/wapf-pdf10c-revisao-2026-12-08.json) distingue leitura integral deC, revisão independente deA, focais do principal e identidade de1800arquivos. A correção de localizadores/qualificadores não apaga os estados congelados;759campos/1101valores não comprovam completude semântica.
 
 A [integração ES20f](fontes/wapf-audio-es20f-leituras.md) conserva vinte identidades e provas da versão original_v3, com raw byteidêntico ao congelado. O [QA](../raw/wapf-audio-es20f-revisao-2026-12-08.json) distingue as54unidades integrais delegadas, revisão focal do principal e verificações mecânicas; contextos infantis/tópicos/técnicos não foram promovidos a receitas adultas.

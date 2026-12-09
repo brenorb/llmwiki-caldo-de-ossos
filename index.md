@@ -8,6 +8,8 @@
 
 ### Cozinha
 
+- [Banha com água ou sem água, bisquets e listas incertas: quatro retranscrições integrais](wiki/temas/receitas-wapf-reparo-culinario-es20d4.md)
+
 - [Gelatina no caldo, sopa com gemas, smoothie e outros usos: dez PDFs10c](wiki/temas/receitas-wapf-pdf10c.md)
 
 - [Caldo de 36 horas, gelatina de pata e pratos tradicionais: ES20f](wiki/temas/receitas-wapf-audio-es20f.md)

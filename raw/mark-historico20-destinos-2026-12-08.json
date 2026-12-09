@@ -1,0 +1,2362 @@
+{
+  "scope": "All links captured in selected content; not opened. Shared candidate/selected-source locator is a remission, not current HTTP access or proof of another version.",
+  "count": 346,
+  "destinations": [
+    {
+      "source_id": "HM01",
+      "url": "https://www.goodreads.com/author_blog_posts/3266824-homemade-turkey-stock",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": "HM01",
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM01",
+      "url": "http://www.marksdailyapple.com/heritage-turkey-and-mashed-parsnips/#axzz2BTiwuj3x%20",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM01",
+      "url": "http://www.marksdailyapple.com/ginger-soup-with-scallops-and-shrimp/#axzz2BTiwuj3x",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM01",
+      "requested_url_sha256": "29e90ac8835e7271a8014f1359a48e9ba446f10d30baf98ae2c3b3ce77969ba4",
+      "scope": "Noneditorial contact/share/profile locator omitted; no destination reading"
+    },
+    {
+      "source_id": "HM01",
+      "url": "http://www.marksdailyapple.com/homemade-turkey-stock/",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM02",
+      "url": "https://arquivo.pt/noFrame/replay/20191010133015id_/https://marksdailyapple.com/salmon-mousse-gelatin-ring-and-raspberry-coconut-gelatin-dessert#comments",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM02",
+      "url": "https://www.marksdailyapple.com/salmon-mousse-gelatin-ring-and-raspberry-coconut-gelatin-dessert/print/",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM02",
+      "url": "https://www.marksdailyapple.com/is-it-primal-paleo-bread-braggs-liquid-aminos-psyllium-fiber-and-other-foods-scrutinized/#axzz21ZOGPqyp",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM02",
+      "url": "https://www.marksdailyapple.com/are-your-canned-foods-safe-to-eat-a-bpa-free-buying-guide/#axzz21ZOGPqyp",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM02",
+      "url": "https://www.primalblueprint.com/primal-kitchen/chipotle-lime-mayo-3-pack/?utm_source=mda&utm_medium=banner&utm_campaign=mda_banner_chipotle_640x80",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM02",
+      "url": "https://www.primalkitchen.com/collections/sauces/products/steak-sauce-sugar-free?utm_source=mda&utm_medium=banner&utm_campaign=mdasteaksauce640x80",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM02",
+      "url": "https://www.primalblueprint.com/primal-kitchen/mayo-12-oz/?utm_source=mda&utm_medium=banner&utm_campaign=mda_banner_mayo_640x80",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM02",
+      "url": "https://www.primalkitchen.com/collections/collagen-protein/products/collagen-fuel-golden-turmeric?utm_source=mda&utm_medium=banner&utm_campaign=collagengoldenturmeric640x80",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM02",
+      "url": "https://www.primalblueprint.com/primal-kitchen/caesar-dressing-3-pack/?utm_source=mda&utm_medium=banner&utm_campaign=mda_banner_caesar_640x80",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM02",
+      "url": "https://www.primalkitchen.com/collections/dressing-and-marinade?utm_source=mda&utm_medium=banner&utm_campaign=mda_banner_saladdressings_640x480",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM02",
+      "url": "https://www.primalkitchen.com/collections/protein-bars/products/chocolate-coconut-protein-bars?utm_source=mda&utm_medium=banner&utm_campaign=mdachocolatecoconutbars_640x80",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM02",
+      "url": "https://www.primalkitchen.com/collections/protein-bars?utm_source=MDA&utm_medium=banner&utm_campaign=mdaproteinbars_640x80",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM02",
+      "url": "https://www.primalblueprint.com/primal-kitchen/extra-virgin-avocado-oil-3-pack/?utm_source=mda&utm_medium=banner&utm_campaign=mda_banner_evao_640x80",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM02",
+      "url": "https://www.primalblueprint.com/weight-loss/primal-fuel/?utm_source=mda&utm_medium=banner&utm_campaign=mda_banner_fuel_640x80",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM02",
+      "url": "https://www.primalkitchen.com/collections/dressing-and-marinade/products/cilantro-lime-dressing-marinade?utm_source=mda&utm_medium=banner&utm_campaign=mdacilantrolime640x80",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM02",
+      "url": "https://www.primalkitchen.com/collections/sauces/products/classic-unsweetened-organic-bbq-sauce?utm_source=mda&utm_medium=banner&utm_campaign=mdabarbecuesauce640x80",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM03",
+      "requested_url_sha256": "d44d8b0bc773c19f28c0652b83f70b038c696d26b2d01174cc81144f5de3e533",
+      "scope": "Noneditorial contact/share/profile locator omitted; no destination reading"
+    },
+    {
+      "source_id": "HM03",
+      "requested_url_sha256": "e6405cb5d7dd2c751ca30b543a21449bd2b57eb6677e0734b8fa1da2ee570ac1",
+      "scope": "Noneditorial contact/share/profile locator omitted; no destination reading"
+    },
+    {
+      "source_id": "HM03",
+      "requested_url_sha256": "34734b9c1fa0259a115f33f2a1492e0e9e3141a20e2c200287bc1aaa94f0bd56",
+      "scope": "Noneditorial contact/share/profile locator omitted; no destination reading"
+    },
+    {
+      "source_id": "HM03",
+      "requested_url_sha256": "517f43df565797ce28847e001b26725a4086aac47db648a00f0a187a37b975e5",
+      "scope": "Noneditorial contact/share/profile locator omitted; no destination reading"
+    },
+    {
+      "source_id": "HM03",
+      "requested_url_sha256": "bb3e5373b08188db1ef68ec14f318bbd075f9d1913fafb34b2900e058516147a",
+      "scope": "Noneditorial contact/share/profile locator omitted; no destination reading"
+    },
+    {
+      "source_id": "HM03",
+      "url": "https://www.marksdailyapple.com/fish-soup-in-tomato-saffron-broth-with-broccoli-cauliflower-and-cabbage/print/",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM03",
+      "url": "https://www.marksdailyapple.com/why-you-should-eat-sulfur-rich-vegetables/",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM03",
+      "url": "https://www.marksdailyapple.com/grass-fed-butter/",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM03",
+      "url": "https://www.marksdailyapple.com/is-all-olive-oil-created-equal/",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM03",
+      "url": "https://www.marksdailyapple.com/yet-another-primal-primer-animal-fats/",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM03",
+      "url": "https://www.marksdailyapple.com/the-wonderful-world-of-coconut-products/",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM03",
+      "url": "https://www.marksdailyapple.com/salmon-factory-farm-vs-wild/",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM03",
+      "url": "https://www.marksdailyapple.com/butter-chicken-in-a-silky-sauce/#axzz1looErwqm",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM03",
+      "url": "https://www.marksdailyapple.com/savory-goat-stew/#axzz1logEOYef",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM03",
+      "url": "https://www.marksdailyapple.com/chicken-and-shrimp-soup/#axzz1looErwqm",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM03",
+      "url": "https://www.marksdailyapple.com/ginger-soup-with-scallops-and-shrimp/#axzz1loh2Dp00",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM03",
+      "url": "https://www.marksdailyapple.com/curry-meatballs-with-a-little-offal-in-creamy-tomato-coconut-sauce/#axzz1loivEf00",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM03",
+      "url": "https://www.marksdailyapple.com/sesame-chicken-and-rice-with-fiery-ginger-and-chile-sauce/#axzz1lokFRWtQ",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM03",
+      "url": "https://www.marksdailyapple.com/curry-spiced-kangaroo-loin-with-savory-coconut-cauliflower/#axzz1lokjhKcM",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM03",
+      "requested_url_sha256": "d7bb573f1e0996983c269709f477dd088f620206b0dde0349633ec2642b7f29a",
+      "scope": "Noneditorial contact/share/profile locator omitted; no destination reading"
+    },
+    {
+      "source_id": "HM03",
+      "url": "https://www.marksdailyapple.com/keto-meal-plan/",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM03",
+      "url": "https://www.marksdailyapple.com/kids-eating-vegetables/",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM03",
+      "url": "https://www.marksdailyapple.com/keto-shopping-list/",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM03",
+      "url": "https://www.marksdailyapple.com/what-to-eat-keto/",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM03",
+      "requested_url_sha256": "d172f4304f7a71671c620978e6e4a98ef24323a327bd486cb4fc2803de91a7e1",
+      "scope": "Noneditorial contact/share/profile locator omitted; no destination reading"
+    },
+    {
+      "source_id": "HM04",
+      "requested_url_sha256": "d44d8b0bc773c19f28c0652b83f70b038c696d26b2d01174cc81144f5de3e533",
+      "scope": "Noneditorial contact/share/profile locator omitted; no destination reading"
+    },
+    {
+      "source_id": "HM04",
+      "requested_url_sha256": "60149d202abef4bdaf8eb2ec9c6889d0e31c9fa00d9616259b879cc89bcb961c",
+      "scope": "Noneditorial contact/share/profile locator omitted; no destination reading"
+    },
+    {
+      "source_id": "HM04",
+      "requested_url_sha256": "d0c05a0c9a8a21aa3212089bdaf0c9d14e571324bcf40f1b7f84a73446786e99",
+      "scope": "Noneditorial contact/share/profile locator omitted; no destination reading"
+    },
+    {
+      "source_id": "HM04",
+      "requested_url_sha256": "ba9e1a4fa8841c5e29c0e7a1a281288abcdb9a1144c51e45a3d6c30c318eba9c",
+      "scope": "Noneditorial contact/share/profile locator omitted; no destination reading"
+    },
+    {
+      "source_id": "HM04",
+      "requested_url_sha256": "e01770e08dcef0b760b74145d08dc81b7ab21a7b67450f10ce01f05fb68ea254",
+      "scope": "Noneditorial contact/share/profile locator omitted; no destination reading"
+    },
+    {
+      "source_id": "HM04",
+      "url": "https://www.marksdailyapple.com/aromatic-beef-soup-with-mushrooms-and-chard/print/",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM04",
+      "url": "https://www.marksdailyapple.com/health-benefits-cinnamon/",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM04",
+      "url": "https://www.marksdailyapple.com/smart-fuel-swiss-chard/",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM04",
+      "requested_url_sha256": "dc3c3b0fbd90bd910d26d27430e544cc09acb017c451ef901cd82f5cb44ad8e7",
+      "scope": "Noneditorial contact/share/profile locator omitted; no destination reading"
+    },
+    {
+      "source_id": "HM04",
+      "url": "https://www.marksdailyapple.com/fall-soup-recipes/",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM04",
+      "url": "https://www.marksdailyapple.com/keto-dinner-ideas/",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM04",
+      "url": "https://www.marksdailyapple.com/keto-meal-plan/",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM04",
+      "url": "https://www.marksdailyapple.com/what-to-eat-when-sick/",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM04",
+      "requested_url_sha256": "d172f4304f7a71671c620978e6e4a98ef24323a327bd486cb4fc2803de91a7e1",
+      "scope": "Noneditorial contact/share/profile locator omitted; no destination reading"
+    },
+    {
+      "source_id": "HM05",
+      "url": "https://www.goodreads.com/author_blog_posts/10305223-chicken-bone-broth-four-ways",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": "HM05",
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM05",
+      "url": "http://www.marksdailyapple.com/bone-broth-questions-answers/#axzz45dlsBDjMthe",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM05",
+      "url": "http://thrv.me/exw",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM05",
+      "url": "http://www.marksdailyapple.com/health-benefits-turmeric/#axzz45jazFVan",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM05",
+      "url": "http://www.marksdailyapple.com/a-visual-guide-to-sea-vegetables/#axzz45jatJjJW",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM05",
+      "url": "http://thrv.me/75",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM05",
+      "url": "http://thrv.me/6D",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM05",
+      "url": "http://thrv.me/7a",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM05",
+      "url": "http://thrv.me/6L",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM05",
+      "url": "http://www.marksdailyapple.com/tails-tendons-and-tripe-a-guide-to-discovering-the-odd-bits/",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM05",
+      "url": "https://www.primalblueprint.com/primal-kitchen/mayo-12-oz/?utm_source=mda&utm_medium=footer_banner&utm_campaign=mayo_shipping",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM05",
+      "url": "http://feeds.feedburner.com/~ff/MarksDailyApple?a=xiOLU5m9UqU:1HmKxMdCrwE:qj6IDK7rITs",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM05",
+      "url": "http://feeds.feedburner.com/~ff/MarksDailyApple?a=xiOLU5m9UqU:1HmKxMdCrwE:gIN9vFwOqvQ",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM05",
+      "url": "http://www.marksdailyapple.com/chicken-bone-broth-four-ways/",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM06",
+      "url": "https://www.goodreads.com/author_blog_posts/9993959-beef-bone-broth-variations",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": "HM06",
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM06",
+      "url": "http://www.marksdailyapple.com/bone-broth-questions-answers/#axzz40XsXfAyO",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM06",
+      "url": "http://www.marksdailyapple.com/dear-mark-coq10-gelatin-fruit-and-eggs-and-ldl/#axzz40eiOxrsS",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM06",
+      "url": "http://thrv.me/marksissonbonebroth",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM06",
+      "url": "http://www.marksdailyapple.com/smart-fuel-mushrooms/#axzz40eifciDa",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM06",
+      "url": "http://thrv.me/exw",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM06",
+      "url": "http://thrv.me/sissoncinsticks",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM06",
+      "url": "http://thrv.me/sissonstaranise",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM06",
+      "url": "http://www.marksdailyapple.com/grass-fed-butter/#axzz40eiG2XMR",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM06",
+      "url": "http://thrv.me/ve",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM06",
+      "url": "https://www.primalblueprint.com/primal-kitchen/mayo-12-oz/?utm_source=mda&utm_medium=footer_banner&utm_campaign=mayo_shipping",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM06",
+      "url": "http://feeds.feedburner.com/~ff/MarksDailyApple?a=bPv-489aZus:RIKBYYuoA34:qj6IDK7rITs",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM06",
+      "url": "http://feeds.feedburner.com/~ff/MarksDailyApple?a=bPv-489aZus:RIKBYYuoA34:gIN9vFwOqvQ",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM06",
+      "url": "http://www.marksdailyapple.com/beef-bone-broth-variations/",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM07",
+      "url": "https://www.goodreads.com/author_blog_posts/13530463-fish-head-broth",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": "HM07",
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM07",
+      "url": "http://www.marksdailyapple.com/chicken-bone-broth-four-ways/",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM07",
+      "url": "http://www.marksdailyapple.com/beef-bone-broth-variations/",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM07",
+      "url": "http://www.marksdailyapple.com/tails-tendons-and-tripe-a-guide-to-discovering-the-odd-bits/#axzz491v6iR8X",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM07",
+      "url": "http://www.marksdailyapple.com/10-reasons-to-eat-more-collagen/",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM07",
+      "url": "http://www.marksdailyapple.com/oven-baked-chowder/",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM07",
+      "url": "https://www.primalblueprint.com/books/?utm_source=mda&utm_medium=footer_banner&utm_campaign=books_buy3",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM07",
+      "url": "http://feeds.feedburner.com/~ff/MarksDailyApple?a=xu3SIwv-ZSE:fC5XmZrsmQ0:qj6IDK7rITs",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM07",
+      "url": "http://feeds.feedburner.com/~ff/MarksDailyApple?a=xu3SIwv-ZSE:fC5XmZrsmQ0:gIN9vFwOqvQ",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM07",
+      "url": "http://www.marksdailyapple.com/fish-head-broth/",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM08",
+      "url": "https://arquivo.pt/noFrame/replay/20190320173333id_/https://marksdailyapple.com/bone-marrow-recipe#comments",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM08",
+      "url": "https://www.marksdailyapple.com/bone-marrow-recipe/print/",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM08",
+      "url": "https://www.marksdailyapple.com/yet-another-primal-primer-animal-fats/",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM08",
+      "url": "http://www.youtube.com/watch?v=zxj9YO4Qtx0",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM08",
+      "url": "http://www.sciencedirect.com/science?_ob=ArticleURL&_udi=B6WH8-45GMH1F-1X&_user=10&_coverDate=03%2F31%2F1999&_rdoc=1&_fmt=high&_orig=browse&_srch=doc-info%28%23toc%236844%231999%23999739996%23298802%23FLT%23display%23Volume%29&_cdi=6844&_sort=d&_docanchor=&view=c&_ct=8&_acct=C000050221&_version=1&_urlVersion=0&_userid=10&md5=4075ff41b09fe2c81921a58f2bf6ff23",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM08",
+      "url": "http://www.thepaleodiet.com/articles/Encephalization%20Final%20PDF.pdf",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM08",
+      "url": "https://www.marksdailyapple.com/fats/",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM08",
+      "url": "https://www.marksdailyapple.com/category/protein/?submit=view",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM08",
+      "url": "http://eatwild.com/",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM08",
+      "url": "http://www.amazon.com/Marrow-Spoon/dp/B0000YEC82",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM08",
+      "url": "http://www.flickr.com/photos/sifu_renka/4406988299/",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM08",
+      "url": "https://www.marksdailyapple.com/tag/saturated-fats/",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM08",
+      "url": "https://www.marksdailyapple.com/keto-and-cholesterol/",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM08",
+      "url": "https://www.marksdailyapple.com/pufa-sfa-swap-ticks-and-meat-allergy-hiit-for-older-men/",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM08",
+      "url": "https://www.marksdailyapple.com/benefits-of-fish-oil-supplements/",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM08",
+      "url": "https://www.marksdailyapple.com/potato-diet-leangains-evoo-butter-ghee-exogenous-ketones-and-early-ifing/",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM08",
+      "requested_url_sha256": "d172f4304f7a71671c620978e6e4a98ef24323a327bd486cb4fc2803de91a7e1",
+      "scope": "Noneditorial contact/share/profile locator omitted; no destination reading"
+    },
+    {
+      "source_id": "HM09",
+      "url": "http://www.marksdailyapple.com/cooking-with-bones/",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM09",
+      "url": "http://www.marksdailyapple.com/welcome-to-marks-daily-apple/?utm_source=mda_wwsgd&utm_medium=link&utm_campaign=mda_wwsgd_start_here",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM09",
+      "url": "http://www.marksdailyapple.com/primal-blueprint-101/?utm_source=mda_wwsgd&utm_medium=link&utm_campaign=mda_wwsgd_pb_101",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM09",
+      "requested_url_sha256": "dae37d61b357a7a78210ca66bd1e9dc0b0165c52d70b807669280d1b38543e12",
+      "scope": "Noneditorial contact/share/profile locator omitted; no destination reading"
+    },
+    {
+      "source_id": "HM09",
+      "url": "https://www.primalblueprint.com/?utm_source=mda_wwsgd&utm_medium=link&utm_campaign=mda_wwsgd_pb_homepage",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM09",
+      "url": "https://www.primalblueprint.com/books/?utm_source=mda_wwsgd&utm_medium=link&utm_campaign=mda_wwsgd_books",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM09",
+      "url": "https://www.primalblueprint.com/primal-kitchen/mayo-12-oz/?utm_source=mda_wwsgd&utm_medium=link&utm_campaign=mda_wwsgd_food",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM09",
+      "url": "https://www.primalblueprint.com/supplements/?utm_source=mda_wwsgd&utm_medium=link&utm_campaign=mda_wwsgd_supplements",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM09",
+      "url": "http://www.marksdailyapple.com/bone-marrow-recipe/",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM09",
+      "url": "http://www.marksdailyapple.com/organ-meats/",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM09",
+      "url": "http://www.bsu.edu/news/article/0,1370,-1019-632,00.html",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM09",
+      "url": "http://www.medicalnewstoday.com/articles/50126.php",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM09",
+      "url": "http://www.ncbi.nlm.nih.gov/pubmed/15027101",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM09",
+      "url": "http://www3.interscience.wiley.com/journal/118498669/abstract",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM09",
+      "url": "http://www.ncbi.nlm.nih.gov/pmc/articles/PMC1040584/",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM09",
+      "url": "http://cat.inist.fr/?aModele=afficheN&cpsidt=17942874",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM09",
+      "url": "http://www.ncbi.nlm.nih.gov/pubmed/18208600",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM09",
+      "url": "http://www.ncbi.nlm.nih.gov/pubmed/17658908",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM09",
+      "url": "http://www.marksdailyapple.com/calcium-for-women/",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM09",
+      "url": "http://www.marksdailyapple.com/mackerel-recipe/",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM09",
+      "url": "http://www.marksdailyapple.com/dark-leafy-greens/",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM09",
+      "url": "http://www.marksdailyapple.com/top-10-ways-to-go-nuts/",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM09",
+      "url": "http://www.marksdailyapple.com/quick-guide-edible-seeds/",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM09",
+      "url": "http://www.proteinpower.com/drmike/uncategorized/magnesium-and-inflammation/",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM09",
+      "url": "http://wholehealthsource.blogspot.com/2010/02/magnesium-and-insulin-sensitivity.html",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM09",
+      "url": "http://wholehealthsource.blogspot.com/2010/04/magnesium-and-vitamin-d-metabolism.html",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM09",
+      "url": "http://www.marksdailyapple.com/salt-blood-pressure/",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM09",
+      "url": "http://www.ncbi.nlm.nih.gov/pubmed/17516722",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM09",
+      "url": "http://www.marksdailyapple.com/homemade-chicken-stock/",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM09",
+      "url": "http://www.marksdailyapple.com/sledgehammer-workout/",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM09",
+      "url": "http://ryan-koch.blogspot.com/2010/01/small-game-in-primitive-living-cooking.html",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM09",
+      "url": "http://www.marksdailyapple.com/saturated-fat-healthy/",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM09",
+      "url": "http://nowfoods.com/Products/ProductsbyCategory/Category/M003353.htm?cat=Minerals",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM09",
+      "url": "http://www.marksdailyapple.com/a-quick-guide-to-bacon/",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM09",
+      "url": "http://www.marksdailyapple.com/i-cant-thank-you-enough/",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM10",
+      "url": "https://www.goodreads.com/author_blog_posts/5959925-homemade-beet-and-berry-jello",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": "HM10",
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM10",
+      "url": "http://www.marksdailyapple.com/beets/",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM10",
+      "url": "http://www.marksdailyapple.com/best-fruit-choices/",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM10",
+      "url": "http://www.marksdailyapple.com/is-it-primal-paleo-bread-braggs-liquid-aminos-psyllium-fiber-and-other-foods-scrutinized/",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM10",
+      "url": "http://primalblueprint.com/products/Primal-Blueprint-Meal-Plan.html",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM10",
+      "url": "http://feeds.feedburner.com/~ff/MarksDailyApple?a=OgyAqJeRlIQ:Ni660R5qCR0:yIl2AUoC8zA",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM10",
+      "url": "http://feeds.feedburner.com/~ff/MarksDailyApple?a=OgyAqJeRlIQ:Ni660R5qCR0:qj6IDK7rITs",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM10",
+      "url": "http://feeds.feedburner.com/~ff/MarksDailyApple?a=OgyAqJeRlIQ:Ni660R5qCR0:gIN9vFwOqvQ",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM10",
+      "url": "http://www.marksdailyapple.com/homemade-beet-and-berry-jello/",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM11",
+      "url": "https://www.goodreads.com/author_blog_posts/9337331-dear-mark-bone-broth-edition",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": "HM11",
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM11",
+      "url": "http://www.brodobroth.co/",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM11",
+      "url": "http://amzn.to/1l2QyLe",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM11",
+      "url": "http://www.aubonbroth.com/#_l_2d",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM11",
+      "url": "http://www.wellbuzz.com/dr-oz-diet/dr-oz-beat-fatigue-replacing-morning-coffee-bone-broth/",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM11",
+      "url": "http://espn.go.com/nba/story/_/id/12168515/bone-broth-soup-helping-los-angeles-lakers-kobe-bryant",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM11",
+      "url": "http://www.marksdailyapple.com/how-to-cook-the-perfect-steak/",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM11",
+      "url": "http://www.marksdailyapple.com/guide-perfect-eggs/",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM11",
+      "url": "http://www.marksdailyapple.com/dairy-intolerance/",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM11",
+      "url": "http://www.marksdailyapple.com/dear-mark-coq10-gelatin-fruit-and-eggs-and-ldl/",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM11",
+      "url": "http://www.fasebj.org/cgi/content/meeting_abstract/25/1_MeetingAbstracts/528.2",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM11",
+      "url": "http://www.marksdailyapple.com/compression-of-morbidity/",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM11",
+      "url": "http://www.marksdailyapple.com/12-signs-you-need-to-eat-more-protein/",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM11",
+      "url": "http://www.ncbi.nlm.nih.gov/pmc/articles/PMC3328957/",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM11",
+      "url": "http://www.marksdailyapple.com/how-to-manufacture-the-best-night-of-sleep-in-your-life/",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM11",
+      "url": "http://cat.inist.fr/?aModele=afficheN&cpsidt=17942874",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM11",
+      "url": "http://simplethrift.files.wordpress.com/2011/03/rooster-comb.jpg",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM11",
+      "url": "http://www.ncbi.nlm.nih.gov/pubmed/18208600",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM11",
+      "url": "http://www.marksdailyapple.com/dear-mark-glucosamine-chondroitin-and-msm-iodine-for-thyroid/",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM11",
+      "url": "http://www.marksdailyapple.com/arthritis-diet/",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM11",
+      "url": "http://www.ncbi.nlm.nih.gov/pubmed/21367761",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM11",
+      "url": "http://www.marksdailyapple.com/minestrone-inspired-soup-with-quick-chicken-stock/",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM11",
+      "url": "http://www.ajas.info/Editor/manuscript/upload/19-97.pdf",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM11",
+      "url": "http://www.marksdailyapple.com/cooking-with-bones/",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM11",
+      "url": "http://www.thehealthyhomeeconomist.com/bone-broth-calcium/",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM11",
+      "url": "http://www.cwd-info.org/index.php/fuseaction/about.map",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM11",
+      "url": "http://www.foodsafetynews.com/2015/06/researchers-make-surprising-discovery-about-spread-of-chronic-wasting-disease/#.Vjao7q6rSgQ",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM11",
+      "url": "http://jn.nutrition.org/content/7/5/535.full.pdf",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM11",
+      "url": "http://www.marksdailyapple.com/how-to-make-red-wine-vinegar/",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM11",
+      "url": "http://www.marksdailyapple.com/homemade-chicken-stock/",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM11",
+      "url": "http://www.marksdailyapple.com/lamb/",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM11",
+      "url": "https://www.primalblueprint.com/books/?utm_source=mda&utm_medium=footer_banner&utm_campaign=books_buy3",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM11",
+      "url": "http://feeds.feedburner.com/~ff/MarksDailyApple?a=5gb7OZ28i2A:Ypbb9LAmhdo:qj6IDK7rITs",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM11",
+      "url": "http://feeds.feedburner.com/~ff/MarksDailyApple?a=5gb7OZ28i2A:Ypbb9LAmhdo:gIN9vFwOqvQ",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM11",
+      "url": "http://www.marksdailyapple.com/bone-broth-questions-answers/",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM12",
+      "url": "https://www.goodreads.com/author_blog_posts/15511436-the-definitive-guide-to-bone-broth-benefits",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": "HM12",
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM12",
+      "url": "http://www.marksdailyapple.com/10-reasons-to-eat-more-collagen/",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM12",
+      "url": "http://www.ncbi.nlm.nih.gov/pubmed/20093739",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM12",
+      "url": "https://www.westonaprice.org/health-topics/why-broth-is-beautiful-essential-roles-for-proline-glycine-and-gelatin/",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM12",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3358810/",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM12",
+      "url": "https://www.ncbi.nlm.nih.gov/pubmed/12589194",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM12",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4195924/",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM12",
+      "url": "http://sunwavepharma.com/studii/derma/2015_01_04_muvon.pdf",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM12",
+      "url": "https://www.primalblueprint.com/primal-kitchen/collagen-fuel-4-pack-sampler/",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM12",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4662201/",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM12",
+      "url": "https://www.ncbi.nlm.nih.gov/pubmed/23742196",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM12",
+      "url": "https://link.springer.com/article/10.1007/s00213-003-1709-2",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM12",
+      "url": "https://www.ncbi.nlm.nih.gov/pubmed/11396606",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM12",
+      "url": "https://www.jstage.jst.go.jp/article/jphs/118/2/118_11R04FM/_article",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM12",
+      "url": "http://www.marksdailyapple.com/how-to-manufacture-the-best-night-of-sleep-in-your-life/",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM12",
+      "url": "http://www.ncbi.nlm.nih.gov/pubmed/22293292",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM12",
+      "url": "http://www.ncbi.nlm.nih.gov/pubmed/22529837",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM12",
+      "url": "https://www.ncbi.nlm.nih.gov/pubmed/23649803",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM12",
+      "url": "http://ard.bmj.com/content/74/5/851.short",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM12",
+      "url": "http://www.marksdailyapple.com/bone-marrow-recipe/",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM12",
+      "url": "https://www.sciencedaily.com/terms/bone_marrow.htm",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM12",
+      "url": "https://www.sciencedaily.com/releases/2014/07/140703125216.htm",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM12",
+      "url": "http://www.sciencedirect.com/science/article/pii/S0049017213002060",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM12",
+      "url": "http://aminoacidstudies.org/l-proline/",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM12",
+      "url": "https://www.ncbi.nlm.nih.gov/pubmed/23508578",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM12",
+      "url": "http://www.tandfonline.com/doi/abs/10.1080/16546628.2017.1347478",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM12",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1975347/pdf/archdisch01497-0052.pdf",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM12",
+      "url": "https://www.ncbi.nlm.nih.gov/pubmed/23375414",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM12",
+      "url": "http://www.marksdailyapple.com/lead-in-bone-broth-cooked-and-cooled-potatoes-and-stress-strategies/",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM12",
+      "url": "http://www.westonaprice.org/health-topics/soy-alert/bone-broth-and-lead-contamination-a-very-flawed-study-in-medical-hypotheses/",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM12",
+      "url": "http://www.marksdailyapple.com/bone-broth-questions-answers/",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM12",
+      "url": "http://www.marksdailyapple.com/a-beginners-guide-to-backyard-chickens/",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM12",
+      "url": "https://www.seleneriverpress.com/the-dark-side-of-bone-broth/",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM12",
+      "url": "http://www.marksdailyapple.com/why-the-blood-brain-barrier-is-so-critical-and-how-to-maintain-it/",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM12",
+      "url": "https://link.springer.com/article/10.1007/s00018-015-1937-8",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM12",
+      "url": "https://pdfs.semanticscholar.org/3a25/0634373cf4ccc838ebddfbb61ea0223733a5.pdf",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM12",
+      "url": "https://msgfacts.com/glutamate-in-food/",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM12",
+      "url": "https://www.primalblueprint.com/primal-kitchen/collagen-bar-6-pack-sampler/",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM12",
+      "url": "http://www.marksdailyapple.com/chicken-bone-broth-four-ways/",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM12",
+      "url": "http://www.marksdailyapple.com/homemade-turkey-stock/",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM12",
+      "url": "https://offers.kettleandfire.co/sales-marksisson",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM12",
+      "url": "https://www.primalblueprint.com/primal-kitchen/dark-chocolate-almond-bars/?utm_source=mda&utm_medium=banner&utm_campaign=mda_banner_dcab_640x80",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM12",
+      "url": "http://www.marksdailyapple.com/the-definitive-guide-to-bone-broth-benefits/",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM12",
+      "url": "http://www.marksdailyapple.com",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM12",
+      "url": "http://feeds.feedburner.com/~ff/MarksDailyApple?a=6MY1DcumW1A:uZu4OYmL0ZY:qj6IDK7rITs",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM12",
+      "url": "http://feeds.feedburner.com/~ff/MarksDailyApple?a=6MY1DcumW1A:uZu4OYmL0ZY:gIN9vFwOqvQ",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM13",
+      "requested_url_sha256": "d44d8b0bc773c19f28c0652b83f70b038c696d26b2d01174cc81144f5de3e533",
+      "scope": "Noneditorial contact/share/profile locator omitted; no destination reading"
+    },
+    {
+      "source_id": "HM13",
+      "requested_url_sha256": "07ffc60322034cb73762bb8e92d9c95798756d38df78d301dd522de29e18cee8",
+      "scope": "Noneditorial contact/share/profile locator omitted; no destination reading"
+    },
+    {
+      "source_id": "HM13",
+      "requested_url_sha256": "ce24cbd07904a2f11caef40fc1fabe0fc5a3198c38ef7b1a00b1484abb9ac2af",
+      "scope": "Noneditorial contact/share/profile locator omitted; no destination reading"
+    },
+    {
+      "source_id": "HM13",
+      "requested_url_sha256": "826d361f69c2954b16c09c4990ffa26416f161f5462e18a68215039c72046a6c",
+      "scope": "Noneditorial contact/share/profile locator omitted; no destination reading"
+    },
+    {
+      "source_id": "HM13",
+      "requested_url_sha256": "d9529a2f91efe694123cde82648d4d8594f2f8f7cc7a51631a2ea687185ac8b4",
+      "scope": "Noneditorial contact/share/profile locator omitted; no destination reading"
+    },
+    {
+      "source_id": "HM13",
+      "url": "https://www.marksdailyapple.com/beef-stew-and-chicken-soup-in-35-minutes-or-less/print/",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM13",
+      "url": "https://www.marksdailyapple.com/puerco-pibil-recipe/",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM13",
+      "requested_url_sha256": "3228c78d27de11f07829d6c5fb63b9dc5135fccf892bcf5fa0bd3e952e9148d1",
+      "scope": "Noneditorial contact/share/profile locator omitted; no destination reading"
+    },
+    {
+      "source_id": "HM13",
+      "url": "https://www.marksdailyapple.com/spices-you-should-be-using/",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM13",
+      "url": "https://www.marksdailyapple.com/keto-dinner-ideas/",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM13",
+      "url": "https://www.marksdailyapple.com/what-to-eat-when-sick/",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM13",
+      "url": "https://www.marksdailyapple.com/keto-beef-stew/",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM13",
+      "requested_url_sha256": "d172f4304f7a71671c620978e6e4a98ef24323a327bd486cb4fc2803de91a7e1",
+      "scope": "Noneditorial contact/share/profile locator omitted; no destination reading"
+    },
+    {
+      "source_id": "HM14",
+      "url": "https://www.goodreads.com/author_blog_posts/17606724-instant-pot-turkey-bone-broth",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": "HM14",
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM14",
+      "url": "https://www.primalblueprint.com/primal-kitchen/extra-virgin-avocado-oil-3-pack/?utm_source=mda&utm_medium=banner&utm_campaign=mda_banner_evao_640x80",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM14",
+      "url": "https://www.marksdailyapple.com/instant-pot-turkey-bone-broth/",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": "HM14"
+    },
+    {
+      "source_id": "HM14",
+      "url": "https://www.marksdailyapple.com",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM14",
+      "url": "http://feeds.feedburner.com/~ff/MarksDailyApple?a=0m9N0ZhSp2g:8ycq5M4-v1g:qj6IDK7rITs",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM14",
+      "url": "http://feeds.feedburner.com/~ff/MarksDailyApple?a=0m9N0ZhSp2g:8ycq5M4-v1g:gIN9vFwOqvQ",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM15",
+      "url": "https://www.goodreads.com/author_blog_posts/19833977-instant-pot-chicken-bone-broth-recipe-with-stovetop-option",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": "HM15",
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM15",
+      "url": "https://www.marksdailyapple.com/primal-and-keto-collagen-recipes/",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": "HM19"
+    },
+    {
+      "source_id": "HM15",
+      "url": "https://www.primalkitchen.com/collections/sauces?utm_source=mda&utm_medium=blog&utm_campaign=article",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM15",
+      "url": "https://www.marksdailyapple.com/instant-pot-chicken-bone-broth-recipe-with-stovetop-option/",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": "HM15"
+    },
+    {
+      "source_id": "HM15",
+      "url": "https://www.marksdailyapple.com",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM15",
+      "url": "http://feeds.feedburner.com/~ff/MarksDailyApple?a=osiX2ip5HzI:rzGS_EhtXtw:qj6IDK7rITs",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM15",
+      "url": "http://feeds.feedburner.com/~ff/MarksDailyApple?a=osiX2ip5HzI:rzGS_EhtXtw:gIN9vFwOqvQ",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM16",
+      "url": "https://www.goodreads.com/author_blog_posts/17440821-roasted-bone-marrow-with-rosemary-and-garlic",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": "HM16",
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM16",
+      "url": "https://www.marksdailyapple.com/are-you-eating-these-important-supplemental-foods/",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM16",
+      "url": "https://www.marksdailyapple.com/bone-marrow-recipe/",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": "HM08"
+    },
+    {
+      "source_id": "HM16",
+      "url": "https://www.primalblueprint.com/primal-kitchen/greek-vinaigrette-3-pack/?utm_source=mda&utm_medium=banner&utm_campaign=mda_banner_greek_640x80",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM16",
+      "url": "https://www.marksdailyapple.com/roasted-bone-marrow-with-rosemary-and-garlic/",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": "HM16"
+    },
+    {
+      "source_id": "HM16",
+      "url": "https://www.marksdailyapple.com",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM16",
+      "url": "http://feeds.feedburner.com/~ff/MarksDailyApple?a=yHZBMXSpj6o:EQAWEc1gTwM:qj6IDK7rITs",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM16",
+      "url": "http://feeds.feedburner.com/~ff/MarksDailyApple?a=yHZBMXSpj6o:EQAWEc1gTwM:gIN9vFwOqvQ",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM17",
+      "url": "https://www.goodreads.com/author_blog_posts/18731798-chocolate-collagen-pudding",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": "HM17",
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM17",
+      "url": "https://www.primalkitchen.com/collections/collagen-protein/products/collagen-fuel-chocolate?utm_source=mda&utm_medium=blog&utm_campaign=mdacollagenfuel",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM17",
+      "url": "https://www.primalblueprint.com/collections/weight-loss/products/primal-fuel?utm_source=mda&utm_medium=blog&utm_campaign=mdaprimalfuel",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM17",
+      "url": "https://www.primalkitchen.com/collections/collagen-nut-and-seed-bar?utm_source=MDA&utm_medium=banner&utm_campaign=mdacollagenbars_640x80",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM17",
+      "url": "https://www.marksdailyapple.com/chocolate-collagen-pudding/",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": "HM17"
+    },
+    {
+      "source_id": "HM17",
+      "url": "https://www.marksdailyapple.com",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM17",
+      "url": "http://feeds.feedburner.com/~ff/MarksDailyApple?a=Jk06Trg6PAM:MAgAqR-pMNA:qj6IDK7rITs",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM17",
+      "url": "http://feeds.feedburner.com/~ff/MarksDailyApple?a=Jk06Trg6PAM:MAgAqR-pMNA:gIN9vFwOqvQ",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM18",
+      "requested_url_sha256": "0b95d1b7b0f34130fc81250646fa5df5f73d24c8491c2ad833042b80d68b7fa7",
+      "scope": "Noneditorial contact/share/profile locator omitted; no destination reading"
+    },
+    {
+      "source_id": "HM18",
+      "requested_url_sha256": "23a442f886688392edea07387025632523d8340e5cd08e4f2a9124970d14fbfb",
+      "scope": "Noneditorial contact/share/profile locator omitted; no destination reading"
+    },
+    {
+      "source_id": "HM18",
+      "requested_url_sha256": "456efe99a97177cc2021ecdf2b49e64387b389c323aa314fe9b65b13655d960c",
+      "scope": "Noneditorial contact/share/profile locator omitted; no destination reading"
+    },
+    {
+      "source_id": "HM18",
+      "requested_url_sha256": "6e100227888643437a34539dbfcfc19afa3d61b9826dc0930273a4144c754123",
+      "scope": "Noneditorial contact/share/profile locator omitted; no destination reading"
+    },
+    {
+      "source_id": "HM18",
+      "requested_url_sha256": "7c6c6554ffdccd42244a586a0fd0ab20d0e2ff8c13fe1255ba9513864d61ff51",
+      "scope": "Noneditorial contact/share/profile locator omitted; no destination reading"
+    },
+    {
+      "source_id": "HM18",
+      "url": "https://www.marksdailyapple.com/bone-broth-latte-recipe/print/",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM18",
+      "url": "https://www.primalkitchen.com/products/collagen-peptides?utm_source=mda&utm_medium=blog&utm_campaign=article",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM18",
+      "url": "https://www.marksdailyapple.com/tag/all-keto-recipes/",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM18",
+      "url": "https://www.marksdailyapple.com/tag/primal-recipes/",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM18",
+      "url": "https://www.marksdailyapple.com/tag/recipes/",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM18",
+      "url": "https://www.priscillacooks.com/category/blog/",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM18",
+      "requested_url_sha256": "24ffa14425f82d666f9972a75948b346c62648af4a0ee89c59075e1d6ae64e34",
+      "scope": "Noneditorial contact/share/profile locator omitted; no destination reading"
+    },
+    {
+      "source_id": "HM18",
+      "requested_url_sha256": "1b3f2c6c1070ee15ae0532d7f55c18d835558610184f65101319871213a507ce",
+      "scope": "Noneditorial contact/share/profile locator omitted; no destination reading"
+    },
+    {
+      "source_id": "HM18",
+      "requested_url_sha256": "600b2a5927740606d4448fd98a9c03c958ada9d13670ef0f4f1aefa8b99da968",
+      "scope": "Noneditorial contact/share/profile locator omitted; no destination reading"
+    },
+    {
+      "source_id": "HM18",
+      "url": "https://www.marksdailyapple.com/keto-dinner-ideas/",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM18",
+      "url": "https://www.marksdailyapple.com/keto-lunch-ideas/",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM18",
+      "url": "https://www.marksdailyapple.com/keto-desserts/",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM18",
+      "url": "https://www.marksdailyapple.com/most-popular-mda-recipes/",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM18",
+      "requested_url_sha256": "d172f4304f7a71671c620978e6e4a98ef24323a327bd486cb4fc2803de91a7e1",
+      "scope": "Noneditorial contact/share/profile locator omitted; no destination reading"
+    },
+    {
+      "source_id": "HM19",
+      "url": "https://www.goodreads.com/author_blog_posts/19498744-primal-and-keto-collagen-recipes",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": "HM19",
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM19",
+      "url": "https://www.marksdailyapple.com/collagen-vs-whey-comparison/",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM19",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5350494/",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM19",
+      "url": "https://www.ncbi.nlm.nih.gov/pubmed/20093739",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM19",
+      "url": "https://www.primalkitchen.com/collections/collagen-protein?utm_source=mda&utm_medium=mdaarticle&utm_campaign=mdacollagenrecipesroundup",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM19",
+      "url": "https://www.marksdailyapple.com/collagen-coffee/",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM19",
+      "url": "https://www.marksdailyapple.com/keto-coffee-popsicles/",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM19",
+      "url": "https://www.primalkitchen.com/blogs/recipes/mark-sisson-s-vanilla-collagen-hemp-latte",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM19",
+      "url": "https://www.primalkitchen.com/blogs/recipes/keto-caramel-macchiato",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM19",
+      "url": "https://www.marksdailyapple.com/chocolate-collagen-pudding/",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": "HM17"
+    },
+    {
+      "source_id": "HM19",
+      "url": "https://www.marksdailyapple.com/keto-fridge-fudge/",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM19",
+      "url": "https://www.primalkitchen.com/blogs/recipes/keto-chocolate-hazelnut-truffles",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM19",
+      "url": "https://www.primalkitchen.com/blogs/recipes/mexican-collagen-hot-chocolate",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM19",
+      "url": "https://www.marksdailyapple.com/fab-four-collagen-smoothies/",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM19",
+      "url": "https://www.primalkitchen.com/blogs/recipes/pitaya-berry-smoothie-bowl-with-collagen",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM19",
+      "url": "https://www.primalkitchen.com/blogs/recipes/keto-friendly-chocolate-protein-smoothie",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM19",
+      "url": "https://www.marksdailyapple.com/vanilla-coconut-collagen-bites/",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM19",
+      "url": "https://www.marksdailyapple.com/keto-earl-grey-collagen-fat-bombs/",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM19",
+      "url": "https://www.youtube.com/watch?v=fvm3nOi3rpA&t=78s",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM19",
+      "url": "https://www.marksdailyapple.com/strawberry-hibiscus-beauty-collagen-pops/",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM19",
+      "url": "https://www.primalkitchen.com/blogs/recipes/creamy-cashew-collagen-creamer",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM19",
+      "url": "https://www.marksdailyapple.com/keto-strawberry-cream-pie/",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM19",
+      "url": "https://www.marksdailyapple.com/tahini-fudge/",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM19",
+      "url": "https://www.marksdailyapple.com/collagen-peptides-pan-sauce/",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": "HM20"
+    },
+    {
+      "source_id": "HM19",
+      "url": "https://www.youtube.com/watch?v=3_g-fwtuDKQ&t=59s",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM19",
+      "url": "https://www.primalkitchen.com/blogs/recipes/gut-repair-sweet-potato-soup",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM19",
+      "url": "https://www.marksdailyapple.com/10-reasons-to-eat-more-collagen/",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM19",
+      "url": "https://www.marksdailyapple.com/what-collagen-does-for-performance/",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM19",
+      "url": "https://www.marksdailyapple.com/vegetarian-collagen/",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM19",
+      "url": "https://www.marksdailyapple.com/dear-mark-glycine-as-collagen-replacement-debt-as-disease-of-civilization/",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM19",
+      "url": "https://www.primalkitchen.com/collections/collagen-nut-and-seed-bar?utm_source=MDA&utm_medium=banner&utm_campaign=mdacollagenbars_640x80",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM19",
+      "url": "https://www.marksdailyapple.com/primal-and-keto-collagen-recipes/",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": "HM19"
+    },
+    {
+      "source_id": "HM19",
+      "url": "https://www.marksdailyapple.com",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM19",
+      "url": "http://feeds.feedburner.com/~ff/MarksDailyApple?a=_tJHP0JKBDU:yqPlCMDF3Lk:qj6IDK7rITs",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM19",
+      "url": "http://feeds.feedburner.com/~ff/MarksDailyApple?a=_tJHP0JKBDU:yqPlCMDF3Lk:gIN9vFwOqvQ",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM20",
+      "url": "https://www.goodreads.com/author_blog_posts/16731993-collagen-peptides-pan-sauce",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": "HM20",
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM20",
+      "url": "https://www.marksdailyapple.com/10-nutrient-optimizing-tips-for-the-primal-enthusiast/",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM20",
+      "url": "https://www.primalkitchen.com/products/collagen-peptides",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM20",
+      "url": "https://www.marksdailyapple.com/what-collagen-does-for-performance/",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM20",
+      "url": "https://www.primalkitchen.com/collections/avocado-oil/products/avocado-oil",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM20",
+      "url": "https://www.primalblueprint.com/primal-kitchen/extra-virgin-avocado-oil-3-pack/?utm_source=mda&utm_medium=banner&utm_campaign=mda_banner_evao_640x80",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM20",
+      "url": "https://www.marksdailyapple.com/collagen-peptides-pan-sauce/",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": "HM20"
+    },
+    {
+      "source_id": "HM20",
+      "url": "https://www.marksdailyapple.com",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM20",
+      "url": "http://feeds.feedburner.com/~ff/MarksDailyApple?a=bqPlOV6llL8:imYfqlG5QRQ:qj6IDK7rITs",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    },
+    {
+      "source_id": "HM20",
+      "url": "http://feeds.feedburner.com/~ff/MarksDailyApple?a=bqPlOV6llL8:imYfqlG5QRQ:gIN9vFwOqvQ",
+      "scope": "Destination not opened; no version-reading transfer",
+      "same_exact_selected_source_id": null,
+      "associated_historical_candidate_with_available_version_proof": null
+    }
+  ]
+}

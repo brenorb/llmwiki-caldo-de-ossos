@@ -1,5 +1,7 @@
 # Receitas de caldo e gelatina de Mark’s Daily Apple
 
+O [caderno histórico de vinte versões](receitas-mark-historico20.md) acrescenta fórmulas completas disponíveis de caldos, anel de salmão, gelatinas de framboesa/coco e beterraba/frutas, tutano, pudim, três lattes e molho. Preserva as medidas originais e compara açúcar/amido com alternativas da fonte e sugestões não testadas. Treze fontes são edições Goodreads; a prova não se transfere aos originais MDA.
+
 O [caderno MDA20](receitas-mark-mda20.md) reúne sopa de frango com medidas, curry com gelatina, smoothie e usos de gelatina em chá/café/molhos. A tabela compara originais, alternativas da fonte e propostas low carb não testadas. Inclui preparos adjacentes de coco/ovos e mantém amido/mel/abacaxi, unidades e lacunas explícitos.
 
 As fichas resumem receitas publicadas por Mark’s Daily Apple, as duas técnicas pessoais que Mark Sisson descreveu na coluna *Dear Mark* e receitas de livros em coautoria. As medidas métricas foram arredondadas. Para comparar os tempos da pressão, conte o período de cocção programado e deixe tempo à parte para a panela atingir e liberar a pressão. [Nota de fonte e atribuições](../fontes/mark-sisson-caldo-gelatina.md)

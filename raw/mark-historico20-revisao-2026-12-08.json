@@ -1,0 +1,202 @@
+{
+  "source_manifest_sha256": "a6a05de6029f34e0164bc8d2680c90eb47a9e63609ffebfadd36f1c2c45dd96a",
+  "independent_QA_manifest_sha256": "3b56f135b1b146083084cf42eba70ae71a406156797b9c8caaa7a05f9def2a30",
+  "integrity": {
+    "status": "PASS",
+    "source_files_verified": 107,
+    "QA_files_verified": 9,
+    "selected_HTML_TXT_pairs_verified": 20,
+    "syndicated_blocks_verified": 13,
+    "payloads_reconstructed_and_final_ledger_checked": 21,
+    "selected_source_lines": 809,
+    "selected_source_characters": 107723,
+    "MDA_captures": 7,
+    "Goodreads_posts": 13,
+    "coverage138": {
+      "prior": 3,
+      "new": 20,
+      "with_proof": 23,
+      "without_proof": 115
+    },
+    "prior_three_proofs_match_now_published_MDA20": true,
+    "baseline207_and14_unchanged": true,
+    "source_matrix_records": 39,
+    "source_compilation_remissions": 21,
+    "HM10_matrix_omission_confirmed": true,
+    "initial_pending_displays_not_used_as_final_reading_status": true,
+    "principal_all20_bodies_reread": false
+  },
+  "source_whole_reading": {
+    "available_selected_versions": 20,
+    "MDA_captures": 7,
+    "Goodreads_syndicated_posts": 13,
+    "lines": 809,
+    "characters": 107723,
+    "reading_units": 21,
+    "negative_selected_bodies": 0,
+    "primary_studies_examined": 0
+  },
+  "independent_semantic_review": {
+    "full_derivative_MDs": 3,
+    "whole_selected_TXTs": 20,
+    "source_lines": 809,
+    "source_characters": 107723,
+    "MDA_captures": 7,
+    "Goodreads_posts": 13,
+    "large_metadata_JSONs_semantically_read_in_full": false
+  },
+  "principal_semantic_scope": {
+    "full_derivative_MDs": 3,
+    "derivative_MD_lines": 269,
+    "parecer_proposals_read": true,
+    "source_lines": 221,
+    "source_versions": 7,
+    "complete_source_versions": [
+      "HM02",
+      "HM10",
+      "HM15",
+      "HM17",
+      "HM18",
+      "HM20"
+    ],
+    "other_source_focal_ranges": {
+      "HM13": [
+        [
+          26,
+          32
+        ]
+      ]
+    },
+    "provider_chunks": [
+      "7c31e8",
+      "3d9abf",
+      "d25ac8",
+      "3ec5e5",
+      "ec1266",
+      "214990",
+      "be49dd",
+      "ae0be9",
+      "b231b9"
+    ],
+    "large_metadata_JSONs_semantically_read_in_full": false
+  },
+  "exact_editorial_changes": [
+    {
+      "id": "M01",
+      "priority": "P2",
+      "target": "publicavel/matriz-culinaria-historico20.json",
+      "target_sha256": "b4e2df2c03e200e05f26ae8f8d32df1d73adee7728b2b6cae07792fd5f4040b8",
+      "reason": "HM10 has a full own culinary section in notebook/raw but no record among39 matrix entries. Add its provenance record without counting a new body or another preparation from a destination.",
+      "operations": [
+        {
+          "op": "add",
+          "path": "/records/-",
+          "value": {
+            "id": "P40",
+            "source_id": "HM10",
+            "name": "Gelatina de beterraba e frutas; regra geral e alternativas",
+            "classification": "Preparo com medidas e método disponíveis",
+            "source_html_sha256": "740f5bcd46c9fe6ae977cc972490b6f18c4dd43b4e5b4e474ed3046a2ae1d04c",
+            "post_block_sha256": "ecb7bf7d6ab4ed6bacebfb1a0543bcc46a7c6f0bad07865b32ce6f510e0123d8",
+            "source_txt_sha256": "5575923f9ff909fac8dd7f8029f8feb667488cc1c8a9ba25203deebc1fcef3a6",
+            "culinary_source_ranges_inclusive": [
+              [
+                2,
+                20
+              ]
+            ],
+            "parameters_checked": [
+              "ingredients",
+              "quantities_original_units",
+              "methods",
+              "time_temperature_when_given",
+              "yield_when_given",
+              "variants",
+              "source_absences_vs_unextracted_destinations"
+            ],
+            "source_completeness_status": "All pertinent culinary blocks in available selected body read, not hit-only extraction",
+            "own_public_extraction_pointer": "mark-historico20-leituras-2026-12-08.json#/items/9/culinary_notebook_own_words",
+            "specific_limit": "Two servings;15min plus2h or more chilled, quantities/fruit/tea/cream variants preserved in HM10 own notebook; no measured macros or transfer of HM02 gel ratio",
+            "clinical_primary_or_label_validation": false
+          }
+        },
+        {
+          "op": "replace",
+          "path": "/scope",
+          "old_value": "39preparation/method/context records and21compilation remissions, not39or21complete recipes. Remissions overlap selected partials/other-version recipes and must not be added as unique recipe count.",
+          "value": "40preparation/method/context records and21compilation remissions, not40or21complete recipes. Remissions overlap selected partials/other-version recipes and must not be added as unique recipe count."
+        }
+      ],
+      "expected_after": {
+        "records": 40,
+        "compilation_remissions": 21,
+        "selected_source_bodies": 20,
+        "prior_IDs_P01_to_P39_preserved": true,
+        "not_61_unique_complete_recipes": true
+      },
+      "source": {
+        "selected_URL": "https://www.goodreads.com/author_blog_posts/5959925-homemade-beet-and-berry-jello",
+        "historical_candidate_URL": "https://www.marksdailyapple.com/homemade-beet-and-berry-jello/",
+        "TXT_sha256": "5575923f9ff909fac8dd7f8029f8feb667488cc1c8a9ba25203deebc1fcef3a6",
+        "ranges": [
+          [
+            2,
+            20
+          ]
+        ],
+        "provider_chunk_id": "b1049d"
+      },
+      "integration_note": "Regenerate only new derived-public raw/notebook pointers and own QA/manifests when changed; preserve B frozen package and its39-record snapshot statements."
+    },
+    {
+      "id": "C01",
+      "priority": "minor method completeness",
+      "targets": [
+        {
+          "file": "publicavel/caderno-historico20.md",
+          "sha256": "075128c6bbc1f23d2d7559e4066dc299a82a39dbffddbce4bd72dcf1e9b5a660",
+          "line_1based": 131
+        },
+        {
+          "file": "publicavel/raw-historico20-sanitizado.json",
+          "sha256": "ec12f79a559150ef143cc7925127c47ae17cae1645651df07f1e9b4c6389594d",
+          "json_pointer": "/items/12/culinary_notebook_own_words"
+        }
+      ],
+      "old_exact_substring": "Sal/pimenta entram no método, sem doses. Sem tampa/fogo médio-alto, aquecer óleo e dourar carne",
+      "replacement_own_words": "Antes de dourar, temperar a carne levemente com sal e pimenta, sem doses. Sem tampa/fogo médio-alto, aquecer óleo e dourar carne",
+      "reason": "Salt/pepper are correctly retained as ingredients and final seasoning, but the source explicitly seasons meat lightly BEFORE browning, an omitted order/step.",
+      "source": {
+        "selected_URL": "https://web.archive.org/web/20231002073110id_/https://www.marksdailyapple.com/beef-stew-and-chicken-soup-in-35-minutes-or-less/",
+        "TXT_sha256": "13397052597a3bd8077849bf55cfad7c965abf4e3a1d73ebf495c68578fd0388",
+        "ranges": [
+          [
+            28,
+            30
+          ]
+        ],
+        "provider_chunk_id": "e0bffb"
+      },
+      "no_other_ingredient_time_or_unit_change": true
+    }
+  ],
+  "changes_applied_to_public_projection": true,
+  "original_matrix_records": 39,
+  "projected_matrix_records": 40,
+  "compilation_remissions_separate": 21,
+  "prior_matrix_records_preserved_except_public_pointer_filename": true,
+  "raw_culinary_leaf_changed": "/items/12/culinary_notebook_own_words",
+  "raw_metadata_leaf_changed": "/public_notebook_sha256",
+  "public_pointer_filenames_updated_in_matrix": true,
+  "root_additions": [
+    "Original/source-option/wiki-proposal table; untested, no macros recalculated",
+    "Delta status/integration wrapper and coverage integration wrapper; ingestion snapshots retained"
+  ],
+  "source_raw_sha256": "ec12f79a559150ef143cc7925127c47ae17cae1645651df07f1e9b4c6389594d",
+  "projected_raw_sha256": "50b277185c679760c330646af0fb5562df1473841888c16c8ba9dbffa761a837",
+  "public_notebook_sha256": "3b3c0c2eed6af9a9d03a0674109d605679de52ec53cc15031587142c1af85729",
+  "source_delta_status_snapshot": "Proposal only; public/wiki/Git not edited",
+  "frozen_packages_unchanged": true,
+  "whole_site_completed": false,
+  "new_primary_clinical_studies_opened": 0
+}

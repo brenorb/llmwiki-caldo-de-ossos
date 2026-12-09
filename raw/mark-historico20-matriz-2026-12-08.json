@@ -1,0 +1,1366 @@
+{
+  "scope": "40preparation/method/context records and21compilation remissions, not40or21complete recipes. Remissions overlap selected partials/other-version recipes and must not be added as unique recipe count.",
+  "records": [
+    {
+      "id": "P01",
+      "source_id": "HM01",
+      "name": "Caldo de carcaça de peru",
+      "classification": "Preparo com medidas e método disponíveis",
+      "source_html_sha256": "7c738d7c023070e30642e939d870d7557ee3086d5745a0135fa4bcccc69b53f6",
+      "post_block_sha256": "2743946ef8f3c0574be79dc25e4d999c1e9c18b0568816cda34c9a12c75da20a",
+      "source_txt_sha256": "d5226410c54fa003b933f8b86aebcfb42c9357d67c399b769b373d1026239b3e",
+      "culinary_source_ranges_inclusive": [
+        [
+          6,
+          19
+        ]
+      ],
+      "parameters_checked": [
+        "ingredients",
+        "quantities_original_units",
+        "methods",
+        "time_temperature_when_given",
+        "yield_when_given",
+        "variants",
+        "source_absences_vs_unextracted_destinations"
+      ],
+      "source_completeness_status": "All pertinent culinary blocks in available selected body read, not hit-only extraction",
+      "own_public_extraction_pointer": "mark-historico20-leituras-2026-12-08.json#/items/0/culinary_notebook_own_words",
+      "specific_limit": "See complete own section; no invented missing dose, time, temperature or yield",
+      "clinical_primary_or_label_validation": false
+    },
+    {
+      "id": "P02",
+      "source_id": "HM02",
+      "name": "Regra geral de gelatina",
+      "classification": "Método parcial/contexto histórico ou resumo, não receita completa",
+      "source_html_sha256": "e73bff18fa58dd38c923abe68d8bef8e35cf922f67fed288fd2cab1a58edebe5",
+      "post_block_sha256": null,
+      "source_txt_sha256": "d0b4cd5d92535ec9807669d67392af0362e277cc673023aaef8bd13ab6ae412c",
+      "culinary_source_ranges_inclusive": [
+        [
+          9,
+          12
+        ]
+      ],
+      "parameters_checked": [
+        "ingredients",
+        "quantities_original_units",
+        "methods",
+        "time_temperature_when_given",
+        "yield_when_given",
+        "variants",
+        "source_absences_vs_unextracted_destinations"
+      ],
+      "source_completeness_status": "All pertinent culinary blocks in available selected body read, not hit-only extraction",
+      "own_public_extraction_pointer": "mark-historico20-leituras-2026-12-08.json#/items/1/culinary_notebook_own_words",
+      "specific_limit": "See complete own section; no invented missing dose, time, temperature or yield",
+      "clinical_primary_or_label_validation": false
+    },
+    {
+      "id": "P03",
+      "source_id": "HM02",
+      "name": "Anel de salmão",
+      "classification": "Preparo com medidas e método disponíveis",
+      "source_html_sha256": "e73bff18fa58dd38c923abe68d8bef8e35cf922f67fed288fd2cab1a58edebe5",
+      "post_block_sha256": null,
+      "source_txt_sha256": "d0b4cd5d92535ec9807669d67392af0362e277cc673023aaef8bd13ab6ae412c",
+      "culinary_source_ranges_inclusive": [
+        [
+          14,
+          33
+        ]
+      ],
+      "parameters_checked": [
+        "ingredients",
+        "quantities_original_units",
+        "methods",
+        "time_temperature_when_given",
+        "yield_when_given",
+        "variants",
+        "source_absences_vs_unextracted_destinations"
+      ],
+      "source_completeness_status": "All pertinent culinary blocks in available selected body read, not hit-only extraction",
+      "own_public_extraction_pointer": "mark-historico20-leituras-2026-12-08.json#/items/1/culinary_notebook_own_words",
+      "specific_limit": "See complete own section; no invented missing dose, time, temperature or yield",
+      "clinical_primary_or_label_validation": false
+    },
+    {
+      "id": "P04",
+      "source_id": "HM02",
+      "name": "Framboesa e coco",
+      "classification": "Preparo com medidas e método disponíveis",
+      "source_html_sha256": "e73bff18fa58dd38c923abe68d8bef8e35cf922f67fed288fd2cab1a58edebe5",
+      "post_block_sha256": null,
+      "source_txt_sha256": "d0b4cd5d92535ec9807669d67392af0362e277cc673023aaef8bd13ab6ae412c",
+      "culinary_source_ranges_inclusive": [
+        [
+          34,
+          46
+        ]
+      ],
+      "parameters_checked": [
+        "ingredients",
+        "quantities_original_units",
+        "methods",
+        "time_temperature_when_given",
+        "yield_when_given",
+        "variants",
+        "source_absences_vs_unextracted_destinations"
+      ],
+      "source_completeness_status": "All pertinent culinary blocks in available selected body read, not hit-only extraction",
+      "own_public_extraction_pointer": "mark-historico20-leituras-2026-12-08.json#/items/1/culinary_notebook_own_words",
+      "specific_limit": "See complete own section; no invented missing dose, time, temperature or yield",
+      "clinical_primary_or_label_validation": false
+    },
+    {
+      "id": "P05",
+      "source_id": "HM03",
+      "name": "Sopa de peixe em caldo tomate/açafrão",
+      "classification": "Preparo com medidas e método disponíveis",
+      "source_html_sha256": "af57a374f0c1c8aeb6504718131022ca48dce05aeb3c112839ed3ab8cdbd56f7",
+      "post_block_sha256": null,
+      "source_txt_sha256": "bdf1451b00755151f52f2280da816d21c9d94c61d4096ad821cc1a49e450ef6a",
+      "culinary_source_ranges_inclusive": [
+        [
+          20,
+          40
+        ]
+      ],
+      "parameters_checked": [
+        "ingredients",
+        "quantities_original_units",
+        "methods",
+        "time_temperature_when_given",
+        "yield_when_given",
+        "variants",
+        "source_absences_vs_unextracted_destinations"
+      ],
+      "source_completeness_status": "All pertinent culinary blocks in available selected body read, not hit-only extraction",
+      "own_public_extraction_pointer": "mark-historico20-leituras-2026-12-08.json#/items/2/culinary_notebook_own_words",
+      "specific_limit": "See complete own section; no invented missing dose, time, temperature or yield",
+      "clinical_primary_or_label_validation": false
+    },
+    {
+      "id": "P06",
+      "source_id": "HM04",
+      "name": "Sopa bovina aromática",
+      "classification": "Preparo com medidas e método disponíveis",
+      "source_html_sha256": "c98b35a9aa90f8b4b986b5fc0250c0f3df110751c6fead1c9d056127ce0c62fa",
+      "post_block_sha256": null,
+      "source_txt_sha256": "2e19d345772345192525a19c5ac06a264c5eeab35bd75bc4fc8dbbf0ae60bb3a",
+      "culinary_source_ranges_inclusive": [
+        [
+          12,
+          39
+        ]
+      ],
+      "parameters_checked": [
+        "ingredients",
+        "quantities_original_units",
+        "methods",
+        "time_temperature_when_given",
+        "yield_when_given",
+        "variants",
+        "source_absences_vs_unextracted_destinations"
+      ],
+      "source_completeness_status": "All pertinent culinary blocks in available selected body read, not hit-only extraction",
+      "own_public_extraction_pointer": "mark-historico20-leituras-2026-12-08.json#/items/3/culinary_notebook_own_words",
+      "specific_limit": "Louro na lista sem momento explícito; óleo/4.5quarts só no método",
+      "clinical_primary_or_label_validation": false
+    },
+    {
+      "id": "P07",
+      "source_id": "HM05",
+      "name": "Caldo de frango gengibre/cúrcuma/kombu",
+      "classification": "Preparo com medidas e método disponíveis",
+      "source_html_sha256": "a041e45a4464e191d62abd8ed62a7a32dcbd3af300ae8b075264ac9c1bfa5768",
+      "post_block_sha256": "9387e5722c663d0ffe7f40396730371540559becc20d5888bda9c6c578094dff",
+      "source_txt_sha256": "9034c44f28f4105e74ca42e7cdfb3c8538c9e0dffd1ff8f8809709473c2032ce",
+      "culinary_source_ranges_inclusive": [
+        [
+          5,
+          16
+        ]
+      ],
+      "parameters_checked": [
+        "ingredients",
+        "quantities_original_units",
+        "methods",
+        "time_temperature_when_given",
+        "yield_when_given",
+        "variants",
+        "source_absences_vs_unextracted_destinations"
+      ],
+      "source_completeness_status": "All pertinent culinary blocks in available selected body read, not hit-only extraction",
+      "own_public_extraction_pointer": "mark-historico20-leituras-2026-12-08.json#/items/4/culinary_notebook_own_words",
+      "specific_limit": "See complete own section; no invented missing dose, time, temperature or yield",
+      "clinical_primary_or_label_validation": false
+    },
+    {
+      "id": "P08",
+      "source_id": "HM05",
+      "name": "Caldo de frango picante",
+      "classification": "Preparo com medidas e método disponíveis",
+      "source_html_sha256": "a041e45a4464e191d62abd8ed62a7a32dcbd3af300ae8b075264ac9c1bfa5768",
+      "post_block_sha256": "9387e5722c663d0ffe7f40396730371540559becc20d5888bda9c6c578094dff",
+      "source_txt_sha256": "9034c44f28f4105e74ca42e7cdfb3c8538c9e0dffd1ff8f8809709473c2032ce",
+      "culinary_source_ranges_inclusive": [
+        [
+          17,
+          23
+        ]
+      ],
+      "parameters_checked": [
+        "ingredients",
+        "quantities_original_units",
+        "methods",
+        "time_temperature_when_given",
+        "yield_when_given",
+        "variants",
+        "source_absences_vs_unextracted_destinations"
+      ],
+      "source_completeness_status": "All pertinent culinary blocks in available selected body read, not hit-only extraction",
+      "own_public_extraction_pointer": "mark-historico20-leituras-2026-12-08.json#/items/4/culinary_notebook_own_words",
+      "specific_limit": "See complete own section; no invented missing dose, time, temperature or yield",
+      "clinical_primary_or_label_validation": false
+    },
+    {
+      "id": "P09",
+      "source_id": "HM05",
+      "name": "Caldo de frango tailandês",
+      "classification": "Preparo com medidas e método disponíveis",
+      "source_html_sha256": "a041e45a4464e191d62abd8ed62a7a32dcbd3af300ae8b075264ac9c1bfa5768",
+      "post_block_sha256": "9387e5722c663d0ffe7f40396730371540559becc20d5888bda9c6c578094dff",
+      "source_txt_sha256": "9034c44f28f4105e74ca42e7cdfb3c8538c9e0dffd1ff8f8809709473c2032ce",
+      "culinary_source_ranges_inclusive": [
+        [
+          24,
+          34
+        ]
+      ],
+      "parameters_checked": [
+        "ingredients",
+        "quantities_original_units",
+        "methods",
+        "time_temperature_when_given",
+        "yield_when_given",
+        "variants",
+        "source_absences_vs_unextracted_destinations"
+      ],
+      "source_completeness_status": "All pertinent culinary blocks in available selected body read, not hit-only extraction",
+      "own_public_extraction_pointer": "mark-historico20-leituras-2026-12-08.json#/items/4/culinary_notebook_own_words",
+      "specific_limit": "See complete own section; no invented missing dose, time, temperature or yield",
+      "clinical_primary_or_label_validation": false
+    },
+    {
+      "id": "P10",
+      "source_id": "HM05",
+      "name": "Caldo de frango com ervas",
+      "classification": "Preparo com medidas e método disponíveis",
+      "source_html_sha256": "a041e45a4464e191d62abd8ed62a7a32dcbd3af300ae8b075264ac9c1bfa5768",
+      "post_block_sha256": "9387e5722c663d0ffe7f40396730371540559becc20d5888bda9c6c578094dff",
+      "source_txt_sha256": "9034c44f28f4105e74ca42e7cdfb3c8538c9e0dffd1ff8f8809709473c2032ce",
+      "culinary_source_ranges_inclusive": [
+        [
+          35,
+          41
+        ]
+      ],
+      "parameters_checked": [
+        "ingredients",
+        "quantities_original_units",
+        "methods",
+        "time_temperature_when_given",
+        "yield_when_given",
+        "variants",
+        "source_absences_vs_unextracted_destinations"
+      ],
+      "source_completeness_status": "All pertinent culinary blocks in available selected body read, not hit-only extraction",
+      "own_public_extraction_pointer": "mark-historico20-leituras-2026-12-08.json#/items/4/culinary_notebook_own_words",
+      "specific_limit": "See complete own section; no invented missing dose, time, temperature or yield",
+      "clinical_primary_or_label_validation": false
+    },
+    {
+      "id": "P11",
+      "source_id": "HM05",
+      "name": "Base de caldo de frango",
+      "classification": "Preparo com medidas e método disponíveis",
+      "source_html_sha256": "a041e45a4464e191d62abd8ed62a7a32dcbd3af300ae8b075264ac9c1bfa5768",
+      "post_block_sha256": "9387e5722c663d0ffe7f40396730371540559becc20d5888bda9c6c578094dff",
+      "source_txt_sha256": "9034c44f28f4105e74ca42e7cdfb3c8538c9e0dffd1ff8f8809709473c2032ce",
+      "culinary_source_ranges_inclusive": [
+        [
+          42,
+          54
+        ]
+      ],
+      "parameters_checked": [
+        "ingredients",
+        "quantities_original_units",
+        "methods",
+        "time_temperature_when_given",
+        "yield_when_given",
+        "variants",
+        "source_absences_vs_unextracted_destinations"
+      ],
+      "source_completeness_status": "All pertinent culinary blocks in available selected body read, not hit-only extraction",
+      "own_public_extraction_pointer": "mark-historico20-leituras-2026-12-08.json#/items/4/culinary_notebook_own_words",
+      "specific_limit": "Regra1quart/lb e4quarts no método;2h no texto e2–3h na ficha preservados",
+      "clinical_primary_or_label_validation": false
+    },
+    {
+      "id": "P12",
+      "source_id": "HM06",
+      "name": "Caldo bovino com cogumelos",
+      "classification": "Preparo com medidas e método disponíveis",
+      "source_html_sha256": "4b9f0145fa0d4ba6982856182631d9e69c4abb9d5eff3d9e9f9fe669030ddd50",
+      "post_block_sha256": "759ddcd996d12b60d251cbe444d7b7604e084cf5fe19128c331f756047cc4e73",
+      "source_txt_sha256": "ed64e884f9a7941845cb9a323c0cb8aac83d232a517a575be830d3782aac62a6",
+      "culinary_source_ranges_inclusive": [
+        [
+          5,
+          16
+        ]
+      ],
+      "parameters_checked": [
+        "ingredients",
+        "quantities_original_units",
+        "methods",
+        "time_temperature_when_given",
+        "yield_when_given",
+        "variants",
+        "source_absences_vs_unextracted_destinations"
+      ],
+      "source_completeness_status": "All pertinent culinary blocks in available selected body read, not hit-only extraction",
+      "own_public_extraction_pointer": "mark-historico20-leituras-2026-12-08.json#/items/5/culinary_notebook_own_words",
+      "specific_limit": "See complete own section; no invented missing dose, time, temperature or yield",
+      "clinical_primary_or_label_validation": false
+    },
+    {
+      "id": "P13",
+      "source_id": "HM06",
+      "name": "Caldo bovino vietnamita",
+      "classification": "Preparo com medidas e método disponíveis",
+      "source_html_sha256": "4b9f0145fa0d4ba6982856182631d9e69c4abb9d5eff3d9e9f9fe669030ddd50",
+      "post_block_sha256": "759ddcd996d12b60d251cbe444d7b7604e084cf5fe19128c331f756047cc4e73",
+      "source_txt_sha256": "ed64e884f9a7941845cb9a323c0cb8aac83d232a517a575be830d3782aac62a6",
+      "culinary_source_ranges_inclusive": [
+        [
+          17,
+          26
+        ]
+      ],
+      "parameters_checked": [
+        "ingredients",
+        "quantities_original_units",
+        "methods",
+        "time_temperature_when_given",
+        "yield_when_given",
+        "variants",
+        "source_absences_vs_unextracted_destinations"
+      ],
+      "source_completeness_status": "All pertinent culinary blocks in available selected body read, not hit-only extraction",
+      "own_public_extraction_pointer": "mark-historico20-leituras-2026-12-08.json#/items/5/culinary_notebook_own_words",
+      "specific_limit": "See complete own section; no invented missing dose, time, temperature or yield",
+      "clinical_primary_or_label_validation": false
+    },
+    {
+      "id": "P14",
+      "source_id": "HM06",
+      "name": "Caldo bovino alho-poró/manteiga",
+      "classification": "Preparo com medidas e método disponíveis",
+      "source_html_sha256": "4b9f0145fa0d4ba6982856182631d9e69c4abb9d5eff3d9e9f9fe669030ddd50",
+      "post_block_sha256": "759ddcd996d12b60d251cbe444d7b7604e084cf5fe19128c331f756047cc4e73",
+      "source_txt_sha256": "ed64e884f9a7941845cb9a323c0cb8aac83d232a517a575be830d3782aac62a6",
+      "culinary_source_ranges_inclusive": [
+        [
+          27,
+          33
+        ]
+      ],
+      "parameters_checked": [
+        "ingredients",
+        "quantities_original_units",
+        "methods",
+        "time_temperature_when_given",
+        "yield_when_given",
+        "variants",
+        "source_absences_vs_unextracted_destinations"
+      ],
+      "source_completeness_status": "All pertinent culinary blocks in available selected body read, not hit-only extraction",
+      "own_public_extraction_pointer": "mark-historico20-leituras-2026-12-08.json#/items/5/culinary_notebook_own_words",
+      "specific_limit": "See complete own section; no invented missing dose, time, temperature or yield",
+      "clinical_primary_or_label_validation": false
+    },
+    {
+      "id": "P15",
+      "source_id": "HM06",
+      "name": "Caldo bovino com pimentas",
+      "classification": "Preparo com medidas e método disponíveis",
+      "source_html_sha256": "4b9f0145fa0d4ba6982856182631d9e69c4abb9d5eff3d9e9f9fe669030ddd50",
+      "post_block_sha256": "759ddcd996d12b60d251cbe444d7b7604e084cf5fe19128c331f756047cc4e73",
+      "source_txt_sha256": "ed64e884f9a7941845cb9a323c0cb8aac83d232a517a575be830d3782aac62a6",
+      "culinary_source_ranges_inclusive": [
+        [
+          34,
+          38
+        ]
+      ],
+      "parameters_checked": [
+        "ingredients",
+        "quantities_original_units",
+        "methods",
+        "time_temperature_when_given",
+        "yield_when_given",
+        "variants",
+        "source_absences_vs_unextracted_destinations"
+      ],
+      "source_completeness_status": "All pertinent culinary blocks in available selected body read, not hit-only extraction",
+      "own_public_extraction_pointer": "mark-historico20-leituras-2026-12-08.json#/items/5/culinary_notebook_own_words",
+      "specific_limit": "See complete own section; no invented missing dose, time, temperature or yield",
+      "clinical_primary_or_label_validation": false
+    },
+    {
+      "id": "P16",
+      "source_id": "HM06",
+      "name": "Base de caldo bovino",
+      "classification": "Preparo com medidas e método disponíveis",
+      "source_html_sha256": "4b9f0145fa0d4ba6982856182631d9e69c4abb9d5eff3d9e9f9fe669030ddd50",
+      "post_block_sha256": "759ddcd996d12b60d251cbe444d7b7604e084cf5fe19128c331f756047cc4e73",
+      "source_txt_sha256": "ed64e884f9a7941845cb9a323c0cb8aac83d232a517a575be830d3782aac62a6",
+      "culinary_source_ranges_inclusive": [
+        [
+          39,
+          54
+        ]
+      ],
+      "parameters_checked": [
+        "ingredients",
+        "quantities_original_units",
+        "methods",
+        "time_temperature_when_given",
+        "yield_when_given",
+        "variants",
+        "source_absences_vs_unextracted_destinations"
+      ],
+      "source_completeness_status": "All pertinent culinary blocks in available selected body read, not hit-only extraction",
+      "own_public_extraction_pointer": "mark-historico20-leituras-2026-12-08.json#/items/5/culinary_notebook_own_words",
+      "specific_limit": "See complete own section; no invented missing dose, time, temperature or yield",
+      "clinical_primary_or_label_validation": false
+    },
+    {
+      "id": "P17",
+      "source_id": "HM07",
+      "name": "Caldo de cabeças de peixe",
+      "classification": "Preparo com medidas e método disponíveis",
+      "source_html_sha256": "9fac2a2fd6eb1c03233c749182a9245d0db0ef49c2f3c230320de3d70253c0d8",
+      "post_block_sha256": "6cbf95d3c4e1c6fecd9e982603b5d4d799f7105cd69e0b5ff4299a6977915371",
+      "source_txt_sha256": "029f188db8cd61a1f07941569e756cfc359a907bb7d8815510bf752bd924f33b",
+      "culinary_source_ranges_inclusive": [
+        [
+          7,
+          23
+        ]
+      ],
+      "parameters_checked": [
+        "ingredients",
+        "quantities_original_units",
+        "methods",
+        "time_temperature_when_given",
+        "yield_when_given",
+        "variants",
+        "source_absences_vs_unextracted_destinations"
+      ],
+      "source_completeness_status": "All pertinent culinary blocks in available selected body read, not hit-only extraction",
+      "own_public_extraction_pointer": "mark-historico20-leituras-2026-12-08.json#/items/6/culinary_notebook_own_words",
+      "specific_limit": "3–4lb e1.5–1.8kg são equivalências publicadas; rendimento aproximado1quart não medido",
+      "clinical_primary_or_label_validation": false
+    },
+    {
+      "id": "P18",
+      "source_id": "HM08",
+      "name": "Tutano assado",
+      "classification": "Preparo com medidas e método disponíveis",
+      "source_html_sha256": "748cacb0910e5c1207fd0c02bb7cfdc5905e78b45980d3dc5bb46ad36a760299",
+      "post_block_sha256": null,
+      "source_txt_sha256": "6bfa1891689f81e72aba0f43256b9fb915879a4e5360fb717208273b8a0908e8",
+      "culinary_source_ranges_inclusive": [
+        [
+          10,
+          15
+        ]
+      ],
+      "parameters_checked": [
+        "ingredients",
+        "quantities_original_units",
+        "methods",
+        "time_temperature_when_given",
+        "yield_when_given",
+        "variants",
+        "source_absences_vs_unextracted_destinations"
+      ],
+      "source_completeness_status": "All pertinent culinary blocks in available selected body read, not hit-only extraction",
+      "own_public_extraction_pointer": "mark-historico20-leituras-2026-12-08.json#/items/7/culinary_notebook_own_words",
+      "specific_limit": "See complete own section; no invented missing dose, time, temperature or yield",
+      "clinical_primary_or_label_validation": false
+    },
+    {
+      "id": "P19",
+      "source_id": "HM09",
+      "name": "Orientações parciais para cozinhar ossos",
+      "classification": "Método parcial/contexto histórico ou resumo, não receita completa",
+      "source_html_sha256": "fbb499aaec446d208f6a39bd116232d7783c44bef285d2136a177d4dbb4cdd5e",
+      "post_block_sha256": null,
+      "source_txt_sha256": "e3adb9fbacec883c247d6bfae2a98c7edfc196c27cc1132106a31045b57c0cf3",
+      "culinary_source_ranges_inclusive": [
+        [
+          21,
+          33
+        ]
+      ],
+      "parameters_checked": [
+        "ingredients",
+        "quantities_original_units",
+        "methods",
+        "time_temperature_when_given",
+        "yield_when_given",
+        "variants",
+        "source_absences_vs_unextracted_destinations"
+      ],
+      "source_completeness_status": "All pertinent culinary blocks in available selected body read, not hit-only extraction",
+      "own_public_extraction_pointer": "mark-historico20-leituras-2026-12-08.json#/items/8/culinary_notebook_own_words",
+      "specific_limit": "Detalhes de fragmentos/ingestão/uso clínico extraídos privadamente, não ausentes na fonte",
+      "clinical_primary_or_label_validation": false
+    },
+    {
+      "id": "P20",
+      "source_id": "HM11",
+      "name": "Conselho de caldo de veado não testado",
+      "classification": "Método parcial/contexto histórico ou resumo, não receita completa",
+      "source_html_sha256": "88470905a6f11130ae3f93f89cce3ee3d4deeb5695c6e2935a895a883118c06b",
+      "post_block_sha256": "0bc4cef4866d6ac6675ab4384f1d344febe2c7f549d066fc186879b933eda905",
+      "source_txt_sha256": "7c184b0e5864a2b5195f28e032506091069c0d9fd1bd88719b256f737dd96d91",
+      "culinary_source_ranges_inclusive": [
+        [
+          13,
+          18
+        ]
+      ],
+      "parameters_checked": [
+        "ingredients",
+        "quantities_original_units",
+        "methods",
+        "time_temperature_when_given",
+        "yield_when_given",
+        "variants",
+        "source_absences_vs_unextracted_destinations"
+      ],
+      "source_completeness_status": "All pertinent culinary blocks in available selected body read, not hit-only extraction",
+      "own_public_extraction_pointer": "mark-historico20-leituras-2026-12-08.json#/items/10/culinary_notebook_own_words",
+      "specific_limit": "Autor declara nunca ter feito caldo de veado; sugestão sem parâmetros",
+      "clinical_primary_or_label_validation": false
+    },
+    {
+      "id": "P21",
+      "source_id": "HM11",
+      "name": "Vinho/ácido em caldo",
+      "classification": "Método parcial/contexto histórico ou resumo, não receita completa",
+      "source_html_sha256": "88470905a6f11130ae3f93f89cce3ee3d4deeb5695c6e2935a895a883118c06b",
+      "post_block_sha256": "0bc4cef4866d6ac6675ab4384f1d344febe2c7f549d066fc186879b933eda905",
+      "source_txt_sha256": "7c184b0e5864a2b5195f28e032506091069c0d9fd1bd88719b256f737dd96d91",
+      "culinary_source_ranges_inclusive": [
+        [
+          23,
+          29
+        ]
+      ],
+      "parameters_checked": [
+        "ingredients",
+        "quantities_original_units",
+        "methods",
+        "time_temperature_when_given",
+        "yield_when_given",
+        "variants",
+        "source_absences_vs_unextracted_destinations"
+      ],
+      "source_completeness_status": "All pertinent culinary blocks in available selected body read, not hit-only extraction",
+      "own_public_extraction_pointer": "mark-historico20-leituras-2026-12-08.json#/items/10/culinary_notebook_own_words",
+      "specific_limit": "Garrafa sem volume; hipótese sobre pH/extração não é análise da panela",
+      "clinical_primary_or_label_validation": false
+    },
+    {
+      "id": "P22",
+      "source_id": "HM11",
+      "name": "Pés/costelas suínas em contexto histórico",
+      "classification": "Método parcial/contexto histórico ou resumo, não receita completa",
+      "source_html_sha256": "88470905a6f11130ae3f93f89cce3ee3d4deeb5695c6e2935a895a883118c06b",
+      "post_block_sha256": "0bc4cef4866d6ac6675ab4384f1d344febe2c7f549d066fc186879b933eda905",
+      "source_txt_sha256": "7c184b0e5864a2b5195f28e032506091069c0d9fd1bd88719b256f737dd96d91",
+      "culinary_source_ranges_inclusive": [
+        [
+          25,
+          25
+        ]
+      ],
+      "parameters_checked": [
+        "ingredients",
+        "quantities_original_units",
+        "methods",
+        "time_temperature_when_given",
+        "yield_when_given",
+        "variants",
+        "source_absences_vs_unextracted_destinations"
+      ],
+      "source_completeness_status": "All pertinent culinary blocks in available selected body read, not hit-only extraction",
+      "own_public_extraction_pointer": "mark-historico20-leituras-2026-12-08.json#/items/10/culinary_notebook_own_words",
+      "specific_limit": "Estudo histórico secundário; açúcar preservado; frequência clínica privada; estudo não aberto",
+      "clinical_primary_or_label_validation": false
+    },
+    {
+      "id": "P23",
+      "source_id": "HM11",
+      "name": "Brisket/partes para caldo",
+      "classification": "Método parcial/contexto histórico ou resumo, não receita completa",
+      "source_html_sha256": "88470905a6f11130ae3f93f89cce3ee3d4deeb5695c6e2935a895a883118c06b",
+      "post_block_sha256": "0bc4cef4866d6ac6675ab4384f1d344febe2c7f549d066fc186879b933eda905",
+      "source_txt_sha256": "7c184b0e5864a2b5195f28e032506091069c0d9fd1bd88719b256f737dd96d91",
+      "culinary_source_ranges_inclusive": [
+        [
+          30,
+          45
+        ]
+      ],
+      "parameters_checked": [
+        "ingredients",
+        "quantities_original_units",
+        "methods",
+        "time_temperature_when_given",
+        "yield_when_given",
+        "variants",
+        "source_absences_vs_unextracted_destinations"
+      ],
+      "source_completeness_status": "All pertinent culinary blocks in available selected body read, not hit-only extraction",
+      "own_public_extraction_pointer": "mark-historico20-leituras-2026-12-08.json#/items/10/culinary_notebook_own_words",
+      "specific_limit": "Pesos6/12lb são pergunta, não razão de receita",
+      "clinical_primary_or_label_validation": false
+    },
+    {
+      "id": "P24",
+      "source_id": "HM12",
+      "name": "Guia: partes e usos sem fórmula",
+      "classification": "Método parcial/contexto histórico ou resumo, não receita completa",
+      "source_html_sha256": "e1b95d348af5d89ae9c5cbc7339b16fec9db4977ef58a538a10842d1af385b86",
+      "post_block_sha256": "3b9663c949fbbcbe76d38d5e2f8e631c2fef56d6d1a2205e689de9e0ab8d4602",
+      "source_txt_sha256": "45e8f1a1315d1f0f38330e2ab13865967ebfccc3b459ef05ee69f5f926b4b25d",
+      "culinary_source_ranges_inclusive": [
+        [
+          54,
+          60
+        ]
+      ],
+      "parameters_checked": [
+        "ingredients",
+        "quantities_original_units",
+        "methods",
+        "time_temperature_when_given",
+        "yield_when_given",
+        "variants",
+        "source_absences_vs_unextracted_destinations"
+      ],
+      "source_completeness_status": "All pertinent culinary blocks in available selected body read, not hit-only extraction",
+      "own_public_extraction_pointer": "mark-historico20-leituras-2026-12-08.json#/items/11/culinary_notebook_own_words",
+      "specific_limit": "Métodos qualitativos e expectativas minerais, sem fórmula ou teor medido",
+      "clinical_primary_or_label_validation": false
+    },
+    {
+      "id": "P25",
+      "source_id": "HM13",
+      "name": "Ensopado bovino sob pressão",
+      "classification": "Preparo com medidas e método disponíveis",
+      "source_html_sha256": "4b2c7516725c50bc663b5b5872cb3dd491b4141812476c5fff06533f05928895",
+      "post_block_sha256": null,
+      "source_txt_sha256": "13397052597a3bd8077849bf55cfad7c965abf4e3a1d73ebf495c68578fd0388",
+      "culinary_source_ranges_inclusive": [
+        [
+          14,
+          30
+        ]
+      ],
+      "parameters_checked": [
+        "ingredients",
+        "quantities_original_units",
+        "methods",
+        "time_temperature_when_given",
+        "yield_when_given",
+        "variants",
+        "source_absences_vs_unextracted_destinations"
+      ],
+      "source_completeness_status": "All pertinent culinary blocks in available selected body read, not hit-only extraction",
+      "own_public_extraction_pointer": "mark-historico20-leituras-2026-12-08.json#/items/12/culinary_notebook_own_words",
+      "specific_limit": "1cup de água listado sem etapa de adição explícita",
+      "clinical_primary_or_label_validation": false
+    },
+    {
+      "id": "P26",
+      "source_id": "HM13",
+      "name": "Frango/caldo sob pressão",
+      "classification": "Preparo com medidas e método disponíveis",
+      "source_html_sha256": "4b2c7516725c50bc663b5b5872cb3dd491b4141812476c5fff06533f05928895",
+      "post_block_sha256": null,
+      "source_txt_sha256": "13397052597a3bd8077849bf55cfad7c965abf4e3a1d73ebf495c68578fd0388",
+      "culinary_source_ranges_inclusive": [
+        [
+          31,
+          48
+        ]
+      ],
+      "parameters_checked": [
+        "ingredients",
+        "quantities_original_units",
+        "methods",
+        "time_temperature_when_given",
+        "yield_when_given",
+        "variants",
+        "source_absences_vs_unextracted_destinations"
+      ],
+      "source_completeness_status": "All pertinent culinary blocks in available selected body read, not hit-only extraction",
+      "own_public_extraction_pointer": "mark-historico20-leituras-2026-12-08.json#/items/12/culinary_notebook_own_words",
+      "specific_limit": "See complete own section; no invented missing dose, time, temperature or yield",
+      "clinical_primary_or_label_validation": false
+    },
+    {
+      "id": "P27",
+      "source_id": "HM13",
+      "name": "Caldo genérico sob pressão",
+      "classification": "Método parcial/contexto histórico ou resumo, não receita completa",
+      "source_html_sha256": "4b2c7516725c50bc663b5b5872cb3dd491b4141812476c5fff06533f05928895",
+      "post_block_sha256": null,
+      "source_txt_sha256": "13397052597a3bd8077849bf55cfad7c965abf4e3a1d73ebf495c68578fd0388",
+      "culinary_source_ranges_inclusive": [
+        [
+          9,
+          10
+        ]
+      ],
+      "parameters_checked": [
+        "ingredients",
+        "quantities_original_units",
+        "methods",
+        "time_temperature_when_given",
+        "yield_when_given",
+        "variants",
+        "source_absences_vs_unextracted_destinations"
+      ],
+      "source_completeness_status": "All pertinent culinary blocks in available selected body read, not hit-only extraction",
+      "own_public_extraction_pointer": "mark-historico20-leituras-2026-12-08.json#/items/12/culinary_notebook_own_words",
+      "specific_limit": "Algumas cups de vegetais/água cobrir/cerca35min, pressão/modelo não informados",
+      "clinical_primary_or_label_validation": false
+    },
+    {
+      "id": "P28",
+      "source_id": "HM14",
+      "name": "Peru InstantPot",
+      "classification": "Preparo com medidas e método disponíveis",
+      "source_html_sha256": "a2caae7dca0308a11637631e585ac1c27ba72d89f986e3866a3613b4adf70391",
+      "post_block_sha256": "4f7b638d97bfade0c256d3bc173bc0f2f109f6e1ccb80734a26d5bd07cdc53fb",
+      "source_txt_sha256": "ad06d3d447a5774dd2c85a2d6c52048e2f2413ab7578d58994944a2eff81e1f7",
+      "culinary_source_ranges_inclusive": [
+        [
+          2,
+          17
+        ]
+      ],
+      "parameters_checked": [
+        "ingredients",
+        "quantities_original_units",
+        "methods",
+        "time_temperature_when_given",
+        "yield_when_given",
+        "variants",
+        "source_absences_vs_unextracted_destinations"
+      ],
+      "source_completeness_status": "All pertinent culinary blocks in available selected body read, not hit-only extraction",
+      "own_public_extraction_pointer": "mark-historico20-leituras-2026-12-08.json#/items/13/culinary_notebook_own_words",
+      "specific_limit": "Vinagre listado sem momento no método; liberação de pressão ausente",
+      "clinical_primary_or_label_validation": false
+    },
+    {
+      "id": "P29",
+      "source_id": "HM15",
+      "name": "Frango InstantPot/fogão",
+      "classification": "Preparo com medidas e método disponíveis",
+      "source_html_sha256": "71d910f39f10af6a3096630a2880e1606923a9b40d185c56cfb5dc0214f0086d",
+      "post_block_sha256": "9971cd285cb8264d9ad3c9a4a3df107990959a485c6e70afb9378a697f5f99ee",
+      "source_txt_sha256": "eb3a65db255a12247382b0908f43f64c2081ce5e92fde65afc320ac9932e5ed7",
+      "culinary_source_ranges_inclusive": [
+        [
+          8,
+          28
+        ]
+      ],
+      "parameters_checked": [
+        "ingredients",
+        "quantities_original_units",
+        "methods",
+        "time_temperature_when_given",
+        "yield_when_given",
+        "variants",
+        "source_absences_vs_unextracted_destinations"
+      ],
+      "source_completeness_status": "All pertinent culinary blocks in available selected body read, not hit-only extraction",
+      "own_public_extraction_pointer": "mark-historico20-leituras-2026-12-08.json#/items/14/culinary_notebook_own_words",
+      "specific_limit": "40min/soltura natural versus2–3h fogão; sem herdar protocolo de outra versão",
+      "clinical_primary_or_label_validation": false
+    },
+    {
+      "id": "P30",
+      "source_id": "HM16",
+      "name": "Tutano alecrim/alho",
+      "classification": "Preparo com medidas e método disponíveis",
+      "source_html_sha256": "d7ec3d4bf5a0b963856187f45f48992903bc2f497e6ae82cd2bd9c6222b54fd2",
+      "post_block_sha256": "cc5bc4edcdfd212fd5220320ab8e366b98487ec63c086f16aecfe7aae4f233bb",
+      "source_txt_sha256": "5f4294af3422ba9121772d43aa6135632185168453f1cd78926197b706034145",
+      "culinary_source_ranges_inclusive": [
+        [
+          4,
+          18
+        ]
+      ],
+      "parameters_checked": [
+        "ingredients",
+        "quantities_original_units",
+        "methods",
+        "time_temperature_when_given",
+        "yield_when_given",
+        "variants",
+        "source_absences_vs_unextracted_destinations"
+      ],
+      "source_completeness_status": "All pertinent culinary blocks in available selected body read, not hit-only extraction",
+      "own_public_extraction_pointer": "mark-historico20-leituras-2026-12-08.json#/items/15/culinary_notebook_own_words",
+      "specific_limit": "Óleo só no método; medida ausente",
+      "clinical_primary_or_label_validation": false
+    },
+    {
+      "id": "P31",
+      "source_id": "HM16",
+      "name": "Salmoura citada como alternativa",
+      "classification": "Método parcial/contexto histórico ou resumo, não receita completa",
+      "source_html_sha256": "d7ec3d4bf5a0b963856187f45f48992903bc2f497e6ae82cd2bd9c6222b54fd2",
+      "post_block_sha256": "cc5bc4edcdfd212fd5220320ab8e366b98487ec63c086f16aecfe7aae4f233bb",
+      "source_txt_sha256": "5f4294af3422ba9121772d43aa6135632185168453f1cd78926197b706034145",
+      "culinary_source_ranges_inclusive": [
+        [
+          13,
+          13
+        ]
+      ],
+      "parameters_checked": [
+        "ingredients",
+        "quantities_original_units",
+        "methods",
+        "time_temperature_when_given",
+        "yield_when_given",
+        "variants",
+        "source_absences_vs_unextracted_destinations"
+      ],
+      "source_completeness_status": "All pertinent culinary blocks in available selected body read, not hit-only extraction",
+      "own_public_extraction_pointer": "mark-historico20-leituras-2026-12-08.json#/items/15/culinary_notebook_own_words",
+      "specific_limit": "Salmoura referida por outras receitas; noite sem horas; não validada sanitariamente",
+      "clinical_primary_or_label_validation": false
+    },
+    {
+      "id": "P32",
+      "source_id": "HM16",
+      "name": "Manteiga de tutano",
+      "classification": "Preparo com medidas e método disponíveis",
+      "source_html_sha256": "d7ec3d4bf5a0b963856187f45f48992903bc2f497e6ae82cd2bd9c6222b54fd2",
+      "post_block_sha256": "cc5bc4edcdfd212fd5220320ab8e366b98487ec63c086f16aecfe7aae4f233bb",
+      "source_txt_sha256": "5f4294af3422ba9121772d43aa6135632185168453f1cd78926197b706034145",
+      "culinary_source_ranges_inclusive": [
+        [
+          19,
+          21
+        ]
+      ],
+      "parameters_checked": [
+        "ingredients",
+        "quantities_original_units",
+        "methods",
+        "time_temperature_when_given",
+        "yield_when_given",
+        "variants",
+        "source_absences_vs_unextracted_destinations"
+      ],
+      "source_completeness_status": "All pertinent culinary blocks in available selected body read, not hit-only extraction",
+      "own_public_extraction_pointer": "mark-historico20-leituras-2026-12-08.json#/items/15/culinary_notebook_own_words",
+      "specific_limit": "See complete own section; no invented missing dose, time, temperature or yield",
+      "clinical_primary_or_label_validation": false
+    },
+    {
+      "id": "P33",
+      "source_id": "HM17",
+      "name": "Pudim/mousse de chocolate",
+      "classification": "Preparo com medidas e método disponíveis",
+      "source_html_sha256": "6cb96699a83d99489f72a85a08d15b2d7c2b54d490eb1e293e60da91f0de986d",
+      "post_block_sha256": "91706a0b0eff01bd1cf77246cfa04404b2d0d801f1137b1456ebaba5a4b318bc",
+      "source_txt_sha256": "08fa61b2ffb70b3300ddfe0c7a62acd9ed76ce95f02ec51812193a715d85c188",
+      "culinary_source_ranges_inclusive": [
+        [
+          2,
+          32
+        ]
+      ],
+      "parameters_checked": [
+        "ingredients",
+        "quantities_original_units",
+        "methods",
+        "time_temperature_when_given",
+        "yield_when_given",
+        "variants",
+        "source_absences_vs_unextracted_destinations"
+      ],
+      "source_completeness_status": "All pertinent culinary blocks in available selected body read, not hit-only extraction",
+      "own_public_extraction_pointer": "mark-historico20-leituras-2026-12-08.json#/items/16/culinary_notebook_own_words",
+      "specific_limit": "5g líquidos em ambas versões publicado literalmente; totais14/9g não harmonizados",
+      "clinical_primary_or_label_validation": false
+    },
+    {
+      "id": "P34",
+      "source_id": "HM18",
+      "name": "Latte básico",
+      "classification": "Preparo com medidas e método disponíveis",
+      "source_html_sha256": "0518d439277d0c3c878577541d08b31c5910de67ed2c93a19c72a3f335205bc1",
+      "post_block_sha256": null,
+      "source_txt_sha256": "d368242bb38a5510ba78c1d3346737fa5bdae0a466c8b63a4614cbc05407d826",
+      "culinary_source_ranges_inclusive": [
+        [
+          19,
+          25
+        ],
+        [
+          47,
+          48
+        ]
+      ],
+      "parameters_checked": [
+        "ingredients",
+        "quantities_original_units",
+        "methods",
+        "time_temperature_when_given",
+        "yield_when_given",
+        "variants",
+        "source_absences_vs_unextracted_destinations"
+      ],
+      "source_completeness_status": "All pertinent culinary blocks in available selected body read, not hit-only extraction",
+      "own_public_extraction_pointer": "mark-historico20-leituras-2026-12-08.json#/items/17/culinary_notebook_own_words",
+      "specific_limit": "Scoop opcional; gramagem ausente",
+      "clinical_primary_or_label_validation": false
+    },
+    {
+      "id": "P35",
+      "source_id": "HM18",
+      "name": "Latte cúrcuma/gengibre",
+      "classification": "Preparo com medidas e método disponíveis",
+      "source_html_sha256": "0518d439277d0c3c878577541d08b31c5910de67ed2c93a19c72a3f335205bc1",
+      "post_block_sha256": null,
+      "source_txt_sha256": "d368242bb38a5510ba78c1d3346737fa5bdae0a466c8b63a4614cbc05407d826",
+      "culinary_source_ranges_inclusive": [
+        [
+          26,
+          36
+        ],
+        [
+          47,
+          48
+        ]
+      ],
+      "parameters_checked": [
+        "ingredients",
+        "quantities_original_units",
+        "methods",
+        "time_temperature_when_given",
+        "yield_when_given",
+        "variants",
+        "source_absences_vs_unextracted_destinations"
+      ],
+      "source_completeness_status": "All pertinent culinary blocks in available selected body read, not hit-only extraction",
+      "own_public_extraction_pointer": "mark-historico20-leituras-2026-12-08.json#/items/17/culinary_notebook_own_words",
+      "specific_limit": "Não lista scoop; não importar de básico/alho",
+      "clinical_primary_or_label_validation": false
+    },
+    {
+      "id": "P36",
+      "source_id": "HM18",
+      "name": "Latte alho/ervas",
+      "classification": "Preparo com medidas e método disponíveis",
+      "source_html_sha256": "0518d439277d0c3c878577541d08b31c5910de67ed2c93a19c72a3f335205bc1",
+      "post_block_sha256": null,
+      "source_txt_sha256": "d368242bb38a5510ba78c1d3346737fa5bdae0a466c8b63a4614cbc05407d826",
+      "culinary_source_ranges_inclusive": [
+        [
+          37,
+          48
+        ]
+      ],
+      "parameters_checked": [
+        "ingredients",
+        "quantities_original_units",
+        "methods",
+        "time_temperature_when_given",
+        "yield_when_given",
+        "variants",
+        "source_absences_vs_unextracted_destinations"
+      ],
+      "source_completeness_status": "All pertinent culinary blocks in available selected body read, not hit-only extraction",
+      "own_public_extraction_pointer": "mark-historico20-leituras-2026-12-08.json#/items/17/culinary_notebook_own_words",
+      "specific_limit": "Scoop na lista sem rótulo opcional",
+      "clinical_primary_or_label_validation": false
+    },
+    {
+      "id": "P37",
+      "source_id": "HM19",
+      "name": "Chaffles em resumo parcial",
+      "classification": "Método parcial/contexto histórico ou resumo, não receita completa",
+      "source_html_sha256": "665c879330e68bb8862a22a2924f808bfb361f0e113be4c01c5f2bb5eeacb984",
+      "post_block_sha256": "b4293706e5437fac4ab2fb681e1ad64e505c96a6bcec71f2e5e12c7bee754879",
+      "source_txt_sha256": "856a1c82f06b0d68cc5451941658922b0f0a7daae5a8d9cde742d27fbe8e4ef3",
+      "culinary_source_ranges_inclusive": [
+        [
+          53,
+          54
+        ]
+      ],
+      "parameters_checked": [
+        "ingredients",
+        "quantities_original_units",
+        "methods",
+        "time_temperature_when_given",
+        "yield_when_given",
+        "variants",
+        "source_absences_vs_unextracted_destinations"
+      ],
+      "source_completeness_status": "All pertinent culinary blocks in available selected body read, not hit-only extraction",
+      "own_public_extraction_pointer": "mark-historico20-leituras-2026-12-08.json#/items/18/culinary_notebook_own_words",
+      "specific_limit": "Queijo sem dose; não há método/tempo/temperatura/rendimento",
+      "clinical_primary_or_label_validation": false
+    },
+    {
+      "id": "P38",
+      "source_id": "HM19",
+      "name": "Pitaya bowl em resumo parcial",
+      "classification": "Método parcial/contexto histórico ou resumo, não receita completa",
+      "source_html_sha256": "665c879330e68bb8862a22a2924f808bfb361f0e113be4c01c5f2bb5eeacb984",
+      "post_block_sha256": "b4293706e5437fac4ab2fb681e1ad64e505c96a6bcec71f2e5e12c7bee754879",
+      "source_txt_sha256": "856a1c82f06b0d68cc5451941658922b0f0a7daae5a8d9cde742d27fbe8e4ef3",
+      "culinary_source_ranges_inclusive": [
+        [
+          28,
+          29
+        ]
+      ],
+      "parameters_checked": [
+        "ingredients",
+        "quantities_original_units",
+        "methods",
+        "time_temperature_when_given",
+        "yield_when_given",
+        "variants",
+        "source_absences_vs_unextracted_destinations"
+      ],
+      "source_completeness_status": "All pertinent culinary blocks in available selected body read, not hit-only extraction",
+      "own_public_extraction_pointer": "mark-historico20-leituras-2026-12-08.json#/items/18/culinary_notebook_own_words",
+      "specific_limit": "1Tbsp manteiga de girassol; demais medidas dos destinos não extraídas",
+      "clinical_primary_or_label_validation": false
+    },
+    {
+      "id": "P39",
+      "source_id": "HM20",
+      "name": "Molho de frigideira com peptídeos",
+      "classification": "Preparo com medidas e método disponíveis",
+      "source_html_sha256": "b3739606fbeed82a6e0d81aabe3591b703734b0ea224cb46627b973490a61487",
+      "post_block_sha256": "e7fc8aedf297f595402b92850dbb27d8b37f8914fca2a385f438b4d0f3116722",
+      "source_txt_sha256": "ca71eaf6edf3cd25f2598b875f849b08815e319e68f9a65e89e403cb1b4981b2",
+      "culinary_source_ranges_inclusive": [
+        [
+          4,
+          20
+        ]
+      ],
+      "parameters_checked": [
+        "ingredients",
+        "quantities_original_units",
+        "methods",
+        "time_temperature_when_given",
+        "yield_when_given",
+        "variants",
+        "source_absences_vs_unextracted_destinations"
+      ],
+      "source_completeness_status": "All pertinent culinary blocks in available selected body read, not hit-only extraction",
+      "own_public_extraction_pointer": "mark-historico20-leituras-2026-12-08.json#/items/19/culinary_notebook_own_words",
+      "specific_limit": "15 m to30ml literal com unidade truncada; colher/scoop sem massa; alternativas porco/frango sem tempos próprios",
+      "clinical_primary_or_label_validation": false
+    },
+    {
+      "id": "P40",
+      "source_id": "HM10",
+      "name": "Gelatina de beterraba e frutas; regra geral e alternativas",
+      "classification": "Preparo com medidas e método disponíveis",
+      "source_html_sha256": "740f5bcd46c9fe6ae977cc972490b6f18c4dd43b4e5b4e474ed3046a2ae1d04c",
+      "post_block_sha256": "ecb7bf7d6ab4ed6bacebfb1a0543bcc46a7c6f0bad07865b32ce6f510e0123d8",
+      "source_txt_sha256": "5575923f9ff909fac8dd7f8029f8feb667488cc1c8a9ba25203deebc1fcef3a6",
+      "culinary_source_ranges_inclusive": [
+        [
+          2,
+          20
+        ]
+      ],
+      "parameters_checked": [
+        "ingredients",
+        "quantities_original_units",
+        "methods",
+        "time_temperature_when_given",
+        "yield_when_given",
+        "variants",
+        "source_absences_vs_unextracted_destinations"
+      ],
+      "source_completeness_status": "All pertinent culinary blocks in available selected body read, not hit-only extraction",
+      "own_public_extraction_pointer": "mark-historico20-leituras-2026-12-08.json#/items/9/culinary_notebook_own_words",
+      "specific_limit": "Two servings;15min plus2h or more chilled, quantities/fruit/tea/cream variants preserved in HM10 own notebook; no measured macros or transfer of HM02 gel ratio",
+      "clinical_primary_or_label_validation": false
+    }
+  ],
+  "compilation_remissions": [
+    {
+      "id": "R01",
+      "source_id": "HM19",
+      "name": "Rotina caféMark",
+      "range": [
+        9,
+        9
+      ],
+      "destination_opened_in_this_lot": false,
+      "scope": "Available details preserved in notebook; destination measures unextracted, not asserted absent"
+    },
+    {
+      "id": "R02",
+      "source_id": "HM19",
+      "name": "Pops café",
+      "range": [
+        10,
+        11
+      ],
+      "destination_opened_in_this_lot": false,
+      "scope": "Available details preserved in notebook; destination measures unextracted, not asserted absent"
+    },
+    {
+      "id": "R03",
+      "source_id": "HM19",
+      "name": "Latte baunilha/hemp",
+      "range": [
+        12,
+        13
+      ],
+      "destination_opened_in_this_lot": false,
+      "scope": "Available details preserved in notebook; destination measures unextracted, not asserted absent"
+    },
+    {
+      "id": "R04",
+      "source_id": "HM19",
+      "name": "Caramel macchiato",
+      "range": [
+        14,
+        15
+      ],
+      "destination_opened_in_this_lot": false,
+      "scope": "Available details preserved in notebook; destination measures unextracted, not asserted absent"
+    },
+    {
+      "id": "R05",
+      "source_id": "HM19",
+      "name": "Pudim chocolate",
+      "range": [
+        17,
+        18
+      ],
+      "destination_opened_in_this_lot": false,
+      "scope": "Available details preserved in notebook; destination measures unextracted, not asserted absent"
+    },
+    {
+      "id": "R06",
+      "source_id": "HM19",
+      "name": "Fudge geladeira",
+      "range": [
+        19,
+        20
+      ],
+      "destination_opened_in_this_lot": false,
+      "scope": "Available details preserved in notebook; destination measures unextracted, not asserted absent"
+    },
+    {
+      "id": "R07",
+      "source_id": "HM19",
+      "name": "Trufas",
+      "range": [
+        21,
+        22
+      ],
+      "destination_opened_in_this_lot": false,
+      "scope": "Available details preserved in notebook; destination measures unextracted, not asserted absent"
+    },
+    {
+      "id": "R08",
+      "source_id": "HM19",
+      "name": "Chocolate quente mexicano",
+      "range": [
+        23,
+        24
+      ],
+      "destination_opened_in_this_lot": false,
+      "scope": "Available details preserved in notebook; destination measures unextracted, not asserted absent"
+    },
+    {
+      "id": "R09",
+      "source_id": "HM19",
+      "name": "FabFour smoothies",
+      "range": [
+        26,
+        27
+      ],
+      "destination_opened_in_this_lot": false,
+      "scope": "Available details preserved in notebook; destination measures unextracted, not asserted absent"
+    },
+    {
+      "id": "R10",
+      "source_id": "HM19",
+      "name": "Pitaya bowl",
+      "range": [
+        28,
+        29
+      ],
+      "destination_opened_in_this_lot": false,
+      "scope": "Available details preserved in notebook; destination measures unextracted, not asserted absent"
+    },
+    {
+      "id": "R11",
+      "source_id": "HM19",
+      "name": "Smoothie chocolate/amendoim",
+      "range": [
+        30,
+        31
+      ],
+      "destination_opened_in_this_lot": false,
+      "scope": "Available details preserved in notebook; destination measures unextracted, not asserted absent"
+    },
+    {
+      "id": "R12",
+      "source_id": "HM19",
+      "name": "Bites baunilha/coco",
+      "range": [
+        33,
+        34
+      ],
+      "destination_opened_in_this_lot": false,
+      "scope": "Available details preserved in notebook; destination measures unextracted, not asserted absent"
+    },
+    {
+      "id": "R13",
+      "source_id": "HM19",
+      "name": "Fat bombs EarlGrey",
+      "range": [
+        35,
+        36
+      ],
+      "destination_opened_in_this_lot": false,
+      "scope": "Available details preserved in notebook; destination measures unextracted, not asserted absent"
+    },
+    {
+      "id": "R14",
+      "source_id": "HM19",
+      "name": "Bolas manga/abacaxi",
+      "range": [
+        37,
+        39
+      ],
+      "destination_opened_in_this_lot": false,
+      "scope": "Available details preserved in notebook; destination measures unextracted, not asserted absent"
+    },
+    {
+      "id": "R15",
+      "source_id": "HM19",
+      "name": "Pops morango/hibisco",
+      "range": [
+        41,
+        42
+      ],
+      "destination_opened_in_this_lot": false,
+      "scope": "Available details preserved in notebook; destination measures unextracted, not asserted absent"
+    },
+    {
+      "id": "R16",
+      "source_id": "HM19",
+      "name": "Creme de caju",
+      "range": [
+        43,
+        44
+      ],
+      "destination_opened_in_this_lot": false,
+      "scope": "Available details preserved in notebook; destination measures unextracted, not asserted absent"
+    },
+    {
+      "id": "R17",
+      "source_id": "HM19",
+      "name": "Torta de morango",
+      "range": [
+        45,
+        46
+      ],
+      "destination_opened_in_this_lot": false,
+      "scope": "Available details preserved in notebook; destination measures unextracted, not asserted absent"
+    },
+    {
+      "id": "R18",
+      "source_id": "HM19",
+      "name": "Tahini fudge",
+      "range": [
+        47,
+        48
+      ],
+      "destination_opened_in_this_lot": false,
+      "scope": "Available details preserved in notebook; destination measures unextracted, not asserted absent"
+    },
+    {
+      "id": "R19",
+      "source_id": "HM19",
+      "name": "Pan sauce",
+      "range": [
+        50,
+        52
+      ],
+      "destination_opened_in_this_lot": false,
+      "scope": "Available details preserved in notebook; destination measures unextracted, not asserted absent"
+    },
+    {
+      "id": "R20",
+      "source_id": "HM19",
+      "name": "Chaffles",
+      "range": [
+        53,
+        54
+      ],
+      "destination_opened_in_this_lot": false,
+      "scope": "Available details preserved in notebook; destination measures unextracted, not asserted absent"
+    },
+    {
+      "id": "R21",
+      "source_id": "HM19",
+      "name": "Sopa intitulada batata-doce",
+      "range": [
+        55,
+        56
+      ],
+      "destination_opened_in_this_lot": false,
+      "scope": "Available details preserved in notebook; destination measures unextracted, not asserted absent"
+    }
+  ]
+}

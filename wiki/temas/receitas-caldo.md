@@ -1,5 +1,7 @@
 # Receitas de caldo de ossos
 
+As [fichas históricas MDA](receitas-mark-historico20.md) preservam bases de peru, frango, bovino e cabeça de peixe, oito variações e métodos distintos de fogão/pressão. A ficha HM15 tem 40 min em alta pressão com liberação natural OU cerca de2–3 h no fogão; esses tempos não foram impostos às outras fórmulas. A lista e o método mantêm suas divergências, sem inferir concentração de nutrientes.
+
 A [sopa de frango com gengibre/cúrcuma de Priscilla Chamessian](receitas-mark-mda20.md#sopa-de-frango-gengibre-e-cúrcuma--r01) conserva 14–16 cups de água, frango de 3.5–4 lb, duas etapas de cocção e vegetais com medidas. Batata-doce OU batata pertencem ao original; a sugestão de omitir batata é da wiki e não tem macros recalculados. O mesmo caderno registra chili com caldo e molho com fécula.
 
 O [lotePDF10c](receitas-wapf-pdf10c.md) acrescenta menções de pho com caldo bovino de pasto, sopas com gemas e usos em menus; faltam fórmulas completas. O quadro de400pounds de ossos para stock E sobremesa é abastecimento de evento, sem volume final ou dose individual. Promessa comercial de10h de aparelho não foi adotada como protocolo.

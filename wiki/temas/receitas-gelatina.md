@@ -1,5 +1,7 @@
 # Gelatinas, mousses, balas e bebidas com caldo
 
+O [caderno histórico MDA](receitas-mark-historico20.md) traz anel salgado de salmão, framboesa/coco sem adoçante adicionado ditado e beterraba/berries com alternativa de diluir suco com chá. O pudim aceita maple opcional OU adoçante preferido, sem equivalência; a tabela nutricional contraditória é preservada. Cada preparo tem sua própria proporção de líquido/gelatina, sem transferir regras ou tratar peptídeos como gelificante equivalente.
+
 O [caderno MDA20](receitas-mark-mda20.md#curry-com-gelatina--r08-l58-e-r10-l40) preserva curry com cerca de duas tablespoons de gelatina e jello de chá/café com adoçante não calórico, ambos com proporções incompletas. A alternativa stevia/monk fruit pertence ao exemplo separado de café; não é dose publicada para o jello. Peptídeos não substituem a função gelificante da gelatina.
 
 Quatro guias no [lotePDF10c](receitas-wapf-pdf10c.md) mandam acrescentar1–2colheres de chá de gelatina a caldo enlatado, sem volume-base ou gramas; não há proporção porxícara. Menus de panna cotta não dão fórmula nem vinculam a gelatina geral do evento a uma sobremesa específica. Coco, coulis, maple e ausência de glúten não permitem certificar keto.

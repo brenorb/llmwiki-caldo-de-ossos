@@ -1,5 +1,7 @@
 # Receitas de caldo de ossos
 
+O [lotePDF10c](receitas-wapf-pdf10c.md) acrescenta menções de pho com caldo bovino de pasto, sopas com gemas e usos em menus; faltam fórmulas completas. O quadro de400pounds de ossos para stock E sobremesa é abastecimento de evento, sem volume final ou dose individual. Promessa comercial de10h de aparelho não foi adotada como protocolo.
+
 O [lote ES20f](receitas-wapf-audio-es20f.md) registra caldo de ossos por mínimo36horas noEP84, sem água/ossos/temperatura/equipamento dosados. Esse tempo não foi transferido às outras menções de caldo de pato, galinha ou textura cremosa; alegação de extração/nutrição não é análise de composição.
 
 Os [seis reparos ES20e](receitas-wapf-reparo-culinario-es6.md) distinguem o consomê da barbacoa, caldo da carcaça e caldo de verduras com rodelas de carne/osso/tutano. As descrições não informam proporções ou parâmetros completos. Cerca de20minutos é o tempo narrado para tutano assado em canoa, sem temperatura; não foi aplicado à panela de caldo.

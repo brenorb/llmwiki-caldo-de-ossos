@@ -1,5 +1,7 @@
 # Caldo de ossos · Relatos e evidência por desfecho
 
+O [lotePDF10c](../fontes/wapf-pdf10c-leitura.md) separa impressões de viagem, entrevista, testemunhos selecionados, resenhas, menus e publicidade de ensaios humanos. Feedback de saciedade/glicemia do smoothie e afirmações de saúde familiar não têm comparação controlada nesses trechos. O anúncio de vitiligo trata de outra intervenção, sem repigmentação por caldo.
+
 O [lote ES20f](../fontes/wapf-audio-es20f-leituras.md) contém alegações de reparação intestinal, tireoide/imunidade e alimentação infantil, além de preferências culinárias. Nenhum estudo primário, laudo ou intervenção comparativa foi examinado nesse lote; tempos de cocção e histórias familiares não demonstram esses benefícios.
 
 Nos [episódios ES20e e reparos](../fontes/wapf-audio-es20e-leituras.md), reparar articulações após corrida, melhorar intestino/imunidade ou cobrir vitaminas são alegações das entrevistas. Não foram examinados ensaios, laudos ou rótulos que confirmem esses efeitos/teores. Degustação e memória familiar sustentam o relato culinário, sem estabelecer causalidade clínica.

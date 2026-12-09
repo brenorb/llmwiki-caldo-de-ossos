@@ -1,5 +1,7 @@
 # Weston A. Price Foundation · Catálogo de receitas com caldo ou gelatina
 
+O [lotePDF10c](receitas-wapf-pdf10c.md) preserva1–2colheres de chá de gelatina em caldo enlatado SEM volume-base, sopa cremosa com gemas, smoothie com colágeno e preparações nepalesas. Inclui quatro versões de guias e menus2021/2025, com quantidades gerais de insumos separadas das receitas. As69fichas não são69fórmulas completas; adaptaçõeslowcarb são nossas e não testadas.
+
 O [lote ES20f](receitas-wapf-audio-es20f.md) acrescenta gelatina de pata com açúcar, caldo de galinha crioula com batata/arroz opcional, folhas com carne/gordura suína e descrições de pato. Mínimo36horas é recomendação oral de outroepisódio, sem receita dosada. Contextos infantis e tempos divergentes ficam identificados, sem adaptação adulta ou equivalências de adoçantes inventadas.
 
 O [lote ES20e](receitas-wapf-audio-es20e.md) e os [seis reparos completos](receitas-wapf-reparo-culinario-es6.md) acrescentam duas gelatinas de pata, queijo de cabeça, caldo de carcaça, tutano em canoa, caldo com chambarete e vísceras. O doce colombiano tem panela/piloncillo; a gelatina espanhola tem leite/açúcar/canela. Propostas com adoçante ficam separadas, sem equivalência dosada ou textura testada.

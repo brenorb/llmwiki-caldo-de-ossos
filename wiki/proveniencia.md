@@ -1,5 +1,7 @@
 # Proveniência e critérios de evidência
 
+A [integraçãoPDF10c](fontes/wapf-pdf10c-leitura.md) conserva dez hashes/11URLs,749provas de página e os limites de paginação/legibilidade. [QA](../raw/wapf-pdf10c-revisao-2026-12-08.json) distingue leitura integral deC, revisão independente deA, focais do principal e identidade de1800arquivos. A correção de localizadores/qualificadores não apaga os estados congelados;759campos/1101valores não comprovam completude semântica.
+
 A [integração ES20f](fontes/wapf-audio-es20f-leituras.md) conserva vinte identidades e provas da versão original_v3, com raw byteidêntico ao congelado. O [QA](../raw/wapf-audio-es20f-revisao-2026-12-08.json) distingue as54unidades integrais delegadas, revisão focal do principal e verificações mecânicas; contextos infantis/tópicos/técnicos não foram promovidos a receitas adultas.
 
 A [integração ES20e e seis reparos](fontes/wapf-audio-es20e-leituras.md) conserva as duas versões, seus hashes e escopos. [QA](../raw/wapf-audio-es20e-reparo6-revisao-2026-12-08.json) registra a espécie do fígado separada por contexto, duas menções sem fórmula, nomes históricos/preservados de logs e conclusão agregada de157blocos. Só vinte linhas de prova da base435 mudaram; seis novasASRs dos mesmosGUIDs ficam fora dela.

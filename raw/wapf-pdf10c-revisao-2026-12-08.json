@@ -1,0 +1,2697 @@
+{
+  "date": "2026-12-08",
+  "scope": "Public projection of PDF10c; source genres and delegated/focal reading remain separate",
+  "source_manifest_SHA256": "136ebdf20b897a7dcac2b63e748c3122e70a8812c49e1367412bb737612d635c",
+  "source_derivative_manifest_SHA256": "d2de4b4f6c919f3551011853cd250fb8719d0e4587863f3a2738ae0855148a6f",
+  "independent_A_QA_manifest_SHA256": "193baf6d43cb8d0aab873207192c3398ddb1dea13ac2aa0fa82719cce03b21a3",
+  "root_integrity": {
+    "status": "PASS",
+    "scope": "Integrity/physical counts and delegated per-page proof reconstruction, not root semantic/visual reading",
+    "packages": [
+      {
+        "manifest_SHA256": "136ebdf20b897a7dcac2b63e748c3122e70a8812c49e1367412bb737612d635c",
+        "files": 1792,
+        "bytes": 876470345
+      },
+      {
+        "manifest_SHA256": "d2de4b4f6c919f3551011853cd250fb8719d0e4587863f3a2738ae0855148a6f",
+        "files": 8,
+        "bytes": 808175
+      }
+    ],
+    "objects": [
+      {
+        "ID": "PDF10C-01",
+        "PDF_SHA256": "3836ef97412af14ee0a432da3a87c5476220cc05c24784f701e737589dfcbe39",
+        "physical_pages": 3,
+        "full_TXT_lines": 103,
+        "full_TXT_chars": 7465
+      },
+      {
+        "ID": "PDF10C-02",
+        "PDF_SHA256": "9ac13db5ca96cd56e5e2ce160477662e6cdfcfcf99656ebbedaabf7d86e1815f",
+        "physical_pages": 74,
+        "full_TXT_lines": 5190,
+        "full_TXT_chars": 702235
+      },
+      {
+        "ID": "PDF10C-03",
+        "PDF_SHA256": "f6c00e5476dd169492c49b9369d755634dd77eb6c4be676b30afd19af6381ddd",
+        "physical_pages": 100,
+        "full_TXT_lines": 5471,
+        "full_TXT_chars": 233359
+      },
+      {
+        "ID": "PDF10C-04",
+        "PDF_SHA256": "f0f08a9d3697d267594e51cc56d1089dcc6c61d857e48d3210204231ebeb3302",
+        "physical_pages": 139,
+        "full_TXT_lines": 7337,
+        "full_TXT_chars": 677988
+      },
+      {
+        "ID": "PDF10C-05",
+        "PDF_SHA256": "20f94080a4faa436946c30d1cc7969e6ff429b115a5ab2893d7df511cad72d46",
+        "physical_pages": 104,
+        "full_TXT_lines": 5831,
+        "full_TXT_chars": 248819
+      },
+      {
+        "ID": "PDF10C-06",
+        "PDF_SHA256": "f17c440ba53e7ebab6ba97a25be5360cf927ea3544644bc0ffc1619f9b6b2457",
+        "physical_pages": 108,
+        "full_TXT_lines": 5973,
+        "full_TXT_chars": 252286
+      },
+      {
+        "ID": "PDF10C-07",
+        "PDF_SHA256": "a2e7b7718ef7ff6c41d318efe2bfcfdc159fbdcb948355f353e55985f9772d84",
+        "physical_pages": 104,
+        "full_TXT_lines": 5831,
+        "full_TXT_chars": 246903
+      },
+      {
+        "ID": "PDF10C-08",
+        "PDF_SHA256": "8377740a41b03e59c37e1874b5bad2f64283f35f43317119c918ff6e759877f1",
+        "physical_pages": 56,
+        "full_TXT_lines": 2436,
+        "full_TXT_chars": 189592
+      },
+      {
+        "ID": "PDF10C-09",
+        "PDF_SHA256": "6d10a4cef4b3fd03ba533f0af2a01ef45565036c558783bf243407849336fb2b",
+        "physical_pages": 60,
+        "full_TXT_lines": 2637,
+        "full_TXT_chars": 211826
+      },
+      {
+        "ID": "PDF10C-10",
+        "PDF_SHA256": "9b2975bac9c29c30606fbad439621c820d448cc67afc49055f1e10cd049dda07",
+        "physical_pages": 1,
+        "full_TXT_lines": 39,
+        "full_TXT_chars": 1751
+      }
+    ],
+    "physical_pages": 749,
+    "per_page_proofs": 749,
+    "full_TXT_lines_including_separators": 40848,
+    "full_TXT_chars_including_separators": 2772224,
+    "alternative_visual_files": 4,
+    "alternative_proofs": [
+      {
+        "object": "PDF10C-02",
+        "physical_page": 1,
+        "file": "PDF10C-02-p001-poppler.png",
+        "SHA256": "dbf33a9f5addb97dc3f80cfef4728b047f6f6cb0c70ea9a0054e4c7a6c3527ba",
+        "lookup": "declared render hash"
+      },
+      {
+        "object": "PDF10C-04",
+        "physical_page": 112,
+        "file": "PDF10C-04-p112-poppler.png",
+        "SHA256": "81ddc20c87b4bf0d7ae0c7f2dd1f6981451348d00a4e8c71e2f067d0d2569f98",
+        "lookup": "declared render hash"
+      },
+      {
+        "object": "PDF10C-04",
+        "physical_page": 68,
+        "file": "PDF10C-04-p068-foto-etiquetas-ampliada.png",
+        "SHA256": "fb3f9a3d9b1a6c89a99c6aee2d253a5163fc71f81b44970fa24f3a6f81db8a08",
+        "lookup": "unique object/page focal filename in verified manifest; no render hash declared in raw"
+      },
+      {
+        "object": "PDF10C-04",
+        "physical_page": 128,
+        "file": "PDF10C-04-p128-vita-ampliado.png",
+        "SHA256": "5cf179f88406beb3da5f8d6199c9846db7d0707db1deecd5806763fb662dd10d",
+        "lookup": "unique object/page focal filename in verified manifest; no render hash declared in raw"
+      }
+    ],
+    "root_whole_PDF_reading": false,
+    "root_visual_pages_examined": 0,
+    "root_semantic_reading": {
+      "complete_note": "ee0747",
+      "note_lines": 46,
+      "cookbook_2600lines_read": false
+    },
+    "schema_notes": [
+      "Empty page01p3 has zero lines and an empty reading range.",
+      "Alternatives use either render hash or object/page focal locator; all four were mapped without assuming uniform entries."
+    ],
+    "next": "Read full culinary/critical derivatives and focused original quantities/images, then integrate with original completeness QA distinct from field correspondence."
+  },
+  "root_focal_review": {
+    "reader": "root agent, not human",
+    "full_text_pages": [
+      {
+        "ID": "PDF10C-04",
+        "page": 46,
+        "lines": 52,
+        "TXT_SHA256": "082d3573748322f3579770a63ecf3df856bcfa02253cde3bd8381185b4a96564",
+        "read": true
+      },
+      {
+        "ID": "PDF10C-04",
+        "page": 47,
+        "lines": 52,
+        "TXT_SHA256": "c5273f49d4ddef31c72acd00a472d02bb0540cf75d75a58cbd54b2698150e1f9",
+        "read": true
+      },
+      {
+        "ID": "PDF10C-04",
+        "page": 58,
+        "lines": 52,
+        "TXT_SHA256": "0e41836a4f62348f4481351c6f2d18123a9381da9d71e8bc3a00807b4cf0dbec",
+        "read": true
+      },
+      {
+        "ID": "PDF10C-04",
+        "page": 75,
+        "lines": 51,
+        "TXT_SHA256": "d463d18de0c9ea88284f83d4c48df1cd3164a06ca95ae5899889ae3897c5675b",
+        "read": true
+      },
+      {
+        "ID": "PDF10C-04",
+        "page": 128,
+        "lines": 47,
+        "TXT_SHA256": "4ee4c4e0effdbe84dd46d1dd55022ad9b6e333cab2715bd9c97859d175f4e441",
+        "read": true
+      },
+      {
+        "ID": "PDF10C-09",
+        "page": 38,
+        "lines": 43,
+        "TXT_SHA256": "31348f6976a6d99214d779739b27a0a4ec69e65ba58427aaa87e13b7de451e33",
+        "read": true
+      },
+      {
+        "ID": "PDF10C-09",
+        "page": 40,
+        "lines": 40,
+        "TXT_SHA256": "173bafc55d8587566341db9c967288fa07d4c0c7c7578e6c43c0ccd044d8ac0f",
+        "read": true
+      },
+      {
+        "ID": "PDF10C-03",
+        "page": 78,
+        "lines": 58,
+        "TXT_SHA256": "b7fbe40c0d6b9f771eb3008eb335ad23d960db8367daec75c0c39290af46f834",
+        "read": true
+      },
+      {
+        "ID": "PDF10C-03",
+        "page": 77,
+        "lines": 58,
+        "TXT_SHA256": "a3867def9ba6b9f8571ac5e72733e96e5690280ba8c7399094cc677aabb064a9",
+        "read": true
+      }
+    ],
+    "whole_visual_pages": [
+      {
+        "ID": "PDF10C-04",
+        "page": 46,
+        "source_render_SHA256": "7ca01d873093e53e007dbd3098b696356830515911482f68594112501553f53a",
+        "viewed_copy_SHA256": "784e2ab109d5b91209f113949cd407d23233a969265b5d877c2ce7293dced5b2",
+        "copy_file": "PDF10C-04-p046.png",
+        "method": "sips -Z 1800; whole-page resize; no crop",
+        "viewed": true
+      },
+      {
+        "ID": "PDF10C-04",
+        "page": 47,
+        "source_render_SHA256": "314f56ec265288665e9e3686111d8150bbbb2992f8b22ce15cd564cf5ff4db91",
+        "viewed_copy_SHA256": "017de350c6535272d1130ce084fab9a7aec86585eb83b48975754822be63efe2",
+        "copy_file": "PDF10C-04-p047.png",
+        "method": "sips -Z 1800; whole-page resize; no crop",
+        "viewed": true
+      },
+      {
+        "ID": "PDF10C-04",
+        "page": 58,
+        "source_render_SHA256": "05dad1985494daf174730c444d0185e9a274cfacdad5e22cdc726e4bb7ed4574",
+        "viewed_copy_SHA256": "0dab799b6010198b55f8fdfbc7f8d1f98ab1728563782c802eb3af6cc7e458e0",
+        "copy_file": "PDF10C-04-p058.png",
+        "method": "sips -Z 1800; whole-page resize; no crop",
+        "viewed": true
+      },
+      {
+        "ID": "PDF10C-04",
+        "page": 75,
+        "source_render_SHA256": "8df6773923766a0910a50a301350e01bce8dcb9f6b539ed0bcea07276c11ca1f",
+        "viewed_copy_SHA256": "80589877fb07dd3992682c990043c374b4a2c43fb59ceeca077fc48ecea49426",
+        "copy_file": "PDF10C-04-p075.png",
+        "method": "sips -Z 1800; whole-page resize; no crop",
+        "viewed": true
+      },
+      {
+        "ID": "PDF10C-04",
+        "page": 128,
+        "source_render_SHA256": "50ade88f0ac86fbdf2f70a13c39abb28c87d87ca88f699c2bfa131ef17b48b23",
+        "viewed_copy_SHA256": "93b91ea3e588357b4d2a43b609722d22f7fb5731b725fc8d6d1b8fd42f10b34b",
+        "copy_file": "PDF10C-04-p128.png",
+        "method": "sips -Z 1800; whole-page resize; no crop",
+        "viewed": true
+      },
+      {
+        "ID": "PDF10C-09",
+        "page": 38,
+        "source_render_SHA256": "8df13f96cd63dc6c582cfcfd2869a76efeb183c485f942ac59f9ea3d4f0bbd80",
+        "viewed_copy_SHA256": "e42c27bf9439f357dc896b43e98329602c82be3066b57234ccbae263e8c1fa07",
+        "copy_file": "PDF10C-09-p038.png",
+        "method": "sips -Z 1800; whole-page resize; no crop",
+        "viewed": true
+      },
+      {
+        "ID": "PDF10C-09",
+        "page": 40,
+        "source_render_SHA256": "2a8abc3ed02d87623c80fd515a74df1c80b97b82ddbe71d69e65fcbb427edada",
+        "viewed_copy_SHA256": "b8f7ee9da959434b32f697904f76b013ce3060958b2e804cf3b8e8a97ecad478",
+        "copy_file": "PDF10C-09-p040.png",
+        "method": "sips -Z 1800; whole-page resize; no crop",
+        "viewed": true
+      },
+      {
+        "ID": "PDF10C-03",
+        "page": 78,
+        "source_render_SHA256": "a8a133eb33d8bd641637080103c05abd64d6e4bb227d62ea95a1fd392286c6bb",
+        "viewed_copy_SHA256": "da5d7cb70b66e16f3069c3f87c0fc8b6444ffd59e8dea7f1b1ff46bf9014d463",
+        "copy_file": "PDF10C-03-p078.png",
+        "method": "sips -Z 1800; whole-page resize; no crop",
+        "viewed": true
+      }
+    ],
+    "source_focal_magnification": {
+      "ID": "PDF10C-04",
+      "page": 128,
+      "file": "PDF10C-04-p128-vita-ampliado.png",
+      "viewed": true
+    },
+    "primary_text_outputs": [
+      "705ea0",
+      "b23725",
+      "58fc69"
+    ],
+    "observations": [
+      "Breakfast sausage is breakfast use, not coffee ingredient; bones FOR savory bone broth exactly as menu, no salt dose.",
+      "All26eventinputpairs and250poundseach/400poundsstockANDdessert verified in text and full image.",
+      "Gelatin1–2teaspoons has no brothvolume.",
+      "Rice guessed at least250–300g, dry/cooked not specified.",
+      "VitaClayACTIVATES seen in full page and focal; commercial claims not validation."
+    ],
+    "root_whole749_reread": false,
+    "root_whole2600line_cookbook_reread": false
+  },
+  "corrected_projection": {
+    "date": "2026-12-08",
+    "scope": "Root corrected derivative; no frozen inputs modified",
+    "source_manifest_SHA256": "d2de4b4f6c919f3551011853cd250fb8719d0e4587863f3a2738ae0855148a6f",
+    "independent_A_manifest_SHA256": "193baf6d43cb8d0aab873207192c3398ddb1dea13ac2aa0fa82719cce03b21a3",
+    "changes": [
+      {
+        "ID": "CUL10C-037",
+        "field": "paginas_fisicas",
+        "before": [
+          47,
+          48
+        ],
+        "after": [
+          46,
+          47,
+          48
+        ],
+        "reason": "A required provenance precision; content facts unchanged"
+      },
+      {
+        "ID": "CUL10C-037",
+        "field": "localizadores_prova",
+        "before": [
+          {
+            "ID": "PDF10C-04",
+            "pagina_fisica": 47,
+            "TXT_SHA256": "c5273f49d4ddef31c72acd00a472d02bb0540cf75d75a58cbd54b2698150e1f9",
+            "faixa_linhas": [
+              1,
+              52
+            ],
+            "render_SHA256": "314f56ec265288665e9e3686111d8150bbbb2992f8b22ce15cd564cf5ff4db91"
+          },
+          {
+            "ID": "PDF10C-04",
+            "pagina_fisica": 48,
+            "TXT_SHA256": "f881354bdd8972d8fac5d1c50c9fce03a7f89bccc6f9a5fbe5d6812abf3177c3",
+            "faixa_linhas": [
+              1,
+              52
+            ],
+            "render_SHA256": "efbb986cc332c571d7f6ee3b514a3ef9ebf4359624e4c8b7e5d2b9553cf68d74"
+          }
+        ],
+        "after": [
+          {
+            "ID": "PDF10C-04",
+            "pagina_fisica": 46,
+            "TXT_SHA256": "082d3573748322f3579770a63ecf3df856bcfa02253cde3bd8381185b4a96564",
+            "faixa_linhas": [
+              1,
+              52
+            ],
+            "render_SHA256": "7ca01d873093e53e007dbd3098b696356830515911482f68594112501553f53a"
+          },
+          {
+            "ID": "PDF10C-04",
+            "pagina_fisica": 47,
+            "TXT_SHA256": "c5273f49d4ddef31c72acd00a472d02bb0540cf75d75a58cbd54b2698150e1f9",
+            "faixa_linhas": [
+              1,
+              52
+            ],
+            "render_SHA256": "314f56ec265288665e9e3686111d8150bbbb2992f8b22ce15cd564cf5ff4db91"
+          },
+          {
+            "ID": "PDF10C-04",
+            "pagina_fisica": 48,
+            "TXT_SHA256": "f881354bdd8972d8fac5d1c50c9fce03a7f89bccc6f9a5fbe5d6812abf3177c3",
+            "faixa_linhas": [
+              1,
+              52
+            ],
+            "render_SHA256": "efbb986cc332c571d7f6ee3b514a3ef9ebf4359624e4c8b7e5d2b9553cf68d74"
+          }
+        ],
+        "reason": "Add existing page proof without claiming a new whole-source reading"
+      },
+      {
+        "ID": "CUL10C-038",
+        "field": "paginas_fisicas",
+        "before": [
+          45,
+          47,
+          49
+        ],
+        "after": [
+          45,
+          46,
+          47,
+          49
+        ],
+        "reason": "A required provenance precision; content facts unchanged"
+      },
+      {
+        "ID": "CUL10C-038",
+        "field": "localizadores_prova",
+        "before": [
+          {
+            "ID": "PDF10C-04",
+            "pagina_fisica": 45,
+            "TXT_SHA256": "922ceb07b4ff28dbf0663c98a8b1abfc5bb390e2a1ea5c981adb80c005acd86e",
+            "faixa_linhas": [
+              1,
+              54
+            ],
+            "render_SHA256": "4a3c63a5748d55adafa8564ac460216281879d516f0d8f889bf669e594e4ce90"
+          },
+          {
+            "ID": "PDF10C-04",
+            "pagina_fisica": 47,
+            "TXT_SHA256": "c5273f49d4ddef31c72acd00a472d02bb0540cf75d75a58cbd54b2698150e1f9",
+            "faixa_linhas": [
+              1,
+              52
+            ],
+            "render_SHA256": "314f56ec265288665e9e3686111d8150bbbb2992f8b22ce15cd564cf5ff4db91"
+          },
+          {
+            "ID": "PDF10C-04",
+            "pagina_fisica": 49,
+            "TXT_SHA256": "c1f9dd292fe374326e810fac4d4674b087c849b71ed4c536ce786d66d118f494",
+            "faixa_linhas": [
+              1,
+              34
+            ],
+            "render_SHA256": "ebfadc3f6711b243083fb1e8fe4fa17ada6e390b2c6dece572de6238fde006bb"
+          }
+        ],
+        "after": [
+          {
+            "ID": "PDF10C-04",
+            "pagina_fisica": 45,
+            "TXT_SHA256": "922ceb07b4ff28dbf0663c98a8b1abfc5bb390e2a1ea5c981adb80c005acd86e",
+            "faixa_linhas": [
+              1,
+              54
+            ],
+            "render_SHA256": "4a3c63a5748d55adafa8564ac460216281879d516f0d8f889bf669e594e4ce90"
+          },
+          {
+            "ID": "PDF10C-04",
+            "pagina_fisica": 46,
+            "TXT_SHA256": "082d3573748322f3579770a63ecf3df856bcfa02253cde3bd8381185b4a96564",
+            "faixa_linhas": [
+              1,
+              52
+            ],
+            "render_SHA256": "7ca01d873093e53e007dbd3098b696356830515911482f68594112501553f53a"
+          },
+          {
+            "ID": "PDF10C-04",
+            "pagina_fisica": 47,
+            "TXT_SHA256": "c5273f49d4ddef31c72acd00a472d02bb0540cf75d75a58cbd54b2698150e1f9",
+            "faixa_linhas": [
+              1,
+              52
+            ],
+            "render_SHA256": "314f56ec265288665e9e3686111d8150bbbb2992f8b22ce15cd564cf5ff4db91"
+          },
+          {
+            "ID": "PDF10C-04",
+            "pagina_fisica": 49,
+            "TXT_SHA256": "c1f9dd292fe374326e810fac4d4674b087c849b71ed4c536ce786d66d118f494",
+            "faixa_linhas": [
+              1,
+              34
+            ],
+            "render_SHA256": "ebfadc3f6711b243083fb1e8fe4fa17ada6e390b2c6dece572de6238fde006bb"
+          }
+        ],
+        "reason": "Add existing page proof without claiming a new whole-source reading"
+      },
+      {
+        "ID": "CUL10C-039",
+        "field": "paginas_fisicas",
+        "before": [
+          57,
+          59
+        ],
+        "after": [
+          57,
+          58,
+          59
+        ],
+        "reason": "A required provenance precision; content facts unchanged"
+      },
+      {
+        "ID": "CUL10C-039",
+        "field": "localizadores_prova",
+        "before": [
+          {
+            "ID": "PDF10C-04",
+            "pagina_fisica": 57,
+            "TXT_SHA256": "b7df256c3c5f5c44991c268c7f1e2cc11bcbb4bedfce61ac42386a08713d5201",
+            "faixa_linhas": [
+              1,
+              35
+            ],
+            "render_SHA256": "bed65b59feee0e501bd693ce155dbb784c6ab3b01649ffe608536d8c49e4051f"
+          },
+          {
+            "ID": "PDF10C-04",
+            "pagina_fisica": 59,
+            "TXT_SHA256": "20cafa99c5cff72ffd9aa0e74579d41910db09bbf49fda376fefac6924b79585",
+            "faixa_linhas": [
+              1,
+              51
+            ],
+            "render_SHA256": "ba0b993f5098842de349c727a7d7f0c82010667e43b96f9d1125153ff71404c2"
+          }
+        ],
+        "after": [
+          {
+            "ID": "PDF10C-04",
+            "pagina_fisica": 57,
+            "TXT_SHA256": "b7df256c3c5f5c44991c268c7f1e2cc11bcbb4bedfce61ac42386a08713d5201",
+            "faixa_linhas": [
+              1,
+              35
+            ],
+            "render_SHA256": "bed65b59feee0e501bd693ce155dbb784c6ab3b01649ffe608536d8c49e4051f"
+          },
+          {
+            "ID": "PDF10C-04",
+            "pagina_fisica": 58,
+            "TXT_SHA256": "0e41836a4f62348f4481351c6f2d18123a9381da9d71e8bc3a00807b4cf0dbec",
+            "faixa_linhas": [
+              1,
+              52
+            ],
+            "render_SHA256": "05dad1985494daf174730c444d0185e9a274cfacdad5e22cdc726e4bb7ed4574"
+          },
+          {
+            "ID": "PDF10C-04",
+            "pagina_fisica": 59,
+            "TXT_SHA256": "20cafa99c5cff72ffd9aa0e74579d41910db09bbf49fda376fefac6924b79585",
+            "faixa_linhas": [
+              1,
+              51
+            ],
+            "render_SHA256": "ba0b993f5098842de349c727a7d7f0c82010667e43b96f9d1125153ff71404c2"
+          }
+        ],
+        "reason": "Add existing page proof without claiming a new whole-source reading"
+      },
+      {
+        "ID": "CUL10C-033",
+        "field": "medidas_da_fonte",
+        "before": [
+          "Estimativa relatada: 250–300 g de arroz por pessoa/refeição; a fonte aproxima 9–10 oz. Não explicita se peso seco ou cozido"
+        ],
+        "after": [
+          "Estimativa relatada: ao menos cerca de 250–300 g de arroz por pessoa/refeição; a fonte aproxima 9–10 oz. Não explicita se peso seco ou cozido"
+        ],
+        "reason": "Source says guessed and at least; dry/cooked remains unspecified"
+      },
+      {
+        "ID": "CUL10C-045",
+        "field": "limites",
+        "before": "Sem quantidade de nenhum ingrediente, número de gemas ou gramas de colágeno. Não igualar colágeno a caldo, gelatina culinária ou peptídeos sem identificação. Saciedade e glicemia são alegações de entrevista, sem N/comparador/ensaio.",
+        "after": "Sem quantidade de nenhum ingrediente, número de gemas ou gramas de colágeno. Não igualar colágeno a caldo, gelatina culinária ou peptídeos sem identificação. Saciedade e glicemia são alegações de entrevista, sem N/comparador/ensaio. A entrevistada compara o colágeno ao encontrado em caldo de ossos; isso não informa forma/quantidade nem confirma caldo como ingrediente.",
+        "reason": "Preserve explicit broth comparison without making broth an ingredient"
+      },
+      {
+        "ID": "CUL10C-062",
+        "field": "ingredientes_variantes",
+        "before": [
+          "Peru inteiro; fígados de peru; hambúrguer com órgãos; presunto; salmão; bisão; perna de cordeiro; porco; linguiça de café",
+          "Ovos; queijos; ossos para stock e sobremesa; manteiga crua; ghee; iogurte; azeite; fermentados; kombucha",
+          "Aveia em flocos; farinhas; sal marinho; mel cru; maple; leite; batatas; tâmaras; amêndoas; pecãs"
+        ],
+        "after": [
+          "Peru inteiro; fígados de peru; hambúrguer com órgãos; presunto; salmão; bisão; perna de cordeiro; porco; linguiça para o café da manhã",
+          "Ovos; queijos; ossos para stock e sobremesa; manteiga crua; ghee; iogurte; azeite; fermentados; kombucha",
+          "Aveia em flocos; farinhas; sal marinho; mel cru; maple; leite; batatas; tâmaras; amêndoas; pecãs"
+        ],
+        "reason": "Root physical2025p38 says breakfast sausage, not coffee as ingredient; amounts unchanged"
+      },
+      {
+        "ID": "CUL10C-062",
+        "field": "medidas_da_fonte",
+        "before": [
+          "Peru inteiro: 450 pounds; fígados de peru: 150 pounds; hambúrguer com órgãos: 600 pounds",
+          "Presunto: 300 pounds; salmão: 250 pounds; bisão: 600 pounds; perna de cordeiro: 600 pounds; porco: 200 pounds; linguiça de café: 325 pounds",
+          "Ovos: 500 dúzias; queijos: 300 pounds; ossos PARA STOCK E SOBREMESA: 400 pounds; manteiga crua: 500 pounds",
+          "Ghee: 100 gallons; iogurte: 40 gallons; azeite: 45 gallons; fermentados: 80 gallons; kombucha: 30 kegs, sem capacidade por keg",
+          "Aveia: 150 pounds; farinhas: 300 pounds; sal: 75 pounds; mel: 125 pounds; maple: 6 gallons; leite: 70 gallons; batatas: 700 pounds",
+          "Tâmaras, amêndoas e pecãs: 250 pounds DE CADA"
+        ],
+        "after": [
+          "Peru inteiro: 450 pounds; fígados de peru: 150 pounds; hambúrguer com órgãos: 600 pounds",
+          "Presunto: 300 pounds; salmão: 250 pounds; bisão: 600 pounds; perna de cordeiro: 600 pounds; porco: 200 pounds; linguiça para o café da manhã: 325 pounds",
+          "Ovos: 500 dúzias; queijos: 300 pounds; ossos PARA STOCK E SOBREMESA: 400 pounds; manteiga crua: 500 pounds",
+          "Ghee: 100 gallons; iogurte: 40 gallons; azeite: 45 gallons; fermentados: 80 gallons; kombucha: 30 kegs, sem capacidade por keg",
+          "Aveia: 150 pounds; farinhas: 300 pounds; sal: 75 pounds; mel: 125 pounds; maple: 6 gallons; leite: 70 gallons; batatas: 700 pounds",
+          "Tâmaras, amêndoas e pecãs: 250 pounds DE CADA"
+        ],
+        "reason": "Root physical2025p38 says breakfast sausage, not coffee as ingredient; amounts unchanged"
+      },
+      {
+        "ID": "CUL10C-066",
+        "field": "ingredientes_variantes",
+        "before": [
+          "Presunto fatiado; frittata de vegetais assados e queijos; sweet potato hash; pudim de pão GF com BOURBON, MAPLE e PECÃS",
+          "PATÊ DE FÍGADO DE PERU Old Home Place; crackers GF; frutas; queijos farmstead/Mountain Swiss; sun tea de ervas",
+          "Café: aveia germinada E demolhada; manteiga, sal, nozes com maple e outras oleaginosas; ovos cozidos; linguiça de porco; iogurte integral; fruta",
+          "CALDO SALGADO DE OSSOS de pasto Sunny Side Up; espécie dos ossos não explicitada nessa linha"
+        ],
+        "after": [
+          "Presunto fatiado; frittata de vegetais assados e queijos; sweet potato hash; pudim de pão GF com BOURBON, MAPLE e PECÃS",
+          "PATÊ DE FÍGADO DE PERU Old Home Place; crackers GF; frutas; queijos farmstead/Mountain Swiss; sun tea de ervas",
+          "Café: aveia germinada E demolhada; manteiga, sal, nozes com maple e outras oleaginosas; ovos cozidos; linguiça de porco; iogurte integral; fruta",
+          "Ossos de animais de pasto Sunny Side Up Farm PARA savory bone broth, conforme nome no menu; espécie dos ossos não explicitada nessa linha"
+        ],
+        "reason": "A savory precision plus root literal bones FOR broth; no salt ingredient inferred"
+      },
+      {
+        "ID": "CUL10C-066",
+        "field": "limites",
+        "before": "Sem dose/receita/quantidades de cada prato. Horários e preços não prazos de cocção nem rendimento. Não transportar espécie de outro produto do fornecedor ao caldo.",
+        "after": "Sem dose/receita/quantidades de cada prato. Horários e preços não prazos de cocção nem rendimento. Não transportar espécie de outro produto do fornecedor ao caldo. Savory qualifica o nome no menu; não há adição ou quantidade de sal declarada nessa linha.",
+        "reason": "No salt quantity or addition inferred from savory"
+      }
+    ],
+    "destination_limit_changes": [
+      {
+        "index": 144,
+        "before": "2024 e2025Fleetwood são localizadores distintos; não igualar",
+        "after": "Destino referido na página; sem aquisição/leitura transferida. Quebras de linha explicitamente identificadas não autorizam outra edição."
+      },
+      {
+        "index": 145,
+        "before": "2024 e2025Fleetwood são localizadores distintos; não igualar",
+        "after": "Destino referido na página; sem aquisição/leitura transferida. Quebras de linha explicitamente identificadas não autorizam outra edição."
+      },
+      {
+        "index": 146,
+        "before": "2024 e2025Fleetwood são localizadores distintos; não igualar",
+        "after": "Destino referido na página; sem aquisição/leitura transferida. Quebras de linha explicitamente identificadas não autorizam outra edição."
+      },
+      {
+        "index": 147,
+        "before": "2024 e2025Fleetwood são localizadores distintos; não igualar",
+        "after": "Destino referido na página; sem aquisição/leitura transferida. Quebras de linha explicitamente identificadas não autorizam outra edição."
+      }
+    ],
+    "destinations_added": [
+      {
+        "origem": "PDF10C-04",
+        "pagina_fisica": 47,
+        "localizador_literal": "archive.nepalitimes.com/news.php?id=15426",
+        "source_lines": [
+          48,
+          50
+        ]
+      },
+      {
+        "origem": "PDF10C-04",
+        "pagina_fisica": 128,
+        "localizador_literal": "www.VitaClayChef.com",
+        "source": "render inteiro/ampliação existente"
+      }
+    ],
+    "source_raw_unchanged": true,
+    "critical_matrix_unchanged": true,
+    "records": 69,
+    "rendered_fields": 759,
+    "rendered_values": 1101,
+    "numeric_occurrences": 109,
+    "numeric_rule": "\\d+(?:[.,–/-]\\d+)*|[½¼¾]",
+    "rows": [
+      {
+        "ID": "CUL10C-001",
+        "fields": 11,
+        "values": 11,
+        "numeric_occurrences": 0,
+        "field_values_SHA256": {
+          "tipo": "3450c624003ef594dd40ff3068805da3be21708f4f64a3463036e1d2b511e84f",
+          "credito": "329363b5d90e562535a3e4a0464740a8fde96ab13383005eb3b2f9ddbffe8f19",
+          "ingredientes_variantes": "08dadc7f86ca593ecf47f254e12642f181d5c5f3bd2b65e049fdcc6aa436b7a7",
+          "medidas_da_fonte": "dbdf76348dae44a7ef2ecb2f0efdc3ecdc1f44e96015e7fe96dc59bcb3096cc4",
+          "metodo_da_fonte": "24fb090212376ef772e2bc90b45b193f71398d93f39c6f05d478f7a851976def",
+          "tempo_da_fonte": "ca5e040513206feca35a616d775e0b40440b92fa72e8cd717b90bf06807b848f",
+          "temperatura_pressao": "871244e832bb4cdbda7d3aad4bec5ad08fb46298f5b7b87063244868f26da860",
+          "rendimento_da_fonte": "ca5e040513206feca35a616d775e0b40440b92fa72e8cd717b90bf06807b848f",
+          "carboidratos": "0d44be5100b8bc3bac744e20b64ef8900c3b09307906eb71ba94a150aeb7fb1b",
+          "limites": "74ebe74072d6a601720acf15e0f79885922b9f742aa2ec4a75560afd08b01389",
+          "proposta_nossa_baixo_carboidrato_nao_testada": "6b54d2fde4cf911e81f7c30a630a3c7a99ffda2b1507507d779577478b620594"
+        }
+      },
+      {
+        "ID": "CUL10C-002",
+        "fields": 11,
+        "values": 11,
+        "numeric_occurrences": 1,
+        "field_values_SHA256": {
+          "tipo": "037b09f7d4de39327d8649de5335d0515dd8ac03922f34e557364b2f1ad8bdc1",
+          "credito": "329363b5d90e562535a3e4a0464740a8fde96ab13383005eb3b2f9ddbffe8f19",
+          "ingredientes_variantes": "381e24ae08459649bc2d0810d408fee175485aa88e9236773a40513099c9a8df",
+          "medidas_da_fonte": "31ea381223ae66a60921189621664976598983681c7ac46df2bb6adcf04ce582",
+          "metodo_da_fonte": "602567eb49dacb53eaf6d5298de07bf1f7d4e9fa7769ebee984201e9fea35f2b",
+          "tempo_da_fonte": "ca5e040513206feca35a616d775e0b40440b92fa72e8cd717b90bf06807b848f",
+          "temperatura_pressao": "871244e832bb4cdbda7d3aad4bec5ad08fb46298f5b7b87063244868f26da860",
+          "rendimento_da_fonte": "ca5e040513206feca35a616d775e0b40440b92fa72e8cd717b90bf06807b848f",
+          "carboidratos": "0d44be5100b8bc3bac744e20b64ef8900c3b09307906eb71ba94a150aeb7fb1b",
+          "limites": "509c30bae29e8978dda456fef815348e52eb78c0355226c6cfe5ab1b2e3459d9",
+          "proposta_nossa_baixo_carboidrato_nao_testada": "c89caef92d0703798a2a35987cb50b5af038f7864c1c6ecbbadd3f90ba53a384"
+        }
+      },
+      {
+        "ID": "CUL10C-003",
+        "fields": 11,
+        "values": 11,
+        "numeric_occurrences": 0,
+        "field_values_SHA256": {
+          "tipo": "d8022e4f75e6a8940acbe8e3c1a9d2694e9d68377d83f7071521eda1c0586f74",
+          "credito": "329363b5d90e562535a3e4a0464740a8fde96ab13383005eb3b2f9ddbffe8f19",
+          "ingredientes_variantes": "92a019cea32070bb5432a26be39231d524e894b17a27b7ab9322f982bca5ae91",
+          "medidas_da_fonte": "dbdf76348dae44a7ef2ecb2f0efdc3ecdc1f44e96015e7fe96dc59bcb3096cc4",
+          "metodo_da_fonte": "24fb090212376ef772e2bc90b45b193f71398d93f39c6f05d478f7a851976def",
+          "tempo_da_fonte": "ca5e040513206feca35a616d775e0b40440b92fa72e8cd717b90bf06807b848f",
+          "temperatura_pressao": "871244e832bb4cdbda7d3aad4bec5ad08fb46298f5b7b87063244868f26da860",
+          "rendimento_da_fonte": "ca5e040513206feca35a616d775e0b40440b92fa72e8cd717b90bf06807b848f",
+          "carboidratos": "0d44be5100b8bc3bac744e20b64ef8900c3b09307906eb71ba94a150aeb7fb1b",
+          "limites": "0788e07d3eb4017d1e6e5186d1e5f2c2eb2f24338270bba45e2d8c81573fdeeb",
+          "proposta_nossa_baixo_carboidrato_nao_testada": "6b54d2fde4cf911e81f7c30a630a3c7a99ffda2b1507507d779577478b620594"
+        }
+      },
+      {
+        "ID": "CUL10C-004",
+        "fields": 11,
+        "values": 11,
+        "numeric_occurrences": 1,
+        "field_values_SHA256": {
+          "tipo": "037b09f7d4de39327d8649de5335d0515dd8ac03922f34e557364b2f1ad8bdc1",
+          "credito": "329363b5d90e562535a3e4a0464740a8fde96ab13383005eb3b2f9ddbffe8f19",
+          "ingredientes_variantes": "381e24ae08459649bc2d0810d408fee175485aa88e9236773a40513099c9a8df",
+          "medidas_da_fonte": "31ea381223ae66a60921189621664976598983681c7ac46df2bb6adcf04ce582",
+          "metodo_da_fonte": "602567eb49dacb53eaf6d5298de07bf1f7d4e9fa7769ebee984201e9fea35f2b",
+          "tempo_da_fonte": "ca5e040513206feca35a616d775e0b40440b92fa72e8cd717b90bf06807b848f",
+          "temperatura_pressao": "871244e832bb4cdbda7d3aad4bec5ad08fb46298f5b7b87063244868f26da860",
+          "rendimento_da_fonte": "ca5e040513206feca35a616d775e0b40440b92fa72e8cd717b90bf06807b848f",
+          "carboidratos": "0d44be5100b8bc3bac744e20b64ef8900c3b09307906eb71ba94a150aeb7fb1b",
+          "limites": "509c30bae29e8978dda456fef815348e52eb78c0355226c6cfe5ab1b2e3459d9",
+          "proposta_nossa_baixo_carboidrato_nao_testada": "c89caef92d0703798a2a35987cb50b5af038f7864c1c6ecbbadd3f90ba53a384"
+        }
+      },
+      {
+        "ID": "CUL10C-005",
+        "fields": 11,
+        "values": 11,
+        "numeric_occurrences": 0,
+        "field_values_SHA256": {
+          "tipo": "d8022e4f75e6a8940acbe8e3c1a9d2694e9d68377d83f7071521eda1c0586f74",
+          "credito": "329363b5d90e562535a3e4a0464740a8fde96ab13383005eb3b2f9ddbffe8f19",
+          "ingredientes_variantes": "92a019cea32070bb5432a26be39231d524e894b17a27b7ab9322f982bca5ae91",
+          "medidas_da_fonte": "dbdf76348dae44a7ef2ecb2f0efdc3ecdc1f44e96015e7fe96dc59bcb3096cc4",
+          "metodo_da_fonte": "24fb090212376ef772e2bc90b45b193f71398d93f39c6f05d478f7a851976def",
+          "tempo_da_fonte": "ca5e040513206feca35a616d775e0b40440b92fa72e8cd717b90bf06807b848f",
+          "temperatura_pressao": "871244e832bb4cdbda7d3aad4bec5ad08fb46298f5b7b87063244868f26da860",
+          "rendimento_da_fonte": "ca5e040513206feca35a616d775e0b40440b92fa72e8cd717b90bf06807b848f",
+          "carboidratos": "0d44be5100b8bc3bac744e20b64ef8900c3b09307906eb71ba94a150aeb7fb1b",
+          "limites": "0788e07d3eb4017d1e6e5186d1e5f2c2eb2f24338270bba45e2d8c81573fdeeb",
+          "proposta_nossa_baixo_carboidrato_nao_testada": "6b54d2fde4cf911e81f7c30a630a3c7a99ffda2b1507507d779577478b620594"
+        }
+      },
+      {
+        "ID": "CUL10C-006",
+        "fields": 11,
+        "values": 11,
+        "numeric_occurrences": 1,
+        "field_values_SHA256": {
+          "tipo": "037b09f7d4de39327d8649de5335d0515dd8ac03922f34e557364b2f1ad8bdc1",
+          "credito": "329363b5d90e562535a3e4a0464740a8fde96ab13383005eb3b2f9ddbffe8f19",
+          "ingredientes_variantes": "381e24ae08459649bc2d0810d408fee175485aa88e9236773a40513099c9a8df",
+          "medidas_da_fonte": "31ea381223ae66a60921189621664976598983681c7ac46df2bb6adcf04ce582",
+          "metodo_da_fonte": "602567eb49dacb53eaf6d5298de07bf1f7d4e9fa7769ebee984201e9fea35f2b",
+          "tempo_da_fonte": "ca5e040513206feca35a616d775e0b40440b92fa72e8cd717b90bf06807b848f",
+          "temperatura_pressao": "871244e832bb4cdbda7d3aad4bec5ad08fb46298f5b7b87063244868f26da860",
+          "rendimento_da_fonte": "ca5e040513206feca35a616d775e0b40440b92fa72e8cd717b90bf06807b848f",
+          "carboidratos": "0d44be5100b8bc3bac744e20b64ef8900c3b09307906eb71ba94a150aeb7fb1b",
+          "limites": "509c30bae29e8978dda456fef815348e52eb78c0355226c6cfe5ab1b2e3459d9",
+          "proposta_nossa_baixo_carboidrato_nao_testada": "c89caef92d0703798a2a35987cb50b5af038f7864c1c6ecbbadd3f90ba53a384"
+        }
+      },
+      {
+        "ID": "CUL10C-007",
+        "fields": 11,
+        "values": 11,
+        "numeric_occurrences": 0,
+        "field_values_SHA256": {
+          "tipo": "d8022e4f75e6a8940acbe8e3c1a9d2694e9d68377d83f7071521eda1c0586f74",
+          "credito": "329363b5d90e562535a3e4a0464740a8fde96ab13383005eb3b2f9ddbffe8f19",
+          "ingredientes_variantes": "92a019cea32070bb5432a26be39231d524e894b17a27b7ab9322f982bca5ae91",
+          "medidas_da_fonte": "dbdf76348dae44a7ef2ecb2f0efdc3ecdc1f44e96015e7fe96dc59bcb3096cc4",
+          "metodo_da_fonte": "24fb090212376ef772e2bc90b45b193f71398d93f39c6f05d478f7a851976def",
+          "tempo_da_fonte": "ca5e040513206feca35a616d775e0b40440b92fa72e8cd717b90bf06807b848f",
+          "temperatura_pressao": "871244e832bb4cdbda7d3aad4bec5ad08fb46298f5b7b87063244868f26da860",
+          "rendimento_da_fonte": "ca5e040513206feca35a616d775e0b40440b92fa72e8cd717b90bf06807b848f",
+          "carboidratos": "0d44be5100b8bc3bac744e20b64ef8900c3b09307906eb71ba94a150aeb7fb1b",
+          "limites": "0788e07d3eb4017d1e6e5186d1e5f2c2eb2f24338270bba45e2d8c81573fdeeb",
+          "proposta_nossa_baixo_carboidrato_nao_testada": "6b54d2fde4cf911e81f7c30a630a3c7a99ffda2b1507507d779577478b620594"
+        }
+      },
+      {
+        "ID": "CUL10C-008",
+        "fields": 11,
+        "values": 11,
+        "numeric_occurrences": 1,
+        "field_values_SHA256": {
+          "tipo": "037b09f7d4de39327d8649de5335d0515dd8ac03922f34e557364b2f1ad8bdc1",
+          "credito": "329363b5d90e562535a3e4a0464740a8fde96ab13383005eb3b2f9ddbffe8f19",
+          "ingredientes_variantes": "381e24ae08459649bc2d0810d408fee175485aa88e9236773a40513099c9a8df",
+          "medidas_da_fonte": "31ea381223ae66a60921189621664976598983681c7ac46df2bb6adcf04ce582",
+          "metodo_da_fonte": "602567eb49dacb53eaf6d5298de07bf1f7d4e9fa7769ebee984201e9fea35f2b",
+          "tempo_da_fonte": "ca5e040513206feca35a616d775e0b40440b92fa72e8cd717b90bf06807b848f",
+          "temperatura_pressao": "871244e832bb4cdbda7d3aad4bec5ad08fb46298f5b7b87063244868f26da860",
+          "rendimento_da_fonte": "ca5e040513206feca35a616d775e0b40440b92fa72e8cd717b90bf06807b848f",
+          "carboidratos": "0d44be5100b8bc3bac744e20b64ef8900c3b09307906eb71ba94a150aeb7fb1b",
+          "limites": "509c30bae29e8978dda456fef815348e52eb78c0355226c6cfe5ab1b2e3459d9",
+          "proposta_nossa_baixo_carboidrato_nao_testada": "c89caef92d0703798a2a35987cb50b5af038f7864c1c6ecbbadd3f90ba53a384"
+        }
+      },
+      {
+        "ID": "CUL10C-009",
+        "fields": 11,
+        "values": 11,
+        "numeric_occurrences": 0,
+        "field_values_SHA256": {
+          "tipo": "d8022e4f75e6a8940acbe8e3c1a9d2694e9d68377d83f7071521eda1c0586f74",
+          "credito": "329363b5d90e562535a3e4a0464740a8fde96ab13383005eb3b2f9ddbffe8f19",
+          "ingredientes_variantes": "92a019cea32070bb5432a26be39231d524e894b17a27b7ab9322f982bca5ae91",
+          "medidas_da_fonte": "dbdf76348dae44a7ef2ecb2f0efdc3ecdc1f44e96015e7fe96dc59bcb3096cc4",
+          "metodo_da_fonte": "24fb090212376ef772e2bc90b45b193f71398d93f39c6f05d478f7a851976def",
+          "tempo_da_fonte": "ca5e040513206feca35a616d775e0b40440b92fa72e8cd717b90bf06807b848f",
+          "temperatura_pressao": "871244e832bb4cdbda7d3aad4bec5ad08fb46298f5b7b87063244868f26da860",
+          "rendimento_da_fonte": "ca5e040513206feca35a616d775e0b40440b92fa72e8cd717b90bf06807b848f",
+          "carboidratos": "0d44be5100b8bc3bac744e20b64ef8900c3b09307906eb71ba94a150aeb7fb1b",
+          "limites": "0788e07d3eb4017d1e6e5186d1e5f2c2eb2f24338270bba45e2d8c81573fdeeb",
+          "proposta_nossa_baixo_carboidrato_nao_testada": "6b54d2fde4cf911e81f7c30a630a3c7a99ffda2b1507507d779577478b620594"
+        }
+      },
+      {
+        "ID": "CUL10C-010",
+        "fields": 11,
+        "values": 40,
+        "numeric_occurrences": 0,
+        "field_values_SHA256": {
+          "tipo": "47e5544634db7e10b2f11c26c17f655e06f4bc2aa5bf6973243e5dcbaf9cfe11",
+          "credito": "329363b5d90e562535a3e4a0464740a8fde96ab13383005eb3b2f9ddbffe8f19",
+          "ingredientes_variantes": "4106089c4e8127ae2f9929eb623de2a43c5d45c46117869a1b062b0cd3e899c9",
+          "medidas_da_fonte": "dbdf76348dae44a7ef2ecb2f0efdc3ecdc1f44e96015e7fe96dc59bcb3096cc4",
+          "metodo_da_fonte": "24fb090212376ef772e2bc90b45b193f71398d93f39c6f05d478f7a851976def",
+          "tempo_da_fonte": "ca5e040513206feca35a616d775e0b40440b92fa72e8cd717b90bf06807b848f",
+          "temperatura_pressao": "871244e832bb4cdbda7d3aad4bec5ad08fb46298f5b7b87063244868f26da860",
+          "rendimento_da_fonte": "ca5e040513206feca35a616d775e0b40440b92fa72e8cd717b90bf06807b848f",
+          "carboidratos": "0d44be5100b8bc3bac744e20b64ef8900c3b09307906eb71ba94a150aeb7fb1b",
+          "limites": "644907f98cffea067763bca217c9dc80f4269ae68d28e46dff777618f831109e",
+          "proposta_nossa_baixo_carboidrato_nao_testada": "6b54d2fde4cf911e81f7c30a630a3c7a99ffda2b1507507d779577478b620594"
+        }
+      },
+      {
+        "ID": "CUL10C-011",
+        "fields": 11,
+        "values": 47,
+        "numeric_occurrences": 0,
+        "field_values_SHA256": {
+          "tipo": "47e5544634db7e10b2f11c26c17f655e06f4bc2aa5bf6973243e5dcbaf9cfe11",
+          "credito": "329363b5d90e562535a3e4a0464740a8fde96ab13383005eb3b2f9ddbffe8f19",
+          "ingredientes_variantes": "09c430d70fd913e28c016af1e407bee9b84d46e64d99bd70e0e05c550731d58c",
+          "medidas_da_fonte": "dbdf76348dae44a7ef2ecb2f0efdc3ecdc1f44e96015e7fe96dc59bcb3096cc4",
+          "metodo_da_fonte": "24fb090212376ef772e2bc90b45b193f71398d93f39c6f05d478f7a851976def",
+          "tempo_da_fonte": "ca5e040513206feca35a616d775e0b40440b92fa72e8cd717b90bf06807b848f",
+          "temperatura_pressao": "871244e832bb4cdbda7d3aad4bec5ad08fb46298f5b7b87063244868f26da860",
+          "rendimento_da_fonte": "ca5e040513206feca35a616d775e0b40440b92fa72e8cd717b90bf06807b848f",
+          "carboidratos": "0d44be5100b8bc3bac744e20b64ef8900c3b09307906eb71ba94a150aeb7fb1b",
+          "limites": "644907f98cffea067763bca217c9dc80f4269ae68d28e46dff777618f831109e",
+          "proposta_nossa_baixo_carboidrato_nao_testada": "6b54d2fde4cf911e81f7c30a630a3c7a99ffda2b1507507d779577478b620594"
+        }
+      },
+      {
+        "ID": "CUL10C-012",
+        "fields": 11,
+        "values": 51,
+        "numeric_occurrences": 0,
+        "field_values_SHA256": {
+          "tipo": "47e5544634db7e10b2f11c26c17f655e06f4bc2aa5bf6973243e5dcbaf9cfe11",
+          "credito": "329363b5d90e562535a3e4a0464740a8fde96ab13383005eb3b2f9ddbffe8f19",
+          "ingredientes_variantes": "66ddad97f26f3ba7fa5e1d20f982e6401d9e396ced039a402d71917bfff10f5f",
+          "medidas_da_fonte": "dbdf76348dae44a7ef2ecb2f0efdc3ecdc1f44e96015e7fe96dc59bcb3096cc4",
+          "metodo_da_fonte": "24fb090212376ef772e2bc90b45b193f71398d93f39c6f05d478f7a851976def",
+          "tempo_da_fonte": "ca5e040513206feca35a616d775e0b40440b92fa72e8cd717b90bf06807b848f",
+          "temperatura_pressao": "871244e832bb4cdbda7d3aad4bec5ad08fb46298f5b7b87063244868f26da860",
+          "rendimento_da_fonte": "ca5e040513206feca35a616d775e0b40440b92fa72e8cd717b90bf06807b848f",
+          "carboidratos": "0d44be5100b8bc3bac744e20b64ef8900c3b09307906eb71ba94a150aeb7fb1b",
+          "limites": "644907f98cffea067763bca217c9dc80f4269ae68d28e46dff777618f831109e",
+          "proposta_nossa_baixo_carboidrato_nao_testada": "6b54d2fde4cf911e81f7c30a630a3c7a99ffda2b1507507d779577478b620594"
+        }
+      },
+      {
+        "ID": "CUL10C-013",
+        "fields": 11,
+        "values": 51,
+        "numeric_occurrences": 0,
+        "field_values_SHA256": {
+          "tipo": "47e5544634db7e10b2f11c26c17f655e06f4bc2aa5bf6973243e5dcbaf9cfe11",
+          "credito": "329363b5d90e562535a3e4a0464740a8fde96ab13383005eb3b2f9ddbffe8f19",
+          "ingredientes_variantes": "66ddad97f26f3ba7fa5e1d20f982e6401d9e396ced039a402d71917bfff10f5f",
+          "medidas_da_fonte": "dbdf76348dae44a7ef2ecb2f0efdc3ecdc1f44e96015e7fe96dc59bcb3096cc4",
+          "metodo_da_fonte": "24fb090212376ef772e2bc90b45b193f71398d93f39c6f05d478f7a851976def",
+          "tempo_da_fonte": "ca5e040513206feca35a616d775e0b40440b92fa72e8cd717b90bf06807b848f",
+          "temperatura_pressao": "871244e832bb4cdbda7d3aad4bec5ad08fb46298f5b7b87063244868f26da860",
+          "rendimento_da_fonte": "ca5e040513206feca35a616d775e0b40440b92fa72e8cd717b90bf06807b848f",
+          "carboidratos": "0d44be5100b8bc3bac744e20b64ef8900c3b09307906eb71ba94a150aeb7fb1b",
+          "limites": "644907f98cffea067763bca217c9dc80f4269ae68d28e46dff777618f831109e",
+          "proposta_nossa_baixo_carboidrato_nao_testada": "6b54d2fde4cf911e81f7c30a630a3c7a99ffda2b1507507d779577478b620594"
+        }
+      },
+      {
+        "ID": "CUL10C-014",
+        "fields": 11,
+        "values": 17,
+        "numeric_occurrences": 0,
+        "field_values_SHA256": {
+          "tipo": "8f1b490d3aa0bd6223c2b6785cd49ad491a55cce7f4162de5d894192d5c25c35",
+          "credito": "329363b5d90e562535a3e4a0464740a8fde96ab13383005eb3b2f9ddbffe8f19",
+          "ingredientes_variantes": "b7e7c0cda54ec80e9a9f226e2a2fe182fd8c6fbed059c7aea5581dcc4bcb0976",
+          "medidas_da_fonte": "dbdf76348dae44a7ef2ecb2f0efdc3ecdc1f44e96015e7fe96dc59bcb3096cc4",
+          "metodo_da_fonte": "24fb090212376ef772e2bc90b45b193f71398d93f39c6f05d478f7a851976def",
+          "tempo_da_fonte": "ca5e040513206feca35a616d775e0b40440b92fa72e8cd717b90bf06807b848f",
+          "temperatura_pressao": "871244e832bb4cdbda7d3aad4bec5ad08fb46298f5b7b87063244868f26da860",
+          "rendimento_da_fonte": "ca5e040513206feca35a616d775e0b40440b92fa72e8cd717b90bf06807b848f",
+          "carboidratos": "0d44be5100b8bc3bac744e20b64ef8900c3b09307906eb71ba94a150aeb7fb1b",
+          "limites": "c101811eb31d13a6db54b158d0d38d26f7034e7222210329e1e826958c728944",
+          "proposta_nossa_baixo_carboidrato_nao_testada": "6b54d2fde4cf911e81f7c30a630a3c7a99ffda2b1507507d779577478b620594"
+        }
+      },
+      {
+        "ID": "CUL10C-015",
+        "fields": 11,
+        "values": 18,
+        "numeric_occurrences": 0,
+        "field_values_SHA256": {
+          "tipo": "8f1b490d3aa0bd6223c2b6785cd49ad491a55cce7f4162de5d894192d5c25c35",
+          "credito": "329363b5d90e562535a3e4a0464740a8fde96ab13383005eb3b2f9ddbffe8f19",
+          "ingredientes_variantes": "66acebddf25e3e1e451b3da799e0c0e53af9184d89670ae27657d5d22dc15f78",
+          "medidas_da_fonte": "dbdf76348dae44a7ef2ecb2f0efdc3ecdc1f44e96015e7fe96dc59bcb3096cc4",
+          "metodo_da_fonte": "24fb090212376ef772e2bc90b45b193f71398d93f39c6f05d478f7a851976def",
+          "tempo_da_fonte": "ca5e040513206feca35a616d775e0b40440b92fa72e8cd717b90bf06807b848f",
+          "temperatura_pressao": "871244e832bb4cdbda7d3aad4bec5ad08fb46298f5b7b87063244868f26da860",
+          "rendimento_da_fonte": "ca5e040513206feca35a616d775e0b40440b92fa72e8cd717b90bf06807b848f",
+          "carboidratos": "0d44be5100b8bc3bac744e20b64ef8900c3b09307906eb71ba94a150aeb7fb1b",
+          "limites": "c101811eb31d13a6db54b158d0d38d26f7034e7222210329e1e826958c728944",
+          "proposta_nossa_baixo_carboidrato_nao_testada": "6b54d2fde4cf911e81f7c30a630a3c7a99ffda2b1507507d779577478b620594"
+        }
+      },
+      {
+        "ID": "CUL10C-016",
+        "fields": 11,
+        "values": 18,
+        "numeric_occurrences": 0,
+        "field_values_SHA256": {
+          "tipo": "8f1b490d3aa0bd6223c2b6785cd49ad491a55cce7f4162de5d894192d5c25c35",
+          "credito": "329363b5d90e562535a3e4a0464740a8fde96ab13383005eb3b2f9ddbffe8f19",
+          "ingredientes_variantes": "66acebddf25e3e1e451b3da799e0c0e53af9184d89670ae27657d5d22dc15f78",
+          "medidas_da_fonte": "dbdf76348dae44a7ef2ecb2f0efdc3ecdc1f44e96015e7fe96dc59bcb3096cc4",
+          "metodo_da_fonte": "24fb090212376ef772e2bc90b45b193f71398d93f39c6f05d478f7a851976def",
+          "tempo_da_fonte": "ca5e040513206feca35a616d775e0b40440b92fa72e8cd717b90bf06807b848f",
+          "temperatura_pressao": "871244e832bb4cdbda7d3aad4bec5ad08fb46298f5b7b87063244868f26da860",
+          "rendimento_da_fonte": "ca5e040513206feca35a616d775e0b40440b92fa72e8cd717b90bf06807b848f",
+          "carboidratos": "0d44be5100b8bc3bac744e20b64ef8900c3b09307906eb71ba94a150aeb7fb1b",
+          "limites": "c101811eb31d13a6db54b158d0d38d26f7034e7222210329e1e826958c728944",
+          "proposta_nossa_baixo_carboidrato_nao_testada": "6b54d2fde4cf911e81f7c30a630a3c7a99ffda2b1507507d779577478b620594"
+        }
+      },
+      {
+        "ID": "CUL10C-017",
+        "fields": 11,
+        "values": 18,
+        "numeric_occurrences": 0,
+        "field_values_SHA256": {
+          "tipo": "8f1b490d3aa0bd6223c2b6785cd49ad491a55cce7f4162de5d894192d5c25c35",
+          "credito": "329363b5d90e562535a3e4a0464740a8fde96ab13383005eb3b2f9ddbffe8f19",
+          "ingredientes_variantes": "66acebddf25e3e1e451b3da799e0c0e53af9184d89670ae27657d5d22dc15f78",
+          "medidas_da_fonte": "dbdf76348dae44a7ef2ecb2f0efdc3ecdc1f44e96015e7fe96dc59bcb3096cc4",
+          "metodo_da_fonte": "24fb090212376ef772e2bc90b45b193f71398d93f39c6f05d478f7a851976def",
+          "tempo_da_fonte": "ca5e040513206feca35a616d775e0b40440b92fa72e8cd717b90bf06807b848f",
+          "temperatura_pressao": "871244e832bb4cdbda7d3aad4bec5ad08fb46298f5b7b87063244868f26da860",
+          "rendimento_da_fonte": "ca5e040513206feca35a616d775e0b40440b92fa72e8cd717b90bf06807b848f",
+          "carboidratos": "0d44be5100b8bc3bac744e20b64ef8900c3b09307906eb71ba94a150aeb7fb1b",
+          "limites": "c101811eb31d13a6db54b158d0d38d26f7034e7222210329e1e826958c728944",
+          "proposta_nossa_baixo_carboidrato_nao_testada": "6b54d2fde4cf911e81f7c30a630a3c7a99ffda2b1507507d779577478b620594"
+        }
+      },
+      {
+        "ID": "CUL10C-018",
+        "fields": 11,
+        "values": 15,
+        "numeric_occurrences": 0,
+        "field_values_SHA256": {
+          "tipo": "b5689b2dc19d469f7ecdc9e81398a6bf6a48efa80a3dcffb5bdf405f94463467",
+          "credito": "329363b5d90e562535a3e4a0464740a8fde96ab13383005eb3b2f9ddbffe8f19",
+          "ingredientes_variantes": "91d1cccfec0d63a1640f7c2422b1392ff3577b94bd4f7bbdb20e79a5035fe7a5",
+          "medidas_da_fonte": "dbdf76348dae44a7ef2ecb2f0efdc3ecdc1f44e96015e7fe96dc59bcb3096cc4",
+          "metodo_da_fonte": "24fb090212376ef772e2bc90b45b193f71398d93f39c6f05d478f7a851976def",
+          "tempo_da_fonte": "ca5e040513206feca35a616d775e0b40440b92fa72e8cd717b90bf06807b848f",
+          "temperatura_pressao": "871244e832bb4cdbda7d3aad4bec5ad08fb46298f5b7b87063244868f26da860",
+          "rendimento_da_fonte": "ca5e040513206feca35a616d775e0b40440b92fa72e8cd717b90bf06807b848f",
+          "carboidratos": "0d44be5100b8bc3bac744e20b64ef8900c3b09307906eb71ba94a150aeb7fb1b",
+          "limites": "1c0ab6e95b3f005d33ef8851f86735cc541d08d51511ae1e0679349c81f73253",
+          "proposta_nossa_baixo_carboidrato_nao_testada": "6b54d2fde4cf911e81f7c30a630a3c7a99ffda2b1507507d779577478b620594"
+        }
+      },
+      {
+        "ID": "CUL10C-019",
+        "fields": 11,
+        "values": 15,
+        "numeric_occurrences": 0,
+        "field_values_SHA256": {
+          "tipo": "b5689b2dc19d469f7ecdc9e81398a6bf6a48efa80a3dcffb5bdf405f94463467",
+          "credito": "329363b5d90e562535a3e4a0464740a8fde96ab13383005eb3b2f9ddbffe8f19",
+          "ingredientes_variantes": "91d1cccfec0d63a1640f7c2422b1392ff3577b94bd4f7bbdb20e79a5035fe7a5",
+          "medidas_da_fonte": "dbdf76348dae44a7ef2ecb2f0efdc3ecdc1f44e96015e7fe96dc59bcb3096cc4",
+          "metodo_da_fonte": "24fb090212376ef772e2bc90b45b193f71398d93f39c6f05d478f7a851976def",
+          "tempo_da_fonte": "ca5e040513206feca35a616d775e0b40440b92fa72e8cd717b90bf06807b848f",
+          "temperatura_pressao": "871244e832bb4cdbda7d3aad4bec5ad08fb46298f5b7b87063244868f26da860",
+          "rendimento_da_fonte": "ca5e040513206feca35a616d775e0b40440b92fa72e8cd717b90bf06807b848f",
+          "carboidratos": "0d44be5100b8bc3bac744e20b64ef8900c3b09307906eb71ba94a150aeb7fb1b",
+          "limites": "1c0ab6e95b3f005d33ef8851f86735cc541d08d51511ae1e0679349c81f73253",
+          "proposta_nossa_baixo_carboidrato_nao_testada": "6b54d2fde4cf911e81f7c30a630a3c7a99ffda2b1507507d779577478b620594"
+        }
+      },
+      {
+        "ID": "CUL10C-020",
+        "fields": 11,
+        "values": 15,
+        "numeric_occurrences": 0,
+        "field_values_SHA256": {
+          "tipo": "b5689b2dc19d469f7ecdc9e81398a6bf6a48efa80a3dcffb5bdf405f94463467",
+          "credito": "329363b5d90e562535a3e4a0464740a8fde96ab13383005eb3b2f9ddbffe8f19",
+          "ingredientes_variantes": "91d1cccfec0d63a1640f7c2422b1392ff3577b94bd4f7bbdb20e79a5035fe7a5",
+          "medidas_da_fonte": "dbdf76348dae44a7ef2ecb2f0efdc3ecdc1f44e96015e7fe96dc59bcb3096cc4",
+          "metodo_da_fonte": "24fb090212376ef772e2bc90b45b193f71398d93f39c6f05d478f7a851976def",
+          "tempo_da_fonte": "ca5e040513206feca35a616d775e0b40440b92fa72e8cd717b90bf06807b848f",
+          "temperatura_pressao": "871244e832bb4cdbda7d3aad4bec5ad08fb46298f5b7b87063244868f26da860",
+          "rendimento_da_fonte": "ca5e040513206feca35a616d775e0b40440b92fa72e8cd717b90bf06807b848f",
+          "carboidratos": "0d44be5100b8bc3bac744e20b64ef8900c3b09307906eb71ba94a150aeb7fb1b",
+          "limites": "1c0ab6e95b3f005d33ef8851f86735cc541d08d51511ae1e0679349c81f73253",
+          "proposta_nossa_baixo_carboidrato_nao_testada": "6b54d2fde4cf911e81f7c30a630a3c7a99ffda2b1507507d779577478b620594"
+        }
+      },
+      {
+        "ID": "CUL10C-021",
+        "fields": 11,
+        "values": 15,
+        "numeric_occurrences": 0,
+        "field_values_SHA256": {
+          "tipo": "b5689b2dc19d469f7ecdc9e81398a6bf6a48efa80a3dcffb5bdf405f94463467",
+          "credito": "329363b5d90e562535a3e4a0464740a8fde96ab13383005eb3b2f9ddbffe8f19",
+          "ingredientes_variantes": "91d1cccfec0d63a1640f7c2422b1392ff3577b94bd4f7bbdb20e79a5035fe7a5",
+          "medidas_da_fonte": "dbdf76348dae44a7ef2ecb2f0efdc3ecdc1f44e96015e7fe96dc59bcb3096cc4",
+          "metodo_da_fonte": "24fb090212376ef772e2bc90b45b193f71398d93f39c6f05d478f7a851976def",
+          "tempo_da_fonte": "ca5e040513206feca35a616d775e0b40440b92fa72e8cd717b90bf06807b848f",
+          "temperatura_pressao": "871244e832bb4cdbda7d3aad4bec5ad08fb46298f5b7b87063244868f26da860",
+          "rendimento_da_fonte": "ca5e040513206feca35a616d775e0b40440b92fa72e8cd717b90bf06807b848f",
+          "carboidratos": "0d44be5100b8bc3bac744e20b64ef8900c3b09307906eb71ba94a150aeb7fb1b",
+          "limites": "1c0ab6e95b3f005d33ef8851f86735cc541d08d51511ae1e0679349c81f73253",
+          "proposta_nossa_baixo_carboidrato_nao_testada": "6b54d2fde4cf911e81f7c30a630a3c7a99ffda2b1507507d779577478b620594"
+        }
+      },
+      {
+        "ID": "CUL10C-022",
+        "fields": 11,
+        "values": 12,
+        "numeric_occurrences": 2,
+        "field_values_SHA256": {
+          "tipo": "34ac75c6102aa97b68c415f775897094be4e0062882e216e226ba2ad84912e4a",
+          "credito": "329363b5d90e562535a3e4a0464740a8fde96ab13383005eb3b2f9ddbffe8f19",
+          "ingredientes_variantes": "bab0fda9ca2b41909eb087ae78a25db3b35710af6b86845808b79abd30605133",
+          "medidas_da_fonte": "d74b771f3959b07b19b637c17c056ee938ef4b6023b20efebd233a1222606541",
+          "metodo_da_fonte": "fec713b8a99873863fe36aea58bbe5e707628ea12061fb246cd480b311947141",
+          "tempo_da_fonte": "1d78f50eec9e37dbd051b70a53dc3463266e3d0a1bc7a048b9f58dfad0e15d3b",
+          "temperatura_pressao": "13a359daedd8d917cced6b1105f09c2acd9f8ead355f6b09f4aaed4d05185887",
+          "rendimento_da_fonte": "ca5e040513206feca35a616d775e0b40440b92fa72e8cd717b90bf06807b848f",
+          "carboidratos": "a8cbccfbbfc2aca6fa50e6cc4e23607b66e91f52e435375284d5ae6dc1180d96",
+          "limites": "44c99b0e9e5ca01d5696fbecff7df0adddb6b86e53e71e25288e2d5e07a4ee73",
+          "proposta_nossa_baixo_carboidrato_nao_testada": "298aeae7cb4cb158fe9ecfd19ae78fe3e8caf6ac2ec2127f723a0b23294ac6ef"
+        }
+      },
+      {
+        "ID": "CUL10C-023",
+        "fields": 11,
+        "values": 12,
+        "numeric_occurrences": 2,
+        "field_values_SHA256": {
+          "tipo": "34ac75c6102aa97b68c415f775897094be4e0062882e216e226ba2ad84912e4a",
+          "credito": "329363b5d90e562535a3e4a0464740a8fde96ab13383005eb3b2f9ddbffe8f19",
+          "ingredientes_variantes": "bab0fda9ca2b41909eb087ae78a25db3b35710af6b86845808b79abd30605133",
+          "medidas_da_fonte": "d74b771f3959b07b19b637c17c056ee938ef4b6023b20efebd233a1222606541",
+          "metodo_da_fonte": "fec713b8a99873863fe36aea58bbe5e707628ea12061fb246cd480b311947141",
+          "tempo_da_fonte": "1d78f50eec9e37dbd051b70a53dc3463266e3d0a1bc7a048b9f58dfad0e15d3b",
+          "temperatura_pressao": "13a359daedd8d917cced6b1105f09c2acd9f8ead355f6b09f4aaed4d05185887",
+          "rendimento_da_fonte": "ca5e040513206feca35a616d775e0b40440b92fa72e8cd717b90bf06807b848f",
+          "carboidratos": "a8cbccfbbfc2aca6fa50e6cc4e23607b66e91f52e435375284d5ae6dc1180d96",
+          "limites": "44c99b0e9e5ca01d5696fbecff7df0adddb6b86e53e71e25288e2d5e07a4ee73",
+          "proposta_nossa_baixo_carboidrato_nao_testada": "298aeae7cb4cb158fe9ecfd19ae78fe3e8caf6ac2ec2127f723a0b23294ac6ef"
+        }
+      },
+      {
+        "ID": "CUL10C-024",
+        "fields": 11,
+        "values": 13,
+        "numeric_occurrences": 2,
+        "field_values_SHA256": {
+          "tipo": "34ac75c6102aa97b68c415f775897094be4e0062882e216e226ba2ad84912e4a",
+          "credito": "329363b5d90e562535a3e4a0464740a8fde96ab13383005eb3b2f9ddbffe8f19",
+          "ingredientes_variantes": "bab0fda9ca2b41909eb087ae78a25db3b35710af6b86845808b79abd30605133",
+          "medidas_da_fonte": "d74b771f3959b07b19b637c17c056ee938ef4b6023b20efebd233a1222606541",
+          "metodo_da_fonte": "703036e4d105e83994518b8091b8d9bbf3126ed61e5e7240319c9e6f4b7c1d20",
+          "tempo_da_fonte": "1d78f50eec9e37dbd051b70a53dc3463266e3d0a1bc7a048b9f58dfad0e15d3b",
+          "temperatura_pressao": "13a359daedd8d917cced6b1105f09c2acd9f8ead355f6b09f4aaed4d05185887",
+          "rendimento_da_fonte": "ca5e040513206feca35a616d775e0b40440b92fa72e8cd717b90bf06807b848f",
+          "carboidratos": "a8cbccfbbfc2aca6fa50e6cc4e23607b66e91f52e435375284d5ae6dc1180d96",
+          "limites": "44c99b0e9e5ca01d5696fbecff7df0adddb6b86e53e71e25288e2d5e07a4ee73",
+          "proposta_nossa_baixo_carboidrato_nao_testada": "298aeae7cb4cb158fe9ecfd19ae78fe3e8caf6ac2ec2127f723a0b23294ac6ef"
+        }
+      },
+      {
+        "ID": "CUL10C-025",
+        "fields": 11,
+        "values": 13,
+        "numeric_occurrences": 2,
+        "field_values_SHA256": {
+          "tipo": "34ac75c6102aa97b68c415f775897094be4e0062882e216e226ba2ad84912e4a",
+          "credito": "329363b5d90e562535a3e4a0464740a8fde96ab13383005eb3b2f9ddbffe8f19",
+          "ingredientes_variantes": "bab0fda9ca2b41909eb087ae78a25db3b35710af6b86845808b79abd30605133",
+          "medidas_da_fonte": "d74b771f3959b07b19b637c17c056ee938ef4b6023b20efebd233a1222606541",
+          "metodo_da_fonte": "703036e4d105e83994518b8091b8d9bbf3126ed61e5e7240319c9e6f4b7c1d20",
+          "tempo_da_fonte": "1d78f50eec9e37dbd051b70a53dc3463266e3d0a1bc7a048b9f58dfad0e15d3b",
+          "temperatura_pressao": "13a359daedd8d917cced6b1105f09c2acd9f8ead355f6b09f4aaed4d05185887",
+          "rendimento_da_fonte": "ca5e040513206feca35a616d775e0b40440b92fa72e8cd717b90bf06807b848f",
+          "carboidratos": "a8cbccfbbfc2aca6fa50e6cc4e23607b66e91f52e435375284d5ae6dc1180d96",
+          "limites": "44c99b0e9e5ca01d5696fbecff7df0adddb6b86e53e71e25288e2d5e07a4ee73",
+          "proposta_nossa_baixo_carboidrato_nao_testada": "298aeae7cb4cb158fe9ecfd19ae78fe3e8caf6ac2ec2127f723a0b23294ac6ef"
+        }
+      },
+      {
+        "ID": "CUL10C-026",
+        "fields": 11,
+        "values": 20,
+        "numeric_occurrences": 4,
+        "field_values_SHA256": {
+          "tipo": "ef9f748db538483cc9a046a0b0f1a916e59d2242a53c9cc2659b7568bce27dcb",
+          "credito": "329363b5d90e562535a3e4a0464740a8fde96ab13383005eb3b2f9ddbffe8f19",
+          "ingredientes_variantes": "ca6ff31112fb8b06099cc149da341abca3ad9ea335faec6972a5edc6744cc6dd",
+          "medidas_da_fonte": "6fb05f268bb8032c26efccec4fd7e101ea0860aa2a6f1b3d6673bf9d5a8f756f",
+          "metodo_da_fonte": "4545053890d1520c00291be8b0ffc99f13560d5f685841f2f5737448ae5ac057",
+          "tempo_da_fonte": "ca5e040513206feca35a616d775e0b40440b92fa72e8cd717b90bf06807b848f",
+          "temperatura_pressao": "871244e832bb4cdbda7d3aad4bec5ad08fb46298f5b7b87063244868f26da860",
+          "rendimento_da_fonte": "ca5e040513206feca35a616d775e0b40440b92fa72e8cd717b90bf06807b848f",
+          "carboidratos": "851dbb995442577c1200c19e5dd0f8092fa62acf4794e49db461a7d17d7eb014",
+          "limites": "81b0d2646be5ee1f13d4e974b60c751bcc70f7480632c13ee9658f1d56d94f1e",
+          "proposta_nossa_baixo_carboidrato_nao_testada": "fbc3af7c8419e3c18f5f4c43e6271d236054a7940f2985bba7db00ea17a5db73"
+        }
+      },
+      {
+        "ID": "CUL10C-027",
+        "fields": 11,
+        "values": 20,
+        "numeric_occurrences": 4,
+        "field_values_SHA256": {
+          "tipo": "ef9f748db538483cc9a046a0b0f1a916e59d2242a53c9cc2659b7568bce27dcb",
+          "credito": "329363b5d90e562535a3e4a0464740a8fde96ab13383005eb3b2f9ddbffe8f19",
+          "ingredientes_variantes": "ca6ff31112fb8b06099cc149da341abca3ad9ea335faec6972a5edc6744cc6dd",
+          "medidas_da_fonte": "6fb05f268bb8032c26efccec4fd7e101ea0860aa2a6f1b3d6673bf9d5a8f756f",
+          "metodo_da_fonte": "4545053890d1520c00291be8b0ffc99f13560d5f685841f2f5737448ae5ac057",
+          "tempo_da_fonte": "ca5e040513206feca35a616d775e0b40440b92fa72e8cd717b90bf06807b848f",
+          "temperatura_pressao": "871244e832bb4cdbda7d3aad4bec5ad08fb46298f5b7b87063244868f26da860",
+          "rendimento_da_fonte": "ca5e040513206feca35a616d775e0b40440b92fa72e8cd717b90bf06807b848f",
+          "carboidratos": "851dbb995442577c1200c19e5dd0f8092fa62acf4794e49db461a7d17d7eb014",
+          "limites": "81b0d2646be5ee1f13d4e974b60c751bcc70f7480632c13ee9658f1d56d94f1e",
+          "proposta_nossa_baixo_carboidrato_nao_testada": "fbc3af7c8419e3c18f5f4c43e6271d236054a7940f2985bba7db00ea17a5db73"
+        }
+      },
+      {
+        "ID": "CUL10C-028",
+        "fields": 11,
+        "values": 21,
+        "numeric_occurrences": 5,
+        "field_values_SHA256": {
+          "tipo": "ef9f748db538483cc9a046a0b0f1a916e59d2242a53c9cc2659b7568bce27dcb",
+          "credito": "329363b5d90e562535a3e4a0464740a8fde96ab13383005eb3b2f9ddbffe8f19",
+          "ingredientes_variantes": "21674d3cd16795a5059fda841fc66d07a65293b13311b5b6c73f98ac620b3e8a",
+          "medidas_da_fonte": "870128a3f01872f592d8bd9d04ba16bc4b93e0e307047c530054fde92355d206",
+          "metodo_da_fonte": "4545053890d1520c00291be8b0ffc99f13560d5f685841f2f5737448ae5ac057",
+          "tempo_da_fonte": "ca5e040513206feca35a616d775e0b40440b92fa72e8cd717b90bf06807b848f",
+          "temperatura_pressao": "871244e832bb4cdbda7d3aad4bec5ad08fb46298f5b7b87063244868f26da860",
+          "rendimento_da_fonte": "ca5e040513206feca35a616d775e0b40440b92fa72e8cd717b90bf06807b848f",
+          "carboidratos": "851dbb995442577c1200c19e5dd0f8092fa62acf4794e49db461a7d17d7eb014",
+          "limites": "81b0d2646be5ee1f13d4e974b60c751bcc70f7480632c13ee9658f1d56d94f1e",
+          "proposta_nossa_baixo_carboidrato_nao_testada": "fbc3af7c8419e3c18f5f4c43e6271d236054a7940f2985bba7db00ea17a5db73"
+        }
+      },
+      {
+        "ID": "CUL10C-029",
+        "fields": 11,
+        "values": 21,
+        "numeric_occurrences": 5,
+        "field_values_SHA256": {
+          "tipo": "ef9f748db538483cc9a046a0b0f1a916e59d2242a53c9cc2659b7568bce27dcb",
+          "credito": "329363b5d90e562535a3e4a0464740a8fde96ab13383005eb3b2f9ddbffe8f19",
+          "ingredientes_variantes": "21674d3cd16795a5059fda841fc66d07a65293b13311b5b6c73f98ac620b3e8a",
+          "medidas_da_fonte": "870128a3f01872f592d8bd9d04ba16bc4b93e0e307047c530054fde92355d206",
+          "metodo_da_fonte": "4545053890d1520c00291be8b0ffc99f13560d5f685841f2f5737448ae5ac057",
+          "tempo_da_fonte": "ca5e040513206feca35a616d775e0b40440b92fa72e8cd717b90bf06807b848f",
+          "temperatura_pressao": "871244e832bb4cdbda7d3aad4bec5ad08fb46298f5b7b87063244868f26da860",
+          "rendimento_da_fonte": "ca5e040513206feca35a616d775e0b40440b92fa72e8cd717b90bf06807b848f",
+          "carboidratos": "851dbb995442577c1200c19e5dd0f8092fa62acf4794e49db461a7d17d7eb014",
+          "limites": "81b0d2646be5ee1f13d4e974b60c751bcc70f7480632c13ee9658f1d56d94f1e",
+          "proposta_nossa_baixo_carboidrato_nao_testada": "fbc3af7c8419e3c18f5f4c43e6271d236054a7940f2985bba7db00ea17a5db73"
+        }
+      },
+      {
+        "ID": "CUL10C-030",
+        "fields": 11,
+        "values": 12,
+        "numeric_occurrences": 0,
+        "field_values_SHA256": {
+          "tipo": "00b2ca4291909f2db73abec0649385c6d0ed8dd15e569f71bc36cc3df530774c",
+          "credito": "4475c63d53751d3314d94b92ef361387fe3d629b6bbb1868fa0f277944a8ecfe",
+          "ingredientes_variantes": "507e4fd096e3b818123efbe0b83c1e109c8fe2c00cb4643053f6bbe175f6aef0",
+          "medidas_da_fonte": "dbdf76348dae44a7ef2ecb2f0efdc3ecdc1f44e96015e7fe96dc59bcb3096cc4",
+          "metodo_da_fonte": "24fb090212376ef772e2bc90b45b193f71398d93f39c6f05d478f7a851976def",
+          "tempo_da_fonte": "ca5e040513206feca35a616d775e0b40440b92fa72e8cd717b90bf06807b848f",
+          "temperatura_pressao": "871244e832bb4cdbda7d3aad4bec5ad08fb46298f5b7b87063244868f26da860",
+          "rendimento_da_fonte": "ca5e040513206feca35a616d775e0b40440b92fa72e8cd717b90bf06807b848f",
+          "carboidratos": "0d44be5100b8bc3bac744e20b64ef8900c3b09307906eb71ba94a150aeb7fb1b",
+          "limites": "ae51a67832ef44b8b7e9729f76157dcebc3cc0632d708f2469b8b1c702ef6827",
+          "proposta_nossa_baixo_carboidrato_nao_testada": "6b54d2fde4cf911e81f7c30a630a3c7a99ffda2b1507507d779577478b620594"
+        }
+      },
+      {
+        "ID": "CUL10C-031",
+        "fields": 11,
+        "values": 12,
+        "numeric_occurrences": 0,
+        "field_values_SHA256": {
+          "tipo": "e3baa574d61455a8bae01192f1e57add79bf57664216d3c35f9a1e1a9dd82b30",
+          "credito": "2f9c7f99356530fce59caf008e0c8061f4022841a24735ec0fcb7841bc433f86",
+          "ingredientes_variantes": "1fff235dd37219c65ed13aaea6bc9eff165592ea0d184cac392521a819072954",
+          "medidas_da_fonte": "dbdf76348dae44a7ef2ecb2f0efdc3ecdc1f44e96015e7fe96dc59bcb3096cc4",
+          "metodo_da_fonte": "03063c67d51a2644b43b978c035c381013a8973212d17e9d65adaab805ff9ea4",
+          "tempo_da_fonte": "ca5e040513206feca35a616d775e0b40440b92fa72e8cd717b90bf06807b848f",
+          "temperatura_pressao": "871244e832bb4cdbda7d3aad4bec5ad08fb46298f5b7b87063244868f26da860",
+          "rendimento_da_fonte": "ca5e040513206feca35a616d775e0b40440b92fa72e8cd717b90bf06807b848f",
+          "carboidratos": "0d44be5100b8bc3bac744e20b64ef8900c3b09307906eb71ba94a150aeb7fb1b",
+          "limites": "6e0d8f41d9a3eb1542a80c075f7293d6918abb579a70e0d62ae271a8489d8049",
+          "proposta_nossa_baixo_carboidrato_nao_testada": "66a3dcd84ec2824e640d50479ac7c7a9c234e505c4247d7a0037217e4b18d3be"
+        }
+      },
+      {
+        "ID": "CUL10C-032",
+        "fields": 11,
+        "values": 13,
+        "numeric_occurrences": 0,
+        "field_values_SHA256": {
+          "tipo": "4eebd669394465e14de5e45457551374793917de11aeb4672f9743ae0157d5cf",
+          "credito": "ef3c93ad6579604b2897a0045556759ad37347ceb2fe818be704506ba47e72c7",
+          "ingredientes_variantes": "741acb163ec2cdd77b321b2b8ae0c027abdec1ef0671934706ac2a89ced60808",
+          "medidas_da_fonte": "dbdf76348dae44a7ef2ecb2f0efdc3ecdc1f44e96015e7fe96dc59bcb3096cc4",
+          "metodo_da_fonte": "24fb090212376ef772e2bc90b45b193f71398d93f39c6f05d478f7a851976def",
+          "tempo_da_fonte": "ca5e040513206feca35a616d775e0b40440b92fa72e8cd717b90bf06807b848f",
+          "temperatura_pressao": "871244e832bb4cdbda7d3aad4bec5ad08fb46298f5b7b87063244868f26da860",
+          "rendimento_da_fonte": "ca5e040513206feca35a616d775e0b40440b92fa72e8cd717b90bf06807b848f",
+          "carboidratos": "0d44be5100b8bc3bac744e20b64ef8900c3b09307906eb71ba94a150aeb7fb1b",
+          "limites": "48f51e350a2eaa062fde6d5eb57026af180e6f88aead44486216e2e12a9bcf21",
+          "proposta_nossa_baixo_carboidrato_nao_testada": "6b54d2fde4cf911e81f7c30a630a3c7a99ffda2b1507507d779577478b620594"
+        }
+      },
+      {
+        "ID": "CUL10C-033",
+        "fields": 11,
+        "values": 12,
+        "numeric_occurrences": 2,
+        "field_values_SHA256": {
+          "tipo": "21d4213154336850aae41d80b5fc4e43ff3b0179f3ee6cace1305e2893ec780e",
+          "credito": "c04258428fb70b7ac67fc454df37f3c2e9c8dc10a13d353b76289ac37e968973",
+          "ingredientes_variantes": "84715b644cf61364c1b2bba5ed74931674fb8d3ef243488269d0505d7600bdb5",
+          "medidas_da_fonte": "ea5c19be7af350b66de1f0801baa7ca5515a6911ed231037f7775647d1056788",
+          "metodo_da_fonte": "3d4c7bddc5d0f4257e53a2393f60c482a24430d8c1981ae3f3b3b227126b5645",
+          "tempo_da_fonte": "ca5e040513206feca35a616d775e0b40440b92fa72e8cd717b90bf06807b848f",
+          "temperatura_pressao": "871244e832bb4cdbda7d3aad4bec5ad08fb46298f5b7b87063244868f26da860",
+          "rendimento_da_fonte": "ca5e040513206feca35a616d775e0b40440b92fa72e8cd717b90bf06807b848f",
+          "carboidratos": "c4a6f4a952d262613d169e13630617992601e3b44044fb7e026b12fecec7f4c0",
+          "limites": "4373392e6084eb7e875438797cbefd0b416508abae5c1eba715eb216cd4f411e",
+          "proposta_nossa_baixo_carboidrato_nao_testada": "8d179aaccafab53419eb37802993f0ca1d1b26b3c37f9f9211e145fc7b5a6223"
+        }
+      },
+      {
+        "ID": "CUL10C-034",
+        "fields": 11,
+        "values": 13,
+        "numeric_occurrences": 1,
+        "field_values_SHA256": {
+          "tipo": "50be1b1f5dea760da1b1483f04db617ac195eced81a68a9e895af14a4577dcf9",
+          "credito": "6b4742a842cf6bd4067670ea577eee580a985f7767ca956138efe6da41ffffe6",
+          "ingredientes_variantes": "79881bc99f2af397ffcb3c6230ce52c88dd11c94744d16af8240e703a78a9ba5",
+          "medidas_da_fonte": "28b7440804fabc81748f4b569b83869562712785fe5e69f307fef7fd3574746a",
+          "metodo_da_fonte": "900c31fa7e355d8d81a1cb60f278e7c961f3f9b54b3b6943a204f4e12dfc9ce5",
+          "tempo_da_fonte": "ca5e040513206feca35a616d775e0b40440b92fa72e8cd717b90bf06807b848f",
+          "temperatura_pressao": "871244e832bb4cdbda7d3aad4bec5ad08fb46298f5b7b87063244868f26da860",
+          "rendimento_da_fonte": "ca5e040513206feca35a616d775e0b40440b92fa72e8cd717b90bf06807b848f",
+          "carboidratos": "0d44be5100b8bc3bac744e20b64ef8900c3b09307906eb71ba94a150aeb7fb1b",
+          "limites": "f0dd3d0efb706efe428f825d031a771a991c3a22dcd06ee2db9bb353acb8d7c9",
+          "proposta_nossa_baixo_carboidrato_nao_testada": "b749c99798075483d2049dd9c131f7cb6d1824203c9c427db02f46bdfcb0b0b1"
+        }
+      },
+      {
+        "ID": "CUL10C-035",
+        "fields": 11,
+        "values": 15,
+        "numeric_occurrences": 0,
+        "field_values_SHA256": {
+          "tipo": "b219ddd622904ac67bc72c0c30545a06e68c9fd29e0b856738cad0452e9f5475",
+          "credito": "6b4742a842cf6bd4067670ea577eee580a985f7767ca956138efe6da41ffffe6",
+          "ingredientes_variantes": "06b656e2eb7ffaac2ba1d1c7bbb615e7dfd8a5a253d0f1515d4bedf7633b1229",
+          "medidas_da_fonte": "dbdf76348dae44a7ef2ecb2f0efdc3ecdc1f44e96015e7fe96dc59bcb3096cc4",
+          "metodo_da_fonte": "b73df4ea96fc6063e5a41822e71cfaa1614e3296986513404fb32cf357adf106",
+          "tempo_da_fonte": "1dd843e5aafa209926085adbc5ecb05f1e4ac1e438c5f4c16df8ea255f22b37c",
+          "temperatura_pressao": "871244e832bb4cdbda7d3aad4bec5ad08fb46298f5b7b87063244868f26da860",
+          "rendimento_da_fonte": "ca5e040513206feca35a616d775e0b40440b92fa72e8cd717b90bf06807b848f",
+          "carboidratos": "31923ebd6464a9c613daebd9c8500912a730fd73a13f936796c4d71ce30f9c2a",
+          "limites": "423ed22ba8567210be316326da4cbb20712c2cc8e9f49123cb5ca274e639239c",
+          "proposta_nossa_baixo_carboidrato_nao_testada": "da76bcf804c78f8f1ab6431c866e610c0e9d74d8b8460b90ea14a337ba3ec7ec"
+        }
+      },
+      {
+        "ID": "CUL10C-036",
+        "fields": 11,
+        "values": 11,
+        "numeric_occurrences": 0,
+        "field_values_SHA256": {
+          "tipo": "c6426773984c1c3620dc3b3cde09596c9092191d699b24083b3f26bb60abec3a",
+          "credito": "6b4742a842cf6bd4067670ea577eee580a985f7767ca956138efe6da41ffffe6",
+          "ingredientes_variantes": "7de92f1f9f326dafda7db796024101afa99675fdb711cdcdc845b8bea497ee74",
+          "medidas_da_fonte": "dbdf76348dae44a7ef2ecb2f0efdc3ecdc1f44e96015e7fe96dc59bcb3096cc4",
+          "metodo_da_fonte": "c84699f5249f3b121b841671e2b0b4a06bb4b0537eedf5dbad8f8e66300740fb",
+          "tempo_da_fonte": "cd6d2b4101de99fe288c4b65e6cb1b90d088166fe40f216732e1e71e680bf877",
+          "temperatura_pressao": "871244e832bb4cdbda7d3aad4bec5ad08fb46298f5b7b87063244868f26da860",
+          "rendimento_da_fonte": "ca5e040513206feca35a616d775e0b40440b92fa72e8cd717b90bf06807b848f",
+          "carboidratos": "0d44be5100b8bc3bac744e20b64ef8900c3b09307906eb71ba94a150aeb7fb1b",
+          "limites": "6e2fbeab79aea43393c4bdd84745977460c1daa678dc897087d971d16d442b98",
+          "proposta_nossa_baixo_carboidrato_nao_testada": "6b54d2fde4cf911e81f7c30a630a3c7a99ffda2b1507507d779577478b620594"
+        }
+      },
+      {
+        "ID": "CUL10C-037",
+        "fields": 11,
+        "values": 13,
+        "numeric_occurrences": 3,
+        "field_values_SHA256": {
+          "tipo": "99d7231b392a259cc53c5f827a37a184d8b666b75f21956c57cc242f20ee7ebc",
+          "credito": "6b4742a842cf6bd4067670ea577eee580a985f7767ca956138efe6da41ffffe6",
+          "ingredientes_variantes": "c4fc0060ec44b40e60e32e050b468eb77dee35c724d86d8f36d32de78a90a239",
+          "medidas_da_fonte": "f2e3d44fe0c450771814e9ea52eb77200c836d779c7e45b864fec1e4c125e4a6",
+          "metodo_da_fonte": "24fb090212376ef772e2bc90b45b193f71398d93f39c6f05d478f7a851976def",
+          "tempo_da_fonte": "ca5e040513206feca35a616d775e0b40440b92fa72e8cd717b90bf06807b848f",
+          "temperatura_pressao": "871244e832bb4cdbda7d3aad4bec5ad08fb46298f5b7b87063244868f26da860",
+          "rendimento_da_fonte": "ca5e040513206feca35a616d775e0b40440b92fa72e8cd717b90bf06807b848f",
+          "carboidratos": "0d44be5100b8bc3bac744e20b64ef8900c3b09307906eb71ba94a150aeb7fb1b",
+          "limites": "2de1b049ec51f26bcc10b60976d596bc714bf0bbf98a35cac8ac49082124eda2",
+          "proposta_nossa_baixo_carboidrato_nao_testada": "6b54d2fde4cf911e81f7c30a630a3c7a99ffda2b1507507d779577478b620594"
+        }
+      },
+      {
+        "ID": "CUL10C-038",
+        "fields": 11,
+        "values": 14,
+        "numeric_occurrences": 2,
+        "field_values_SHA256": {
+          "tipo": "9ccbd90c8ecb09df5ea20b4ce1423d0eebf30b8bd0692acbbbcd53125c458b0a",
+          "credito": "6b4742a842cf6bd4067670ea577eee580a985f7767ca956138efe6da41ffffe6",
+          "ingredientes_variantes": "fa19c4cbacd6d1767e2dbacab2c4a7fe39a6a5efb40072f644275091a06b82a0",
+          "medidas_da_fonte": "9c3c0e926fa28a0e161e4b21db4363703960c9c2f96ccadf9eea4d21be5f8250",
+          "metodo_da_fonte": "24fb090212376ef772e2bc90b45b193f71398d93f39c6f05d478f7a851976def",
+          "tempo_da_fonte": "ca5e040513206feca35a616d775e0b40440b92fa72e8cd717b90bf06807b848f",
+          "temperatura_pressao": "871244e832bb4cdbda7d3aad4bec5ad08fb46298f5b7b87063244868f26da860",
+          "rendimento_da_fonte": "ca5e040513206feca35a616d775e0b40440b92fa72e8cd717b90bf06807b848f",
+          "carboidratos": "0d44be5100b8bc3bac744e20b64ef8900c3b09307906eb71ba94a150aeb7fb1b",
+          "limites": "8d58cf8ba6203abfc0e852302d7f5b6aa13a038823c3d601f731a7a6d009747b",
+          "proposta_nossa_baixo_carboidrato_nao_testada": "6b54d2fde4cf911e81f7c30a630a3c7a99ffda2b1507507d779577478b620594"
+        }
+      },
+      {
+        "ID": "CUL10C-039",
+        "fields": 11,
+        "values": 12,
+        "numeric_occurrences": 0,
+        "field_values_SHA256": {
+          "tipo": "a7c4480bca3a8a396aaf22097483fa84de84484ef3d2f3fa6a077d45f6029a89",
+          "credito": "a486b55fcb403c7160f14a2e25c15a22a2a41b784e113c286d8d8fe2ce6ef1e5",
+          "ingredientes_variantes": "7aee9369040b42dea43da8fa76bf5d7df1db5d8b4c5fd71fa2f2ab558e9c0d09",
+          "medidas_da_fonte": "dbdf76348dae44a7ef2ecb2f0efdc3ecdc1f44e96015e7fe96dc59bcb3096cc4",
+          "metodo_da_fonte": "f5b151dd24089f307f31670b9d85c34aca76bb69192bb94880d0e96a7eae22ad",
+          "tempo_da_fonte": "ca5e040513206feca35a616d775e0b40440b92fa72e8cd717b90bf06807b848f",
+          "temperatura_pressao": "871244e832bb4cdbda7d3aad4bec5ad08fb46298f5b7b87063244868f26da860",
+          "rendimento_da_fonte": "ca5e040513206feca35a616d775e0b40440b92fa72e8cd717b90bf06807b848f",
+          "carboidratos": "0d44be5100b8bc3bac744e20b64ef8900c3b09307906eb71ba94a150aeb7fb1b",
+          "limites": "7898590d50262ef14b535976e729614b65ba7decb949533074e282ccae89a21f",
+          "proposta_nossa_baixo_carboidrato_nao_testada": "9e879cba9c65025840d1cf336928b4e9163779b2d1922b8084c85ffc5d22cbc6"
+        }
+      },
+      {
+        "ID": "CUL10C-040",
+        "fields": 11,
+        "values": 14,
+        "numeric_occurrences": 0,
+        "field_values_SHA256": {
+          "tipo": "df6f2cbfaa4f8f93a5bcf8852de82238a2d407ff751c45035c2bdf959fd91327",
+          "credito": "c8c557db8de35e6a5a403f158e5cbc75675faa04e697034924ae79a799220e16",
+          "ingredientes_variantes": "51ce58222561c89106747c499683c28f5ba2575eb12661672a2ba0be0c83b502",
+          "medidas_da_fonte": "dbdf76348dae44a7ef2ecb2f0efdc3ecdc1f44e96015e7fe96dc59bcb3096cc4",
+          "metodo_da_fonte": "24fb090212376ef772e2bc90b45b193f71398d93f39c6f05d478f7a851976def",
+          "tempo_da_fonte": "ca5e040513206feca35a616d775e0b40440b92fa72e8cd717b90bf06807b848f",
+          "temperatura_pressao": "871244e832bb4cdbda7d3aad4bec5ad08fb46298f5b7b87063244868f26da860",
+          "rendimento_da_fonte": "ca5e040513206feca35a616d775e0b40440b92fa72e8cd717b90bf06807b848f",
+          "carboidratos": "505a808acabdc88ae3664be333391d5d7af30f57ee232834dbee174e1d90817e",
+          "limites": "3f557d7a00ac1a940eb2f667c6072e35ea3844c1898e05ef50b4ac0e57cf4736",
+          "proposta_nossa_baixo_carboidrato_nao_testada": "6b54d2fde4cf911e81f7c30a630a3c7a99ffda2b1507507d779577478b620594"
+        }
+      },
+      {
+        "ID": "CUL10C-041",
+        "fields": 11,
+        "values": 11,
+        "numeric_occurrences": 0,
+        "field_values_SHA256": {
+          "tipo": "e3baa574d61455a8bae01192f1e57add79bf57664216d3c35f9a1e1a9dd82b30",
+          "credito": "c8c557db8de35e6a5a403f158e5cbc75675faa04e697034924ae79a799220e16",
+          "ingredientes_variantes": "cce8c8896e5b51adf32ada2120ff0532e28f9421d3eb0fbfe34f850d33b04a85",
+          "medidas_da_fonte": "dbdf76348dae44a7ef2ecb2f0efdc3ecdc1f44e96015e7fe96dc59bcb3096cc4",
+          "metodo_da_fonte": "dcea254a69c72ec034e91ce540ac10e6cd9afda6c15895753cb984c4f1f8c4df",
+          "tempo_da_fonte": "2441b377e2d5c32312314cbfdb56f98f7fbfd149198e40a1349c15a2ab1462c2",
+          "temperatura_pressao": "871244e832bb4cdbda7d3aad4bec5ad08fb46298f5b7b87063244868f26da860",
+          "rendimento_da_fonte": "ca5e040513206feca35a616d775e0b40440b92fa72e8cd717b90bf06807b848f",
+          "carboidratos": "0d44be5100b8bc3bac744e20b64ef8900c3b09307906eb71ba94a150aeb7fb1b",
+          "limites": "fb3ef4ae75e7471786689b37f3ef2f70e3d1420c8eb2ee15b25f1ad4990d15e8",
+          "proposta_nossa_baixo_carboidrato_nao_testada": "6b54d2fde4cf911e81f7c30a630a3c7a99ffda2b1507507d779577478b620594"
+        }
+      },
+      {
+        "ID": "CUL10C-042",
+        "fields": 11,
+        "values": 12,
+        "numeric_occurrences": 0,
+        "field_values_SHA256": {
+          "tipo": "d33c202827125dba4c22a6955c24d494d3214f2340e3c68c9e67a30bc5439cf0",
+          "credito": "c8c557db8de35e6a5a403f158e5cbc75675faa04e697034924ae79a799220e16",
+          "ingredientes_variantes": "cbbb8d533e6749b4f9706c344f0e314a68291049b0f50007c21558fb4efeca2f",
+          "medidas_da_fonte": "dbdf76348dae44a7ef2ecb2f0efdc3ecdc1f44e96015e7fe96dc59bcb3096cc4",
+          "metodo_da_fonte": "1320922d46bb63b8c5fd25a238c66a6e522ff52d0135c14a8a74f5313408597f",
+          "tempo_da_fonte": "b5d2e67a283ff035e854ab3565928408c3fba88a561fffe509cf548d5683d70d",
+          "temperatura_pressao": "871244e832bb4cdbda7d3aad4bec5ad08fb46298f5b7b87063244868f26da860",
+          "rendimento_da_fonte": "ca5e040513206feca35a616d775e0b40440b92fa72e8cd717b90bf06807b848f",
+          "carboidratos": "0d44be5100b8bc3bac744e20b64ef8900c3b09307906eb71ba94a150aeb7fb1b",
+          "limites": "062f3a16914f5a01089ad8c22cf577d8b93930764f92a1aa0824e3cd5f59b9b9",
+          "proposta_nossa_baixo_carboidrato_nao_testada": "6b54d2fde4cf911e81f7c30a630a3c7a99ffda2b1507507d779577478b620594"
+        }
+      },
+      {
+        "ID": "CUL10C-043",
+        "fields": 11,
+        "values": 12,
+        "numeric_occurrences": 0,
+        "field_values_SHA256": {
+          "tipo": "41332defd43018ca380c90e897fb2a8200b3e8db1150e9a047b059436134fffc",
+          "credito": "c8c557db8de35e6a5a403f158e5cbc75675faa04e697034924ae79a799220e16",
+          "ingredientes_variantes": "51007555631f9a22290776181152c1b790f49b52f1796357177ffb9f9ac646c0",
+          "medidas_da_fonte": "dbdf76348dae44a7ef2ecb2f0efdc3ecdc1f44e96015e7fe96dc59bcb3096cc4",
+          "metodo_da_fonte": "fdb5e085300c12cdf8b6198ac1d2e14298f68183ddfcf82b8442ec7f940011b7",
+          "tempo_da_fonte": "f91f5972a963b8439fa1fd0cccd61f718762ea4351a0b12dff7a43799f497ed5",
+          "temperatura_pressao": "871244e832bb4cdbda7d3aad4bec5ad08fb46298f5b7b87063244868f26da860",
+          "rendimento_da_fonte": "ca5e040513206feca35a616d775e0b40440b92fa72e8cd717b90bf06807b848f",
+          "carboidratos": "4a767e20fac4608a384c9f19eff03266772eeeb51e3465bde604eab267ce886f",
+          "limites": "32667496164936f5880e75f96de1261a617973e30d354eba2851a86117314f03",
+          "proposta_nossa_baixo_carboidrato_nao_testada": "6b54d2fde4cf911e81f7c30a630a3c7a99ffda2b1507507d779577478b620594"
+        }
+      },
+      {
+        "ID": "CUL10C-044",
+        "fields": 11,
+        "values": 13,
+        "numeric_occurrences": 1,
+        "field_values_SHA256": {
+          "tipo": "8a784613b451a42c30d036db0eb2039b1c23fa91112bbd7bd3feecb75143badc",
+          "credito": "c8c557db8de35e6a5a403f158e5cbc75675faa04e697034924ae79a799220e16",
+          "ingredientes_variantes": "44af7b645c41c6cdecf7fbd9e0cffd7762a324bf6f06398df2fdcea5366fd0f5",
+          "medidas_da_fonte": "3976b4ec40111ebabbf8563629dc75246d0035490be99c245523317e623a7dff",
+          "metodo_da_fonte": "6b3818349760da24d85ca3ace5615bf54dfd51504594dcd5989871d8ee463a44",
+          "tempo_da_fonte": "ca5e040513206feca35a616d775e0b40440b92fa72e8cd717b90bf06807b848f",
+          "temperatura_pressao": "d966dbfb9893b501b760c983f5e1cc45c7388803d8d9a799aa0c369bd17db998",
+          "rendimento_da_fonte": "ca5e040513206feca35a616d775e0b40440b92fa72e8cd717b90bf06807b848f",
+          "carboidratos": "0d44be5100b8bc3bac744e20b64ef8900c3b09307906eb71ba94a150aeb7fb1b",
+          "limites": "7a6ef1f46e4922e5870b30ff9d4f3fa6e8f21dee55c0c1d12dcf6409a6cd0e01",
+          "proposta_nossa_baixo_carboidrato_nao_testada": "6b54d2fde4cf911e81f7c30a630a3c7a99ffda2b1507507d779577478b620594"
+        }
+      },
+      {
+        "ID": "CUL10C-045",
+        "fields": 11,
+        "values": 18,
+        "numeric_occurrences": 0,
+        "field_values_SHA256": {
+          "tipo": "07af23ea8cde031093839d99cfe21af4bd0c2eb75db22e24730ddb6583fe5716",
+          "credito": "1d0521d72eb0b2b03caa428d37b521fc87783ecc631f921061ab3499fa732e6c",
+          "ingredientes_variantes": "1d90973ffa1e1fe287b321796aef19dd7fe136e100030954ad27a89f59c3c63e",
+          "medidas_da_fonte": "dbdf76348dae44a7ef2ecb2f0efdc3ecdc1f44e96015e7fe96dc59bcb3096cc4",
+          "metodo_da_fonte": "f8b3d9f11cba7afcdfbc709e21e66a25eadb52f410f602fbb0842acd92b2f34e",
+          "tempo_da_fonte": "ca5e040513206feca35a616d775e0b40440b92fa72e8cd717b90bf06807b848f",
+          "temperatura_pressao": "871244e832bb4cdbda7d3aad4bec5ad08fb46298f5b7b87063244868f26da860",
+          "rendimento_da_fonte": "ca5e040513206feca35a616d775e0b40440b92fa72e8cd717b90bf06807b848f",
+          "carboidratos": "6abfe43c73c2b385480686a0d40a72d543d09d107853a2d7345a4f41b0e92628",
+          "limites": "635064975f3c143f3239491be7c83f6e5885991a0ea044f5034e417d20a40fdb",
+          "proposta_nossa_baixo_carboidrato_nao_testada": "96a0883c56e87404473377924b30354da10fd1e98fec56e8bedb0f39bdab6eb1"
+        }
+      },
+      {
+        "ID": "CUL10C-046",
+        "fields": 11,
+        "values": 14,
+        "numeric_occurrences": 0,
+        "field_values_SHA256": {
+          "tipo": "b275ff0907f10c753d9f311cab67f0b55bea087cb28af3bce90a3ffa4b7d71a9",
+          "credito": "035ab8b89d89be124a2d10726bd5177c68a6834cbf0dffe28891a2a8cc37cc65",
+          "ingredientes_variantes": "b90f4a49c18790df140d88841b5aabbfd9e8ecb6946e794d5a5c05f2fe03e722",
+          "medidas_da_fonte": "dbdf76348dae44a7ef2ecb2f0efdc3ecdc1f44e96015e7fe96dc59bcb3096cc4",
+          "metodo_da_fonte": "2eda4188bc418590e639d0fb06ba77adaae0a4a61b7364e25ebc3c980ea935d8",
+          "tempo_da_fonte": "ca5e040513206feca35a616d775e0b40440b92fa72e8cd717b90bf06807b848f",
+          "temperatura_pressao": "871244e832bb4cdbda7d3aad4bec5ad08fb46298f5b7b87063244868f26da860",
+          "rendimento_da_fonte": "ca5e040513206feca35a616d775e0b40440b92fa72e8cd717b90bf06807b848f",
+          "carboidratos": "7dc8fb6a3de71fdd4f7961811cefafdf628a8cd337f0e2e2e3663e68451e466e",
+          "limites": "3b42a5359b9e26664425d128f26ed051188aee525544349b4a78477897078bde",
+          "proposta_nossa_baixo_carboidrato_nao_testada": "6b54d2fde4cf911e81f7c30a630a3c7a99ffda2b1507507d779577478b620594"
+        }
+      },
+      {
+        "ID": "CUL10C-047",
+        "fields": 11,
+        "values": 15,
+        "numeric_occurrences": 0,
+        "field_values_SHA256": {
+          "tipo": "d12d1d1b7bbfe6b8b2dd40978d7f17f1710c896d5554b06a2f433a7122ff2b18",
+          "credito": "2f3e51275b1ec09fdf1409956e8e561918e16b1f87100f57e234c0cd786fec4d",
+          "ingredientes_variantes": "ab1f1e3f4c8834ef799813f9a25041826a62d562b55987e984344f46ccb67fcf",
+          "medidas_da_fonte": "dbdf76348dae44a7ef2ecb2f0efdc3ecdc1f44e96015e7fe96dc59bcb3096cc4",
+          "metodo_da_fonte": "24fb090212376ef772e2bc90b45b193f71398d93f39c6f05d478f7a851976def",
+          "tempo_da_fonte": "ca5e040513206feca35a616d775e0b40440b92fa72e8cd717b90bf06807b848f",
+          "temperatura_pressao": "871244e832bb4cdbda7d3aad4bec5ad08fb46298f5b7b87063244868f26da860",
+          "rendimento_da_fonte": "ca5e040513206feca35a616d775e0b40440b92fa72e8cd717b90bf06807b848f",
+          "carboidratos": "0d44be5100b8bc3bac744e20b64ef8900c3b09307906eb71ba94a150aeb7fb1b",
+          "limites": "1902e1bef07841d0b2386bb27ee47125bc8885159d23ae897a027bf4c9637dc0",
+          "proposta_nossa_baixo_carboidrato_nao_testada": "6b54d2fde4cf911e81f7c30a630a3c7a99ffda2b1507507d779577478b620594"
+        }
+      },
+      {
+        "ID": "CUL10C-048",
+        "fields": 11,
+        "values": 18,
+        "numeric_occurrences": 12,
+        "field_values_SHA256": {
+          "tipo": "25d9226be08f94320979517af4be1fe0c28560bf8da0b0c61ba972e4eb282506",
+          "credito": "0870722ad14e64eaed21b53adfdb9774c4c0bc7f6bbc84c4fcd56c98032d63d1",
+          "ingredientes_variantes": "b0fbd191fa7aa1599748fb1f212e451a211e0b90c67019e9e6f461f058f19842",
+          "medidas_da_fonte": "8e1bb3e1aab662b4cdf5f699a077276cb10f0f25d5d2db6467eb3be86e8b67ff",
+          "metodo_da_fonte": "24fb090212376ef772e2bc90b45b193f71398d93f39c6f05d478f7a851976def",
+          "tempo_da_fonte": "ca5e040513206feca35a616d775e0b40440b92fa72e8cd717b90bf06807b848f",
+          "temperatura_pressao": "871244e832bb4cdbda7d3aad4bec5ad08fb46298f5b7b87063244868f26da860",
+          "rendimento_da_fonte": "ca5e040513206feca35a616d775e0b40440b92fa72e8cd717b90bf06807b848f",
+          "carboidratos": "0d44be5100b8bc3bac744e20b64ef8900c3b09307906eb71ba94a150aeb7fb1b",
+          "limites": "914fda1c0b69578f3f65f2e12c4889499712662ef6d00e761becf62955a5e7d6",
+          "proposta_nossa_baixo_carboidrato_nao_testada": "6b54d2fde4cf911e81f7c30a630a3c7a99ffda2b1507507d779577478b620594"
+        }
+      },
+      {
+        "ID": "CUL10C-049",
+        "fields": 11,
+        "values": 14,
+        "numeric_occurrences": 11,
+        "field_values_SHA256": {
+          "tipo": "2b32b7aa859748ffdbfa3287ff0673aefbb38ab3823de1d981776f15ca7dea2d",
+          "credito": "49c8d8182de9c8644b43900494f9d0aa5f0ef9ef61ae9d7b68e98a4eb60adfad",
+          "ingredientes_variantes": "a4187f365a0c126857da6ca6ec742e061d6dec6976926dd4df9841174c2f8e93",
+          "medidas_da_fonte": "2878c38acc8a2193f34c5b555b9fcb1ccf8c355fb2ac473491c4fbdca55e5f41",
+          "metodo_da_fonte": "99475cdc0480033ea1ed690107295f7c1e32a47579b7ad2e03c1a52dda0f7939",
+          "tempo_da_fonte": "e807bf2e123931dc60d239bc36a99500710ed0569830fd2f055e15c65099208b",
+          "temperatura_pressao": "51ee36565f2cfc964a85df272913d78f01c07c8f3bb3c9a538e05c29f325c0e0",
+          "rendimento_da_fonte": "6b982ea326a16bb547633c9fd6102ade7950199792e6f3a1f3afcfb5f0d6297d",
+          "carboidratos": "0d44be5100b8bc3bac744e20b64ef8900c3b09307906eb71ba94a150aeb7fb1b",
+          "limites": "8581c60e0aa8ad901ccc7970da85ba931f361958356a7a8ac1a40e389968cd2d",
+          "proposta_nossa_baixo_carboidrato_nao_testada": "6b54d2fde4cf911e81f7c30a630a3c7a99ffda2b1507507d779577478b620594"
+        }
+      },
+      {
+        "ID": "CUL10C-050",
+        "fields": 11,
+        "values": 13,
+        "numeric_occurrences": 0,
+        "field_values_SHA256": {
+          "tipo": "7250a7aea4be3af78af4864c00b3ea3451fd5a6dfc040aa8de39d7ec9ecd56b0",
+          "credito": "337d11e7a12080df14dc7890b5f26925d0b27625c819824f2a90bb1ccc2630d7",
+          "ingredientes_variantes": "ba87184f1ca304feb0bbbb2f23af33371daf577a50d5a842d91fa085b51154f1",
+          "medidas_da_fonte": "dbdf76348dae44a7ef2ecb2f0efdc3ecdc1f44e96015e7fe96dc59bcb3096cc4",
+          "metodo_da_fonte": "24fb090212376ef772e2bc90b45b193f71398d93f39c6f05d478f7a851976def",
+          "tempo_da_fonte": "ca5e040513206feca35a616d775e0b40440b92fa72e8cd717b90bf06807b848f",
+          "temperatura_pressao": "871244e832bb4cdbda7d3aad4bec5ad08fb46298f5b7b87063244868f26da860",
+          "rendimento_da_fonte": "ca5e040513206feca35a616d775e0b40440b92fa72e8cd717b90bf06807b848f",
+          "carboidratos": "0d44be5100b8bc3bac744e20b64ef8900c3b09307906eb71ba94a150aeb7fb1b",
+          "limites": "3b3d8a7fbd3f68defafc605faaf1008e99d9c720de4dee9ad2f0a872c09252e7",
+          "proposta_nossa_baixo_carboidrato_nao_testada": "6b54d2fde4cf911e81f7c30a630a3c7a99ffda2b1507507d779577478b620594"
+        }
+      },
+      {
+        "ID": "CUL10C-051",
+        "fields": 11,
+        "values": 19,
+        "numeric_occurrences": 9,
+        "field_values_SHA256": {
+          "tipo": "8cd0ff2afc03157cb338119a7c541faea6d782ac9af44bdd7d37100f609d9199",
+          "credito": "3f1703a71a5fde0d3a17b134e5752a81db950acc099619f260c9aa33c8e4286f",
+          "ingredientes_variantes": "b1fa452821d747df661948016c2b6aabd02c2b949f4d622051a1077c2ec32abb",
+          "medidas_da_fonte": "55512e1b467760fdb13176aed15bf27a15308bb50d123749aaf8720a60205500",
+          "metodo_da_fonte": "24fb090212376ef772e2bc90b45b193f71398d93f39c6f05d478f7a851976def",
+          "tempo_da_fonte": "ca5e040513206feca35a616d775e0b40440b92fa72e8cd717b90bf06807b848f",
+          "temperatura_pressao": "871244e832bb4cdbda7d3aad4bec5ad08fb46298f5b7b87063244868f26da860",
+          "rendimento_da_fonte": "ca5e040513206feca35a616d775e0b40440b92fa72e8cd717b90bf06807b848f",
+          "carboidratos": "0d44be5100b8bc3bac744e20b64ef8900c3b09307906eb71ba94a150aeb7fb1b",
+          "limites": "cda138beabea7723b7028df642c0d121bbae81d5c262ea143e69c6b3d0e2cdb1",
+          "proposta_nossa_baixo_carboidrato_nao_testada": "6b54d2fde4cf911e81f7c30a630a3c7a99ffda2b1507507d779577478b620594"
+        }
+      },
+      {
+        "ID": "CUL10C-052",
+        "fields": 11,
+        "values": 20,
+        "numeric_occurrences": 1,
+        "field_values_SHA256": {
+          "tipo": "fffdcda3ace86450904712d99746fcf0893efc4ca8999f0257e5a276c5dcaa0a",
+          "credito": "329363b5d90e562535a3e4a0464740a8fde96ab13383005eb3b2f9ddbffe8f19",
+          "ingredientes_variantes": "03378fef069eecc01aa7f17279a12f57b704a0c56a6774a9d55a7de2fa2157f4",
+          "medidas_da_fonte": "dbdf76348dae44a7ef2ecb2f0efdc3ecdc1f44e96015e7fe96dc59bcb3096cc4",
+          "metodo_da_fonte": "24fb090212376ef772e2bc90b45b193f71398d93f39c6f05d478f7a851976def",
+          "tempo_da_fonte": "ca5e040513206feca35a616d775e0b40440b92fa72e8cd717b90bf06807b848f",
+          "temperatura_pressao": "871244e832bb4cdbda7d3aad4bec5ad08fb46298f5b7b87063244868f26da860",
+          "rendimento_da_fonte": "ca5e040513206feca35a616d775e0b40440b92fa72e8cd717b90bf06807b848f",
+          "carboidratos": "0d44be5100b8bc3bac744e20b64ef8900c3b09307906eb71ba94a150aeb7fb1b",
+          "limites": "8d8f137738a026cef2aa80b590f5ccb62a523a3aa2a02f0ad2a2b1e23561c1cb",
+          "proposta_nossa_baixo_carboidrato_nao_testada": "6b54d2fde4cf911e81f7c30a630a3c7a99ffda2b1507507d779577478b620594"
+        }
+      },
+      {
+        "ID": "CUL10C-053",
+        "fields": 11,
+        "values": 12,
+        "numeric_occurrences": 0,
+        "field_values_SHA256": {
+          "tipo": "37f19b2efd46473302a427c8030da8e2a2d7a9251f803f124f86e5503241a3fe",
+          "credito": "2496c05113490b4482d3082c0d74848d00df1fe855e9759e4cee871792971f72",
+          "ingredientes_variantes": "ef1204a4bfcba4d9d5954b5dc3a4b2f4316b79075bec8f7ecd27749a075ac112",
+          "medidas_da_fonte": "dbdf76348dae44a7ef2ecb2f0efdc3ecdc1f44e96015e7fe96dc59bcb3096cc4",
+          "metodo_da_fonte": "24fb090212376ef772e2bc90b45b193f71398d93f39c6f05d478f7a851976def",
+          "tempo_da_fonte": "ca5e040513206feca35a616d775e0b40440b92fa72e8cd717b90bf06807b848f",
+          "temperatura_pressao": "871244e832bb4cdbda7d3aad4bec5ad08fb46298f5b7b87063244868f26da860",
+          "rendimento_da_fonte": "ca5e040513206feca35a616d775e0b40440b92fa72e8cd717b90bf06807b848f",
+          "carboidratos": "0d44be5100b8bc3bac744e20b64ef8900c3b09307906eb71ba94a150aeb7fb1b",
+          "limites": "8775b08fe6a62189ae58cc292479ea17a49fb2dfcaa59118b0fd6b0339721329",
+          "proposta_nossa_baixo_carboidrato_nao_testada": "6b54d2fde4cf911e81f7c30a630a3c7a99ffda2b1507507d779577478b620594"
+        }
+      },
+      {
+        "ID": "CUL10C-054",
+        "fields": 11,
+        "values": 13,
+        "numeric_occurrences": 0,
+        "field_values_SHA256": {
+          "tipo": "c77fe4518af542c5a34f6ed9d8e38559dbe3a94af4c74a37b02d43d08a49f385",
+          "credito": "329363b5d90e562535a3e4a0464740a8fde96ab13383005eb3b2f9ddbffe8f19",
+          "ingredientes_variantes": "7fd93a6d30edafb8134637518c3db4b54ae913e1f2bce4e63c183b9464485b02",
+          "medidas_da_fonte": "dbdf76348dae44a7ef2ecb2f0efdc3ecdc1f44e96015e7fe96dc59bcb3096cc4",
+          "metodo_da_fonte": "c02db579c1584e429bc8802c39d2cb0e71810fc25ee49660ec8fc03727939aba",
+          "tempo_da_fonte": "ca5e040513206feca35a616d775e0b40440b92fa72e8cd717b90bf06807b848f",
+          "temperatura_pressao": "871244e832bb4cdbda7d3aad4bec5ad08fb46298f5b7b87063244868f26da860",
+          "rendimento_da_fonte": "ca5e040513206feca35a616d775e0b40440b92fa72e8cd717b90bf06807b848f",
+          "carboidratos": "0d44be5100b8bc3bac744e20b64ef8900c3b09307906eb71ba94a150aeb7fb1b",
+          "limites": "bfc2c336a3c533265f1e3c72bb8e06cf17a9478e13985df4e0f16acb8bbf6703",
+          "proposta_nossa_baixo_carboidrato_nao_testada": "6b54d2fde4cf911e81f7c30a630a3c7a99ffda2b1507507d779577478b620594"
+        }
+      },
+      {
+        "ID": "CUL10C-055",
+        "fields": 11,
+        "values": 15,
+        "numeric_occurrences": 2,
+        "field_values_SHA256": {
+          "tipo": "641561aff4724db561e6b253373ce73e03a0f484fc1b0f9a7b39ebd38f1420bb",
+          "credito": "4a3f60847907a06af1b2b552a4902b9ed8a9e66d5a2101a3525650971909278d",
+          "ingredientes_variantes": "84627721c53285702320fd2441bd9b84087c6e8573083fc2205abc1b34524576",
+          "medidas_da_fonte": "dbdf76348dae44a7ef2ecb2f0efdc3ecdc1f44e96015e7fe96dc59bcb3096cc4",
+          "metodo_da_fonte": "004e6f65584ba091e71aba7be8d1a33d0a6f599b82aca776cb252aeb74d30e85",
+          "tempo_da_fonte": "ca5e040513206feca35a616d775e0b40440b92fa72e8cd717b90bf06807b848f",
+          "temperatura_pressao": "871244e832bb4cdbda7d3aad4bec5ad08fb46298f5b7b87063244868f26da860",
+          "rendimento_da_fonte": "ca5e040513206feca35a616d775e0b40440b92fa72e8cd717b90bf06807b848f",
+          "carboidratos": "0d44be5100b8bc3bac744e20b64ef8900c3b09307906eb71ba94a150aeb7fb1b",
+          "limites": "7b91cefe8c3490bd483730fef4b5a50479b0c43685df670e16bf3e15af120a4b",
+          "proposta_nossa_baixo_carboidrato_nao_testada": "6b54d2fde4cf911e81f7c30a630a3c7a99ffda2b1507507d779577478b620594"
+        }
+      },
+      {
+        "ID": "CUL10C-056",
+        "fields": 11,
+        "values": 13,
+        "numeric_occurrences": 0,
+        "field_values_SHA256": {
+          "tipo": "b42b704f9d1fc99c44ea4b0f1004877178c815dbc5398195a2e108c2b52daef3",
+          "credito": "71fbd532a12b087ccd8a7eaf4661a2fcbb9fc80a8850317e814d00fe0a0e290e",
+          "ingredientes_variantes": "80c91a265275b7dbd29980d3d25aeaef608b40d315930ed9532cd3e8c30b1618",
+          "medidas_da_fonte": "dbdf76348dae44a7ef2ecb2f0efdc3ecdc1f44e96015e7fe96dc59bcb3096cc4",
+          "metodo_da_fonte": "2c13b3e4b6ecc09d518b1af40052bd1eb024dbcfed8d94bb73f6e9f7dfcbddd9",
+          "tempo_da_fonte": "ca5e040513206feca35a616d775e0b40440b92fa72e8cd717b90bf06807b848f",
+          "temperatura_pressao": "871244e832bb4cdbda7d3aad4bec5ad08fb46298f5b7b87063244868f26da860",
+          "rendimento_da_fonte": "ca5e040513206feca35a616d775e0b40440b92fa72e8cd717b90bf06807b848f",
+          "carboidratos": "e41eea95e30ed3e6c53ea942283980538a940e3c9364e2e1803dd00cca43fe23",
+          "limites": "e7f5ae4a2ff95aa5851912aec8140424c22f85dc90ef7eef1e14e148ed43c3ca",
+          "proposta_nossa_baixo_carboidrato_nao_testada": "6b54d2fde4cf911e81f7c30a630a3c7a99ffda2b1507507d779577478b620594"
+        }
+      },
+      {
+        "ID": "CUL10C-057",
+        "fields": 11,
+        "values": 14,
+        "numeric_occurrences": 0,
+        "field_values_SHA256": {
+          "tipo": "b42b704f9d1fc99c44ea4b0f1004877178c815dbc5398195a2e108c2b52daef3",
+          "credito": "71fbd532a12b087ccd8a7eaf4661a2fcbb9fc80a8850317e814d00fe0a0e290e",
+          "ingredientes_variantes": "198ffbef0b4d7e35c2bcd5c5078df6a0a66a417933e7510f7c18ea44664a6f18",
+          "medidas_da_fonte": "dbdf76348dae44a7ef2ecb2f0efdc3ecdc1f44e96015e7fe96dc59bcb3096cc4",
+          "metodo_da_fonte": "a693f07943492c467b84af0aec2ac3390a29c82b66c6c2a8ed95f6c57dfbbc6f",
+          "tempo_da_fonte": "ca5e040513206feca35a616d775e0b40440b92fa72e8cd717b90bf06807b848f",
+          "temperatura_pressao": "871244e832bb4cdbda7d3aad4bec5ad08fb46298f5b7b87063244868f26da860",
+          "rendimento_da_fonte": "ca5e040513206feca35a616d775e0b40440b92fa72e8cd717b90bf06807b848f",
+          "carboidratos": "cccb3cf2e7c8d0ba70595e114bd5552af2c0be2573d5d938c919c63139e5c2e3",
+          "limites": "0a6e10861642aca148bc36e1efbbedeb0b17ccf2db707c05834f39fc05011a68",
+          "proposta_nossa_baixo_carboidrato_nao_testada": "6b54d2fde4cf911e81f7c30a630a3c7a99ffda2b1507507d779577478b620594"
+        }
+      },
+      {
+        "ID": "CUL10C-058",
+        "fields": 11,
+        "values": 12,
+        "numeric_occurrences": 3,
+        "field_values_SHA256": {
+          "tipo": "b42b704f9d1fc99c44ea4b0f1004877178c815dbc5398195a2e108c2b52daef3",
+          "credito": "db0f7e66913be3bb31fd5308e740fc036a379d62ae6fa6359bcbba36560841a1",
+          "ingredientes_variantes": "c9ba36a0ad5468a60f9f9cbfe5b532b9fe613454a77f101f6c4519a8bee863d0",
+          "medidas_da_fonte": "dbdf76348dae44a7ef2ecb2f0efdc3ecdc1f44e96015e7fe96dc59bcb3096cc4",
+          "metodo_da_fonte": "24fb090212376ef772e2bc90b45b193f71398d93f39c6f05d478f7a851976def",
+          "tempo_da_fonte": "ca5e040513206feca35a616d775e0b40440b92fa72e8cd717b90bf06807b848f",
+          "temperatura_pressao": "871244e832bb4cdbda7d3aad4bec5ad08fb46298f5b7b87063244868f26da860",
+          "rendimento_da_fonte": "ca5e040513206feca35a616d775e0b40440b92fa72e8cd717b90bf06807b848f",
+          "carboidratos": "0d44be5100b8bc3bac744e20b64ef8900c3b09307906eb71ba94a150aeb7fb1b",
+          "limites": "1ed3a865062960fe185b1a209e027a10f1f4a714dc8001dc7057fe94ef4b5767",
+          "proposta_nossa_baixo_carboidrato_nao_testada": "6b54d2fde4cf911e81f7c30a630a3c7a99ffda2b1507507d779577478b620594"
+        }
+      },
+      {
+        "ID": "CUL10C-059",
+        "fields": 11,
+        "values": 11,
+        "numeric_occurrences": 0,
+        "field_values_SHA256": {
+          "tipo": "2b004779f03a92652187ebbbc18f1d896b6cdc4d6e3037125f3bec669afe71a8",
+          "credito": "214db753adf8e7a3880a348bb8453b3b1b49af4033b971fec2b2a51209d295a0",
+          "ingredientes_variantes": "aa7b587dff73ea416627f19690339d25ec04925ceadde5b05b1d61ab8118d497",
+          "medidas_da_fonte": "dbdf76348dae44a7ef2ecb2f0efdc3ecdc1f44e96015e7fe96dc59bcb3096cc4",
+          "metodo_da_fonte": "24fb090212376ef772e2bc90b45b193f71398d93f39c6f05d478f7a851976def",
+          "tempo_da_fonte": "ca5e040513206feca35a616d775e0b40440b92fa72e8cd717b90bf06807b848f",
+          "temperatura_pressao": "871244e832bb4cdbda7d3aad4bec5ad08fb46298f5b7b87063244868f26da860",
+          "rendimento_da_fonte": "ca5e040513206feca35a616d775e0b40440b92fa72e8cd717b90bf06807b848f",
+          "carboidratos": "0d44be5100b8bc3bac744e20b64ef8900c3b09307906eb71ba94a150aeb7fb1b",
+          "limites": "8354be64ad53a29eaca7d50b972585691328b85f98c418955b4c0f4d424694b5",
+          "proposta_nossa_baixo_carboidrato_nao_testada": "6b54d2fde4cf911e81f7c30a630a3c7a99ffda2b1507507d779577478b620594"
+        }
+      },
+      {
+        "ID": "CUL10C-060",
+        "fields": 11,
+        "values": 12,
+        "numeric_occurrences": 0,
+        "field_values_SHA256": {
+          "tipo": "af55bb41f3499c4b434eb5f5c6425ea860cee154f46b9a0d1df8bf10705f5edb",
+          "credito": "329363b5d90e562535a3e4a0464740a8fde96ab13383005eb3b2f9ddbffe8f19",
+          "ingredientes_variantes": "c20bf62c52866c86c4ec0ae5750254fc1c7566c9356aed74e7b7e32533d9e2a7",
+          "medidas_da_fonte": "dbdf76348dae44a7ef2ecb2f0efdc3ecdc1f44e96015e7fe96dc59bcb3096cc4",
+          "metodo_da_fonte": "24fb090212376ef772e2bc90b45b193f71398d93f39c6f05d478f7a851976def",
+          "tempo_da_fonte": "ca5e040513206feca35a616d775e0b40440b92fa72e8cd717b90bf06807b848f",
+          "temperatura_pressao": "871244e832bb4cdbda7d3aad4bec5ad08fb46298f5b7b87063244868f26da860",
+          "rendimento_da_fonte": "ca5e040513206feca35a616d775e0b40440b92fa72e8cd717b90bf06807b848f",
+          "carboidratos": "0d44be5100b8bc3bac744e20b64ef8900c3b09307906eb71ba94a150aeb7fb1b",
+          "limites": "a7593644aab25430afbb1c1699d62bd7e00557882f43160a25264d721a7de6a6",
+          "proposta_nossa_baixo_carboidrato_nao_testada": "6b54d2fde4cf911e81f7c30a630a3c7a99ffda2b1507507d779577478b620594"
+        }
+      },
+      {
+        "ID": "CUL10C-061",
+        "fields": 11,
+        "values": 14,
+        "numeric_occurrences": 0,
+        "field_values_SHA256": {
+          "tipo": "fe710468a4c66ffcebeec521d347afe9e7a7babea8457ae94ce7ca508d1152c6",
+          "credito": "0b86a143e3f92d132a4b97ff07782269b35ba02a7848691ab13a8d15f1f6aa21",
+          "ingredientes_variantes": "4a03908f551f257dde9afaff5fa0b19466bcb144c5a4f7d70099436ed8fce8a4",
+          "medidas_da_fonte": "dbdf76348dae44a7ef2ecb2f0efdc3ecdc1f44e96015e7fe96dc59bcb3096cc4",
+          "metodo_da_fonte": "24fb090212376ef772e2bc90b45b193f71398d93f39c6f05d478f7a851976def",
+          "tempo_da_fonte": "ca5e040513206feca35a616d775e0b40440b92fa72e8cd717b90bf06807b848f",
+          "temperatura_pressao": "871244e832bb4cdbda7d3aad4bec5ad08fb46298f5b7b87063244868f26da860",
+          "rendimento_da_fonte": "ca5e040513206feca35a616d775e0b40440b92fa72e8cd717b90bf06807b848f",
+          "carboidratos": "0d44be5100b8bc3bac744e20b64ef8900c3b09307906eb71ba94a150aeb7fb1b",
+          "limites": "cf22241b4596cd0a74b7ebe7ed3969e8c9b973816f4794ccf5f7ad50fb5f573c",
+          "proposta_nossa_baixo_carboidrato_nao_testada": "6b54d2fde4cf911e81f7c30a630a3c7a99ffda2b1507507d779577478b620594"
+        }
+      },
+      {
+        "ID": "CUL10C-062",
+        "fields": 11,
+        "values": 18,
+        "numeric_occurrences": 26,
+        "field_values_SHA256": {
+          "tipo": "c58930e7a21d83e70c8c8dd9ce86bd8aca23de85b136172eae61f3ee998997ba",
+          "credito": "92d93d1656d758fba721858512bed1793e71ece18859c1d4181fcc1e08b778b0",
+          "ingredientes_variantes": "2c5be52d064fac06c1f75ed3c2f668861625060c4eadad102aaf142efcaa0039",
+          "medidas_da_fonte": "ee02077ea204707eef214cc2603c4779bd8b8b2cd2a85aba8c667a578d72ff44",
+          "metodo_da_fonte": "24fb090212376ef772e2bc90b45b193f71398d93f39c6f05d478f7a851976def",
+          "tempo_da_fonte": "ca5e040513206feca35a616d775e0b40440b92fa72e8cd717b90bf06807b848f",
+          "temperatura_pressao": "871244e832bb4cdbda7d3aad4bec5ad08fb46298f5b7b87063244868f26da860",
+          "rendimento_da_fonte": "baa79af07a9774a63febc4f125e8850f1717297ac6a03096a58fecca4670e607",
+          "carboidratos": "0d44be5100b8bc3bac744e20b64ef8900c3b09307906eb71ba94a150aeb7fb1b",
+          "limites": "4b33b58357730b8f7e5a453912e18a33cb8171cca1fdcfa12f6acea7d4fbf907",
+          "proposta_nossa_baixo_carboidrato_nao_testada": "6b54d2fde4cf911e81f7c30a630a3c7a99ffda2b1507507d779577478b620594"
+        }
+      },
+      {
+        "ID": "CUL10C-063",
+        "fields": 11,
+        "values": 12,
+        "numeric_occurrences": 0,
+        "field_values_SHA256": {
+          "tipo": "b42b704f9d1fc99c44ea4b0f1004877178c815dbc5398195a2e108c2b52daef3",
+          "credito": "4703e12656dbbc0e07d94d056ad20bd79643b3b1b30cafb247df4c23d6dafbfc",
+          "ingredientes_variantes": "70a0c8bf0b3a8b3c226e3ea98f4701f5f7fd547547c6ce825d09556e5136452f",
+          "medidas_da_fonte": "dbdf76348dae44a7ef2ecb2f0efdc3ecdc1f44e96015e7fe96dc59bcb3096cc4",
+          "metodo_da_fonte": "24fb090212376ef772e2bc90b45b193f71398d93f39c6f05d478f7a851976def",
+          "tempo_da_fonte": "ca5e040513206feca35a616d775e0b40440b92fa72e8cd717b90bf06807b848f",
+          "temperatura_pressao": "871244e832bb4cdbda7d3aad4bec5ad08fb46298f5b7b87063244868f26da860",
+          "rendimento_da_fonte": "ca5e040513206feca35a616d775e0b40440b92fa72e8cd717b90bf06807b848f",
+          "carboidratos": "0d44be5100b8bc3bac744e20b64ef8900c3b09307906eb71ba94a150aeb7fb1b",
+          "limites": "afc16a6b4fbed793d79520ef0f7423bf65a4db20a067aca0e1dba752227a44a2",
+          "proposta_nossa_baixo_carboidrato_nao_testada": "6b54d2fde4cf911e81f7c30a630a3c7a99ffda2b1507507d779577478b620594"
+        }
+      },
+      {
+        "ID": "CUL10C-064",
+        "fields": 11,
+        "values": 15,
+        "numeric_occurrences": 0,
+        "field_values_SHA256": {
+          "tipo": "b42b704f9d1fc99c44ea4b0f1004877178c815dbc5398195a2e108c2b52daef3",
+          "credito": "4703e12656dbbc0e07d94d056ad20bd79643b3b1b30cafb247df4c23d6dafbfc",
+          "ingredientes_variantes": "b1dfee20cc71410da499f3e294aeaf6b699e21ccc61c0104b3756416968fdfd3",
+          "medidas_da_fonte": "dbdf76348dae44a7ef2ecb2f0efdc3ecdc1f44e96015e7fe96dc59bcb3096cc4",
+          "metodo_da_fonte": "24fb090212376ef772e2bc90b45b193f71398d93f39c6f05d478f7a851976def",
+          "tempo_da_fonte": "ca5e040513206feca35a616d775e0b40440b92fa72e8cd717b90bf06807b848f",
+          "temperatura_pressao": "871244e832bb4cdbda7d3aad4bec5ad08fb46298f5b7b87063244868f26da860",
+          "rendimento_da_fonte": "ca5e040513206feca35a616d775e0b40440b92fa72e8cd717b90bf06807b848f",
+          "carboidratos": "9c7216a6e615c4e5a014be90cce4fdb713e3f2e0aa3d270204734247cfd0e66b",
+          "limites": "dde82199bc856c60b6d66cefc489dd731e5ca64cced2007be61c7473e19e6ec4",
+          "proposta_nossa_baixo_carboidrato_nao_testada": "6b54d2fde4cf911e81f7c30a630a3c7a99ffda2b1507507d779577478b620594"
+        }
+      },
+      {
+        "ID": "CUL10C-065",
+        "fields": 11,
+        "values": 15,
+        "numeric_occurrences": 0,
+        "field_values_SHA256": {
+          "tipo": "29d6dcc8cfa95365f79f58d42fd926cd36c1ce184e51e02107ff8b42cea325a9",
+          "credito": "4703e12656dbbc0e07d94d056ad20bd79643b3b1b30cafb247df4c23d6dafbfc",
+          "ingredientes_variantes": "bc6fd7583c138d162e72ac2f2ef67430f8d92269365245c695e7c27ec5cfef33",
+          "medidas_da_fonte": "dbdf76348dae44a7ef2ecb2f0efdc3ecdc1f44e96015e7fe96dc59bcb3096cc4",
+          "metodo_da_fonte": "71f4802a43c9fd938a6108e2a5044b77b9665072d8c3497f694d5b5d452e4a0d",
+          "tempo_da_fonte": "ca5e040513206feca35a616d775e0b40440b92fa72e8cd717b90bf06807b848f",
+          "temperatura_pressao": "871244e832bb4cdbda7d3aad4bec5ad08fb46298f5b7b87063244868f26da860",
+          "rendimento_da_fonte": "ca5e040513206feca35a616d775e0b40440b92fa72e8cd717b90bf06807b848f",
+          "carboidratos": "a690a373ff62f3165b4b21d9085acb74f930bcf70ea9dcebf998a7e40452e1dc",
+          "limites": "88fa2af5bb6209818e47857bfea7b00dba901968e3dd026d76a4d2d7f313ab14",
+          "proposta_nossa_baixo_carboidrato_nao_testada": "7844f13749595e843c14aad98f1e48477a6ec00d42a7ecee416ae20b14f26fed"
+        }
+      },
+      {
+        "ID": "CUL10C-066",
+        "fields": 11,
+        "values": 14,
+        "numeric_occurrences": 0,
+        "field_values_SHA256": {
+          "tipo": "b42b704f9d1fc99c44ea4b0f1004877178c815dbc5398195a2e108c2b52daef3",
+          "credito": "4703e12656dbbc0e07d94d056ad20bd79643b3b1b30cafb247df4c23d6dafbfc",
+          "ingredientes_variantes": "eb17b7e607cb970451dc8bed30b9a8fc0d92189a60628b2b124ec3ae41a6b637",
+          "medidas_da_fonte": "dbdf76348dae44a7ef2ecb2f0efdc3ecdc1f44e96015e7fe96dc59bcb3096cc4",
+          "metodo_da_fonte": "24fb090212376ef772e2bc90b45b193f71398d93f39c6f05d478f7a851976def",
+          "tempo_da_fonte": "ca5e040513206feca35a616d775e0b40440b92fa72e8cd717b90bf06807b848f",
+          "temperatura_pressao": "871244e832bb4cdbda7d3aad4bec5ad08fb46298f5b7b87063244868f26da860",
+          "rendimento_da_fonte": "ca5e040513206feca35a616d775e0b40440b92fa72e8cd717b90bf06807b848f",
+          "carboidratos": "6171a1c65cf558f31e4fedb9bc337c91e35455f5027a8d002836785e66debf65",
+          "limites": "857c692569815a55835049c5a98962f6b3b87a1ee5da18fd4fb8a91cb0d31df9",
+          "proposta_nossa_baixo_carboidrato_nao_testada": "6b54d2fde4cf911e81f7c30a630a3c7a99ffda2b1507507d779577478b620594"
+        }
+      },
+      {
+        "ID": "CUL10C-067",
+        "fields": 11,
+        "values": 14,
+        "numeric_occurrences": 0,
+        "field_values_SHA256": {
+          "tipo": "b2d3b2982554b29af0f253aeaea136eed3efb68cdc764f3dc56f653873dc2f40",
+          "credito": "329363b5d90e562535a3e4a0464740a8fde96ab13383005eb3b2f9ddbffe8f19",
+          "ingredientes_variantes": "415b34442f1bd05efc582dd2f3e347a4f05a194ae18b58ad98e79322d07acc28",
+          "medidas_da_fonte": "dbdf76348dae44a7ef2ecb2f0efdc3ecdc1f44e96015e7fe96dc59bcb3096cc4",
+          "metodo_da_fonte": "24fb090212376ef772e2bc90b45b193f71398d93f39c6f05d478f7a851976def",
+          "tempo_da_fonte": "ca5e040513206feca35a616d775e0b40440b92fa72e8cd717b90bf06807b848f",
+          "temperatura_pressao": "871244e832bb4cdbda7d3aad4bec5ad08fb46298f5b7b87063244868f26da860",
+          "rendimento_da_fonte": "ca5e040513206feca35a616d775e0b40440b92fa72e8cd717b90bf06807b848f",
+          "carboidratos": "0d44be5100b8bc3bac744e20b64ef8900c3b09307906eb71ba94a150aeb7fb1b",
+          "limites": "4e97fed6529518a0ec3960a7874fa36d105acbb5d3db00c400a8a015e13c3824",
+          "proposta_nossa_baixo_carboidrato_nao_testada": "6b54d2fde4cf911e81f7c30a630a3c7a99ffda2b1507507d779577478b620594"
+        }
+      },
+      {
+        "ID": "CUL10C-068",
+        "fields": 11,
+        "values": 15,
+        "numeric_occurrences": 3,
+        "field_values_SHA256": {
+          "tipo": "92bf6aa2e91e183e77c1aefc148b5c4458722f88f5bb38cc464b0e6d50653804",
+          "credito": "329363b5d90e562535a3e4a0464740a8fde96ab13383005eb3b2f9ddbffe8f19",
+          "ingredientes_variantes": "a74b4b4086362456ef5a8e582aec9d13c06e10a8a80c41d2db1c2533ea90b889",
+          "medidas_da_fonte": "dbdf76348dae44a7ef2ecb2f0efdc3ecdc1f44e96015e7fe96dc59bcb3096cc4",
+          "metodo_da_fonte": "24fb090212376ef772e2bc90b45b193f71398d93f39c6f05d478f7a851976def",
+          "tempo_da_fonte": "ca5e040513206feca35a616d775e0b40440b92fa72e8cd717b90bf06807b848f",
+          "temperatura_pressao": "871244e832bb4cdbda7d3aad4bec5ad08fb46298f5b7b87063244868f26da860",
+          "rendimento_da_fonte": "ca5e040513206feca35a616d775e0b40440b92fa72e8cd717b90bf06807b848f",
+          "carboidratos": "0d44be5100b8bc3bac744e20b64ef8900c3b09307906eb71ba94a150aeb7fb1b",
+          "limites": "fa98a01602720f879433a3531f5a6b4e83bb7dd21d28d26a38a04e924e1212c5",
+          "proposta_nossa_baixo_carboidrato_nao_testada": "6b54d2fde4cf911e81f7c30a630a3c7a99ffda2b1507507d779577478b620594"
+        }
+      },
+      {
+        "ID": "CUL10C-069",
+        "fields": 11,
+        "values": 11,
+        "numeric_occurrences": 3,
+        "field_values_SHA256": {
+          "tipo": "7fea41319228ff8f454165671d9ab6baf342054bce5383152c36877fa7c45736",
+          "credito": "329363b5d90e562535a3e4a0464740a8fde96ab13383005eb3b2f9ddbffe8f19",
+          "ingredientes_variantes": "a4187f365a0c126857da6ca6ec742e061d6dec6976926dd4df9841174c2f8e93",
+          "medidas_da_fonte": "dbdf76348dae44a7ef2ecb2f0efdc3ecdc1f44e96015e7fe96dc59bcb3096cc4",
+          "metodo_da_fonte": "24fb090212376ef772e2bc90b45b193f71398d93f39c6f05d478f7a851976def",
+          "tempo_da_fonte": "ca5e040513206feca35a616d775e0b40440b92fa72e8cd717b90bf06807b848f",
+          "temperatura_pressao": "871244e832bb4cdbda7d3aad4bec5ad08fb46298f5b7b87063244868f26da860",
+          "rendimento_da_fonte": "ca5e040513206feca35a616d775e0b40440b92fa72e8cd717b90bf06807b848f",
+          "carboidratos": "0d44be5100b8bc3bac744e20b64ef8900c3b09307906eb71ba94a150aeb7fb1b",
+          "limites": "c86ca32b9d2b61580652993e07c420c0351ec23b1f0cd4049a9a04482e887e2a",
+          "proposta_nossa_baixo_carboidrato_nao_testada": "6b54d2fde4cf911e81f7c30a630a3c7a99ffda2b1507507d779577478b620594"
+        }
+      }
+    ],
+    "original_correspondence_snapshot": {
+      "data": "2026-12-08",
+      "fichas": 69,
+      "campos_renderizados": 759,
+      "valores_renderizados": 1101,
+      "ocorrencias_numericas_valores": 109,
+      "rows": [
+        {
+          "ID": "CUL10C-001",
+          "campos": 11,
+          "valores": 11,
+          "ocorrencias_numericas_valores": 0,
+          "todos_valores_JSON_presentes_MD": true,
+          "alcance": "Correspondência literal de campos e unidades, não demonstra completude de extração do original"
+        },
+        {
+          "ID": "CUL10C-002",
+          "campos": 11,
+          "valores": 11,
+          "ocorrencias_numericas_valores": 1,
+          "todos_valores_JSON_presentes_MD": true,
+          "alcance": "Correspondência literal de campos e unidades, não demonstra completude de extração do original"
+        },
+        {
+          "ID": "CUL10C-003",
+          "campos": 11,
+          "valores": 11,
+          "ocorrencias_numericas_valores": 0,
+          "todos_valores_JSON_presentes_MD": true,
+          "alcance": "Correspondência literal de campos e unidades, não demonstra completude de extração do original"
+        },
+        {
+          "ID": "CUL10C-004",
+          "campos": 11,
+          "valores": 11,
+          "ocorrencias_numericas_valores": 1,
+          "todos_valores_JSON_presentes_MD": true,
+          "alcance": "Correspondência literal de campos e unidades, não demonstra completude de extração do original"
+        },
+        {
+          "ID": "CUL10C-005",
+          "campos": 11,
+          "valores": 11,
+          "ocorrencias_numericas_valores": 0,
+          "todos_valores_JSON_presentes_MD": true,
+          "alcance": "Correspondência literal de campos e unidades, não demonstra completude de extração do original"
+        },
+        {
+          "ID": "CUL10C-006",
+          "campos": 11,
+          "valores": 11,
+          "ocorrencias_numericas_valores": 1,
+          "todos_valores_JSON_presentes_MD": true,
+          "alcance": "Correspondência literal de campos e unidades, não demonstra completude de extração do original"
+        },
+        {
+          "ID": "CUL10C-007",
+          "campos": 11,
+          "valores": 11,
+          "ocorrencias_numericas_valores": 0,
+          "todos_valores_JSON_presentes_MD": true,
+          "alcance": "Correspondência literal de campos e unidades, não demonstra completude de extração do original"
+        },
+        {
+          "ID": "CUL10C-008",
+          "campos": 11,
+          "valores": 11,
+          "ocorrencias_numericas_valores": 1,
+          "todos_valores_JSON_presentes_MD": true,
+          "alcance": "Correspondência literal de campos e unidades, não demonstra completude de extração do original"
+        },
+        {
+          "ID": "CUL10C-009",
+          "campos": 11,
+          "valores": 11,
+          "ocorrencias_numericas_valores": 0,
+          "todos_valores_JSON_presentes_MD": true,
+          "alcance": "Correspondência literal de campos e unidades, não demonstra completude de extração do original"
+        },
+        {
+          "ID": "CUL10C-010",
+          "campos": 11,
+          "valores": 40,
+          "ocorrencias_numericas_valores": 0,
+          "todos_valores_JSON_presentes_MD": true,
+          "alcance": "Correspondência literal de campos e unidades, não demonstra completude de extração do original"
+        },
+        {
+          "ID": "CUL10C-011",
+          "campos": 11,
+          "valores": 47,
+          "ocorrencias_numericas_valores": 0,
+          "todos_valores_JSON_presentes_MD": true,
+          "alcance": "Correspondência literal de campos e unidades, não demonstra completude de extração do original"
+        },
+        {
+          "ID": "CUL10C-012",
+          "campos": 11,
+          "valores": 51,
+          "ocorrencias_numericas_valores": 0,
+          "todos_valores_JSON_presentes_MD": true,
+          "alcance": "Correspondência literal de campos e unidades, não demonstra completude de extração do original"
+        },
+        {
+          "ID": "CUL10C-013",
+          "campos": 11,
+          "valores": 51,
+          "ocorrencias_numericas_valores": 0,
+          "todos_valores_JSON_presentes_MD": true,
+          "alcance": "Correspondência literal de campos e unidades, não demonstra completude de extração do original"
+        },
+        {
+          "ID": "CUL10C-014",
+          "campos": 11,
+          "valores": 17,
+          "ocorrencias_numericas_valores": 0,
+          "todos_valores_JSON_presentes_MD": true,
+          "alcance": "Correspondência literal de campos e unidades, não demonstra completude de extração do original"
+        },
+        {
+          "ID": "CUL10C-015",
+          "campos": 11,
+          "valores": 18,
+          "ocorrencias_numericas_valores": 0,
+          "todos_valores_JSON_presentes_MD": true,
+          "alcance": "Correspondência literal de campos e unidades, não demonstra completude de extração do original"
+        },
+        {
+          "ID": "CUL10C-016",
+          "campos": 11,
+          "valores": 18,
+          "ocorrencias_numericas_valores": 0,
+          "todos_valores_JSON_presentes_MD": true,
+          "alcance": "Correspondência literal de campos e unidades, não demonstra completude de extração do original"
+        },
+        {
+          "ID": "CUL10C-017",
+          "campos": 11,
+          "valores": 18,
+          "ocorrencias_numericas_valores": 0,
+          "todos_valores_JSON_presentes_MD": true,
+          "alcance": "Correspondência literal de campos e unidades, não demonstra completude de extração do original"
+        },
+        {
+          "ID": "CUL10C-018",
+          "campos": 11,
+          "valores": 15,
+          "ocorrencias_numericas_valores": 0,
+          "todos_valores_JSON_presentes_MD": true,
+          "alcance": "Correspondência literal de campos e unidades, não demonstra completude de extração do original"
+        },
+        {
+          "ID": "CUL10C-019",
+          "campos": 11,
+          "valores": 15,
+          "ocorrencias_numericas_valores": 0,
+          "todos_valores_JSON_presentes_MD": true,
+          "alcance": "Correspondência literal de campos e unidades, não demonstra completude de extração do original"
+        },
+        {
+          "ID": "CUL10C-020",
+          "campos": 11,
+          "valores": 15,
+          "ocorrencias_numericas_valores": 0,
+          "todos_valores_JSON_presentes_MD": true,
+          "alcance": "Correspondência literal de campos e unidades, não demonstra completude de extração do original"
+        },
+        {
+          "ID": "CUL10C-021",
+          "campos": 11,
+          "valores": 15,
+          "ocorrencias_numericas_valores": 0,
+          "todos_valores_JSON_presentes_MD": true,
+          "alcance": "Correspondência literal de campos e unidades, não demonstra completude de extração do original"
+        },
+        {
+          "ID": "CUL10C-022",
+          "campos": 11,
+          "valores": 12,
+          "ocorrencias_numericas_valores": 2,
+          "todos_valores_JSON_presentes_MD": true,
+          "alcance": "Correspondência literal de campos e unidades, não demonstra completude de extração do original"
+        },
+        {
+          "ID": "CUL10C-023",
+          "campos": 11,
+          "valores": 12,
+          "ocorrencias_numericas_valores": 2,
+          "todos_valores_JSON_presentes_MD": true,
+          "alcance": "Correspondência literal de campos e unidades, não demonstra completude de extração do original"
+        },
+        {
+          "ID": "CUL10C-024",
+          "campos": 11,
+          "valores": 13,
+          "ocorrencias_numericas_valores": 2,
+          "todos_valores_JSON_presentes_MD": true,
+          "alcance": "Correspondência literal de campos e unidades, não demonstra completude de extração do original"
+        },
+        {
+          "ID": "CUL10C-025",
+          "campos": 11,
+          "valores": 13,
+          "ocorrencias_numericas_valores": 2,
+          "todos_valores_JSON_presentes_MD": true,
+          "alcance": "Correspondência literal de campos e unidades, não demonstra completude de extração do original"
+        },
+        {
+          "ID": "CUL10C-026",
+          "campos": 11,
+          "valores": 20,
+          "ocorrencias_numericas_valores": 4,
+          "todos_valores_JSON_presentes_MD": true,
+          "alcance": "Correspondência literal de campos e unidades, não demonstra completude de extração do original"
+        },
+        {
+          "ID": "CUL10C-027",
+          "campos": 11,
+          "valores": 20,
+          "ocorrencias_numericas_valores": 4,
+          "todos_valores_JSON_presentes_MD": true,
+          "alcance": "Correspondência literal de campos e unidades, não demonstra completude de extração do original"
+        },
+        {
+          "ID": "CUL10C-028",
+          "campos": 11,
+          "valores": 21,
+          "ocorrencias_numericas_valores": 5,
+          "todos_valores_JSON_presentes_MD": true,
+          "alcance": "Correspondência literal de campos e unidades, não demonstra completude de extração do original"
+        },
+        {
+          "ID": "CUL10C-029",
+          "campos": 11,
+          "valores": 21,
+          "ocorrencias_numericas_valores": 5,
+          "todos_valores_JSON_presentes_MD": true,
+          "alcance": "Correspondência literal de campos e unidades, não demonstra completude de extração do original"
+        },
+        {
+          "ID": "CUL10C-030",
+          "campos": 11,
+          "valores": 12,
+          "ocorrencias_numericas_valores": 0,
+          "todos_valores_JSON_presentes_MD": true,
+          "alcance": "Correspondência literal de campos e unidades, não demonstra completude de extração do original"
+        },
+        {
+          "ID": "CUL10C-031",
+          "campos": 11,
+          "valores": 12,
+          "ocorrencias_numericas_valores": 0,
+          "todos_valores_JSON_presentes_MD": true,
+          "alcance": "Correspondência literal de campos e unidades, não demonstra completude de extração do original"
+        },
+        {
+          "ID": "CUL10C-032",
+          "campos": 11,
+          "valores": 13,
+          "ocorrencias_numericas_valores": 0,
+          "todos_valores_JSON_presentes_MD": true,
+          "alcance": "Correspondência literal de campos e unidades, não demonstra completude de extração do original"
+        },
+        {
+          "ID": "CUL10C-033",
+          "campos": 11,
+          "valores": 12,
+          "ocorrencias_numericas_valores": 2,
+          "todos_valores_JSON_presentes_MD": true,
+          "alcance": "Correspondência literal de campos e unidades, não demonstra completude de extração do original"
+        },
+        {
+          "ID": "CUL10C-034",
+          "campos": 11,
+          "valores": 13,
+          "ocorrencias_numericas_valores": 1,
+          "todos_valores_JSON_presentes_MD": true,
+          "alcance": "Correspondência literal de campos e unidades, não demonstra completude de extração do original"
+        },
+        {
+          "ID": "CUL10C-035",
+          "campos": 11,
+          "valores": 15,
+          "ocorrencias_numericas_valores": 0,
+          "todos_valores_JSON_presentes_MD": true,
+          "alcance": "Correspondência literal de campos e unidades, não demonstra completude de extração do original"
+        },
+        {
+          "ID": "CUL10C-036",
+          "campos": 11,
+          "valores": 11,
+          "ocorrencias_numericas_valores": 0,
+          "todos_valores_JSON_presentes_MD": true,
+          "alcance": "Correspondência literal de campos e unidades, não demonstra completude de extração do original"
+        },
+        {
+          "ID": "CUL10C-037",
+          "campos": 11,
+          "valores": 13,
+          "ocorrencias_numericas_valores": 3,
+          "todos_valores_JSON_presentes_MD": true,
+          "alcance": "Correspondência literal de campos e unidades, não demonstra completude de extração do original"
+        },
+        {
+          "ID": "CUL10C-038",
+          "campos": 11,
+          "valores": 14,
+          "ocorrencias_numericas_valores": 2,
+          "todos_valores_JSON_presentes_MD": true,
+          "alcance": "Correspondência literal de campos e unidades, não demonstra completude de extração do original"
+        },
+        {
+          "ID": "CUL10C-039",
+          "campos": 11,
+          "valores": 12,
+          "ocorrencias_numericas_valores": 0,
+          "todos_valores_JSON_presentes_MD": true,
+          "alcance": "Correspondência literal de campos e unidades, não demonstra completude de extração do original"
+        },
+        {
+          "ID": "CUL10C-040",
+          "campos": 11,
+          "valores": 14,
+          "ocorrencias_numericas_valores": 0,
+          "todos_valores_JSON_presentes_MD": true,
+          "alcance": "Correspondência literal de campos e unidades, não demonstra completude de extração do original"
+        },
+        {
+          "ID": "CUL10C-041",
+          "campos": 11,
+          "valores": 11,
+          "ocorrencias_numericas_valores": 0,
+          "todos_valores_JSON_presentes_MD": true,
+          "alcance": "Correspondência literal de campos e unidades, não demonstra completude de extração do original"
+        },
+        {
+          "ID": "CUL10C-042",
+          "campos": 11,
+          "valores": 12,
+          "ocorrencias_numericas_valores": 0,
+          "todos_valores_JSON_presentes_MD": true,
+          "alcance": "Correspondência literal de campos e unidades, não demonstra completude de extração do original"
+        },
+        {
+          "ID": "CUL10C-043",
+          "campos": 11,
+          "valores": 12,
+          "ocorrencias_numericas_valores": 0,
+          "todos_valores_JSON_presentes_MD": true,
+          "alcance": "Correspondência literal de campos e unidades, não demonstra completude de extração do original"
+        },
+        {
+          "ID": "CUL10C-044",
+          "campos": 11,
+          "valores": 13,
+          "ocorrencias_numericas_valores": 1,
+          "todos_valores_JSON_presentes_MD": true,
+          "alcance": "Correspondência literal de campos e unidades, não demonstra completude de extração do original"
+        },
+        {
+          "ID": "CUL10C-045",
+          "campos": 11,
+          "valores": 18,
+          "ocorrencias_numericas_valores": 0,
+          "todos_valores_JSON_presentes_MD": true,
+          "alcance": "Correspondência literal de campos e unidades, não demonstra completude de extração do original"
+        },
+        {
+          "ID": "CUL10C-046",
+          "campos": 11,
+          "valores": 14,
+          "ocorrencias_numericas_valores": 0,
+          "todos_valores_JSON_presentes_MD": true,
+          "alcance": "Correspondência literal de campos e unidades, não demonstra completude de extração do original"
+        },
+        {
+          "ID": "CUL10C-047",
+          "campos": 11,
+          "valores": 15,
+          "ocorrencias_numericas_valores": 0,
+          "todos_valores_JSON_presentes_MD": true,
+          "alcance": "Correspondência literal de campos e unidades, não demonstra completude de extração do original"
+        },
+        {
+          "ID": "CUL10C-048",
+          "campos": 11,
+          "valores": 18,
+          "ocorrencias_numericas_valores": 12,
+          "todos_valores_JSON_presentes_MD": true,
+          "alcance": "Correspondência literal de campos e unidades, não demonstra completude de extração do original"
+        },
+        {
+          "ID": "CUL10C-049",
+          "campos": 11,
+          "valores": 14,
+          "ocorrencias_numericas_valores": 11,
+          "todos_valores_JSON_presentes_MD": true,
+          "alcance": "Correspondência literal de campos e unidades, não demonstra completude de extração do original"
+        },
+        {
+          "ID": "CUL10C-050",
+          "campos": 11,
+          "valores": 13,
+          "ocorrencias_numericas_valores": 0,
+          "todos_valores_JSON_presentes_MD": true,
+          "alcance": "Correspondência literal de campos e unidades, não demonstra completude de extração do original"
+        },
+        {
+          "ID": "CUL10C-051",
+          "campos": 11,
+          "valores": 19,
+          "ocorrencias_numericas_valores": 9,
+          "todos_valores_JSON_presentes_MD": true,
+          "alcance": "Correspondência literal de campos e unidades, não demonstra completude de extração do original"
+        },
+        {
+          "ID": "CUL10C-052",
+          "campos": 11,
+          "valores": 20,
+          "ocorrencias_numericas_valores": 1,
+          "todos_valores_JSON_presentes_MD": true,
+          "alcance": "Correspondência literal de campos e unidades, não demonstra completude de extração do original"
+        },
+        {
+          "ID": "CUL10C-053",
+          "campos": 11,
+          "valores": 12,
+          "ocorrencias_numericas_valores": 0,
+          "todos_valores_JSON_presentes_MD": true,
+          "alcance": "Correspondência literal de campos e unidades, não demonstra completude de extração do original"
+        },
+        {
+          "ID": "CUL10C-054",
+          "campos": 11,
+          "valores": 13,
+          "ocorrencias_numericas_valores": 0,
+          "todos_valores_JSON_presentes_MD": true,
+          "alcance": "Correspondência literal de campos e unidades, não demonstra completude de extração do original"
+        },
+        {
+          "ID": "CUL10C-055",
+          "campos": 11,
+          "valores": 15,
+          "ocorrencias_numericas_valores": 2,
+          "todos_valores_JSON_presentes_MD": true,
+          "alcance": "Correspondência literal de campos e unidades, não demonstra completude de extração do original"
+        },
+        {
+          "ID": "CUL10C-056",
+          "campos": 11,
+          "valores": 13,
+          "ocorrencias_numericas_valores": 0,
+          "todos_valores_JSON_presentes_MD": true,
+          "alcance": "Correspondência literal de campos e unidades, não demonstra completude de extração do original"
+        },
+        {
+          "ID": "CUL10C-057",
+          "campos": 11,
+          "valores": 14,
+          "ocorrencias_numericas_valores": 0,
+          "todos_valores_JSON_presentes_MD": true,
+          "alcance": "Correspondência literal de campos e unidades, não demonstra completude de extração do original"
+        },
+        {
+          "ID": "CUL10C-058",
+          "campos": 11,
+          "valores": 12,
+          "ocorrencias_numericas_valores": 3,
+          "todos_valores_JSON_presentes_MD": true,
+          "alcance": "Correspondência literal de campos e unidades, não demonstra completude de extração do original"
+        },
+        {
+          "ID": "CUL10C-059",
+          "campos": 11,
+          "valores": 11,
+          "ocorrencias_numericas_valores": 0,
+          "todos_valores_JSON_presentes_MD": true,
+          "alcance": "Correspondência literal de campos e unidades, não demonstra completude de extração do original"
+        },
+        {
+          "ID": "CUL10C-060",
+          "campos": 11,
+          "valores": 12,
+          "ocorrencias_numericas_valores": 0,
+          "todos_valores_JSON_presentes_MD": true,
+          "alcance": "Correspondência literal de campos e unidades, não demonstra completude de extração do original"
+        },
+        {
+          "ID": "CUL10C-061",
+          "campos": 11,
+          "valores": 14,
+          "ocorrencias_numericas_valores": 0,
+          "todos_valores_JSON_presentes_MD": true,
+          "alcance": "Correspondência literal de campos e unidades, não demonstra completude de extração do original"
+        },
+        {
+          "ID": "CUL10C-062",
+          "campos": 11,
+          "valores": 18,
+          "ocorrencias_numericas_valores": 26,
+          "todos_valores_JSON_presentes_MD": true,
+          "alcance": "Correspondência literal de campos e unidades, não demonstra completude de extração do original"
+        },
+        {
+          "ID": "CUL10C-063",
+          "campos": 11,
+          "valores": 12,
+          "ocorrencias_numericas_valores": 0,
+          "todos_valores_JSON_presentes_MD": true,
+          "alcance": "Correspondência literal de campos e unidades, não demonstra completude de extração do original"
+        },
+        {
+          "ID": "CUL10C-064",
+          "campos": 11,
+          "valores": 15,
+          "ocorrencias_numericas_valores": 0,
+          "todos_valores_JSON_presentes_MD": true,
+          "alcance": "Correspondência literal de campos e unidades, não demonstra completude de extração do original"
+        },
+        {
+          "ID": "CUL10C-065",
+          "campos": 11,
+          "valores": 15,
+          "ocorrencias_numericas_valores": 0,
+          "todos_valores_JSON_presentes_MD": true,
+          "alcance": "Correspondência literal de campos e unidades, não demonstra completude de extração do original"
+        },
+        {
+          "ID": "CUL10C-066",
+          "campos": 11,
+          "valores": 14,
+          "ocorrencias_numericas_valores": 0,
+          "todos_valores_JSON_presentes_MD": true,
+          "alcance": "Correspondência literal de campos e unidades, não demonstra completude de extração do original"
+        },
+        {
+          "ID": "CUL10C-067",
+          "campos": 11,
+          "valores": 14,
+          "ocorrencias_numericas_valores": 0,
+          "todos_valores_JSON_presentes_MD": true,
+          "alcance": "Correspondência literal de campos e unidades, não demonstra completude de extração do original"
+        },
+        {
+          "ID": "CUL10C-068",
+          "campos": 11,
+          "valores": 15,
+          "ocorrencias_numericas_valores": 3,
+          "todos_valores_JSON_presentes_MD": true,
+          "alcance": "Correspondência literal de campos e unidades, não demonstra completude de extração do original"
+        },
+        {
+          "ID": "CUL10C-069",
+          "campos": 11,
+          "valores": 11,
+          "ocorrencias_numericas_valores": 3,
+          "todos_valores_JSON_presentes_MD": true,
+          "alcance": "Correspondência literal de campos e unidades, não demonstra completude de extração do original"
+        }
+      ],
+      "JSON_SHA256": "272a6d99f6935c899e1be5a23f7e8dc7a044cb4feed9681d29b4d9860b5d16e8",
+      "MD_SHA256": "8fef36ebd0e07a65f3d796d740cf1cbf1c33192a137415ba4d93ba20d5ef0fe8",
+      "source_QA_SHA256": "0dcd779af20d07a08812ce8e94fd4dbedc6fb49359f9eb19f8680104b49a2277",
+      "limite": "Correspondência literal JSON↔MD e suas unidades, não prova independente de completude do original. Revisão dos blocos originais separada; correção activates documentada antes do congelamento."
+    },
+    "root_original_focal_pages": 9,
+    "root_original_focal_lines": 453,
+    "root_whole_visual_pages": 8,
+    "root_focal_magnifications": 1,
+    "root_whole749reread": false,
+    "root_whole2600MD_reread": false,
+    "source_all749_text_visual_reader": "C agent",
+    "independent_whole69_cookbook_reader": "A agent",
+    "file_hashes": {
+      "nota-fonte10c.md": "67b200481e4b127084370093da3b10e816735745e5ef06adaf0cb7c107cfb21f",
+      "caderno-culinario-critico10c.md": "e689abd2067498922da1ee7388be16c98494390883f7f989df6eec25b064a4ea",
+      "destinos-externos10c.json": "f90e4210fe091916c7266d80649f99c2ba40781b14f94352bb30dd7ecde6d0b0",
+      "caderno-culinario-critico10c.json": "6c06a0f34982cb9db89e32b061dc8f2746d7c5366b89ae2709157412076519ef"
+    },
+    "limits": "Field correspondence is not original completeness; evidence/clinical/safety/quality claims remain scoped to source genres."
+  },
+  "original_delivery_summary": {
+    "data": "2026-12-08",
+    "data_UTC_congelamento": "2026-12-08T23:17:22.564762+00:00",
+    "estado": "final e congelado para revisão do root; sem Git/wiki/publicação",
+    "objetos_SHA256_distintos": 10,
+    "URLs_com_aliases": 11,
+    "paginas_fisicas": 749,
+    "PDF_bytes": 40117836,
+    "TXT_caracteres": 2772224,
+    "TXT_linhas_incluindo_separadores_documento": 40848,
+    "renders_base": 749,
+    "renders_alternativos": 4,
+    "fichas": 69,
+    "valores_JSON_MD": 1101,
+    "ocorrencias_numericas_valores": 109,
+    "quadro2025_entradas": 26,
+    "quadro2025_itens_desdobrados": 28,
+    "catalogo_hashes": 486,
+    "catalogo_soma_paginas_atual": 15372,
+    "catalogo_total_paginas_historico": 15374,
+    "limites": [
+      "Sem reconciliação física global dos 486 PDFs",
+      "Catálogo e programa não conferem leitura aos livros/mídias/destinos",
+      "139 páginas físicas da revista incluem spreads repetidos e salto da página impressa 109",
+      "Cabeçalho/rodapé da física 112 da revista têm glifos anômalos também na alternativa; corpo legível",
+      "Foto de queijos da física 68 com pequenos rótulos parcialmente ilegíveis; não reconstruídos",
+      "Títulos longos de Library cortados na coluna, também na alternativa p1",
+      "Identificador pessoal de Author da biblioteca não confirmado, omitido dos derivados",
+      "VitaClay: ACTIVATES confirmado em focal; adendo preserva correção da nota progressiva",
+      "Qualidade da evidência não validada por inclusão; sem orientação clínica pessoal"
+    ]
+  },
+  "original_delivery_QA": {
+    "data": "2026-12-08",
+    "objetos_distintos": 10,
+    "URLs_catalogadas_com_aliases": 11,
+    "paginas_fisicas_texto_visual": 749,
+    "correspondencia_JSON_MD": {
+      "fichas": 69,
+      "campos": 759,
+      "valores": 1101,
+      "ocorrencias_numericas_valores": 109,
+      "todos_campos_presentes": true,
+      "JSON_SHA256": "272a6d99f6935c899e1be5a23f7e8dc7a044cb4feed9681d29b4d9860b5d16e8",
+      "MD_SHA256": "8fef36ebd0e07a65f3d796d740cf1cbf1c33192a137415ba4d93ba20d5ef0fe8",
+      "limite": "Verifica correspondência de campos e unidades, não completude do original"
+    },
+    "conferencia_dos_originais": {
+      "registro_QA_fonte_SHA256": "0dcd779af20d07a08812ce8e94fd4dbedc6fb49359f9eb19f8680104b49a2277",
+      "registro_QA_final_SHA256": "8d59966f3c1b00d6075fba9f95f09ff747401255605945929a5303d40534725d",
+      "adendo_correcao_SHA256": "feb7b0a78afef808a18f622bf0b99a913dc006b43be49aeaff42aa334494db6f",
+      "escopo": "Texto e visual de todas as páginas; blocos culinários, princípios, quadros, tabelas, referências, anúncios e finais; focais e alternativas descritos na nota",
+      "quadro2025": {
+        "entradas_numericas": 26,
+        "itens_quantificados_ao_desdobrar_ultima_entrada": 28,
+        "pares_numero_unidade_source_caderno_iguais": true,
+        "divisao_por_participantes_ou_conversao_ossos_em_caldo": false
+      },
+      "gelatina_1_a_2_colheres_de_cha": "Confirmada separadamente nas quatro versões, sem volume-base",
+      "VitaClay_ativar_enzimas": "Confirmado visualmente antes do congelamento; corrige nota progressiva, sem validar alegação comercial"
+    },
+    "alcance": "Leitura e revisão de agente, não humana; destinos externos sem leitura herdada; não declara site/486 PDFs completos; divergência 15.372/15.374 preservada",
+    "sanitizacao": "Sem originais, imagens, caminhos absolutos, contatos, detalhes privados de crianças ou protocolos clínicos operacionais. Revisão de agente e busca por caminhos/e-mails; root fará revisão antes de publicação."
+  },
+  "original_snapshot_rule": "Original delivery snapshots describe the frozen C state, not the corrected public files. Current file hashes and corrections are declared separately.",
+  "independent_A_scope": {
+    "complete_note_lines": 46,
+    "complete_cookbook_lines": 2600,
+    "entries": 69,
+    "text_page_identities": 40,
+    "distinct_page_TXT_hashes": 36,
+    "whole_visual_pages": 1,
+    "focal_magnifications": 1,
+    "whole749_reread": false
+  },
+  "raw_source_byte_identical": true,
+  "public_files_SHA256": {
+    "raw/wapf-pdf10c-fontes-2026-12-08.json": "15575c440706048b08f8ed34737512818d4b3886d716b8be7c9f597725a09571",
+    "raw/wapf-pdf10c-caderno-2026-12-08.json": "6c06a0f34982cb9db89e32b061dc8f2746d7c5366b89ae2709157412076519ef",
+    "raw/wapf-pdf10c-destinos-2026-12-08.json": "f90e4210fe091916c7266d80649f99c2ba40781b14f94352bb30dd7ecde6d0b0",
+    "wiki/fontes/wapf-pdf10c-leitura.md": "74d481cc8a341795199fb0ac0b477f303c48d3d1bab5a1ba526425fbecebedb2",
+    "wiki/temas/receitas-wapf-pdf10c.md": "7373f4b7e433a24705d53358d9dacb4a364359db98c98b0c5116b7e1c0e17968"
+  },
+  "status": "Reviewed; source focal corrections and final field/provenance/privacy/link checks passed.",
+  "limits": "Correspondence is not completeness; agent reading is not human reading, food-safety validation, clinical efficacy or complete-site coverage.",
+  "final_projection_checks": {
+    "status": "PASS",
+    "records": 69,
+    "fields": 759,
+    "values": 1101,
+    "numeric_occurrences": 109,
+    "provenance_pairs": 269,
+    "page_schemas_observed": {
+      "list": 68,
+      "dict": 1
+    },
+    "raw_byte_identical": true,
+    "critical_matrix_unchanged": true,
+    "public_hashes_checked": 5,
+    "privacy_files": 14,
+    "privacy_findings": [],
+    "manual_pattern_resolution": {
+      "file": "raw/wapf-pdf10c-destinos-2026-12-08.json",
+      "pointer": "$.URLs_expostas[78].localizador_literal",
+      "hostname": "www.kbtx.com",
+      "reason": "The home segment belongs to an unchanged public news URL; no filesystem path or URL userinfo."
+    },
+    "limits": "Field/provenance correspondence and privacy-pattern review do not replace semantic source review or full-site coverage.",
+    "provenance_pair_scope": "269 record-to-page references, with repeated pages allowed; not269 new or distinct pages."
+  },
+  "final_link_checks": {
+    "Markdown_files": 326,
+    "local_links": 3719,
+    "problems": 0,
+    "output": "700d46"
+  },
+  "root_selected_structured_review": {
+    "additional_critical_matrix_rows": 5,
+    "outputs": [
+      "ae5728",
+      "a2129a",
+      "faf892"
+    ],
+    "all69_Markdown_read_by_root": false,
+    "all69_Markdown_read_by_independent_A": true,
+    "records_with_selected_fields_read": 20
+  }
+}

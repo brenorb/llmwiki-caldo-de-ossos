@@ -1,5 +1,7 @@
 # Gelatinas, mousses, balas e bebidas com caldo
 
+Quatro guias no [lotePDF10c](receitas-wapf-pdf10c.md) mandam acrescentar1–2colheres de chá de gelatina a caldo enlatado, sem volume-base ou gramas; não há proporção porxícara. Menus de panna cotta não dão fórmula nem vinculam a gelatina geral do evento a uma sobremesa específica. Coco, coulis, maple e ausência de glúten não permitem certificar keto.
+
 A [gelatina de pata doEP83](receitas-wapf-audio-es20f.md#ep83) é descrita como pata bovina com açúcar, sem proporções ou extração. Nenhum adoçante não açucarado foi proposto na fonte; uma troca seria nossa, qualitativa e não testada. Não foi fundida com as gelatinas colombiana ou espanhola de outroepisódio.
 
 O [reparo do EP113](receitas-wapf-reparo-culinario-es6.md#ep113--gelificação-caldos-e-duas-gelatinas-de-pata) recupera duas menções distintas: doce colombiano de pata com panela/piloncillo/canela e gelatina espanhola com leite/açúcar/canela, usando pata como fonte da grenetina. Não há proporções ou método completo. Uma troca por adoçante exigiria testar textura/doses; no preparo com leite, lactose permanece. Queijo de cabeça reduzido, moldado/refrigerado não declara gelatina adicionada.
